@@ -67,7 +67,7 @@ Built with pure **Python 3 (standard library only)** + locally vendored **Three.
 Requires only **Python 3.9+** (no `pip install`, no `npm`, no internet needed once cloned):
 
 ```bash
-git clone https://github.com/<your-username>/mouse-3d-anatomy-studio.git
+git clone https://github.com/dream82/mouse-3d-anatomy-studio.git
 cd mouse-3d-anatomy-studio
 python3 server.py --port 8765
 ```

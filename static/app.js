@@ -537,9 +537,14 @@ function renderWholeMouseHub() {
           .map(
             (s) => `
           <div class="dev-stage-card ${s.highlight ? 'highlight' : ''}" data-open-uuid="${escapeHtml(s.item.uuid)}" ${s.openSplit ? 'data-open-split="1"' : ''}>
-            <div class="dev-stage-step">${escapeHtml(s.step)}</div>
-            <div class="dev-stage-title">${escapeHtml(s.title)}</div>
-            <div class="dev-stage-sub">${escapeHtml(s.sub)}</div>
+            <div class="dev-stage-thumb">
+              <img src="/api/thumb/${escapeHtml(s.item.uuid)}?v=29" alt="${escapeHtml(s.title)}" loading="lazy" onerror="this.remove()" />
+            </div>
+            <div class="dev-stage-body">
+              <div class="dev-stage-step">${escapeHtml(s.step)}</div>
+              <div class="dev-stage-title">${escapeHtml(s.title)}</div>
+              <div class="dev-stage-sub">${escapeHtml(s.sub)}</div>
+            </div>
           </div>`
           )
           .join('')}
@@ -558,7 +563,7 @@ function renderWholeMouseHub() {
           <div class="hub-card" data-open-uuid="${escapeHtml(item.uuid)}" ${openSplit ? 'data-open-split="1"' : ''}>
             <div class="hub-card-top">
               <div class="hub-card-thumb">
-                <img src="/api/thumb/${escapeHtml(item.uuid)}" alt="" onerror="this.remove()" />
+                <img src="/api/thumb/${escapeHtml(item.uuid)}?v=29" alt="" onerror="this.remove()" />
                 <span>${escapeHtml(code || item.emaId || '3D')}</span>
               </div>
               <div>
@@ -2015,6 +2020,10 @@ async function boot() {
     const urlCat = urlParams.get('cat');
     const urlSex = urlParams.get('sex');
     const urlLabels = urlParams.get('labels');
+    const urlThumb = urlParams.get('thumb');
+    if (urlThumb === '1') {
+      document.body.classList.add('thumb-capture-mode');
+    }
     if (urlMode === 'hub') {
       setMode('hub');
       return;
@@ -2024,7 +2033,7 @@ async function boot() {
         (i) => i.uuid === urlModel || (i.emaId || '').toLowerCase() === urlModel.toLowerCase()
       );
       if (matched) {
-        setMode(matched.uuid === DIGIMOUSE_UUID || matched.uuid === ALLEN_BRAIN_UUID ? 'split' : '3d');
+        setMode(urlThumb === '1' ? '3d' : (matched.uuid === DIGIMOUSE_UUID || matched.uuid === ALLEN_BRAIN_UUID ? 'split' : '3d'));
         await openModel(matched.uuid);
         if (urlSex === 'female' && viewer3d.hasSexParts()) {
           viewer3d.setSexMode('female');

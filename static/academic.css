@@ -311,3 +311,72 @@ html, body {
   font-size: 11px;
   font-weight: 700;
 }
+
+/* Pure 3D Thumbnail Capture Mode (?thumb=1) */
+body.thumb-capture-mode .topbar,
+body.thumb-capture-mode .sidebar,
+body.thumb-capture-mode .hud-dock,
+body.thumb-capture-mode .viewer-banner,
+body.thumb-capture-mode .selected-card,
+body.thumb-capture-mode .hover-tooltip {
+  display: none !important;
+}
+body.thumb-capture-mode .stage,
+body.thumb-capture-mode .pane-3d {
+  background: #0d1117 !important;
+}
+
+/* Crisp Real 3D Preview Thumbnails on Overview & Developmental Cards */
+.dev-stage-card {
+  padding: 0;
+  overflow: hidden;
+  gap: 0;
+}
+.dev-stage-thumb {
+  width: 100%;
+  height: 92px;
+  background: #0b0e14;
+  border-bottom: 1px solid var(--border);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.dev-stage-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.dev-stage-body {
+  padding: 9px 10px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  width: 100%;
+}
+.hub-card-thumb {
+  width: 78px;
+  height: 66px;
+  min-width: 78px;
+  background: #0b0e14;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hub-card-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: relative;
+  z-index: 2;
+}
+.hub-card-thumb span {
+  position: absolute;
+  z-index: 1;
+}

@@ -1,94 +1,70 @@
 /* ==========================================================================
-   Institutional Academic Scientific Atlas Theme
-   Inspired by Oxford University, University of Cambridge, EMBL-EBI &
-   Allen Institute for Brain Science research portals.
-   Clean manuscript chrome + flat matte clinical imaging viewports.
+   Refined Scientific Dark Studio Theme
+   Combines the beloved dark clinical workstation aesthetic (3D Slicer /
+   Allen Brain Explorer / IMAIOS Dark) with clean academic typography,
+   zero emojis, underline navigation, and restrained institutional accents.
    ========================================================================== */
 
 :root {
-  --bg-0: #ffffff;
-  --bg-1: #f7f8fa;
-  --bg-2: #eef1f5;
-  --bg-3: #e3e8ef;
-  --border: #d8dee6;
-  --border-strong: #bac4d1;
-  --text-0: #111827;
-  --text-1: #374151;
-  --text-2: #64748b;
-
-  /* Authoritative institutional palette (Oxford Navy + muted academic tones) */
-  --oxford: #002147;
-  --oxford-hover: #0a3161;
-  --oxford-soft: #eef3f8;
-  --cambridge: #0f5c6e;
-  --cyan: #002147;
-  --indigo: #1e3a5f;
-  --emerald: #166534;
-  --amber: #92400e;
-  --rose: #9f1239;
-
-  --radius: 4px;
-  --serif: "Iowan Old Style", "Palatino Linotype", Georgia, "Times New Roman", serif;
+  --bg-0: #0a0d12;
+  --bg-1: #10141c;
+  --bg-2: #171d28;
+  --bg-3: #202836;
+  --border: rgba(203, 213, 225, 0.13);
+  --border-strong: rgba(203, 213, 225, 0.24);
+  --text-0: #f1f5f9;
+  --text-1: #cbd5e1;
+  --text-2: #8b98ab;
+  --accent: #3b82f6;
+  --accent-soft: rgba(59, 130, 246, 0.16);
+  --cyan: #60a5fa;
+  --indigo: #818cf8;
+  --emerald: #34d399;
+  --amber: #fbbf24;
+  --rose: #fb7185;
+  --radius: 5px;
+  --serif: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
   --font: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", Arial, sans-serif;
   --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }
 
 html, body {
-  background: var(--bg-1);
+  background: var(--bg-0);
   color: var(--text-0);
   font-family: var(--font);
-  font-size: 13px;
 }
 
-::-webkit-scrollbar-thumb {
-  background: #cbd5e1;
-  border-radius: 3px;
-}
-::-webkit-scrollbar-thumb:hover {
-  background: #94a3b8;
-}
-
-/* Institutional Top Header */
+/* Clean Institutional Dark Top Bar */
 .topbar {
-  height: 54px;
-  min-height: 54px;
-  padding: 0 18px;
-  background: #ffffff;
-  border-top: 3px solid var(--oxford);
+  height: 52px;
+  min-height: 52px;
+  padding: 0 16px;
+  background: #0d1118;
   border-bottom: 1px solid var(--border);
-  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
 }
 
-.brand {
-  gap: 11px;
-}
-.brand-logo svg {
-  width: 28px;
-  height: 28px;
-}
 .brand-title {
   font-family: var(--serif);
   font-weight: 700;
-  font-size: 16px;
+  font-size: 15.5px;
+  color: #f8fafc;
   letter-spacing: -0.01em;
-  color: var(--oxford);
 }
 .brand-title span {
-  color: var(--text-2);
   font-family: var(--font);
+  font-size: 11px;
   font-weight: 500;
-  font-size: 11.5px;
+  color: var(--text-2);
   margin-left: 6px;
-  letter-spacing: 0.02em;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
 }
 .brand-sub {
-  font-size: 11px;
   color: var(--text-2);
-  max-width: 300px;
+  font-size: 11px;
 }
 
-/* Underline Academic Navigation Tabs (Zero glowing dots) */
+/* Clean Underline Navigation Tabs (No colored dots) */
 .mode-tabs {
   background: transparent;
   border: none;
@@ -107,514 +83,146 @@ html, body {
   padding: 0 12px;
   font-size: 12.5px;
   font-weight: 500;
-  letter-spacing: -0.005em;
-  transition: color 0.14s ease, border-color 0.14s ease, background 0.14s ease;
 }
 .mode-tab:hover {
-  color: var(--oxford);
-  background: #f8fafc;
+  color: #f8fafc;
+  background: rgba(255, 255, 255, 0.03);
 }
 .mode-tab.active {
-  color: var(--oxford);
+  color: #ffffff;
   font-weight: 600;
   background: transparent;
   box-shadow: none;
-  border-bottom-color: var(--oxford);
+  border-bottom-color: #60a5fa;
 }
 .mode-tab .dot {
   display: none;
 }
 
-/* Buttons — Crisp Hairline & Solid Oxford Navy (Zero neon gradients) */
+/* Restrained Clinical Buttons */
 .btn {
-  border-radius: 4px;
-  padding: 6px 12px;
+  border-radius: 5px;
   font-size: 12px;
   font-weight: 500;
-  border: 1px solid var(--border-strong);
-  transition: background 0.14s ease, border-color 0.14s ease, color 0.14s ease;
-}
-.btn-ghost {
-  background: #ffffff;
-  color: var(--text-1);
-  border-color: var(--border-strong);
-}
-.btn-ghost:hover {
-  background: var(--bg-2);
-  color: var(--oxford);
-  border-color: #94a3b8;
+  padding: 6px 12px;
 }
 .btn-accent {
-  background: var(--oxford) !important;
+  background: #1d4ed8;
+  border-color: #3b82f6;
   color: #ffffff;
-  border-color: var(--oxford);
-  box-shadow: none;
 }
 .btn-accent:hover {
-  background: var(--oxford-hover) !important;
+  background: #2563eb;
   filter: none;
 }
 .btn-secondary-academic {
-  background: #ffffff !important;
-  color: var(--oxford) !important;
-  border: 1px solid var(--oxford) !important;
+  background: rgba(255, 255, 255, 0.06);
+  color: #e2e8f0;
+  border: 1px solid var(--border-strong);
 }
 .btn-secondary-academic:hover {
-  background: var(--oxford-soft) !important;
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
 }
-.btn-mini {
-  background: #ffffff;
-  border: 1px solid var(--border-strong);
+.btn-ghost {
+  background: transparent;
+  border-color: var(--border);
   color: var(--text-1);
-  border-radius: 3px;
-  padding: 4px 8px;
-  font-size: 11px;
-  font-weight: 500;
 }
-.btn-mini:hover {
-  background: var(--oxford-soft);
-  border-color: var(--oxford);
-  color: var(--oxford);
-}
-.icon-btn {
-  color: var(--text-2);
-  border-radius: 3px;
-}
-.icon-btn:hover {
-  background: var(--bg-2);
-  color: var(--text-0);
+.btn-ghost:hover {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: var(--border-strong);
+  color: #ffffff;
 }
 
-/* Left Sidebar — Clean Academic Index */
+/* Sidebar */
 .sidebar {
-  width: 332px;
-  min-width: 300px;
   background: var(--bg-1);
   border-right: 1px solid var(--border);
 }
-.sidebar-tabs {
-  background: #ffffff;
-  border-bottom: 1px solid var(--border);
-}
-.sidebar-tab {
-  color: var(--text-2);
-  padding: 10px 8px;
-  font-size: 12px;
-  font-weight: 600;
-  border-bottom: 2px solid transparent;
-}
 .sidebar-tab.active {
-  color: var(--oxford);
-  background: var(--bg-1);
-  border-bottom-color: var(--oxford);
-}
-.badge {
-  background: var(--bg-3);
-  color: var(--text-1);
-  font-family: var(--mono);
-  font-variant-numeric: tabular-nums;
-  font-size: 10.5px;
-  padding: 1px 6px;
-  border-radius: 3px;
-}
-.panel-controls {
-  border-bottom: 1px solid var(--border);
-  background: #ffffff;
-}
-.input {
-  background: #ffffff;
-  border: 1px solid var(--border-strong);
-  border-radius: 4px;
-  color: var(--text-0);
-  padding: 7px 10px;
-  font-size: 12px;
-}
-.input::placeholder {
-  color: #94a3b8;
-}
-.input:focus {
-  border-color: var(--oxford);
-  box-shadow: 0 0 0 2px rgba(0, 33, 71, 0.12);
-}
-
-/* Region & System Filter Chips */
-.timeline-box {
-  background: var(--bg-1);
-  border: 1px solid var(--border);
-  border-radius: 4px;
-}
-.timeline-head {
-  color: var(--text-2);
-  font-size: 10.5px;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-}
-.timeline-head strong {
-  color: var(--oxford);
+  color: #f8fafc;
+  border-bottom-color: #60a5fa;
+  background: rgba(59, 130, 246, 0.07);
 }
 .chip {
-  background: #ffffff;
-  border: 1px solid var(--border);
-  color: var(--text-1);
-  border-radius: 3px;
-  padding: 3px 8px;
-  font-size: 11px;
-  font-weight: 500;
-}
-.chip:hover {
-  border-color: #94a3b8;
-  color: var(--oxford);
+  border-radius: 4px;
   background: var(--bg-2);
+  border-color: var(--border);
 }
 .chip.active {
-  background: var(--oxford);
-  border-color: var(--oxford);
-  color: #ffffff;
+  background: var(--accent-soft);
+  border-color: #60a5fa;
+  color: #f8fafc;
 }
-.stage-pill {
-  background: #ffffff;
-  border: 1px solid var(--border);
-  color: var(--text-1);
-  border-radius: 3px;
-  font-family: var(--mono);
-}
-.stage-pill:hover {
-  border-color: var(--oxford);
-  color: var(--oxford);
-}
-.stage-pill.active {
-  background: var(--oxford);
-  border-color: var(--oxford);
-  color: #ffffff;
-}
-
-/* Anatomy & Catalog Lists */
 .anatomy-row {
-  background: #ffffff;
-  border: 1px solid #e5e9f0;
-  border-radius: 4px;
-  padding: 6px 8px;
-}
-.anatomy-row:hover {
-  background: #f1f5f9;
-  border-color: #cbd5e1;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.02);
+  border-color: rgba(255, 255, 255, 0.05);
 }
 .anatomy-row.selected {
-  background: var(--oxford-soft);
-  border-color: var(--oxford);
-}
-.anatomy-row.hidden-part {
-  opacity: 0.48;
-  background: var(--bg-1);
-}
-.anat-name {
-  color: var(--text-0);
-  font-weight: 500;
-  font-size: 12px;
-}
-.anat-sub {
-  color: var(--text-2);
-  font-family: var(--mono);
-  font-size: 10px;
+  background: var(--accent-soft);
+  border-color: #60a5fa;
 }
 .anat-btn {
-  background: #ffffff;
-  border: 1px solid var(--border);
-  color: var(--text-1);
-  border-radius: 3px;
+  border-radius: 4px;
   font-size: 10.5px;
 }
-.anat-btn:hover {
-  border-color: var(--oxford);
-  color: var(--oxford);
-  background: var(--oxford-soft);
-}
-.anat-btn.active {
-  background: var(--oxford);
-  border-color: var(--oxford);
-  color: #ffffff;
-}
 
-.catalog-card {
-  background: #ffffff;
-  border: 1px solid var(--border);
-  border-radius: 4px;
-}
-.catalog-card:hover {
-  border-color: var(--oxford);
-  background: #fafbfd;
-}
-.catalog-card.active-model {
-  border-color: var(--oxford);
-  box-shadow: inset 3px 0 0 var(--oxford);
-  background: var(--oxford-soft);
-}
-.card-thumb {
-  background: #e2e8f0;
-  border: 1px solid var(--border);
-  border-radius: 3px;
-  color: var(--oxford);
-}
-.card-title {
-  color: var(--text-0);
-  font-weight: 600;
-}
-.tag {
-  background: var(--bg-2);
-  border: 1px solid var(--border);
-  color: var(--text-1);
-  border-radius: 3px;
-  font-family: var(--mono);
-  font-size: 10px;
-}
-.tag-stage {
-  background: var(--oxford-soft);
-  border-color: #c5d5e8;
-  color: var(--oxford);
-}
-.tag-ready {
-  background: #ecfdf5;
-  border-color: #a7f3d0;
-  color: #065f46;
-}
-.tag-featured {
-  background: #fef3c7;
-  border-color: #fde68a;
-  color: #92400e;
-}
-
-/* ==========================================================================
-   3D Stage — Flat Matte Neutral Scientific Viewport (Allen / 3D Slicer style)
-   ========================================================================== */
+/* Matte Neutral 3D Stage (Zero loud neon glow) */
 .stage {
-  background: #12151a;
+  background: #0d1016;
 }
-.pane-3d {
-  background: #12151a;
-}
-
-.hover-tooltip {
-  background: rgba(20, 23, 29, 0.94);
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  border-radius: 3px;
-  color: #f8fafc;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
-}
-.hover-tooltip .tt-id {
-  color: #94a3b8;
-}
-
-/* Selected Organ Inspector Card — Crisp Manuscript Card over 3D Viewport */
-.selected-card {
-  background: rgba(255, 255, 255, 0.97);
-  border: 1px solid var(--border-strong);
-  border-top: 3px solid var(--oxford);
-  border-radius: 4px;
-  color: var(--text-0);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
-}
-.sel-name {
-  color: var(--oxford);
-  font-family: var(--serif);
-  font-size: 14px;
-}
-.sel-meta {
-  color: var(--text-2);
-  font-family: var(--mono);
-}
-.slider-inline {
-  color: var(--text-1);
-}
-.sel-global-info {
-  border-top: 1px solid var(--border);
-  color: var(--text-1);
-}
-.sel-global-info a {
-  color: var(--oxford);
-}
-
-/* Matte Clinical 3D Instrument Dock (Zero blue neon glow) */
 .hud-dock {
-  background: rgba(24, 28, 34, 0.94);
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  border-radius: 5px;
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
-  backdrop-filter: blur(8px);
-}
-.hud-divider {
-  background: rgba(255, 255, 255, 0.14);
+  background: rgba(16, 20, 28, 0.94);
+  border: 1px solid var(--border-strong);
+  border-radius: 6px;
 }
 .hud-btn {
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  color: #e2e8f0;
-  border-radius: 3px;
-  font-size: 11.5px;
-  font-weight: 500;
-}
-.hud-btn:hover {
-  background: rgba(255, 255, 255, 0.14);
-  border-color: rgba(255, 255, 255, 0.3);
-  color: #ffffff;
+  border-radius: 4px;
 }
 .hud-btn.active {
-  background: #ffffff;
-  border-color: #ffffff;
-  color: var(--oxford);
-  font-weight: 600;
-}
-.hud-slider {
-  color: #cbd5e1;
-}
-.hud-slider input[type="range"] {
-  accent-color: #94a3b8;
-}
-.mini-select {
-  background: #232832;
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  border-radius: 3px;
-  color: #f1f5f9;
-}
-.viewer-banner {
-  background: rgba(24, 28, 34, 0.92);
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  border-radius: 3px;
-  color: #e2e8f0;
+  background: #1d4ed8;
+  border-color: #60a5fa;
+  color: #ffffff;
 }
 
-/* ==========================================================================
-   Clinical CT Atlas Pane — Light Institutional Toolbar + Neutral Black Scans
-   ========================================================================== */
+/* CT Atlas */
 .pane-slices {
-  background: var(--bg-1);
+  background: #0a0d12;
   border-left: 1px solid var(--border);
 }
 .slice-toolbar {
-  background: #ffffff;
-  border-bottom: 1px solid var(--border);
+  background: var(--bg-1);
 }
 .slice-title strong {
   font-family: var(--serif);
-  color: var(--oxford);
   font-size: 14px;
-}
-.slice-controls .mini-select {
-  background: #ffffff;
-  color: var(--text-0);
-  border: 1px solid var(--border-strong);
-}
-.ctrl-inline {
-  color: var(--text-1);
-}
-.ctrl-inline input[type="range"],
-.slice-slider {
-  accent-color: var(--oxford);
-}
-.slice-readout {
-  background: #f1f4f8;
-  border-bottom: 1px solid var(--border);
-  color: var(--text-1);
-  font-family: var(--mono);
-  font-variant-numeric: tabular-nums;
+  color: #f8fafc;
 }
 .slice-card {
-  background: #14171d;
-  border: 1px solid #2b313c;
-  border-radius: 4px;
-}
-.plane-tag {
-  border-radius: 2px;
-  letter-spacing: 0.04em;
-}
-.plane-axial { background: #1e293b; color: #e2e8f0; border: 1px solid #475569; }
-.plane-coronal { background: #1e293b; color: #e2e8f0; border: 1px solid #475569; }
-.plane-sagittal { background: #1e293b; color: #e2e8f0; border: 1px solid #475569; }
-.slice-idx {
-  color: #cbd5e1;
-  font-variant-numeric: tabular-nums;
-}
-.slice-card .anat-btn {
-  background: #232832;
-  border-color: #3a4250;
-  color: #e2e8f0;
-}
-.slice-card .anat-btn:hover {
-  background: #333b48;
-  color: #ffffff;
-}
-
-.quiz-bar {
-  background: var(--oxford-soft);
-  border-bottom: 1px solid #c5d5e8;
-  color: var(--text-0);
-}
-.quiz-head strong {
-  color: var(--oxford);
-}
-.quiz-choice-btn {
-  background: #ffffff;
-  border: 1px solid var(--border-strong);
-  color: var(--text-0);
-  border-radius: 3px;
-}
-.quiz-choice-btn:hover {
-  background: #f1f5f9;
-  border-color: var(--oxford);
-}
-.quiz-choice-btn.correct {
-  background: #dcfce7;
-  border-color: #16a34a;
-  color: #14532d;
-}
-.quiz-choice-btn.wrong {
-  background: #ffe4e6;
-  border-color: #e11d48;
-  color: #881337;
-}
-.quiz-feedback {
-  color: var(--oxford);
-}
-
-.nifti-overlay {
-  background: rgba(248, 250, 252, 0.92);
-}
-.nifti-overlay-card {
-  background: #ffffff;
-  border: 1px solid var(--border-strong);
-  border-top: 3px solid var(--oxford);
-  border-radius: 4px;
-  color: var(--text-0);
-  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
-}
-
-/* ==========================================================================
-   Editorial Academic Pages (Overview, Histology, Expression, Repositories)
-   ========================================================================== */
-.pane-hub, .pane-histology, .pane-genes, .pane-global, .pane-info {
-  background: var(--bg-1);
-  color: var(--text-0);
-}
-
-.hub-hero {
-  background: #ffffff;
+  background: #10141c;
   border: 1px solid var(--border);
-  border-top: 3px solid var(--oxford);
-  border-radius: 4px;
-  padding: 22px 24px;
-  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+  border-radius: 6px;
+}
+.plane-axial, .plane-coronal, .plane-sagittal {
+  background: rgba(255, 255, 255, 0.07);
+  color: #e2e8f0;
+  border: 1px solid var(--border);
+}
+
+/* Dark Academic Overview / Metrics / Timeline */
+.hub-hero {
+  background: var(--bg-1);
+  border: 1px solid var(--border-strong);
+  border-top: 2px solid #3b82f6;
+  border-radius: 6px;
+  padding: 20px 22px;
 }
 .hub-hero h2 {
   font-family: var(--serif);
-  font-size: 22px;
-  font-weight: 700;
-  color: var(--oxford);
-  letter-spacing: -0.01em;
-}
-.hub-hero p {
-  color: var(--text-1);
-  font-size: 13px;
-  line-height: 1.65;
-  max-width: 900px;
+  font-size: 20px;
+  color: #f8fafc;
 }
 .hub-metrics-bar {
   display: flex;
@@ -633,178 +241,73 @@ html, body {
 .hub-metric strong {
   font-family: var(--mono);
   font-size: 15px;
-  color: var(--oxford);
+  color: #f8fafc;
   font-variant-numeric: tabular-nums;
 }
 .hub-metric span {
-  font-size: 11px;
+  font-size: 10.5px;
   color: var(--text-2);
   text-transform: uppercase;
   letter-spacing: 0.04em;
 }
-
 .hub-section-title {
-  color: var(--oxford);
-  font-size: 11.5px;
-  font-weight: 700;
-  letter-spacing: 0.06em;
+  color: #cbd5e1;
   border-bottom: 1px solid var(--border);
   padding-bottom: 6px;
 }
-
-.dev-timeline {
-  gap: 8px;
-}
 .dev-stage-card {
-  background: #ffffff;
+  background: var(--bg-1);
   border: 1px solid var(--border);
-  border-radius: 4px;
-  padding: 12px 10px;
+  border-radius: 6px;
   text-align: left;
   align-items: flex-start;
-  gap: 3px;
-  box-shadow: none;
+  padding: 11px 10px;
 }
 .dev-stage-card:hover {
   transform: none;
-  border-color: var(--oxford);
-  background: var(--oxford-soft);
+  border-color: #60a5fa;
+  background: var(--bg-2);
 }
 .dev-stage-card.highlight {
-  border-color: var(--oxford);
-  border-top: 3px solid var(--oxford);
-  background: #ffffff;
-  box-shadow: 0 1px 4px rgba(0, 33, 71, 0.08);
+  background: var(--bg-2);
+  border-color: #3b82f6;
+  border-top: 2px solid #60a5fa;
+  box-shadow: none;
 }
 .dev-stage-step {
   font-family: var(--mono);
   font-size: 10px;
-  color: var(--cambridge);
-  letter-spacing: 0.04em;
-}
-.dev-stage-icon {
-  display: none;
+  color: #93c5fd;
 }
 .dev-stage-title {
   font-family: var(--serif);
   font-size: 13px;
-  font-weight: 700;
-  color: var(--oxford);
+  color: #f8fafc;
 }
 .dev-stage-sub {
   font-family: var(--mono);
   font-size: 10.5px;
   color: var(--text-2);
 }
-
 .hub-card {
-  background: #ffffff;
+  background: var(--bg-1);
   border: 1px solid var(--border);
-  border-radius: 4px;
-  padding: 14px;
+  border-radius: 6px;
 }
 .hub-card:hover {
   transform: none;
-  border-color: var(--oxford);
-  background: #fafbfd;
-  box-shadow: 0 2px 8px rgba(0, 33, 71, 0.07);
+  border-color: #60a5fa;
+  background: var(--bg-2);
+}
+.hub-card h4 {
+  font-family: var(--serif);
+  color: #f8fafc;
 }
 .hub-card-thumb {
-  background: var(--oxford-soft);
+  background: var(--bg-2);
   border: 1px solid var(--border);
-  border-radius: 3px;
-  color: var(--oxford);
+  color: #93c5fd;
   font-family: var(--mono);
   font-size: 11px;
   font-weight: 700;
-}
-.hub-card h4 {
-  color: var(--oxford);
-  font-family: var(--serif);
-  font-size: 14px;
-}
-.hub-card p {
-  color: var(--text-1);
-  line-height: 1.55;
-}
-
-/* Gene Expression, Histology & Repositories */
-.bank-panel {
-  background: #ffffff;
-  border: 1px solid var(--border);
-  border-radius: 4px;
-}
-.bank-panel-head {
-  background: var(--bg-1);
-  border-bottom: 1px solid var(--border);
-}
-.bank-panel-head h3 {
-  font-family: var(--serif);
-  color: var(--oxford);
-}
-.bank-origin {
-  background: var(--oxford-soft);
-  color: var(--oxford);
-  border: 1px solid #c5d5e8;
-  border-radius: 3px;
-}
-.assay-row, .allen-card, .hist-img-card, .info-hero, .info-box {
-  background: #ffffff;
-  border: 1px solid var(--border);
-  border-radius: 4px;
-  color: var(--text-0);
-}
-.assay-row:hover, .allen-card:hover {
-  border-color: var(--oxford);
-}
-.assay-anatomy {
-  color: var(--cambridge);
-}
-.assay-cite, .allen-card-meta, .hist-img-cap {
-  color: var(--text-2);
-}
-.info-box h3 {
-  color: var(--oxford);
-  font-family: var(--serif);
-}
-.info-pre {
-  background: var(--bg-1);
-  border: 1px solid var(--border);
-  color: var(--text-1);
-}
-.file-table a {
-  color: var(--oxford);
-}
-
-/* Loading & Modal — Clean Academic Dialogs */
-.loading-overlay {
-  background: rgba(17, 24, 39, 0.55);
-}
-.loading-card, .modal-card {
-  background: #ffffff;
-  border: 1px solid var(--border-strong);
-  border-top: 3px solid var(--oxford);
-  border-radius: 4px;
-  color: var(--text-0);
-  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.22);
-}
-.loading-card h3, .modal-head h3 {
-  font-family: var(--serif);
-  color: var(--oxford);
-}
-.loading-card p, .modal-desc {
-  color: var(--text-1);
-}
-.spinner {
-  border: 3px solid #e2e8f0;
-  border-top-color: var(--oxford);
-}
-.progress-track {
-  background: #e2e8f0;
-}
-.progress-fill {
-  background: var(--oxford);
-}
-.loading-pct {
-  color: var(--oxford);
 }

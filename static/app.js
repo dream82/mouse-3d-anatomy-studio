@@ -1,5 +1,5 @@
-import { AnatomyViewer3D } from './viewer3d.js?v=27';
-import { NiftiSliceViewer, parseNiftiBuffer } from './nifti_viewer.js?v=27';
+import { AnatomyViewer3D } from './viewer3d.js?v=28';
+import { NiftiSliceViewer, parseNiftiBuffer } from './nifti_viewer.js?v=28';
 
 // Surface any unexpected runtime error cleanly on screen instead of failing silently
 window.addEventListener('error', (ev) => {
@@ -418,7 +418,7 @@ function renderCatalogList() {
     .map((it) => {
       const isActive = !state.isAssemblyMode && it.uuid === state.activeUuid;
       const tags = [];
-      if (it.featured) tags.push(`<span class="tag tag-featured">★ Link</span>`);
+      if (it.featured) tags.push(`<span class="tag tag-featured">Reference</span>`);
       if (it.cached) tags.push(`<span class="tag tag-ready">● Cached</span>`);
       if (it.theilerStage) tags.push(`<span class="tag tag-stage">${escapeHtml(it.theilerStage)}</span>`);
       if (it.age) tags.push(`<span class="tag">${escapeHtml(it.age)}</span>`);
@@ -469,63 +469,68 @@ function renderWholeMouseHub() {
   const kidney3d = pick('EMA103') || models3d.find((i) => i.title.toLowerCase().includes('kidney'));
 
   const devStages = [
-    { item: pick('EMA7'), step: 'Stage 1', title: 'Early Embryo', sub: 'E5.0 • TS7', icon: '🧫' },
-    { item: pick('EMA49'), step: 'Stage 2', title: 'Mid Embryo', sub: 'E10.5 • 37 Parts', icon: '🧬' },
-    { item: pick('EMA146'), step: 'Stage 3', title: 'Mid-Late Mouse', sub: 'E13.0 • 98 Parts', icon: '🔬' },
-    { item: superMouse, step: 'Stage 4 ★', title: 'Full Smooth Mouse (EMA147+)', sub: 'E15 • 340 Smooth Parts', icon: '🐭', highlight: true },
-    { item: digimouse, step: 'Adult Lab ★', title: 'Adult Lab Mouse (8–12 wk)', sub: '573 Parts + Live CT', icon: '🐀', highlight: true, openSplit: true },
-    { item: nervousAtlas, step: 'System ★', title: 'Nervous (12/12 CN)', sub: '85 Brain & Nerve Parts', icon: '⚡' },
-    { item: lymphAtlas, step: 'System ★', title: 'Lymphatic & Nodes', sub: '32 Nodes & Ducts', icon: '🟢' },
-    { item: cardioAtlas, step: 'System ★', title: 'Cardiovascular', sub: '30 Heart & Vessels', icon: '❤️' },
-    { item: musculoAtlas, step: 'System ★', title: 'Skeleton & Muscles', sub: '312 Bones & Muscles', icon: '🦴' },
-    { item: visceralAtlas, step: 'System ★', title: 'Organs & ♂/♀ Sex', sub: '120 Visceral Parts', icon: '🫁' },
+    { item: pick('EMA7'), step: 'TS7 · E5.0', title: 'Early Embryo', sub: 'Implantation stage' },
+    { item: pick('EMA49'), step: 'TS17 · E10.5', title: 'Mid Embryo', sub: '37 structures' },
+    { item: pick('EMA146'), step: 'TS21 · E13.0', title: 'Mid-Late Fetus', sub: '98 structures' },
+    { item: superMouse, step: 'TS23 · E15.0', title: 'Fetal Reference (EMA147+)', sub: '340 smooth parts', highlight: true },
+    { item: digimouse, step: 'Adult · P56', title: 'Adult Reference + CT', sub: '573 parts · Micro-CT', highlight: true, openSplit: true },
+    { item: nervousAtlas, step: 'System Atlas', title: 'Nervous System', sub: '85 parts · CN I–XII' },
+    { item: lymphAtlas, step: 'System Atlas', title: 'Lymphatic System', sub: '32 nodes & ducts' },
+    { item: cardioAtlas, step: 'System Atlas', title: 'Cardiovascular', sub: '30 heart & vessels' },
+    { item: musculoAtlas, step: 'System Atlas', title: 'Musculoskeletal', sub: '312 bones & muscles' },
+    { item: visceralAtlas, step: 'System Atlas', title: 'Visceral & Sex', sub: '120 organ parts' },
   ].filter((s) => s.item);
 
   const featuredCards = [
-    { item: digimouse, badge: '★ Complete Standing Adult Lab Mouse (8–12 wk, 28 g • 573 Smooth Parts + CT)', desc: 'Standing REAL adult lab mouse whole-body CT + 573 individually clickable smooth 3D parts with 1-click ♂ Male / ♀ Female toggle & 🏷️ 3D Labels: ALL 12/12 Cranial Nerves + 25 Allen Brain regions + Cord + Autonomic/Plexuses, All 13 Mouse Lymph Node Groups + Ducts, Heart + 4 Valves + Circle of Willis + Systemic Vessels, Complete Skeleton + 13 Rib Pairs + Tail + Ears + Whiskers + Trunk & 4 Limb Muscles, 58 Individual Kidney Parts, GI/Airway/Dentition & Full Male + Female Reproductive Systems!', openSplit: true },
-    { item: superMouse, badge: '★ Complete Smooth Fetal Mouse (EMA147+ • E15 • 340 Smooth Parts)', desc: '100% smooth, gap-free unified mouse body built on EMA147: 77 core organs + 43 blood vessels, airways & glands + Full Nervous System (12/12 Cranial Nerves) + All 13 Lymph Node Groups + 54 Forelimb & 64 Hindlimb muscles/bones + 29 kidney tubules + 8 Heart Chambers & all 4 Valves!' },
-    { item: nervousAtlas, badge: '★ Full Mouse Nervous System 3D Atlas (85 Smooth Parts)', desc: 'Dedicated Adult Nervous System: ALL 25 Allen P56 Brain regions, Pineal, Pituitary, Spinal Cord, ALL 12/12 Cranial Nerves (CN I–XII), Eyes, Inner Ears, Vomeronasal Organ, DRG Chains, Sympathetic Trunks, Celiac Plexus, Phrenic, Intercostal, Brachial & Lumbosacral Plexuses, Limb & Tail Nerves!' },
-    { item: lymphAtlas, badge: '★ Full Mouse Lymphatic & Lymph Nodes 3D Atlas (32 Smooth Parts)', desc: 'Dedicated Adult Lymphatic & Immune Atlas: Spleen, Thymus, Peyer\'s Patches, Thoracic Duct, Cisterna Chyli, Right Lymphatic Duct & ALL 13 classical mouse lymph node groups!' },
-    { item: cardioAtlas, badge: '★ Full Mouse Cardiovascular & Heart Valves 3D Atlas (30 Smooth Parts)', desc: 'Dedicated Adult Cardiovascular Atlas: Translucent Heart with ALL 8 Chambers & 4 Valves (Aortic, Mitral, Pulmonary, Tricuspid), Aorta, Vena Cava, Pulmonary, Carotid, Subclavian, Jugular, Renal, Iliac, Hepatic Portal Vein, Circle of Willis & Dural Venous Sinuses!' },
-    { item: musculoAtlas, badge: '★ Full Adult Mouse Skeleton & Muscles 3D Atlas (312 Smooth Parts)', desc: 'Dedicated Adult Musculoskeletal Atlas: Split Skull, Spine, Pelvis, 13 Rib Pairs, Sternum, Clavicles, Patellae, Rodent Incisors/Molars, Tail, Major Trunk Muscles (Pectoralis, Trapezius, Latissimus, Erector Spinae, Rectus Abdominis, Obliques, Intercostals, Diaphragm) + Individual Left & Right Forelimbs & Hindlimbs!' },
-    { item: visceralAtlas, badge: '★ Full Adult Visceral, Organ & ♂/♀ Reproductive 3D Atlas (120 Smooth Parts)', desc: 'Dedicated Internal Organs Atlas with 1-click ♂ Male / ♀ Female toggle: Nasal/Larynx/Trachea/Bronchial Trees/Lungs, Esophagus/Stomach/Liver/Gallbladder/Bile Duct/Intestines/Cecum/Colon/Pancreas, Thyroid/Parathyroids/Adrenals/Harderian/Lacrimal Glands, 58 Individual Kidney Tubules + Full Male & Female Reproductive Systems!' },
-    { item: allenBrain, badge: '★ Adult Mouse Brain 3D Atlas (Allen P56, 26 Parts)', desc: 'Official Allen Institute Adult C57BL/6J Mouse Brain (CCFv3): 26 high-res 3D regions (Hippocampus, Cerebellum, Isocortex, Thalamus, Hypothalamus, Striatum, Amygdala, Ventricles, Substantia Nigra, VTA, Visual/Motor/Sensory Cortex) + 100µm 3D brain volume!', openSplit: true },
-    { item: pick('EMA147'), badge: 'Smooth Whole Mouse Core (TS23 — 77 Organs)', desc: 'Original 100% smooth continuous 3D whole mouse (E15.0) with Heart, Lungs, Liver, Stomach, Kidney, Brain, Eyes, Skeleton & Muscles.' },
-    { item: pick('EMA146'), badge: 'Smooth Mid-Late Mouse (TS21 — 98 Organs)', desc: '100% smooth continuous 3D whole mouse embryo (E13.0) with 98 internal organs, vessels, ribs & vertebrae.' },
-    { item: pick('EMA108'), badge: 'Forelimb Close-Up (59 Smooth Parts)', desc: 'High-detail E14.5 forelimb with every carpal bone, radius, ulna, humerus, scapula & 39 muscles.' },
-    { item: pick('EMA109'), badge: 'Hindlimb Close-Up (69 Smooth Parts)', desc: 'High-detail E14.5 hindlimb with calcaneus, talus, femur, patella, gluteus, gastrocnemius & 49 muscles.' },
-    { item: kidney3d, badge: '3D Kidney Detail (29 Smooth Parts)', desc: 'Standalone microscopic 3D mouse kidney (EMA103 TS25) with glomeruli, tubules, collecting ducts & Bowman\'s capsules.' },
-    { item: pick('EMA49'), badge: 'Mid Embryo (TS17 — 37 Parts)', desc: 'Organogenesis stage (E10.5) showing developing brain vesicles, dorsal aorta, heart, gut & mesonephros.' },
-    { item: pick('EMA7'), badge: 'Early Embryo (TS7 — E5.0)', desc: 'Implantation stage showing epiblast, primitive endoderm & trophectoderm.' },
+    { item: digimouse, code: 'P56', badge: 'Adult Laboratory Mouse — 573 Structures + Micro-CT', desc: 'Standing adult mouse (28 g, 8–12 wk) with synchronized 3-plane micro-CT: split skeleton, 13 rib pairs, tail, 25 Allen CCFv3 brain regions, 12/12 cranial & peripheral nerves, 13 mouse lymph node groups, heart with 4 valves, full vascular tree, 58 individual kidney structures, trunk & limb musculature, and Male/Female reproductive toggle.', openSplit: true },
+    { item: superMouse, code: 'E15', badge: 'Developmental Reference Mouse (EMA147+ · 340 Structures)', desc: 'Continuous smooth E14.5–E15.0 whole-body specimen combining EMA147 core organs, 4-bone Kabsch-aligned bilateral EMA108 forelimbs & EMA109 hindlimbs, EMA103 kidney tubules, EMA146 vessels/airways, heart valves, 12/12 cranial nerves, and lymphatic nodes.' },
+    { item: nervousAtlas, code: 'CNS', badge: 'Nervous System Reference Atlas (85 Structures)', desc: 'Central, peripheral, and autonomic neuroanatomy: 25 Allen CCFv3 P56 brain parcellations, spinal cord, all 12 cranial nerves (CN I–XII), sympathetic trunks, dorsal root ganglia, celiac plexus, brachial and lumbosacral plexuses, limb and caudal nerves.' },
+    { item: lymphAtlas, code: 'LYM', badge: 'Lymphatic & Immune System Atlas (32 Structures)', desc: 'Primary and secondary lymphoid anatomy following Van den Broeck et al. (2006): thymus, spleen, Peyer\'s patches, thoracic duct, cisterna chyli, right lymphatic duct, and all 13 classical murine lymph node groups.' },
+    { item: cardioAtlas, code: 'CV', badge: 'Cardiovascular & Heart Valve Atlas (30 Structures)', desc: 'Translucent adult heart revealing ventricular lumens, atrium, coronary artery, and all 4 valves (aortic, mitral, pulmonary, tricuspid), integrated with the systemic arterial/venous tree, Circle of Willis, and dural venous sinuses.' },
+    { item: musculoAtlas, code: 'MSK', badge: 'Musculoskeletal Reference Atlas (312 Structures)', desc: 'Adult axial and appendicular skeleton (skull, segmented spine, pelvis, 13 rib pairs, sternum, clavicles, patellae, rodent incisors/molars, tail) paired with trunk musculature and individually selectable bilateral forelimb and hindlimb muscles.' },
+    { item: visceralAtlas, code: 'VIS', badge: 'Visceral, Renal & Reproductive Atlas (120 Structures)', desc: 'Respiratory tract with intrapulmonary bronchial trees, complete gastrointestinal tract and ducts, endocrine glands, 58 individual left/right renal microstructures, and switchable adult Male and Female reproductive anatomy.' },
+    { item: allenBrain, code: 'CCF', badge: 'Allen Adult Mouse Brain Atlas (CCFv3 P56 · 26 Regions)', desc: 'Official Allen Institute C57BL/6J Common Coordinate Framework (CCFv3) cortical, subcortical, brainstem, cerebellar, and ventricular 3D parcellations with 100 µm volumetric reference.', openSplit: true },
+    { item: pick('EMA147'), code: '147', badge: 'eMouseAtlas EMA147 Core Specimen (TS23 · 77 Organs)', desc: 'Original Edinburgh DataShare continuous OPT reconstruction of the TS23 (E15.0) mouse embryo.' },
+    { item: pick('EMA108'), code: '108', badge: 'Forelimb OPT Atlas (EMA108 · 59 Structures)', desc: 'High-resolution E14.5 forelimb specimen with carpal/metacarpal skeleton and 39 segmented forelimb muscles.' },
+    { item: pick('EMA109'), code: '109', badge: 'Hindlimb OPT Atlas (EMA109 · 69 Structures)', desc: 'High-resolution E14.5 hindlimb specimen with tarsal/metatarsal skeleton and 49 segmented hindlimb muscles.' },
+    { item: kidney3d, code: '103', badge: 'Microscopic Renal Atlas (EMA103 · 29 Structures)', desc: 'TS25 kidney nephrogenesis reconstruction showing glomeruli, proximal/distal tubules, Bowman\'s capsules, and collecting ducts.' },
   ].filter((c) => c.item);
 
   el.hubContainer.innerHTML = `
     <div class="hub-hero">
-      <h2>Unified Whole-Mouse 3D Atlas &amp; Global Data Hub</h2>
+      <h2>Murine Structural Anatomy &amp; Micro-CT Reference Portal</h2>
       <p>
-        All archived <strong>eMouseAtlas</strong> resources in one workspace: <strong>${models3d.length} 3D embryo &amp; organ models</strong>,
-        <strong>${histItems.length} Kaufman eHistology &amp; section collections</strong>, <strong>${wntItems.length} 3D Wnt OPT gene datasets</strong>,
-        <strong>~32,600 EMAGE gene assays</strong>, plus live connections to <strong>EMBL-EBI</strong>, <strong>Allen Brain Atlas</strong>, <strong>IMPC</strong>, and <strong>Zenodo</strong>.
-        Currently <strong>${cachedCount}</strong> models cached locally for instant offline 3D loading.
+        Open-access 3D anatomical, multi-planar micro-CT, histology, and spatial gene-expression workbench for <em>Mus musculus</em>,
+        integrating curated reference datasets from the <strong>University of Edinburgh (eMouseAtlas / EMAGE, CC BY 4.0)</strong>,
+        the <strong>University of Southern California (Digimouse)</strong>, the <strong>Allen Institute for Brain Science (CCFv3)</strong>,
+        <strong>EMBL-EBI (OLS4 / EMAPA)</strong>, and the <strong>International Mouse Phenotyping Consortium (IMPC)</strong>.
       </p>
+      <div class="hub-metrics-bar">
+        <div class="hub-metric"><strong>573</strong><span>Adult 3D Structures</span></div>
+        <div class="hub-metric"><strong>340</strong><span>Fetal E15 Structures</span></div>
+        <div class="hub-metric"><strong>${models3d.length}</strong><span>Indexed 3D Specimens</span></div>
+        <div class="hub-metric"><strong>${histItems.length}</strong><span>Histology Plates</span></div>
+        <div class="hub-metric"><strong>32,679</strong><span>EMAGE Gene Assays</span></div>
+        <div class="hub-metric"><strong>${cachedCount}</strong><span>Cached Offline</span></div>
+      </div>
       <div class="hero-actions">
-        <button id="btnOpenAdultCT" class="btn btn-accent">🐀 Standing Adult Lab Mouse (8–12 wk • 573 Parts + Live CT)</button>
-        <button id="btnOpenSuperMouse" class="btn btn-accent">🐭 Full Smooth Fetal Mouse (EMA147+ • E15 • 340 Parts)</button>
-        <button id="btnOpenNervousAtlas" class="btn btn-ghost">⚡ Nervous (85)</button>
-        <button id="btnOpenLymphAtlas" class="btn btn-ghost">🟢 Lymphatic (32)</button>
-        <button id="btnOpenCardioAtlas" class="btn btn-ghost">❤️ Cardio (30)</button>
-        <button id="btnOpenMusculoAtlas" class="btn btn-ghost">🦴 Skeleton &amp; Muscles (312)</button>
-        <button id="btnOpenVisceralAtlas" class="btn btn-ghost">🫁 Organs &amp; ♂/♀ (120)</button>
-        <button id="btnHubOpenGenes" class="btn btn-ghost">🧪 32,679 Mouse Genes + Allen Brain + IMPC</button>
-        <button id="btnHubOpenHistology" class="btn btn-ghost">🔬 Kaufman eHistology</button>
+        <button id="btnOpenAdultCT" class="btn btn-accent">Open Adult Reference + Micro-CT (573)</button>
+        <button id="btnOpenSuperMouse" class="btn btn-secondary-academic">Open Fetal Reference E15 (340)</button>
+        <button id="btnOpenNervousAtlas" class="btn btn-ghost">Nervous System (85)</button>
+        <button id="btnOpenLymphAtlas" class="btn btn-ghost">Lymphatic Nodes (32)</button>
+        <button id="btnOpenCardioAtlas" class="btn btn-ghost">Cardiovascular (30)</button>
+        <button id="btnOpenMusculoAtlas" class="btn btn-ghost">Musculoskeletal (312)</button>
+        <button id="btnOpenVisceralAtlas" class="btn btn-ghost">Visceral &amp; ♂/♀ (120)</button>
+        <button id="btnHubOpenGenes" class="btn btn-ghost">Gene Expression</button>
+        <button id="btnHubOpenHistology" class="btn btn-ghost">Histology</button>
       </div>
       <div id="batchProgressBox" class="batch-bar hidden" style="margin-top:12px;"></div>
     </div>
 
     <div>
       <div class="hub-section-title">
-        <span>Mouse Developmental Progression — Early Embryo → Full Smooth Mouse → Adult CT &amp; Brain</span>
-        <span style="color:var(--text-2);font-weight:400;text-transform:none;">Click any stage to open in 3D</span>
+        <span>Developmental Series &amp; Systemic Reference Atlases</span>
+        <span style="color:var(--text-2);font-weight:400;text-transform:none;">Select a specimen or anatomical system to inspect in 3D</span>
       </div>
       <div class="dev-timeline">
         ${devStages
@@ -533,7 +538,6 @@ function renderWholeMouseHub() {
             (s) => `
           <div class="dev-stage-card ${s.highlight ? 'highlight' : ''}" data-open-uuid="${escapeHtml(s.item.uuid)}" ${s.openSplit ? 'data-open-split="1"' : ''}>
             <div class="dev-stage-step">${escapeHtml(s.step)}</div>
-            <div class="dev-stage-icon">${s.icon}</div>
             <div class="dev-stage-title">${escapeHtml(s.title)}</div>
             <div class="dev-stage-sub">${escapeHtml(s.sub)}</div>
           </div>`
@@ -544,23 +548,23 @@ function renderWholeMouseHub() {
 
     <div>
       <div class="hub-section-title">
-        <span>Mouse Body Regions &amp; Organ Close-Ups</span>
-        <span style="color:var(--text-2);font-weight:400;text-transform:none;">Click any card to open centered in 3D</span>
+        <span>Curated Reference Specimens &amp; Organ Close-Ups</span>
+        <span style="color:var(--text-2);font-weight:400;text-transform:none;">All flagship datasets are cached locally for offline inspection</span>
       </div>
       <div class="hub-grid">
         ${featuredCards
           .map(
-            ({ item, badge, desc, openSplit }) => `
+            ({ item, code, badge, desc, openSplit }) => `
           <div class="hub-card" data-open-uuid="${escapeHtml(item.uuid)}" ${openSplit ? 'data-open-split="1"' : ''}>
             <div class="hub-card-top">
               <div class="hub-card-thumb">
                 <img src="/api/thumb/${escapeHtml(item.uuid)}" alt="" onerror="this.remove()" />
-                ${item.uuid === SUPER_MOUSE_UUID ? '<span>🐭</span>' : (item.uuid === DIGIMOUSE_UUID ? '<span>🐀</span>' : (item.uuid === NERVOUS_ATLAS_UUID ? '<span>⚡</span>' : (item.uuid === LYMPH_ATLAS_UUID ? '<span>🟢</span>' : (item.uuid === CARDIO_ATLAS_UUID ? '<span>❤️</span>' : (item.uuid === MUSCULO_ATLAS_UUID ? '<span>🦴</span>' : (item.uuid === VISCERAL_ATLAS_UUID ? '<span>🫁</span>' : (item.uuid === ALLEN_BRAIN_UUID ? '<span>🧠</span>' : '')))))))}
+                <span>${escapeHtml(code || item.emaId || '3D')}</span>
               </div>
               <div>
-                <h4>${escapeHtml(item.emaId || item.theilerStage)} — ${escapeHtml(badge)}</h4>
+                <h4>${escapeHtml(badge)}</h4>
                 <div class="card-tags" style="margin-top:4px;">
-                  ${item.cached ? `<span class="tag tag-ready">● Ready</span>` : `<span class="tag">Click to Download</span>`}
+                  ${item.cached ? `<span class="tag tag-ready">Local</span>` : `<span class="tag">Remote Archive</span>`}
                   ${item.theilerStage ? `<span class="tag tag-stage">${escapeHtml(item.theilerStage)}</span>` : ''}
                   ${item.age ? `<span class="tag">${escapeHtml(item.age)}</span>` : ''}
                 </div>
@@ -585,7 +589,7 @@ function renderWholeMouseHub() {
             (it) => `
           <div class="hub-card" data-open-uuid="${escapeHtml(it.uuid)}">
             <div class="hub-card-top">
-              <div class="hub-card-thumb">🧪</div>
+              <div class="hub-card-thumb">OPT</div>
               <div>
                 <h4>${escapeHtml(it.title)}</h4>
                 <div class="card-tags" style="margin-top:4px;">
@@ -1109,7 +1113,7 @@ function renderAnatomyList() {
             <div class="anat-sub">${escapeHtml(m.emapaId || '#' + m.index)} • ${escapeHtml(m.category.replace('_', ' '))}</div>
           </div>
           <div class="anat-btns">
-            <button class="anat-btn btn-eye ${isVis ? '' : 'active'}" data-action="eye" title="Toggle visibility">${isVis ? '👁' : '✕'}</button>
+            <button class="anat-btn btn-eye ${isVis ? '' : 'active'}" data-action="eye" title="Toggle visibility">${isVis ? 'Hide' : 'Off'}</button>
             <button class="anat-btn btn-solo ${isSolo ? 'active' : ''}" data-action="solo" title="Isolate part">Solo</button>
           </div>
         </div>
@@ -1187,7 +1191,7 @@ async function updateSelectedCard(meta, entry) {
         ${topGenes.length ? `<div class="chip-row" style="margin-top:4px;">${topGenes.map((g) => `<button class="chip" data-jump-gene="${escapeHtml(g.gene)}">${escapeHtml(g.gene)} (${g.count})</button>`).join('')}</div>` : ''}
       </div>
       <div style="display:flex;gap:5px;flex-wrap:wrap;margin-top:4px;">
-        <button class="btn-mini" id="btnSelExploreGenes">🧪 All Genes in ${escapeHtml(cleanTermName.slice(0, 18))}</button>
+        <button class="btn-mini" id="btnSelExploreGenes">Expression in ${escapeHtml(cleanTermName.slice(0, 18))}</button>
         ${onto.olsUrl ? `<a class="btn-mini" href="${escapeHtml(onto.olsUrl)}" target="_blank" rel="noopener">EMBL-EBI ↗</a>` : ''}
         ${onto.mgiGxdUrl ? `<a class="btn-mini" href="${escapeHtml(onto.mgiGxdUrl)}" target="_blank" rel="noopener">MGI GXD ↗</a>` : ''}
       </div>
@@ -1230,7 +1234,7 @@ function renderHistologyPane() {
         (archived on Edinburgh DataShare) plus live interactive deep-zoom plates hosted by <strong>HDBR Atlas</strong>.
       </p>
       <div class="hero-actions">
-        <a class="btn btn-accent" href="https://hdbratlas.org/mouse/kaufman-atlas.html" target="_blank" rel="noopener">🔬 Open Interactive Kaufman eHistology (HDBR) ↗</a>
+        <a class="btn btn-accent" href="https://hdbratlas.org/mouse/kaufman-atlas.html" target="_blank" rel="noopener">Open Kaufman eHistology Atlas (HDBR) ↗</a>
         <a class="btn btn-ghost" href="https://hdbratlas.org/mouse/kaufman-supplement.html" target="_blank" rel="noopener">Coronal Supplement S1–S6 (HDBR) ↗</a>
         <a class="btn btn-ghost" href="https://hdbratlas.org/mouse/mouse-placenta.html" target="_blank" rel="noopener">DMDD Mouse Placenta Histology ↗</a>
       </div>
@@ -1707,7 +1711,7 @@ el.btnToggle3DLabels?.addEventListener('click', () => {
   const next = cur === 'off' ? 'smart' : (cur === 'smart' ? 'all' : 'off');
   viewer3d.setLabelMode(next);
   el.btnToggle3DLabels.classList.toggle('active', next !== 'off');
-  el.btnToggle3DLabels.textContent = next === 'all' ? '🏷️ Labels: ALL' : (next === 'smart' ? '🏷️ Labels: 360°' : '🏷️ Labels');
+  el.btnToggle3DLabels.textContent = next === 'all' ? 'Labels: All' : (next === 'smart' ? 'Labels: 360°' : 'Labels');
 });
 el.btnSexToggle?.addEventListener('click', () => {
   const nextSex = viewer3d.activeSex === 'male' ? 'female' : 'male';
@@ -1811,7 +1815,7 @@ el.ctWindowSelect.addEventListener('change', (e) => {
 
 el.btnCinePlay.addEventListener('click', () => {
   const running = sliceViewer.toggleCine('coronal');
-  el.btnCinePlay.textContent = running ? '⏸ Stop' : '▶ Cine';
+  el.btnCinePlay.textContent = running ? 'Stop' : 'Cine';
   el.btnCinePlay.classList.toggle('active', running);
 });
 
@@ -2007,9 +2011,14 @@ async function boot() {
     const cat = await fetchCatalog();
     const urlParams = new URLSearchParams(window.location.search);
     const urlModel = urlParams.get('model');
+    const urlMode = urlParams.get('mode');
     const urlCat = urlParams.get('cat');
     const urlSex = urlParams.get('sex');
     const urlLabels = urlParams.get('labels');
+    if (urlMode === 'hub') {
+      setMode('hub');
+      return;
+    }
     if (urlModel) {
       const matched = (cat.items || []).find(
         (i) => i.uuid === urlModel || (i.emaId || '').toLowerCase() === urlModel.toLowerCase()
@@ -2036,7 +2045,7 @@ async function boot() {
           viewer3d.setLabelMode(lm);
           if (el.btnToggle3DLabels) {
             el.btnToggle3DLabels.classList.add('active');
-            el.btnToggle3DLabels.textContent = lm === 'all' ? '🏷️ Labels: ALL' : '🏷️ Labels: 360°';
+            el.btnToggle3DLabels.textContent = lm === 'all' ? 'Labels: All' : 'Labels: 360°';
           }
         }
         const urlCam = urlParams.get('cam');

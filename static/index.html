@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>eMouseAtlas 3D Studio — Global 3D Mouse Atlas, Histology &amp; Gene Expression</title>
-  <link rel="stylesheet" href="/styles.css?v=11" />
+  <title>Murine Anatomy Atlas — 3D Reference, Micro-CT &amp; Expression Portal</title>
+  <link rel="stylesheet" href="/styles.css?v=12" />
+  <link rel="stylesheet" href="/academic.css?v=1" />
   <script type="importmap">
     {
       "imports": {
@@ -21,66 +22,43 @@
       <div class="brand">
         <div class="brand-logo" aria-hidden="true">
           <svg viewBox="0 0 28 28" fill="none">
-            <circle cx="14" cy="14" r="12" stroke="url(#g1)" stroke-width="2" />
-            <ellipse cx="14" cy="14" rx="12" ry="5" stroke="url(#g1)" stroke-width="1.4" transform="rotate(-32 14 14)" />
-            <ellipse cx="14" cy="14" rx="12" ry="5" stroke="url(#g2)" stroke-width="1.4" transform="rotate(32 14 14)" />
-            <circle cx="14" cy="14" r="3" fill="#38bdf8" />
-            <defs>
-              <linearGradient id="g1" x1="2" y1="2" x2="26" y2="26">
-                <stop stop-color="#38bdf8" />
-                <stop offset="1" stop-color="#818cf8" />
-              </linearGradient>
-              <linearGradient id="g2" x1="26" y1="2" x2="2" y2="26">
-                <stop stop-color="#34d399" />
-                <stop offset="1" stop-color="#38bdf8" />
-              </linearGradient>
-            </defs>
+            <rect x="2" y="2" width="24" height="24" rx="2" stroke="#002147" stroke-width="1.6" />
+            <circle cx="14" cy="14" r="7.5" stroke="#002147" stroke-width="1.2" />
+            <line x1="14" y1="3.5" x2="14" y2="24.5" stroke="#002147" stroke-width="1" stroke-dasharray="2 1.5" />
+            <line x1="3.5" y1="14" x2="24.5" y2="14" stroke="#002147" stroke-width="1" stroke-dasharray="2 1.5" />
+            <circle cx="14" cy="14" r="2.1" fill="#002147" />
           </svg>
         </div>
         <div>
-          <div class="brand-title">eMouseAtlas <span>Global 3D Studio</span></div>
-          <div class="brand-sub" id="activeModelSubtitle">Loading Global Mouse Atlas...</div>
+          <div class="brand-title">Murine Anatomy Atlas <span>Mus musculus</span></div>
+          <div class="brand-sub" id="activeModelSubtitle">3D Structural &amp; Micro-CT Reference Portal</div>
         </div>
       </div>
 
       <!-- View Mode Switcher -->
       <nav class="mode-tabs" role="tablist">
-        <button class="mode-tab" data-mode="hub" role="tab">
-          <span class="dot dot-amber"></span> Whole Mouse Hub
-        </button>
-        <button class="mode-tab" data-mode="3d" role="tab">
-          <span class="dot dot-cyan"></span> 3D Anatomy
-        </button>
-        <button class="mode-tab active" data-mode="split" role="tab">
-          <span class="dot dot-indigo"></span> 3D + CT Atlas
-        </button>
-        <button class="mode-tab" data-mode="slices" role="tab">
-          <span class="dot dot-sky"></span> Full CT Atlas
-        </button>
-        <button class="mode-tab" data-mode="histology" role="tab">
-          <span class="dot dot-rose"></span> Histology
-        </button>
-        <button class="mode-tab" data-mode="genes" role="tab">
-          <span class="dot dot-emerald"></span> Genes
-        </button>
-        <button class="mode-tab" data-mode="global" role="tab">
-          <span class="dot dot-sky"></span> Global Banks
-        </button>
+        <button class="mode-tab" data-mode="hub" role="tab">Overview</button>
+        <button class="mode-tab" data-mode="3d" role="tab">3D Atlas</button>
+        <button class="mode-tab active" data-mode="split" role="tab">3D + CT</button>
+        <button class="mode-tab" data-mode="slices" role="tab">CT Planes</button>
+        <button class="mode-tab" data-mode="histology" role="tab">Histology</button>
+        <button class="mode-tab" data-mode="genes" role="tab">Expression</button>
+        <button class="mode-tab" data-mode="global" role="tab">Repositories</button>
       </nav>
 
       <!-- Quick Actions -->
       <div class="topbar-actions">
-        <button id="btnFullMouseNow" class="btn btn-accent" title="Smooth Full-Body Fetal Mouse (EMA147+ • E15 • 340 smooth 3D parts including 12/12 Cranial Nerves & Lymph Nodes)">
-          🐭 Full Mouse
+        <button id="btnAdultMouseNow" class="btn btn-accent" title="Adult Reference Specimen (P56–P84, 28 g · 573 structures + Micro-CT)">
+          Adult (P56)
         </button>
-        <button id="btnAdultMouseNow" class="btn btn-accent" style="background:linear-gradient(135deg,#0ea5e9,#10b981);" title="Complete Standing Adult Lab Mouse (8–12 wk, 28 g • 573 smooth 3D parts + Live CT)">
-          🐀 Adult Mouse
+        <button id="btnFullMouseNow" class="btn btn-secondary-academic" title="Developmental Reference Specimen (TS23 / E15.0 · 340 structures)">
+          Fetal (E15)
         </button>
-        <button id="btnOpenImport" class="btn btn-ghost" title="Load any Edinburgh DataShare URL or UUID">
-          + URL
+        <button id="btnOpenImport" class="btn btn-ghost" title="Import Edinburgh DataShare URL or UUID">
+          Import
         </button>
-        <button id="btnRefreshCatalog" class="btn btn-ghost" title="Sync full catalog from Edinburgh DataShare">
-          ↻ Sync
+        <button id="btnRefreshCatalog" class="btn btn-ghost" title="Synchronize archive catalog">
+          Sync
         </button>
       </div>
     </header>
@@ -187,10 +165,10 @@
               <button id="selClose" class="icon-btn" title="Clear selection">✕</button>
             </div>
             <div class="selected-controls">
-              <button id="selDissectBtn" class="btn-mini" title="Slice right through this organ and look inside">🔪 Open Inside</button>
+              <button id="selDissectBtn" class="btn-mini" title="Cross-section through this structure">Section</button>
               <button id="selSoloBtn" class="btn-mini">Isolate</button>
               <button id="selHideBtn" class="btn-mini">Hide</button>
-              <button id="selFocusBtn" class="btn-mini">Zoom</button>
+              <button id="selFocusBtn" class="btn-mini">Focus</button>
             </div>
             <label class="slider-inline">
               <span>Opacity</span>
@@ -208,9 +186,9 @@
               <button class="hud-btn" data-cam="side" title="Side View">Side</button>
               <button class="hud-btn" data-cam="top" title="Top View">Top</button>
               <button class="hud-btn" data-cam="iso" title="Center &amp; Reset">Center</button>
-              <button class="hud-btn" id="btnAutoRotate" title="Toggle Auto-Rotate">↻ Spin</button>
-              <button class="hud-btn" id="btnToggle3DLabels" title="Click to cycle: 360° Camera-Facing Labels -> ALL Visible Labels -> Off">🏷️ Labels</button>
-              <button class="hud-btn hidden" id="btnSexToggle" title="Switch Adult Mouse Reproductive System between Male and Female">♂ Male</button>
+              <button class="hud-btn" id="btnAutoRotate" title="Toggle Turntable Rotation">Rotate</button>
+              <button class="hud-btn" id="btnToggle3DLabels" title="Cycle 360° Dynamic Labels -> All Visible Labels -> Off">Labels</button>
+              <button class="hud-btn hidden" id="btnSexToggle" title="Switch reproductive anatomy between Male and Female">♂ Male</button>
             </div>
 
             <div class="hud-divider"></div>
@@ -234,21 +212,21 @@
                 </select>
                 <input id="clipSlider" type="range" min="-1" max="1" step="0.02" value="0" disabled />
               </label>
-              <button class="hud-btn" id="btnDissectOpen" title="Slice open right through the center to look inside">🔪 Open Inside</button>
-              <button class="hud-btn" id="btnClipFlip" title="Flip which half of the cut organ is shown">⇄ Flip</button>
-              <button class="hud-btn" id="btnPeelLayer" title="Peel away the outermost layer to reveal deeper organs">🧅 Peel</button>
+              <button class="hud-btn" id="btnDissectOpen" title="Cross-section through center of specimen">Section</button>
+              <button class="hud-btn" id="btnClipFlip" title="Invert clipping plane orientation">Invert</button>
+              <button class="hud-btn" id="btnPeelLayer" title="Peel outermost visible layer">Peel</button>
             </div>
 
             <div class="hud-divider"></div>
 
             <div class="hud-group">
-              <select id="shadingSelect" class="mini-select" title="3D Rendering Style">
-                <option value="pbr">Solid PBR</option>
+              <select id="shadingSelect" class="mini-select" title="Surface Shading">
+                <option value="pbr">Shaded</option>
                 <option value="xray">X-Ray</option>
                 <option value="wireframe">Wireframe</option>
               </select>
-              <button class="hud-btn" id="btnExportGLB" title="Export full 3D model as .GLB (Blender/Unity/AR)">⬇ .GLB</button>
-              <button class="hud-btn" id="btnSnapshot" title="Download PNG screenshot">📷</button>
+              <button class="hud-btn" id="btnExportGLB" title="Export 3D scene as binary glTF (.glb)">Export GLB</button>
+              <button class="hud-btn" id="btnSnapshot" title="Save high-resolution PNG figure">PNG</button>
             </div>
           </div>
 
@@ -260,20 +238,20 @@
         <section class="pane pane-slices" id="paneSlices">
           <div class="slice-toolbar">
             <div class="slice-title">
-              <strong>Clinical Mouse CT Atlas</strong>
+              <strong>Orthogonal Micro-CT Atlas</strong>
               <span id="niftiDimsBadge" class="badge">Not loaded</span>
             </div>
             <div class="slice-controls">
               <button id="btnLoadNiftiNow" class="btn btn-accent btn-sm hidden">Load CT Volume</button>
-              <select id="ctWindowSelect" class="mini-select" title="Radiology CT Window Preset">
+              <select id="ctWindowSelect" class="mini-select" title="Radiology Window Preset">
                 <option value="default">Window: Balanced</option>
                 <option value="soft">Soft Tissue</option>
                 <option value="bone">Bone / Skeleton</option>
                 <option value="lung">Lung / Air</option>
                 <option value="contrast">High Contrast</option>
               </select>
-              <button id="btnCinePlay" class="btn-mini" title="Auto-scroll through CT slices">▶ Cine</button>
-              <button id="btnQuizMode" class="btn-mini" title="Interactive Anatomy Self-Test Quiz">🎓 Quiz</button>
+              <button id="btnCinePlay" class="btn-mini" title="Auto-scroll through CT planes">Cine</button>
+              <button id="btnQuizMode" class="btn-mini" title="Interactive Anatomical Self-Assessment">Self-Test</button>
               <label class="ctrl-inline" title="Show IMAIOS-style anatomical callout labels on CT">
                 <input type="checkbox" id="chkSliceLabels" checked />
                 <span>Labels</span>
@@ -301,7 +279,7 @@
           <div id="quizBar" class="quiz-bar hidden">
             <div class="quiz-head">
               <div>
-                <strong>🎓 Anatomy Quiz Mode</strong> — Identify the highlighted organ on the CT &amp; 3D model:
+                <strong>Anatomical Self-Assessment</strong> — Identify the highlighted structure on CT and 3D:
               </div>
               <div style="display:flex;align-items:center;gap:8px;">
                 <span id="quizScoreBadge" class="badge">Score: 0 / 0</span>
@@ -473,6 +451,6 @@
     </div>
   </div>
 
-  <script type="module" src="/app.js?v=27"></script>
+  <script type="module" src="/app.js?v=28"></script>
 </body>
 </html>

@@ -40,24 +40,24 @@ export class AnatomyViewer3D {
     this.controls.autoRotate = false;
     this.controls.autoRotateSpeed = 1.6;
 
-    // Studio lighting
-    const hemi = new THREE.HemisphereLight(0xe0f2fe, 0x1e293b, 0.95);
+    // Neutral clinical studio lighting (zero blue neon tint)
+    const hemi = new THREE.HemisphereLight(0xf8fafc, 0x262a32, 0.98);
     this.scene.add(hemi);
 
-    const key = new THREE.DirectionalLight(0xffffff, 1.35);
+    const key = new THREE.DirectionalLight(0xffffff, 1.32);
     key.position.set(14, 18, 16);
     this.scene.add(key);
 
-    const rim = new THREE.DirectionalLight(0x7dd3fc, 0.75);
+    const rim = new THREE.DirectionalLight(0xe2e8f0, 0.65);
     rim.position.set(-16, 10, -14);
     this.scene.add(rim);
 
-    const fill = new THREE.DirectionalLight(0xfef3c7, 0.45);
+    const fill = new THREE.DirectionalLight(0xfef9f0, 0.42);
     fill.position.set(0, -14, 10);
     this.scene.add(fill);
 
-    // Subtle spatial reference grid
-    this.grid = new THREE.GridHelper(14, 14, 0x1e3a5f, 0x111c33);
+    // Subtle neutral charcoal architectural scale grid
+    this.grid = new THREE.GridHelper(14, 14, 0x2e3440, 0x1e222a);
     this.grid.position.y = -4.8;
     this.scene.add(this.grid);
 
@@ -411,9 +411,9 @@ export class AnatomyViewer3D {
         const by = py - bh / 2;
         const anchorX = isLeft ? bx + bw : bx;
 
-        // Leader line
-        ctx.strokeStyle = p.selected ? '#38bdf8' : 'rgba(148,163,184,0.62)';
-        ctx.lineWidth = p.selected ? 1.6 : 0.9;
+        // Leader line (crisp architectural drafting style)
+        ctx.strokeStyle = p.selected ? '#ffffff' : 'rgba(203,213,225,0.48)';
+        ctx.lineWidth = p.selected ? 1.4 : 0.8;
         ctx.beginPath();
         ctx.moveTo(anchorX, py);
         ctx.lineTo(p.sx, p.sy);
@@ -422,28 +422,28 @@ export class AnatomyViewer3D {
         // Anchor dot on organ
         ctx.fillStyle = p.hex;
         ctx.beginPath();
-        ctx.arc(p.sx, p.sy, 2.8, 0, Math.PI * 2);
+        ctx.arc(p.sx, p.sy, 2.6, 0, Math.PI * 2);
         ctx.fill();
-        ctx.strokeStyle = '#0f172a';
-        ctx.lineWidth = 0.9;
+        ctx.strokeStyle = '#111418';
+        ctx.lineWidth = 0.85;
         ctx.stroke();
 
-        // Rounded pill background
-        ctx.fillStyle = p.selected ? 'rgba(14,165,233,0.92)' : 'rgba(15,23,42,0.88)';
-        ctx.strokeStyle = p.selected ? '#7dd3fc' : 'rgba(148,163,184,0.36)';
-        ctx.lineWidth = 1;
-        this._drawRoundedRect(ctx, bx, by, bw, bh, 4.5);
+        // Crisp rectangular drafting plate
+        ctx.fillStyle = p.selected ? '#002147' : 'rgba(20,23,29,0.90)';
+        ctx.strokeStyle = p.selected ? '#cbd5e1' : 'rgba(255,255,255,0.20)';
+        ctx.lineWidth = 0.9;
+        this._drawRoundedRect(ctx, bx, by, bw, bh, 2.5);
         ctx.fill();
         ctx.stroke();
 
         // Color dot inside pill
         ctx.fillStyle = p.hex;
         ctx.beginPath();
-        ctx.arc(bx + 7.5, py, 2.8, 0, Math.PI * 2);
+        ctx.arc(bx + 7.5, py, 2.6, 0, Math.PI * 2);
         ctx.fill();
 
         // Text
-        ctx.fillStyle = '#f8fafc';
+        ctx.fillStyle = '#f1f5f9';
         ctx.textBaseline = 'middle';
         ctx.fillText(label, bx + 14.5, py + 0.5);
       }
@@ -451,20 +451,20 @@ export class AnatomyViewer3D {
     drawSide(leftPins, true);
     drawSide(rightPins, false);
 
-    // Subtle live status badge at top-center showing dynamic 360-degree label coverage
+    // Subtle scholarly status plate at top-center (zero emojis, zero neon)
     const statusText = isAllMode
-      ? `🏷️ ALL Mode: ${totalDrawn} / ${onScreen.length} visible parts labeled (zoom in or rotate 360°)`
-      : `🏷️ 360° Live View: ${totalDrawn} / ${onScreen.length} facing camera (click Labels again for ALL)`;
-    ctx.font = '600 10.5px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+      ? `Annotation Overlay · ${totalDrawn} of ${onScreen.length} visible structures labeled`
+      : `360° Dynamic Labels · ${totalDrawn} of ${onScreen.length} facing camera`;
+    ctx.font = '500 10.5px -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif';
     const stw = ctx.measureText(statusText).width + 20;
     const stx = (w - stw) / 2;
-    ctx.fillStyle = 'rgba(15,23,42,0.82)';
-    ctx.strokeStyle = 'rgba(56,189,248,0.45)';
-    ctx.lineWidth = 1;
-    this._drawRoundedRect(ctx, stx, 12, stw, 22, 11);
+    ctx.fillStyle = 'rgba(20,23,29,0.88)';
+    ctx.strokeStyle = 'rgba(255,255,255,0.18)';
+    ctx.lineWidth = 0.9;
+    this._drawRoundedRect(ctx, stx, 12, stw, 22, 3);
     ctx.fill();
     ctx.stroke();
-    ctx.fillStyle = '#bae6fd';
+    ctx.fillStyle = '#e2e8f0';
     ctx.textBaseline = 'middle';
     ctx.fillText(statusText, stx + 10, 23.5);
   }
@@ -518,7 +518,7 @@ export class AnatomyViewer3D {
       const slice = meshesMeta.slice(i, i + batchSize);
       await Promise.all(
         slice.map(async (meta, offset) => {
-          const url = `/api/models/${uuid}/files/${encodeURI(meta.file)}?v=27`;
+          const url = `/api/models/${uuid}/files/${encodeURI(meta.file)}?v=28`;
           try {
             const geom = await loader.loadAsync(url);
             if (token !== this._loadToken) {

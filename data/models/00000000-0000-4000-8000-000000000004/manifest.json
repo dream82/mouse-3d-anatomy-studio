@@ -1,0 +1,602 @@
+{
+  "uuid": "00000000-0000-4000-8000-000000000004",
+  "loadedAt": "2026-12-13T22:33:05Z",
+  "displayRotation": [
+    -1.57079632679,
+    0.0,
+    0.0
+  ],
+  "item": {
+    "uuid": "00000000-0000-4000-8000-000000000004",
+    "title": "Full Mouse Lymphatic System & Lymph Nodes 3D Atlas (All 13 Node Groups, Ducts, Spleen & Thymus)",
+    "emaId": "LYMPH-ATLAS",
+    "theilerStage": "Adult",
+    "theilerNum": 28,
+    "age": "Adult (P56\u2013P84, 8\u201312 wk, 28 g)",
+    "specimenType": "Lymphatic & Lymph Nodes 3D Atlas",
+    "collectionKey": "late",
+    "collectionLabel": "Adult Mouse System 3D Atlases",
+    "category": "3D Models",
+    "handle": "",
+    "handleUrl": "https://atlas.brain-map.org/",
+    "doi": "",
+    "datashareUrl": "https://neuroimage.usc.edu/neuro/Digimouse",
+    "citation": "Built from open-access USC Digimouse Adult Whole-Body CT, Allen Institute Adult Mouse Brain CCFv3 (P56), Edinburgh eMouseAtlas (CC BY 4.0), and standard mouse anatomical references.",
+    "abstract": "Dedicated Adult Mouse Lymphatic & Immune System Atlas (32 smooth structures): Thoracic Duct, Cisterna Chyli, Right Lymphatic Duct, Peyer's Patches, Spleen & Thymus, plus ALL 13 classical mouse lymph node groups (Mandibular, Parotid, Deep Cervical, Axillary, Brachial, Mediastinal, Mesenteric, Pancreaticoduodenal, Renal, Lumbar, Inguinal, Sciatic, Popliteal & Caudal).",
+    "subjects": [
+      "Adult Mouse",
+      "Lymphatic & Lymph Nodes 3D Atlas",
+      "3D Anatomy"
+    ],
+    "creators": [
+      "USC Digimouse + Allen Brain Institute + eMouseAtlas 3D Studio"
+    ],
+    "rights": "Open Access Scientific Research Data",
+    "featured": true
+  },
+  "domains": [],
+  "meshes": [
+    {
+      "id": "digi_1",
+      "index": 1,
+      "emapaId": "EMAPA:17525",
+      "name": "Body Shell / Skin (Adult Mouse)",
+      "color": [
+        203,
+        213,
+        225
+      ],
+      "hex": "#cbd5e1",
+      "category": "outer_shell",
+      "file": "surfaces/digimouse_01_body_shell_skin_adult_mouse.stl",
+      "filename": "digimouse_01_body_shell_skin_adult_mouse.stl",
+      "sizeBytes": 1616284,
+      "isOuterShell": true
+    },
+    {
+      "id": "digi_6",
+      "index": 16,
+      "emapaId": "EMAPA:18765",
+      "name": "Spleen",
+      "color": [
+        168,
+        85,
+        247
+      ],
+      "hex": "#a855f7",
+      "category": "visceral",
+      "file": "surfaces/digimouse_06_spleen.stl",
+      "filename": "digimouse_06_spleen.stl",
+      "sizeBytes": 357384,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_tail_skin",
+      "index": 205,
+      "emapaId": "EMAPA:16748",
+      "name": "Adult Tail Skin (Outer Shell)",
+      "color": [
+        203,
+        213,
+        225
+      ],
+      "hex": "#cbd5e1",
+      "category": "outer_shell",
+      "file": "surfaces/digi_tail_outer_skin.stl",
+      "filename": "digi_tail_outer_skin.stl",
+      "sizeBytes": 66684,
+      "isOuterShell": true
+    },
+    {
+      "id": "digi_thymus",
+      "index": 592,
+      "emapaId": "EMAPA:18040",
+      "name": "Thymus Gland",
+      "color": [
+        250,
+        204,
+        21
+      ],
+      "hex": "#facc15",
+      "category": "visceral",
+      "file": "surfaces/digi_thymus.stl",
+      "filename": "digi_thymus.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_lym_thoracic_duct",
+      "index": 658,
+      "emapaId": "EMAPA:18665",
+      "name": "Thoracic Duct (Main Lymphatic Trunk)",
+      "color": [
+        16,
+        185,
+        129
+      ],
+      "hex": "#10b981",
+      "category": "lymphatic",
+      "file": "surfaces/digi_lym_thoracic_duct.stl",
+      "filename": "digi_lym_thoracic_duct.stl",
+      "sizeBytes": 29084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_lym_cisterna",
+      "index": 659,
+      "emapaId": "EMAPA:18666",
+      "name": "Cisterna Chyli",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/digi_lym_cisterna.stl",
+      "filename": "digi_lym_cisterna.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_lym_right_duct",
+      "index": 660,
+      "emapaId": "EMAPA:18667",
+      "name": "Right Lymphatic Duct",
+      "color": [
+        16,
+        185,
+        129
+      ],
+      "hex": "#10b981",
+      "category": "lymphatic",
+      "file": "surfaces/digi_lym_right_duct.stl",
+      "filename": "digi_lym_right_duct.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_lym_peyers",
+      "index": 661,
+      "emapaId": "EMAPA:18668",
+      "name": "Peyer's Patches (Gut Lymphoid Follicles)",
+      "color": [
+        110,
+        231,
+        183
+      ],
+      "hex": "#6ee7b7",
+      "category": "lymphatic",
+      "file": "surfaces/digi_lym_peyers.stl",
+      "filename": "digi_lym_peyers.stl",
+      "sizeBytes": 99084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ln_mandib_l",
+      "index": 662,
+      "emapaId": "EMAPA:35512",
+      "name": "Left Mandibular (Submandibular) Lymph Node",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/digi_ln_mandib_l.stl",
+      "filename": "digi_ln_mandib_l.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ln_mandib_r",
+      "index": 663,
+      "emapaId": "EMAPA:35512",
+      "name": "Right Mandibular (Submandibular) Lymph Node",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/digi_ln_mandib_r.stl",
+      "filename": "digi_ln_mandib_r.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ln_parotid_l",
+      "index": 664,
+      "emapaId": "EMAPA:35513",
+      "name": "Left Superficial Parotid Lymph Node",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/digi_ln_parotid_l.stl",
+      "filename": "digi_ln_parotid_l.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ln_parotid_r",
+      "index": 665,
+      "emapaId": "EMAPA:35513",
+      "name": "Right Superficial Parotid Lymph Node",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/digi_ln_parotid_r.stl",
+      "filename": "digi_ln_parotid_r.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ln_cervical_l",
+      "index": 666,
+      "emapaId": "EMAPA:35514",
+      "name": "Left Deep Cervical Lymph Node",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/digi_ln_cervical_l.stl",
+      "filename": "digi_ln_cervical_l.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ln_cervical_r",
+      "index": 667,
+      "emapaId": "EMAPA:35514",
+      "name": "Right Deep Cervical Lymph Node",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/digi_ln_cervical_r.stl",
+      "filename": "digi_ln_cervical_r.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ln_axillary_l",
+      "index": 668,
+      "emapaId": "EMAPA:35515",
+      "name": "Left Axillary Lymph Node",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/digi_ln_axillary_l.stl",
+      "filename": "digi_ln_axillary_l.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ln_axillary_r",
+      "index": 669,
+      "emapaId": "EMAPA:35515",
+      "name": "Right Axillary Lymph Node",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/digi_ln_axillary_r.stl",
+      "filename": "digi_ln_axillary_r.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ln_brachial_l",
+      "index": 670,
+      "emapaId": "EMAPA:35516",
+      "name": "Left Brachial (Proper Axillary) Lymph Node",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/digi_ln_brachial_l.stl",
+      "filename": "digi_ln_brachial_l.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ln_brachial_r",
+      "index": 671,
+      "emapaId": "EMAPA:35516",
+      "name": "Right Brachial (Proper Axillary) Lymph Node",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/digi_ln_brachial_r.stl",
+      "filename": "digi_ln_brachial_r.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ln_mediastinal",
+      "index": 672,
+      "emapaId": "EMAPA:35517",
+      "name": "Mediastinal (Tracheobronchial) Lymph Nodes",
+      "color": [
+        16,
+        185,
+        129
+      ],
+      "hex": "#10b981",
+      "category": "lymphatic",
+      "file": "surfaces/digi_ln_mediastinal.stl",
+      "filename": "digi_ln_mediastinal.stl",
+      "sizeBytes": 44484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ln_mesenteric",
+      "index": 673,
+      "emapaId": "EMAPA:35518",
+      "name": "Mesenteric Lymph Node Chain",
+      "color": [
+        16,
+        185,
+        129
+      ],
+      "hex": "#10b981",
+      "category": "lymphatic",
+      "file": "surfaces/digi_ln_mesenteric.stl",
+      "filename": "digi_ln_mesenteric.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ln_pancreatic",
+      "index": 674,
+      "emapaId": "EMAPA:35520",
+      "name": "Pancreaticoduodenal (Celiac) Lymph Node",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/digi_ln_pancreatic.stl",
+      "filename": "digi_ln_pancreatic.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ln_renal_l",
+      "index": 675,
+      "emapaId": "EMAPA:35519",
+      "name": "Left Renal Lymph Node",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/digi_ln_renal_l.stl",
+      "filename": "digi_ln_renal_l.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ln_renal_r",
+      "index": 676,
+      "emapaId": "EMAPA:35519",
+      "name": "Right Renal Lymph Node",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/digi_ln_renal_r.stl",
+      "filename": "digi_ln_renal_r.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ln_lumbar_l",
+      "index": 677,
+      "emapaId": "EMAPA:35521",
+      "name": "Left Lumbar (Para-aortic) Lymph Node",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/digi_ln_lumbar_l.stl",
+      "filename": "digi_ln_lumbar_l.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ln_lumbar_r",
+      "index": 678,
+      "emapaId": "EMAPA:35521",
+      "name": "Right Lumbar (Para-aortic) Lymph Node",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/digi_ln_lumbar_r.stl",
+      "filename": "digi_ln_lumbar_r.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ln_inguinal_l",
+      "index": 679,
+      "emapaId": "EMAPA:35522",
+      "name": "Left Inguinal (Subiliac) Lymph Node",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/digi_ln_inguinal_l.stl",
+      "filename": "digi_ln_inguinal_l.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ln_inguinal_r",
+      "index": 680,
+      "emapaId": "EMAPA:35522",
+      "name": "Right Inguinal (Subiliac) Lymph Node",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/digi_ln_inguinal_r.stl",
+      "filename": "digi_ln_inguinal_r.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ln_sciatic_l",
+      "index": 681,
+      "emapaId": "EMAPA:35523",
+      "name": "Left Sciatic (Gluteal) Lymph Node",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/digi_ln_sciatic_l.stl",
+      "filename": "digi_ln_sciatic_l.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ln_sciatic_r",
+      "index": 682,
+      "emapaId": "EMAPA:35523",
+      "name": "Right Sciatic (Gluteal) Lymph Node",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/digi_ln_sciatic_r.stl",
+      "filename": "digi_ln_sciatic_r.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ln_popliteal_l",
+      "index": 683,
+      "emapaId": "EMAPA:35524",
+      "name": "Left Popliteal Lymph Node (Hindlimb Knee)",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/digi_ln_popliteal_l.stl",
+      "filename": "digi_ln_popliteal_l.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ln_popliteal_r",
+      "index": 684,
+      "emapaId": "EMAPA:35524",
+      "name": "Right Popliteal Lymph Node (Hindlimb Knee)",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/digi_ln_popliteal_r.stl",
+      "filename": "digi_ln_popliteal_r.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ln_caudal",
+      "index": 685,
+      "emapaId": "EMAPA:35525",
+      "name": "Caudal (Sacral) Lymph Node",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/digi_ln_caudal.stl",
+      "filename": "digi_ln_caudal.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    }
+  ],
+  "meshCount": 32,
+  "nifti": {
+    "reference": null,
+    "anatomy": null,
+    "others": []
+  },
+  "availableNifti": [],
+  "texts": {
+    "modelInfo": "Full Mouse Lymphatic System & Lymph Nodes 3D Atlas (32 smooth 3D parts)\n\n- Lymphoid Organs: Thymus Gland, Spleen, Peyer's Patches\n- Main Trunks: Thoracic Duct, Cisterna Chyli, Right Lymphatic Duct\n- All 13 Mouse Lymph Node Groups: Mandibular, Parotid, Deep Cervical, Axillary, Brachial, Mediastinal, Mesenteric Chain, Pancreaticoduodenal, Renal, Lumbar, Inguinal, Sciatic, Popliteal & Caudal",
+    "citation": "Built from open-access USC Digimouse Adult Whole-Body CT, Allen Institute Adult Mouse Brain CCFv3 (P56), Edinburgh eMouseAtlas (CC BY 4.0), and standard mouse anatomical references.",
+    "readme": "Standalone focused 3D system atlas inside the translucent Standing Adult Mouse outline.",
+    "url": "https://neuroimage.usc.edu/neuro/Digimouse"
+  },
+  "thumbnail": "",
+  "images": [],
+  "pdfs": [],
+  "allBitstreams": [],
+  "skippedFiles": []
+}

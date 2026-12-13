@@ -1,0 +1,568 @@
+{
+  "uuid": "00000000-0000-4000-8000-000000000005",
+  "loadedAt": "2026-12-13T22:33:05Z",
+  "displayRotation": [
+    -1.57079632679,
+    0.0,
+    0.0
+  ],
+  "item": {
+    "uuid": "00000000-0000-4000-8000-000000000005",
+    "title": "Full Mouse Cardiovascular & Heart Valves 3D Atlas (Heart Chambers, 4 Valves, Aorta, Vena Cava & Circle of Willis)",
+    "emaId": "CARDIO-ATLAS",
+    "theilerStage": "Adult",
+    "theilerNum": 28,
+    "age": "Adult (P56\u2013P84, 8\u201312 wk, 28 g)",
+    "specimenType": "Cardiovascular & Heart 3D Atlas",
+    "collectionKey": "late",
+    "collectionLabel": "Adult Mouse System 3D Atlases",
+    "category": "3D Models",
+    "handle": "",
+    "handleUrl": "https://atlas.brain-map.org/",
+    "doi": "",
+    "datashareUrl": "https://neuroimage.usc.edu/neuro/Digimouse",
+    "citation": "Built from open-access USC Digimouse Adult Whole-Body CT, Allen Institute Adult Mouse Brain CCFv3 (P56), Edinburgh eMouseAtlas (CC BY 4.0), and standard mouse anatomical references.",
+    "abstract": "Dedicated Adult Mouse Cardiovascular System Atlas (30 smooth structures): Translucent Adult Heart containing ALL 8 smooth Chambers & 4 Heart Valves (Aortic, Mitral, Pulmonary, Tricuspid), Aortic Arch, Thoracic & Abdominal Aorta, Superior & Inferior Vena Cava, Pulmonary/Carotid/Subclavian/Jugular/Renal/Iliac/Portal Vessels, Circle of Willis & Dural Venous Sinuses.",
+    "subjects": [
+      "Adult Mouse",
+      "Cardiovascular & Heart 3D Atlas",
+      "3D Anatomy"
+    ],
+    "creators": [
+      "USC Digimouse + Allen Brain Institute + eMouseAtlas 3D Studio"
+    ],
+    "rights": "Open Access Scientific Research Data",
+    "featured": true
+  },
+  "domains": [],
+  "meshes": [
+    {
+      "id": "digi_1",
+      "index": 1,
+      "emapaId": "EMAPA:17525",
+      "name": "Body Shell / Skin (Adult Mouse)",
+      "color": [
+        203,
+        213,
+        225
+      ],
+      "hex": "#cbd5e1",
+      "category": "outer_shell",
+      "file": "surfaces/digimouse_01_body_shell_skin_adult_mouse.stl",
+      "filename": "digimouse_01_body_shell_skin_adult_mouse.stl",
+      "sizeBytes": 1616284,
+      "isOuterShell": true
+    },
+    {
+      "id": "digi_3",
+      "index": 9,
+      "emapaId": "EMAPA:16105",
+      "name": "Heart",
+      "color": [
+        239,
+        68,
+        68
+      ],
+      "hex": "#ef4444",
+      "category": "cardiovascular",
+      "file": "surfaces/digimouse_03_heart.stl",
+      "filename": "digimouse_03_heart.stl",
+      "sizeBytes": 66684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_tail_skin",
+      "index": 205,
+      "emapaId": "EMAPA:16748",
+      "name": "Adult Tail Skin (Outer Shell)",
+      "color": [
+        203,
+        213,
+        225
+      ],
+      "hex": "#cbd5e1",
+      "category": "outer_shell",
+      "file": "surfaces/digi_tail_outer_skin.stl",
+      "filename": "digi_tail_outer_skin.stl",
+      "sizeBytes": 66684,
+      "isOuterShell": true
+    },
+    {
+      "id": "digi_heart_0",
+      "index": 258,
+      "emapaId": "EMAPA:18627",
+      "name": "Heart: aortic valve leaflet",
+      "color": [
+        255,
+        215,
+        0
+      ],
+      "hex": "#ffd700",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_heart_00_EMAPA18627_aortic_valve_leaflet.stl",
+      "filename": "digi_heart_00_EMAPA18627_aortic_valve_leaflet.stl",
+      "sizeBytes": 191234,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_heart_1",
+      "index": 259,
+      "emapaId": "EMAPA:16688",
+      "name": "Heart: heart atrium",
+      "color": [
+        75,
+        0,
+        130
+      ],
+      "hex": "#4b0082",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_heart_01_EMAPA16688_heart_atrium.stl",
+      "filename": "digi_heart_01_EMAPA16688_heart_atrium.stl",
+      "sizeBytes": 84084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_heart_2",
+      "index": 260,
+      "emapaId": "EMAPA:19160",
+      "name": "Heart: coronary artery",
+      "color": [
+        255,
+        20,
+        147
+      ],
+      "hex": "#ff1493",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_heart_02_EMAPA19160_coronary_artery.stl",
+      "filename": "digi_heart_02_EMAPA19160_coronary_artery.stl",
+      "sizeBytes": 104784,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_heart_3",
+      "index": 261,
+      "emapaId": "EMAPA:26038",
+      "name": "Heart: left ventricle lumen",
+      "color": [
+        0,
+        255,
+        255
+      ],
+      "hex": "#00ffff",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_heart_03_EMAPA26038_left_ventricle_lumen.stl",
+      "filename": "digi_heart_03_EMAPA26038_left_ventricle_lumen.stl",
+      "sizeBytes": 70584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_heart_4",
+      "index": 262,
+      "emapaId": "EMAPA:18628",
+      "name": "Heart: mitral valve leaflet",
+      "color": [
+        0,
+        206,
+        209
+      ],
+      "hex": "#00ced1",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_heart_04_EMAPA18628_mitral_valve_leaflet.stl",
+      "filename": "digi_heart_04_EMAPA18628_mitral_valve_leaflet.stl",
+      "sizeBytes": 167734,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_heart_5",
+      "index": 263,
+      "emapaId": "EMAPA:18629",
+      "name": "Heart: pulmonary valve leaflet",
+      "color": [
+        124,
+        252,
+        0
+      ],
+      "hex": "#7cfc00",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_heart_05_EMAPA18629_pulmonary_valve_leaflet.stl",
+      "filename": "digi_heart_05_EMAPA18629_pulmonary_valve_leaflet.stl",
+      "sizeBytes": 68884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_heart_6",
+      "index": 264,
+      "emapaId": "EMAPA:26047",
+      "name": "Heart: right ventricle lumen",
+      "color": [
+        72,
+        61,
+        139
+      ],
+      "hex": "#483d8b",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_heart_06_EMAPA26047_right_ventricle_lumen.stl",
+      "filename": "digi_heart_06_EMAPA26047_right_ventricle_lumen.stl",
+      "sizeBytes": 108484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_heart_7",
+      "index": 265,
+      "emapaId": "EMAPA:18630",
+      "name": "Heart: tricuspid valve leaflet",
+      "color": [
+        255,
+        215,
+        0
+      ],
+      "hex": "#ffd700",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_heart_07_EMAPA18630_tricuspid_valve_leaflet.stl",
+      "filename": "digi_heart_07_EMAPA18630_tricuspid_valve_leaflet.stl",
+      "sizeBytes": 259784,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_aorta_thor",
+      "index": 572,
+      "emapaId": "EMAPA:16686",
+      "name": "Aortic Arch & Thoracic Aorta",
+      "color": [
+        220,
+        38,
+        38
+      ],
+      "hex": "#dc2626",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_aorta_thor.stl",
+      "filename": "digi_v_aorta_thor.stl",
+      "sizeBytes": 30084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_aorta_abd",
+      "index": 573,
+      "emapaId": "EMAPA:16686",
+      "name": "Abdominal Aorta",
+      "color": [
+        239,
+        68,
+        68
+      ],
+      "hex": "#ef4444",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_aorta_abd.stl",
+      "filename": "digi_v_aorta_abd.stl",
+      "sizeBytes": 37284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_ivc",
+      "index": 574,
+      "emapaId": "EMAPA:17357",
+      "name": "Inferior Vena Cava",
+      "color": [
+        37,
+        99,
+        235
+      ],
+      "hex": "#2563eb",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_ivc.stl",
+      "filename": "digi_v_ivc.stl",
+      "sizeBytes": 31284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_svc",
+      "index": 575,
+      "emapaId": "EMAPA:17358",
+      "name": "Superior Vena Cava",
+      "color": [
+        59,
+        130,
+        246
+      ],
+      "hex": "#3b82f6",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_svc.stl",
+      "filename": "digi_v_svc.stl",
+      "sizeBytes": 18084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_pulm_l",
+      "index": 576,
+      "emapaId": "EMAPA:17350",
+      "name": "Left Pulmonary Artery",
+      "color": [
+        99,
+        102,
+        241
+      ],
+      "hex": "#6366f1",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_pulm_l.stl",
+      "filename": "digi_v_pulm_l.stl",
+      "sizeBytes": 15084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_pulm_r",
+      "index": 577,
+      "emapaId": "EMAPA:17350",
+      "name": "Right Pulmonary Artery",
+      "color": [
+        99,
+        102,
+        241
+      ],
+      "hex": "#6366f1",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_pulm_r.stl",
+      "filename": "digi_v_pulm_r.stl",
+      "sizeBytes": 15084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_carotid_l",
+      "index": 578,
+      "emapaId": "EMAPA:17341",
+      "name": "Left Common Carotid Artery",
+      "color": [
+        220,
+        38,
+        38
+      ],
+      "hex": "#dc2626",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_carotid_l.stl",
+      "filename": "digi_v_carotid_l.stl",
+      "sizeBytes": 15084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_carotid_r",
+      "index": 579,
+      "emapaId": "EMAPA:17341",
+      "name": "Right Common Carotid Artery",
+      "color": [
+        220,
+        38,
+        38
+      ],
+      "hex": "#dc2626",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_carotid_r.stl",
+      "filename": "digi_v_carotid_r.stl",
+      "sizeBytes": 15084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_subclav_l",
+      "index": 580,
+      "emapaId": "EMAPA:17348",
+      "name": "Left Subclavian Artery",
+      "color": [
+        239,
+        68,
+        68
+      ],
+      "hex": "#ef4444",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_subclav_l.stl",
+      "filename": "digi_v_subclav_l.stl",
+      "sizeBytes": 15084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_subclav_r",
+      "index": 581,
+      "emapaId": "EMAPA:17348",
+      "name": "Right Subclavian Artery",
+      "color": [
+        239,
+        68,
+        68
+      ],
+      "hex": "#ef4444",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_subclav_r.stl",
+      "filename": "digi_v_subclav_r.stl",
+      "sizeBytes": 15084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_jug_l",
+      "index": 582,
+      "emapaId": "EMAPA:17359",
+      "name": "Left Internal Jugular Vein",
+      "color": [
+        59,
+        130,
+        246
+      ],
+      "hex": "#3b82f6",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_jug_l.stl",
+      "filename": "digi_v_jug_l.stl",
+      "sizeBytes": 15084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_jug_r",
+      "index": 583,
+      "emapaId": "EMAPA:17359",
+      "name": "Right Internal Jugular Vein",
+      "color": [
+        59,
+        130,
+        246
+      ],
+      "hex": "#3b82f6",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_jug_r.stl",
+      "filename": "digi_v_jug_r.stl",
+      "sizeBytes": 15084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_renal_l",
+      "index": 584,
+      "emapaId": "EMAPA:18661",
+      "name": "Left Renal Artery & Vein",
+      "color": [
+        225,
+        29,
+        72
+      ],
+      "hex": "#e11d48",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_renal_l.stl",
+      "filename": "digi_v_renal_l.stl",
+      "sizeBytes": 15084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_renal_r",
+      "index": 585,
+      "emapaId": "EMAPA:18661",
+      "name": "Right Renal Artery & Vein",
+      "color": [
+        225,
+        29,
+        72
+      ],
+      "hex": "#e11d48",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_renal_r.stl",
+      "filename": "digi_v_renal_r.stl",
+      "sizeBytes": 15084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_portal",
+      "index": 586,
+      "emapaId": "EMAPA:17360",
+      "name": "Hepatic Portal Vein",
+      "color": [
+        96,
+        165,
+        250
+      ],
+      "hex": "#60a5fa",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_portal.stl",
+      "filename": "digi_v_portal.stl",
+      "sizeBytes": 15084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_iliac_l",
+      "index": 587,
+      "emapaId": "EMAPA:17345",
+      "name": "Left Common Iliac & Femoral Artery",
+      "color": [
+        239,
+        68,
+        68
+      ],
+      "hex": "#ef4444",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_iliac_l.stl",
+      "filename": "digi_v_iliac_l.stl",
+      "sizeBytes": 15084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_iliac_r",
+      "index": 588,
+      "emapaId": "EMAPA:17345",
+      "name": "Right Common Iliac & Femoral Artery",
+      "color": [
+        239,
+        68,
+        68
+      ],
+      "hex": "#ef4444",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_iliac_r.stl",
+      "filename": "digi_v_iliac_r.stl",
+      "sizeBytes": 15084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_willis",
+      "index": 692,
+      "emapaId": "EMAPA:18658",
+      "name": "Circle of Willis & Basilar Artery",
+      "color": [
+        239,
+        68,
+        68
+      ],
+      "hex": "#ef4444",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_willis.stl",
+      "filename": "digi_v_willis.stl",
+      "sizeBytes": 60084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_sinuses",
+      "index": 693,
+      "emapaId": "EMAPA:18659",
+      "name": "Dural Venous Sinuses (Sagittal & Transverse)",
+      "color": [
+        59,
+        130,
+        246
+      ],
+      "hex": "#3b82f6",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_sinuses.stl",
+      "filename": "digi_v_sinuses.stl",
+      "sizeBytes": 36084,
+      "isOuterShell": false
+    }
+  ],
+  "meshCount": 30,
+  "nifti": {
+    "reference": null,
+    "anatomy": null,
+    "others": []
+  },
+  "availableNifti": [],
+  "texts": {
+    "modelInfo": "Full Mouse Cardiovascular & Heart Valves 3D Atlas (30 smooth 3D parts)\n\n- Heart & All 4 Valves: Translucent Heart wall + Left/Right Ventricle Lumens, Atrium, Aortic, Mitral, Pulmonary & Tricuspid Valves, Coronary Artery\n- Systemic & Cerebral Circulation: Aorta, Vena Cava, Pulmonary, Carotid, Subclavian, Jugular, Renal, Iliac, Hepatic Portal Vein, Circle of Willis & Dural Venous Sinuses",
+    "citation": "Built from open-access USC Digimouse Adult Whole-Body CT, Allen Institute Adult Mouse Brain CCFv3 (P56), Edinburgh eMouseAtlas (CC BY 4.0), and standard mouse anatomical references.",
+    "readme": "Standalone focused 3D system atlas inside the translucent Standing Adult Mouse outline.",
+    "url": "https://neuroimage.usc.edu/neuro/Digimouse"
+  },
+  "thumbnail": "",
+  "images": [],
+  "pdfs": [],
+  "allBitstreams": [],
+  "skippedFiles": []
+}

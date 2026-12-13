@@ -1,0 +1,1503 @@
+{
+  "uuid": "00000000-0000-4000-8000-000000000003",
+  "loadedAt": "2026-12-13T22:33:05Z",
+  "displayRotation": [
+    -1.57079632679,
+    0.0,
+    0.0
+  ],
+  "item": {
+    "uuid": "00000000-0000-4000-8000-000000000003",
+    "title": "Full Mouse Nervous System 3D Atlas (25 Brain Regions, 12/12 Cranial Nerves, Spinal Cord & Plexuses)",
+    "emaId": "NERVOUS-ATLAS",
+    "theilerStage": "Adult",
+    "theilerNum": 28,
+    "age": "Adult (P56\u2013P84, 8\u201312 wk, 28 g)",
+    "specimenType": "Full Nervous System 3D Atlas",
+    "collectionKey": "late",
+    "collectionLabel": "Adult Mouse System 3D Atlases",
+    "category": "3D Models",
+    "handle": "",
+    "handleUrl": "https://atlas.brain-map.org/",
+    "doi": "",
+    "datashareUrl": "https://neuroimage.usc.edu/neuro/Digimouse",
+    "citation": "Built from open-access USC Digimouse Adult Whole-Body CT, Allen Institute Adult Mouse Brain CCFv3 (P56), Edinburgh eMouseAtlas (CC BY 4.0), and standard mouse anatomical references.",
+    "abstract": "Dedicated Adult Mouse Nervous System Atlas (85 smooth structures): ALL 25 Allen CCFv3 Adult Brain regions, Pineal & Pituitary, Spinal Cord, ALL 12/12 Cranial Nerves (CN I\u2013XII), Eyes, Inner Ears, Vomeronasal Organ, DRG Chains, Sympathetic Trunks, Celiac Plexus, Phrenic, Intercostal, Brachial & Lumbosacral Plexuses, Limb & Tail Nerves.",
+    "subjects": [
+      "Adult Mouse",
+      "Full Nervous System 3D Atlas",
+      "3D Anatomy"
+    ],
+    "creators": [
+      "USC Digimouse + Allen Brain Institute + eMouseAtlas 3D Studio"
+    ],
+    "rights": "Open Access Scientific Research Data",
+    "featured": true
+  },
+  "domains": [],
+  "meshes": [
+    {
+      "id": "digi_1",
+      "index": 1,
+      "emapaId": "EMAPA:17525",
+      "name": "Body Shell / Skin (Adult Mouse)",
+      "color": [
+        203,
+        213,
+        225
+      ],
+      "hex": "#cbd5e1",
+      "category": "outer_shell",
+      "file": "surfaces/digimouse_01_body_shell_skin_adult_mouse.stl",
+      "filename": "digimouse_01_body_shell_skin_adult_mouse.stl",
+      "sizeBytes": 1616284,
+      "isOuterShell": true
+    },
+    {
+      "id": "digi_2",
+      "index": 7,
+      "emapaId": "EMAPA:16894",
+      "name": "Brain (Adult Mouse)",
+      "color": [
+        244,
+        114,
+        182
+      ],
+      "hex": "#f472b6",
+      "category": "nervous",
+      "file": "surfaces/digimouse_02_brain_adult_mouse.stl",
+      "filename": "digimouse_02_brain_adult_mouse.stl",
+      "sizeBytes": 141884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_tail_skin",
+      "index": 205,
+      "emapaId": "EMAPA:16748",
+      "name": "Adult Tail Skin (Outer Shell)",
+      "color": [
+        203,
+        213,
+        225
+      ],
+      "hex": "#cbd5e1",
+      "category": "outer_shell",
+      "file": "surfaces/digi_tail_outer_skin.stl",
+      "filename": "digi_tail_outer_skin.stl",
+      "sizeBytes": 66684,
+      "isOuterShell": true
+    },
+    {
+      "id": "digi_brain_1",
+      "index": 233,
+      "emapaId": "ABA:315",
+      "name": "Brain: Isocortex (Neocortex)",
+      "color": [
+        56,
+        189,
+        248
+      ],
+      "hex": "#38bdf8",
+      "category": "nervous",
+      "file": "surfaces/digi_brain_01_allen_315_isocortex_neocortex.stl",
+      "filename": "digi_brain_01_allen_315_isocortex_neocortex.stl",
+      "sizeBytes": 76184,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_brain_2",
+      "index": 234,
+      "emapaId": "ABA:1089",
+      "name": "Brain: Hippocampal Formation (Hippocampus)",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "nervous",
+      "file": "surfaces/digi_brain_02_allen_1089_hippocampal_formation_hippocampus.stl",
+      "filename": "digi_brain_02_allen_1089_hippocampal_formation_hippocampus.stl",
+      "sizeBytes": 73684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_brain_3",
+      "index": 235,
+      "emapaId": "ABA:512",
+      "name": "Brain: Cerebellum",
+      "color": [
+        244,
+        114,
+        182
+      ],
+      "hex": "#f472b6",
+      "category": "nervous",
+      "file": "surfaces/digi_brain_03_allen_512_cerebellum.stl",
+      "filename": "digi_brain_03_allen_512_cerebellum.stl",
+      "sizeBytes": 90684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_brain_4",
+      "index": 236,
+      "emapaId": "ABA:549",
+      "name": "Brain: Thalamus",
+      "color": [
+        251,
+        146,
+        60
+      ],
+      "hex": "#fb923c",
+      "category": "nervous",
+      "file": "surfaces/digi_brain_04_allen_549_thalamus.stl",
+      "filename": "digi_brain_04_allen_549_thalamus.stl",
+      "sizeBytes": 199734,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_brain_5",
+      "index": 237,
+      "emapaId": "ABA:1097",
+      "name": "Brain: Hypothalamus",
+      "color": [
+        250,
+        204,
+        21
+      ],
+      "hex": "#facc15",
+      "category": "nervous",
+      "file": "surfaces/digi_brain_05_allen_1097_hypothalamus.stl",
+      "filename": "digi_brain_05_allen_1097_hypothalamus.stl",
+      "sizeBytes": 234534,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_brain_6",
+      "index": 238,
+      "emapaId": "ABA:672",
+      "name": "Brain: Caudoputamen (Striatum)",
+      "color": [
+        167,
+        139,
+        250
+      ],
+      "hex": "#a78bfa",
+      "category": "nervous",
+      "file": "surfaces/digi_brain_06_allen_672_caudoputamen_striatum.stl",
+      "filename": "digi_brain_06_allen_672_caudoputamen_striatum.stl",
+      "sizeBytes": 125134,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_brain_7",
+      "index": 239,
+      "emapaId": "ABA:56",
+      "name": "Brain: Nucleus Accumbens",
+      "color": [
+        192,
+        132,
+        252
+      ],
+      "hex": "#c084fc",
+      "category": "nervous",
+      "file": "surfaces/digi_brain_07_allen_56_nucleus_accumbens.stl",
+      "filename": "digi_brain_07_allen_56_nucleus_accumbens.stl",
+      "sizeBytes": 178834,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_brain_8",
+      "index": 240,
+      "emapaId": "ABA:803",
+      "name": "Brain: Pallidum",
+      "color": [
+        129,
+        140,
+        248
+      ],
+      "hex": "#818cf8",
+      "category": "nervous",
+      "file": "surfaces/digi_brain_08_allen_803_pallidum.stl",
+      "filename": "digi_brain_08_allen_803_pallidum.stl",
+      "sizeBytes": 172634,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_brain_9",
+      "index": 241,
+      "emapaId": "ABA:313",
+      "name": "Brain: Midbrain",
+      "color": [
+        251,
+        113,
+        133
+      ],
+      "hex": "#fb7185",
+      "category": "nervous",
+      "file": "surfaces/digi_brain_09_allen_313_midbrain.stl",
+      "filename": "digi_brain_09_allen_313_midbrain.stl",
+      "sizeBytes": 270434,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_brain_10",
+      "index": 242,
+      "emapaId": "ABA:771",
+      "name": "Brain: Pons",
+      "color": [
+        249,
+        115,
+        22
+      ],
+      "hex": "#f97316",
+      "category": "nervous",
+      "file": "surfaces/digi_brain_10_allen_771_pons.stl",
+      "filename": "digi_brain_10_allen_771_pons.stl",
+      "sizeBytes": 224984,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_brain_11",
+      "index": 243,
+      "emapaId": "ABA:354",
+      "name": "Brain: Medulla Oblongata",
+      "color": [
+        236,
+        72,
+        153
+      ],
+      "hex": "#ec4899",
+      "category": "nervous",
+      "file": "surfaces/digi_brain_11_allen_354_medulla_oblongata.stl",
+      "filename": "digi_brain_11_allen_354_medulla_oblongata.stl",
+      "sizeBytes": 201134,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_brain_12",
+      "index": 244,
+      "emapaId": "ABA:507",
+      "name": "Brain: Main Olfactory Bulb",
+      "color": [
+        45,
+        212,
+        191
+      ],
+      "hex": "#2dd4bf",
+      "category": "nervous",
+      "file": "surfaces/digi_brain_12_allen_507_main_olfactory_bulb.stl",
+      "filename": "digi_brain_12_allen_507_main_olfactory_bulb.stl",
+      "sizeBytes": 308234,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_brain_13",
+      "index": 245,
+      "emapaId": "ABA:703",
+      "name": "Brain: Cortical Subplate (Amygdala)",
+      "color": [
+        232,
+        121,
+        249
+      ],
+      "hex": "#e879f9",
+      "category": "nervous",
+      "file": "surfaces/digi_brain_13_allen_703_cortical_subplate_amygdala.stl",
+      "filename": "digi_brain_13_allen_703_cortical_subplate_amygdala.stl",
+      "sizeBytes": 102534,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_brain_14",
+      "index": 246,
+      "emapaId": "ABA:73",
+      "name": "Brain: Ventricular Systems (Brain Ventricles)",
+      "color": [
+        34,
+        211,
+        238
+      ],
+      "hex": "#22d3ee",
+      "category": "nervous",
+      "file": "surfaces/digi_brain_14_allen_73_ventricular_systems_brain_ventricles.stl",
+      "filename": "digi_brain_14_allen_73_ventricular_systems_brain_ventricles.stl",
+      "sizeBytes": 100184,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_brain_15",
+      "index": 247,
+      "emapaId": "ABA:1009",
+      "name": "Brain: Fiber Tracts (Corpus Callosum)",
+      "color": [
+        226,
+        232,
+        240
+      ],
+      "hex": "#e2e8f0",
+      "category": "nervous",
+      "file": "surfaces/digi_brain_15_allen_1009_fiber_tracts_corpus_callosum.stl",
+      "filename": "digi_brain_15_allen_1009_fiber_tracts_corpus_callosum.stl",
+      "sizeBytes": 78234,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_brain_16",
+      "index": 248,
+      "emapaId": "ABA:302",
+      "name": "Brain: Superior Colliculus",
+      "color": [
+        245,
+        158,
+        11
+      ],
+      "hex": "#f59e0b",
+      "category": "nervous",
+      "file": "surfaces/digi_brain_16_allen_302_superior_colliculus.stl",
+      "filename": "digi_brain_16_allen_302_superior_colliculus.stl",
+      "sizeBytes": 163234,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_brain_17",
+      "index": 249,
+      "emapaId": "ABA:4",
+      "name": "Brain: Inferior Colliculus",
+      "color": [
+        239,
+        68,
+        68
+      ],
+      "hex": "#ef4444",
+      "category": "nervous",
+      "file": "surfaces/digi_brain_17_allen_4_inferior_colliculus.stl",
+      "filename": "digi_brain_17_allen_4_inferior_colliculus.stl",
+      "sizeBytes": 180634,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_brain_18",
+      "index": 250,
+      "emapaId": "ABA:381",
+      "name": "Brain: Substantia Nigra",
+      "color": [
+        99,
+        102,
+        241
+      ],
+      "hex": "#6366f1",
+      "category": "nervous",
+      "file": "surfaces/digi_brain_18_allen_381_substantia_nigra.stl",
+      "filename": "digi_brain_18_allen_381_substantia_nigra.stl",
+      "sizeBytes": 114484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_brain_19",
+      "index": 251,
+      "emapaId": "ABA:749",
+      "name": "Brain: Ventral Tegmental Area (VTA)",
+      "color": [
+        20,
+        184,
+        166
+      ],
+      "hex": "#14b8a6",
+      "category": "nervous",
+      "file": "surfaces/digi_brain_19_allen_749_ventral_tegmental_area_vta.stl",
+      "filename": "digi_brain_19_allen_749_ventral_tegmental_area_vta.stl",
+      "sizeBytes": 66284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_brain_20",
+      "index": 252,
+      "emapaId": "ABA:961",
+      "name": "Brain: Piriform Cortex",
+      "color": [
+        132,
+        204,
+        22
+      ],
+      "hex": "#84cc16",
+      "category": "nervous",
+      "file": "surfaces/digi_brain_20_allen_961_piriform_cortex.stl",
+      "filename": "digi_brain_20_allen_961_piriform_cortex.stl",
+      "sizeBytes": 84384,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_brain_21",
+      "index": 253,
+      "emapaId": "ABA:453",
+      "name": "Brain: Somatosensory Cortex",
+      "color": [
+        14,
+        165,
+        233
+      ],
+      "hex": "#0ea5e9",
+      "category": "nervous",
+      "file": "surfaces/digi_brain_21_allen_453_somatosensory_cortex.stl",
+      "filename": "digi_brain_21_allen_453_somatosensory_cortex.stl",
+      "sizeBytes": 79284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_brain_22",
+      "index": 254,
+      "emapaId": "ABA:500",
+      "name": "Brain: Somatomotor Cortex",
+      "color": [
+        6,
+        182,
+        212
+      ],
+      "hex": "#06b6d4",
+      "category": "nervous",
+      "file": "surfaces/digi_brain_22_allen_500_somatomotor_cortex.stl",
+      "filename": "digi_brain_22_allen_500_somatomotor_cortex.stl",
+      "sizeBytes": 144284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_brain_23",
+      "index": 255,
+      "emapaId": "ABA:669",
+      "name": "Brain: Visual Cortex",
+      "color": [
+        16,
+        185,
+        129
+      ],
+      "hex": "#10b981",
+      "category": "nervous",
+      "file": "surfaces/digi_brain_23_allen_669_visual_cortex.stl",
+      "filename": "digi_brain_23_allen_669_visual_cortex.stl",
+      "sizeBytes": 85834,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_brain_24",
+      "index": 256,
+      "emapaId": "ABA:247",
+      "name": "Brain: Auditory Cortex",
+      "color": [
+        234,
+        179,
+        8
+      ],
+      "hex": "#eab308",
+      "category": "nervous",
+      "file": "surfaces/digi_brain_24_allen_247_auditory_cortex.stl",
+      "filename": "digi_brain_24_allen_247_auditory_cortex.stl",
+      "sizeBytes": 68384,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_brain_25",
+      "index": 257,
+      "emapaId": "ABA:31",
+      "name": "Brain: Anterior Cingulate Cortex",
+      "color": [
+        244,
+        63,
+        94
+      ],
+      "hex": "#f43f5e",
+      "category": "nervous",
+      "file": "surfaces/digi_brain_25_allen_31_anterior_cingulate_cortex.stl",
+      "filename": "digi_brain_25_allen_31_anterior_cingulate_cortex.stl",
+      "sizeBytes": 210834,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_spinal_cord",
+      "index": 606,
+      "emapaId": "EMAPA:17577",
+      "name": "Spinal Cord (Cervical\u2013Lumbar)",
+      "color": [
+        192,
+        132,
+        252
+      ],
+      "hex": "#c084fc",
+      "category": "nervous",
+      "file": "surfaces/digi_spinal_cord.stl",
+      "filename": "digi_spinal_cord.stl",
+      "sizeBytes": 73284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_drg_l",
+      "index": 607,
+      "emapaId": "EMAPA:17594",
+      "name": "Left Dorsal Root Ganglia Chain",
+      "color": [
+        245,
+        158,
+        11
+      ],
+      "hex": "#f59e0b",
+      "category": "nervous",
+      "file": "surfaces/digi_drg_l.stl",
+      "filename": "digi_drg_l.stl",
+      "sizeBytes": 71084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_drg_r",
+      "index": 608,
+      "emapaId": "EMAPA:17594",
+      "name": "Right Dorsal Root Ganglia Chain",
+      "color": [
+        245,
+        158,
+        11
+      ],
+      "hex": "#f59e0b",
+      "category": "nervous",
+      "file": "surfaces/digi_drg_r.stl",
+      "filename": "digi_drg_r.stl",
+      "sizeBytes": 71084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_eye_l",
+      "index": 609,
+      "emapaId": "EMAPA:16193",
+      "name": "Left Eye (Eyeball & Lens)",
+      "color": [
+        34,
+        211,
+        238
+      ],
+      "hex": "#22d3ee",
+      "category": "nervous",
+      "file": "surfaces/digi_eye_l.stl",
+      "filename": "digi_eye_l.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_eye_r",
+      "index": 610,
+      "emapaId": "EMAPA:16193",
+      "name": "Right Eye (Eyeball & Lens)",
+      "color": [
+        34,
+        211,
+        238
+      ],
+      "hex": "#22d3ee",
+      "category": "nervous",
+      "file": "surfaces/digi_eye_r.stl",
+      "filename": "digi_eye_r.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ear_l",
+      "index": 611,
+      "emapaId": "EMAPA:16611",
+      "name": "Left Inner Ear (Cochlea)",
+      "color": [
+        167,
+        139,
+        250
+      ],
+      "hex": "#a78bfa",
+      "category": "nervous",
+      "file": "surfaces/digi_ear_l.stl",
+      "filename": "digi_ear_l.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ear_r",
+      "index": 612,
+      "emapaId": "EMAPA:16611",
+      "name": "Right Inner Ear (Cochlea)",
+      "color": [
+        167,
+        139,
+        250
+      ],
+      "hex": "#a78bfa",
+      "category": "nervous",
+      "file": "surfaces/digi_ear_r.stl",
+      "filename": "digi_ear_r.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_pituitary",
+      "index": 616,
+      "emapaId": "EMAPA:16885",
+      "name": "Pituitary Gland",
+      "color": [
+        244,
+        114,
+        182
+      ],
+      "hex": "#f472b6",
+      "category": "nervous",
+      "file": "surfaces/digi_pituitary.stl",
+      "filename": "digi_pituitary.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_vagus_l",
+      "index": 617,
+      "emapaId": "EMAPA:17590",
+      "name": "Left Vagus Nerve (CN X)",
+      "color": [
+        253,
+        224,
+        71
+      ],
+      "hex": "#fde047",
+      "category": "nervous",
+      "file": "surfaces/digi_vagus_l.stl",
+      "filename": "digi_vagus_l.stl",
+      "sizeBytes": 17684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_vagus_r",
+      "index": 618,
+      "emapaId": "EMAPA:17590",
+      "name": "Right Vagus Nerve (CN X)",
+      "color": [
+        253,
+        224,
+        71
+      ],
+      "hex": "#fde047",
+      "category": "nervous",
+      "file": "surfaces/digi_vagus_r.stl",
+      "filename": "digi_vagus_r.stl",
+      "sizeBytes": 17684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_sciatic_l",
+      "index": 619,
+      "emapaId": "EMAPA:18644",
+      "name": "Left Sciatic Nerve",
+      "color": [
+        250,
+        204,
+        21
+      ],
+      "hex": "#facc15",
+      "category": "nervous",
+      "file": "surfaces/digi_sciatic_l.stl",
+      "filename": "digi_sciatic_l.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_sciatic_r",
+      "index": 620,
+      "emapaId": "EMAPA:18644",
+      "name": "Right Sciatic Nerve",
+      "color": [
+        250,
+        204,
+        21
+      ],
+      "hex": "#facc15",
+      "category": "nervous",
+      "file": "surfaces/digi_sciatic_r.stl",
+      "filename": "digi_sciatic_r.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_cn1_l",
+      "index": 621,
+      "emapaId": "EMAPA:17583",
+      "name": "Left Olfactory Nerve (CN I)",
+      "color": [
+        254,
+        240,
+        138
+      ],
+      "hex": "#fef08a",
+      "category": "nervous",
+      "file": "surfaces/digi_cn1_l.stl",
+      "filename": "digi_cn1_l.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_cn1_r",
+      "index": 622,
+      "emapaId": "EMAPA:17583",
+      "name": "Right Olfactory Nerve (CN I)",
+      "color": [
+        254,
+        240,
+        138
+      ],
+      "hex": "#fef08a",
+      "category": "nervous",
+      "file": "surfaces/digi_cn1_r.stl",
+      "filename": "digi_cn1_r.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_cn2_l",
+      "index": 623,
+      "emapaId": "EMAPA:17584",
+      "name": "Left Optic Nerve (CN II)",
+      "color": [
+        253,
+        224,
+        71
+      ],
+      "hex": "#fde047",
+      "category": "nervous",
+      "file": "surfaces/digi_cn2_l.stl",
+      "filename": "digi_cn2_l.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_cn2_r",
+      "index": 624,
+      "emapaId": "EMAPA:17584",
+      "name": "Right Optic Nerve (CN II)",
+      "color": [
+        253,
+        224,
+        71
+      ],
+      "hex": "#fde047",
+      "category": "nervous",
+      "file": "surfaces/digi_cn2_r.stl",
+      "filename": "digi_cn2_r.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_chiasm",
+      "index": 625,
+      "emapaId": "EMAPA:17584",
+      "name": "Optic Chiasm",
+      "color": [
+        250,
+        204,
+        21
+      ],
+      "hex": "#facc15",
+      "category": "nervous",
+      "file": "surfaces/digi_chiasm.stl",
+      "filename": "digi_chiasm.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_cn3_l",
+      "index": 626,
+      "emapaId": "EMAPA:17585",
+      "name": "Left Oculomotor Nerve (CN III)",
+      "color": [
+        253,
+        230,
+        138
+      ],
+      "hex": "#fde68a",
+      "category": "nervous",
+      "file": "surfaces/digi_cn3_l.stl",
+      "filename": "digi_cn3_l.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_cn3_r",
+      "index": 627,
+      "emapaId": "EMAPA:17585",
+      "name": "Right Oculomotor Nerve (CN III)",
+      "color": [
+        253,
+        230,
+        138
+      ],
+      "hex": "#fde68a",
+      "category": "nervous",
+      "file": "surfaces/digi_cn3_r.stl",
+      "filename": "digi_cn3_r.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_cn5_l",
+      "index": 628,
+      "emapaId": "EMAPA:17587",
+      "name": "Left Trigeminal Nerve (CN V) & Ganglion",
+      "color": [
+        251,
+        191,
+        36
+      ],
+      "hex": "#fbbf24",
+      "category": "nervous",
+      "file": "surfaces/digi_cn5_l.stl",
+      "filename": "digi_cn5_l.stl",
+      "sizeBytes": 49484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_cn5_r",
+      "index": 629,
+      "emapaId": "EMAPA:17587",
+      "name": "Right Trigeminal Nerve (CN V) & Ganglion",
+      "color": [
+        251,
+        191,
+        36
+      ],
+      "hex": "#fbbf24",
+      "category": "nervous",
+      "file": "surfaces/digi_cn5_r.stl",
+      "filename": "digi_cn5_r.stl",
+      "sizeBytes": 49484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_cn7_l",
+      "index": 630,
+      "emapaId": "EMAPA:17588",
+      "name": "Left Facial Nerve (CN VII)",
+      "color": [
+        252,
+        211,
+        77
+      ],
+      "hex": "#fcd34d",
+      "category": "nervous",
+      "file": "surfaces/digi_cn7_l.stl",
+      "filename": "digi_cn7_l.stl",
+      "sizeBytes": 17684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_cn7_r",
+      "index": 631,
+      "emapaId": "EMAPA:17588",
+      "name": "Right Facial Nerve (CN VII)",
+      "color": [
+        252,
+        211,
+        77
+      ],
+      "hex": "#fcd34d",
+      "category": "nervous",
+      "file": "surfaces/digi_cn7_r.stl",
+      "filename": "digi_cn7_r.stl",
+      "sizeBytes": 17684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_cn8_l",
+      "index": 632,
+      "emapaId": "EMAPA:17589",
+      "name": "Left Vestibulocochlear Nerve (CN VIII)",
+      "color": [
+        245,
+        158,
+        11
+      ],
+      "hex": "#f59e0b",
+      "category": "nervous",
+      "file": "surfaces/digi_cn8_l.stl",
+      "filename": "digi_cn8_l.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_cn8_r",
+      "index": 633,
+      "emapaId": "EMAPA:17589",
+      "name": "Right Vestibulocochlear Nerve (CN VIII)",
+      "color": [
+        245,
+        158,
+        11
+      ],
+      "hex": "#f59e0b",
+      "category": "nervous",
+      "file": "surfaces/digi_cn8_r.stl",
+      "filename": "digi_cn8_r.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_cn9_l",
+      "index": 634,
+      "emapaId": "EMAPA:18641",
+      "name": "Left Glossopharyngeal Nerve (CN IX)",
+      "color": [
+        253,
+        224,
+        71
+      ],
+      "hex": "#fde047",
+      "category": "nervous",
+      "file": "surfaces/digi_cn9_l.stl",
+      "filename": "digi_cn9_l.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_cn9_r",
+      "index": 635,
+      "emapaId": "EMAPA:18641",
+      "name": "Right Glossopharyngeal Nerve (CN IX)",
+      "color": [
+        253,
+        224,
+        71
+      ],
+      "hex": "#fde047",
+      "category": "nervous",
+      "file": "surfaces/digi_cn9_r.stl",
+      "filename": "digi_cn9_r.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_cn12_l",
+      "index": 636,
+      "emapaId": "EMAPA:18643",
+      "name": "Left Hypoglossal Nerve (CN XII)",
+      "color": [
+        254,
+        240,
+        138
+      ],
+      "hex": "#fef08a",
+      "category": "nervous",
+      "file": "surfaces/digi_cn12_l.stl",
+      "filename": "digi_cn12_l.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_cn12_r",
+      "index": 637,
+      "emapaId": "EMAPA:18643",
+      "name": "Right Hypoglossal Nerve (CN XII)",
+      "color": [
+        254,
+        240,
+        138
+      ],
+      "hex": "#fef08a",
+      "category": "nervous",
+      "file": "surfaces/digi_cn12_r.stl",
+      "filename": "digi_cn12_r.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_symp_l",
+      "index": 638,
+      "emapaId": "EMAPA:17596",
+      "name": "Left Sympathetic Trunk (Autonomic Chain)",
+      "color": [
+        251,
+        146,
+        60
+      ],
+      "hex": "#fb923c",
+      "category": "nervous",
+      "file": "surfaces/digi_symp_l.stl",
+      "filename": "digi_symp_l.stl",
+      "sizeBytes": 56884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_symp_r",
+      "index": 639,
+      "emapaId": "EMAPA:17596",
+      "name": "Right Sympathetic Trunk (Autonomic Chain)",
+      "color": [
+        251,
+        146,
+        60
+      ],
+      "hex": "#fb923c",
+      "category": "nervous",
+      "file": "surfaces/digi_symp_r.stl",
+      "filename": "digi_symp_r.stl",
+      "sizeBytes": 56884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_celiac_plex",
+      "index": 640,
+      "emapaId": "EMAPA:18646",
+      "name": "Celiac & Mesenteric Ganglion (Solar Plexus)",
+      "color": [
+        249,
+        115,
+        22
+      ],
+      "hex": "#f97316",
+      "category": "nervous",
+      "file": "surfaces/digi_celiac_plex.stl",
+      "filename": "digi_celiac_plex.stl",
+      "sizeBytes": 32684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_phrenic_l",
+      "index": 641,
+      "emapaId": "EMAPA:18645",
+      "name": "Left Phrenic Nerve",
+      "color": [
+        253,
+        224,
+        71
+      ],
+      "hex": "#fde047",
+      "category": "nervous",
+      "file": "surfaces/digi_phrenic_l.stl",
+      "filename": "digi_phrenic_l.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_phrenic_r",
+      "index": 642,
+      "emapaId": "EMAPA:18645",
+      "name": "Right Phrenic Nerve",
+      "color": [
+        253,
+        224,
+        71
+      ],
+      "hex": "#fde047",
+      "category": "nervous",
+      "file": "surfaces/digi_phrenic_r.stl",
+      "filename": "digi_phrenic_r.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_brachial_l",
+      "index": 643,
+      "emapaId": "EMAPA:18647",
+      "name": "Left Brachial Plexus",
+      "color": [
+        250,
+        204,
+        21
+      ],
+      "hex": "#facc15",
+      "category": "nervous",
+      "file": "surfaces/digi_brachial_l.stl",
+      "filename": "digi_brachial_l.stl",
+      "sizeBytes": 36084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_brachial_r",
+      "index": 644,
+      "emapaId": "EMAPA:18647",
+      "name": "Right Brachial Plexus",
+      "color": [
+        250,
+        204,
+        21
+      ],
+      "hex": "#facc15",
+      "category": "nervous",
+      "file": "surfaces/digi_brachial_r.stl",
+      "filename": "digi_brachial_r.stl",
+      "sizeBytes": 36084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_radial_l",
+      "index": 645,
+      "emapaId": "EMAPA:18648",
+      "name": "Left Radial Nerve (Forelimb)",
+      "color": [
+        253,
+        224,
+        71
+      ],
+      "hex": "#fde047",
+      "category": "nervous",
+      "file": "surfaces/digi_radial_l.stl",
+      "filename": "digi_radial_l.stl",
+      "sizeBytes": 17684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_radial_r",
+      "index": 646,
+      "emapaId": "EMAPA:18648",
+      "name": "Right Radial Nerve (Forelimb)",
+      "color": [
+        253,
+        224,
+        71
+      ],
+      "hex": "#fde047",
+      "category": "nervous",
+      "file": "surfaces/digi_radial_r.stl",
+      "filename": "digi_radial_r.stl",
+      "sizeBytes": 17684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_median_l",
+      "index": 647,
+      "emapaId": "EMAPA:18649",
+      "name": "Left Median & Ulnar Nerve (Forelimb)",
+      "color": [
+        254,
+        240,
+        138
+      ],
+      "hex": "#fef08a",
+      "category": "nervous",
+      "file": "surfaces/digi_median_l.stl",
+      "filename": "digi_median_l.stl",
+      "sizeBytes": 17684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_median_r",
+      "index": 648,
+      "emapaId": "EMAPA:18649",
+      "name": "Right Median & Ulnar Nerve (Forelimb)",
+      "color": [
+        254,
+        240,
+        138
+      ],
+      "hex": "#fef08a",
+      "category": "nervous",
+      "file": "surfaces/digi_median_r.stl",
+      "filename": "digi_median_r.stl",
+      "sizeBytes": 17684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_intercost_l",
+      "index": 649,
+      "emapaId": "EMAPA:18650",
+      "name": "Left Intercostal Nerves (T1\u2013T10)",
+      "color": [
+        253,
+        230,
+        138
+      ],
+      "hex": "#fde68a",
+      "category": "nervous",
+      "file": "surfaces/digi_intercost_l.stl",
+      "filename": "digi_intercost_l.stl",
+      "sizeBytes": 60084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_intercost_r",
+      "index": 650,
+      "emapaId": "EMAPA:18650",
+      "name": "Right Intercostal Nerves (T1\u2013T10)",
+      "color": [
+        253,
+        230,
+        138
+      ],
+      "hex": "#fde68a",
+      "category": "nervous",
+      "file": "surfaces/digi_intercost_r.stl",
+      "filename": "digi_intercost_r.stl",
+      "sizeBytes": 60084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_lumbo_l",
+      "index": 651,
+      "emapaId": "EMAPA:18651",
+      "name": "Left Lumbosacral Plexus",
+      "color": [
+        250,
+        204,
+        21
+      ],
+      "hex": "#facc15",
+      "category": "nervous",
+      "file": "surfaces/digi_lumbo_l.stl",
+      "filename": "digi_lumbo_l.stl",
+      "sizeBytes": 36084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_lumbo_r",
+      "index": 652,
+      "emapaId": "EMAPA:18651",
+      "name": "Right Lumbosacral Plexus",
+      "color": [
+        250,
+        204,
+        21
+      ],
+      "hex": "#facc15",
+      "category": "nervous",
+      "file": "surfaces/digi_lumbo_r.stl",
+      "filename": "digi_lumbo_r.stl",
+      "sizeBytes": 36084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_femoral_n_l",
+      "index": 653,
+      "emapaId": "EMAPA:18652",
+      "name": "Left Femoral Nerve (Hindlimb)",
+      "color": [
+        253,
+        224,
+        71
+      ],
+      "hex": "#fde047",
+      "category": "nervous",
+      "file": "surfaces/digi_femoral_n_l.stl",
+      "filename": "digi_femoral_n_l.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_femoral_n_r",
+      "index": 654,
+      "emapaId": "EMAPA:18652",
+      "name": "Right Femoral Nerve (Hindlimb)",
+      "color": [
+        253,
+        224,
+        71
+      ],
+      "hex": "#fde047",
+      "category": "nervous",
+      "file": "surfaces/digi_femoral_n_r.stl",
+      "filename": "digi_femoral_n_r.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_tibial_n_l",
+      "index": 655,
+      "emapaId": "EMAPA:18653",
+      "name": "Left Tibial & Peroneal Nerve (Hindlimb)",
+      "color": [
+        254,
+        240,
+        138
+      ],
+      "hex": "#fef08a",
+      "category": "nervous",
+      "file": "surfaces/digi_tibial_n_l.stl",
+      "filename": "digi_tibial_n_l.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_tibial_n_r",
+      "index": 656,
+      "emapaId": "EMAPA:18653",
+      "name": "Right Tibial & Peroneal Nerve (Hindlimb)",
+      "color": [
+        254,
+        240,
+        138
+      ],
+      "hex": "#fef08a",
+      "category": "nervous",
+      "file": "surfaces/digi_tibial_n_r.stl",
+      "filename": "digi_tibial_n_r.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_cauda_equina",
+      "index": 657,
+      "emapaId": "EMAPA:18654",
+      "name": "Cauda Equina & Caudal Tail Nerves",
+      "color": [
+        216,
+        180,
+        254
+      ],
+      "hex": "#d8b4fe",
+      "category": "nervous",
+      "file": "surfaces/digi_cauda_equina.stl",
+      "filename": "digi_cauda_equina.stl",
+      "sizeBytes": 32884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_cn4_l",
+      "index": 686,
+      "emapaId": "EMAPA:17586",
+      "name": "Left Trochlear Nerve (CN IV)",
+      "color": [
+        254,
+        240,
+        138
+      ],
+      "hex": "#fef08a",
+      "category": "nervous",
+      "file": "surfaces/digi_cn4_l.stl",
+      "filename": "digi_cn4_l.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_cn4_r",
+      "index": 687,
+      "emapaId": "EMAPA:17586",
+      "name": "Right Trochlear Nerve (CN IV)",
+      "color": [
+        254,
+        240,
+        138
+      ],
+      "hex": "#fef08a",
+      "category": "nervous",
+      "file": "surfaces/digi_cn4_r.stl",
+      "filename": "digi_cn4_r.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_cn6_l",
+      "index": 688,
+      "emapaId": "EMAPA:18640",
+      "name": "Left Abducens Nerve (CN VI)",
+      "color": [
+        253,
+        230,
+        138
+      ],
+      "hex": "#fde68a",
+      "category": "nervous",
+      "file": "surfaces/digi_cn6_l.stl",
+      "filename": "digi_cn6_l.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_cn6_r",
+      "index": 689,
+      "emapaId": "EMAPA:18640",
+      "name": "Right Abducens Nerve (CN VI)",
+      "color": [
+        253,
+        230,
+        138
+      ],
+      "hex": "#fde68a",
+      "category": "nervous",
+      "file": "surfaces/digi_cn6_r.stl",
+      "filename": "digi_cn6_r.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_cn11_l",
+      "index": 690,
+      "emapaId": "EMAPA:18642",
+      "name": "Left Spinal Accessory Nerve (CN XI)",
+      "color": [
+        252,
+        211,
+        77
+      ],
+      "hex": "#fcd34d",
+      "category": "nervous",
+      "file": "surfaces/digi_cn11_l.stl",
+      "filename": "digi_cn11_l.stl",
+      "sizeBytes": 17684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_cn11_r",
+      "index": 691,
+      "emapaId": "EMAPA:18642",
+      "name": "Right Spinal Accessory Nerve (CN XI)",
+      "color": [
+        252,
+        211,
+        77
+      ],
+      "hex": "#fcd34d",
+      "category": "nervous",
+      "file": "surfaces/digi_cn11_r.stl",
+      "filename": "digi_cn11_r.stl",
+      "sizeBytes": 17684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_pineal",
+      "index": 694,
+      "emapaId": "EMAPA:16887",
+      "name": "Pineal Gland",
+      "color": [
+        232,
+        121,
+        249
+      ],
+      "hex": "#e879f9",
+      "category": "nervous",
+      "file": "surfaces/digi_pineal.stl",
+      "filename": "digi_pineal.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_vno",
+      "index": 737,
+      "emapaId": "EMAPA:17103",
+      "name": "Vomeronasal (Jacobson's) Organ",
+      "color": [
+        56,
+        189,
+        248
+      ],
+      "hex": "#38bdf8",
+      "category": "nervous",
+      "file": "surfaces/digi_vno.stl",
+      "filename": "digi_vno.stl",
+      "sizeBytes": 12884,
+      "isOuterShell": false
+    }
+  ],
+  "meshCount": 85,
+  "nifti": {
+    "reference": null,
+    "anatomy": null,
+    "others": []
+  },
+  "availableNifti": [],
+  "texts": {
+    "modelInfo": "Full Mouse Nervous System 3D Atlas (85 smooth 3D parts)\n\n- CNS: Translucent Brain + ALL 25 Allen CCFv3 Adult Brain regions + Pineal & Pituitary + Spinal Cord + Cauda Equina\n- 12/12 Cranial Nerves: CN I (Olfactory), CN II (Optic + Chiasm), CN III (Oculomotor), CN IV (Trochlear), CN V (Trigeminal), CN VI (Abducens), CN VII (Facial), CN VIII (Vestibulocochlear), CN IX (Glossopharyngeal), CN X (Vagus), CN XI (Accessory), CN XII (Hypoglossal)\n- Autonomic & Peripheral: Sympathetic Trunks, DRGs, Celiac Plexus, Phrenic, Intercostal, Brachial/Lumbosacral Plexuses, Limb & Tail Nerves",
+    "citation": "Built from open-access USC Digimouse Adult Whole-Body CT, Allen Institute Adult Mouse Brain CCFv3 (P56), Edinburgh eMouseAtlas (CC BY 4.0), and standard mouse anatomical references.",
+    "readme": "Standalone focused 3D system atlas inside the translucent Standing Adult Mouse outline.",
+    "url": "https://neuroimage.usc.edu/neuro/Digimouse"
+  },
+  "thumbnail": "",
+  "images": [],
+  "pdfs": [],
+  "allBitstreams": [],
+  "skippedFiles": []
+}

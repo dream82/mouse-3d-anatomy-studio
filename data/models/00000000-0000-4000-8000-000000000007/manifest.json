@@ -1,0 +1,2128 @@
+{
+  "uuid": "00000000-0000-4000-8000-000000000007",
+  "loadedAt": "2026-12-13T22:33:05Z",
+  "displayRotation": [
+    -1.57079632679,
+    0.0,
+    0.0
+  ],
+  "item": {
+    "uuid": "00000000-0000-4000-8000-000000000007",
+    "title": "Full Adult Mouse Visceral, Organ & Male/Female Reproductive 3D Atlas (Lungs, GI, 58 Kidney Parts & Sex Toggle)",
+    "emaId": "VISCERAL-ATLAS",
+    "theilerStage": "Adult",
+    "theilerNum": 28,
+    "age": "Adult (P56\u2013P84, 8\u201312 wk, 28 g)",
+    "specimenType": "Visceral & Reproductive 3D Atlas",
+    "collectionKey": "late",
+    "collectionLabel": "Adult Mouse System 3D Atlases",
+    "category": "3D Models",
+    "handle": "",
+    "handleUrl": "https://atlas.brain-map.org/",
+    "doi": "",
+    "datashareUrl": "https://neuroimage.usc.edu/neuro/Digimouse",
+    "citation": "Built from open-access USC Digimouse Adult Whole-Body CT, Allen Institute Adult Mouse Brain CCFv3 (P56), Edinburgh eMouseAtlas (CC BY 4.0), and standard mouse anatomical references.",
+    "abstract": "Dedicated Adult Mouse Internal Organs Atlas (120 smooth structures) with 1-click Male/Female switcher: Upper Airway (Nasal Cavity, Pharynx, Larynx, Trachea, Bronchial Trees, Lungs), Full GI (Esophagus, Stomach, Liver, Gallbladder, Bile/Pancreatic Ducts, Duodenum, Jejunum/Ileum, Cecum, Colon/Rectum, Pancreas, Spleen), Endocrine (Thyroid, Parathyroids, Adrenals, Thymus, Harderian/Lacrimal/Salivary Glands), Urinary (58 individual Left/Right Kidney tubules + Ureters, Bladder, Urethra) & Male + Female Reproductive Systems!",
+    "subjects": [
+      "Adult Mouse",
+      "Visceral & Reproductive 3D Atlas",
+      "3D Anatomy"
+    ],
+    "creators": [
+      "USC Digimouse + Allen Brain Institute + eMouseAtlas 3D Studio"
+    ],
+    "rights": "Open Access Scientific Research Data",
+    "featured": true
+  },
+  "domains": [],
+  "meshes": [
+    {
+      "id": "digi_1",
+      "index": 1,
+      "emapaId": "EMAPA:17525",
+      "name": "Body Shell / Skin (Adult Mouse)",
+      "color": [
+        203,
+        213,
+        225
+      ],
+      "hex": "#cbd5e1",
+      "category": "outer_shell",
+      "file": "surfaces/digimouse_01_body_shell_skin_adult_mouse.stl",
+      "filename": "digimouse_01_body_shell_skin_adult_mouse.stl",
+      "sizeBytes": 1616284,
+      "isOuterShell": true
+    },
+    {
+      "id": "digi_4",
+      "index": 13,
+      "emapaId": "EMAPA:18321",
+      "name": "Urinary Bladder",
+      "color": [
+        250,
+        204,
+        21
+      ],
+      "hex": "#facc15",
+      "category": "visceral",
+      "file": "surfaces/digimouse_04_urinary_bladder.stl",
+      "filename": "digimouse_04_urinary_bladder.stl",
+      "sizeBytes": 37784,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_5",
+      "index": 15,
+      "emapaId": "EMAPA:17021",
+      "name": "Stomach",
+      "color": [
+        251,
+        146,
+        60
+      ],
+      "hex": "#fb923c",
+      "category": "visceral",
+      "file": "surfaces/digimouse_05_stomach.stl",
+      "filename": "digimouse_05_stomach.stl",
+      "sizeBytes": 101584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_6",
+      "index": 16,
+      "emapaId": "EMAPA:18765",
+      "name": "Spleen",
+      "color": [
+        168,
+        85,
+        247
+      ],
+      "hex": "#a855f7",
+      "category": "visceral",
+      "file": "surfaces/digimouse_06_spleen.stl",
+      "filename": "digimouse_06_spleen.stl",
+      "sizeBytes": 357384,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_7",
+      "index": 19,
+      "emapaId": "EMAPA:17373",
+      "name": "Left Kidney",
+      "color": [
+        180,
+        83,
+        9
+      ],
+      "hex": "#b45309",
+      "category": "visceral",
+      "file": "surfaces/digimouse_07_left_kidney.stl",
+      "filename": "digimouse_07_left_kidney.stl",
+      "sizeBytes": 67484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_8",
+      "index": 19,
+      "emapaId": "EMAPA:17373",
+      "name": "Right Kidney",
+      "color": [
+        217,
+        119,
+        6
+      ],
+      "hex": "#d97706",
+      "category": "visceral",
+      "file": "surfaces/digimouse_08_right_kidney.stl",
+      "filename": "digimouse_08_right_kidney.stl",
+      "sizeBytes": 48084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_9",
+      "index": 21,
+      "emapaId": "EMAPA:16728",
+      "name": "Left Lung",
+      "color": [
+        56,
+        189,
+        248
+      ],
+      "hex": "#38bdf8",
+      "category": "visceral",
+      "file": "surfaces/digimouse_09_left_lung.stl",
+      "filename": "digimouse_09_left_lung.stl",
+      "sizeBytes": 72084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_10",
+      "index": 21,
+      "emapaId": "EMAPA:16728",
+      "name": "Right Lung",
+      "color": [
+        14,
+        165,
+        233
+      ],
+      "hex": "#0ea5e9",
+      "category": "visceral",
+      "file": "surfaces/digimouse_10_right_lung.stl",
+      "filename": "digimouse_10_right_lung.stl",
+      "sizeBytes": 664184,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_11",
+      "index": 17,
+      "emapaId": "EMAPA:17368",
+      "name": "Pancreas",
+      "color": [
+        234,
+        179,
+        8
+      ],
+      "hex": "#eab308",
+      "category": "visceral",
+      "file": "surfaces/digimouse_11_pancreas.stl",
+      "filename": "digimouse_11_pancreas.stl",
+      "sizeBytes": 27684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_12",
+      "index": 18,
+      "emapaId": "EMAPA:16846",
+      "name": "Liver",
+      "color": [
+        153,
+        27,
+        27
+      ],
+      "hex": "#991b1b",
+      "category": "visceral",
+      "file": "surfaces/digimouse_12_liver.stl",
+      "filename": "digimouse_12_liver.stl",
+      "sizeBytes": 305584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_16",
+      "index": 14,
+      "emapaId": "EMAPA:17976",
+      "name": "Left Testis",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "visceral",
+      "file": "surfaces/digimouse_16_left_testis.stl",
+      "filename": "digimouse_16_left_testis.stl",
+      "sizeBytes": 28984,
+      "isOuterShell": false,
+      "sex": "male"
+    },
+    {
+      "id": "digi_17",
+      "index": 14,
+      "emapaId": "EMAPA:17976",
+      "name": "Right Testis",
+      "color": [
+        16,
+        185,
+        129
+      ],
+      "hex": "#10b981",
+      "category": "visceral",
+      "file": "surfaces/digimouse_17_right_testis.stl",
+      "filename": "digimouse_17_right_testis.stl",
+      "sizeBytes": 23984,
+      "isOuterShell": false,
+      "sex": "male"
+    },
+    {
+      "id": "digi_tail_skin",
+      "index": 205,
+      "emapaId": "EMAPA:16748",
+      "name": "Adult Tail Skin (Outer Shell)",
+      "color": [
+        203,
+        213,
+        225
+      ],
+      "hex": "#cbd5e1",
+      "category": "outer_shell",
+      "file": "surfaces/digi_tail_outer_skin.stl",
+      "filename": "digi_tail_outer_skin.stl",
+      "sizeBytes": 66684,
+      "isOuterShell": true
+    },
+    {
+      "id": "digi_kl_0",
+      "index": 266,
+      "emapaId": "EMAPA:27973",
+      "name": "Left Kidney: Bowman's capsule of maturing renal corpuscle",
+      "color": [
+        229,
+        102,
+        229
+      ],
+      "hex": "#e566e5",
+      "category": "visceral",
+      "file": "surfaces/digi_kl_00_EMAPA27973_Bowmans_capsule_of_maturing_renal_corpuscle.stl",
+      "filename": "digi_kl_00_EMAPA27973_Bowmans_capsule_of_maturing_renal_corpuscle.stl",
+      "sizeBytes": 2984,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kr_0",
+      "index": 267,
+      "emapaId": "EMAPA:27973",
+      "name": "Right Kidney: Bowman's capsule of maturing renal corpuscle",
+      "color": [
+        229,
+        102,
+        229
+      ],
+      "hex": "#e566e5",
+      "category": "visceral",
+      "file": "surfaces/digi_kr_00_EMAPA27973_Bowmans_capsule_of_maturing_renal_corpuscle.stl",
+      "filename": "digi_kr_00_EMAPA27973_Bowmans_capsule_of_maturing_renal_corpuscle.stl",
+      "sizeBytes": 2984,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kl_1",
+      "index": 268,
+      "emapaId": "EMAPA:27681",
+      "name": "Left Kidney: comma-shaped body",
+      "color": [
+        229,
+        229,
+        255
+      ],
+      "hex": "#e5e5ff",
+      "category": "visceral",
+      "file": "surfaces/digi_kl_01_EMAPA27681_comma-shaped_body.stl",
+      "filename": "digi_kl_01_EMAPA27681_comma-shaped_body.stl",
+      "sizeBytes": 3384,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kr_1",
+      "index": 269,
+      "emapaId": "EMAPA:27681",
+      "name": "Right Kidney: comma-shaped body",
+      "color": [
+        229,
+        229,
+        255
+      ],
+      "hex": "#e5e5ff",
+      "category": "visceral",
+      "file": "surfaces/digi_kr_01_EMAPA27681_comma-shaped_body.stl",
+      "filename": "digi_kr_01_EMAPA27681_comma-shaped_body.stl",
+      "sizeBytes": 3384,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kl_2",
+      "index": 270,
+      "emapaId": "EMAPA:28011",
+      "name": "Left Kidney: renal connecting tubule",
+      "color": [
+        178,
+        178,
+        102
+      ],
+      "hex": "#b2b266",
+      "category": "visceral",
+      "file": "surfaces/digi_kl_02_EMAPA28011_renal_connecting_tubule.stl",
+      "filename": "digi_kl_02_EMAPA28011_renal_connecting_tubule.stl",
+      "sizeBytes": 2484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kr_2",
+      "index": 271,
+      "emapaId": "EMAPA:28011",
+      "name": "Right Kidney: renal connecting tubule",
+      "color": [
+        178,
+        178,
+        102
+      ],
+      "hex": "#b2b266",
+      "category": "visceral",
+      "file": "surfaces/digi_kr_02_EMAPA28011_renal_connecting_tubule.stl",
+      "filename": "digi_kr_02_EMAPA28011_renal_connecting_tubule.stl",
+      "sizeBytes": 2484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kl_3",
+      "index": 272,
+      "emapaId": "EMAPA:28393",
+      "name": "Left Kidney: distal convoluted tubule",
+      "color": [
+        255,
+        153,
+        0
+      ],
+      "hex": "#ff9900",
+      "category": "visceral",
+      "file": "surfaces/digi_kl_03_EMAPA28393_distal_convoluted_tubule.stl",
+      "filename": "digi_kl_03_EMAPA28393_distal_convoluted_tubule.stl",
+      "sizeBytes": 54884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kr_3",
+      "index": 273,
+      "emapaId": "EMAPA:28393",
+      "name": "Right Kidney: distal convoluted tubule",
+      "color": [
+        255,
+        153,
+        0
+      ],
+      "hex": "#ff9900",
+      "category": "visceral",
+      "file": "surfaces/digi_kr_03_EMAPA28393_distal_convoluted_tubule.stl",
+      "filename": "digi_kr_03_EMAPA28393_distal_convoluted_tubule.stl",
+      "sizeBytes": 54884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kl_4",
+      "index": 274,
+      "emapaId": "EMAPA:28130",
+      "name": "Left Kidney: cortical collecting duct",
+      "color": [
+        127,
+        76,
+        0
+      ],
+      "hex": "#7f4c00",
+      "category": "visceral",
+      "file": "surfaces/digi_kl_04_EMAPA28130_cortical_collecting_duct.stl",
+      "filename": "digi_kl_04_EMAPA28130_cortical_collecting_duct.stl",
+      "sizeBytes": 7534,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kr_4",
+      "index": 275,
+      "emapaId": "EMAPA:28130",
+      "name": "Right Kidney: cortical collecting duct",
+      "color": [
+        127,
+        76,
+        0
+      ],
+      "hex": "#7f4c00",
+      "category": "visceral",
+      "file": "surfaces/digi_kr_04_EMAPA28130_cortical_collecting_duct.stl",
+      "filename": "digi_kr_04_EMAPA28130_cortical_collecting_duct.stl",
+      "sizeBytes": 7534,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kl_5",
+      "index": 276,
+      "emapaId": "EMAPA:27605",
+      "name": "Left Kidney: ureteric tip",
+      "color": [
+        255,
+        102,
+        7
+      ],
+      "hex": "#ff6607",
+      "category": "visceral",
+      "file": "surfaces/digi_kl_05_EMAPA27605_ureteric_tip.stl",
+      "filename": "digi_kl_05_EMAPA27605_ureteric_tip.stl",
+      "sizeBytes": 8234,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kr_5",
+      "index": 277,
+      "emapaId": "EMAPA:27605",
+      "name": "Right Kidney: ureteric tip",
+      "color": [
+        255,
+        102,
+        7
+      ],
+      "hex": "#ff6607",
+      "category": "visceral",
+      "file": "surfaces/digi_kr_05_EMAPA27605_ureteric_tip.stl",
+      "filename": "digi_kr_05_EMAPA27605_ureteric_tip.stl",
+      "sizeBytes": 8234,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kl_6",
+      "index": 278,
+      "emapaId": "EMAPA:31045",
+      "name": "Left Kidney: ureteric tree terminal branch excluding tip itself",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "category": "visceral",
+      "file": "surfaces/digi_kl_06_EMAPA31045_ureteric_tree_terminal_branch_excluding_tip_itself.stl",
+      "filename": "digi_kl_06_EMAPA31045_ureteric_tree_terminal_branch_excluding_tip_itself.stl",
+      "sizeBytes": 5984,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kr_6",
+      "index": 279,
+      "emapaId": "EMAPA:31045",
+      "name": "Right Kidney: ureteric tree terminal branch excluding tip itself",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "category": "visceral",
+      "file": "surfaces/digi_kr_06_EMAPA31045_ureteric_tree_terminal_branch_excluding_tip_itself.stl",
+      "filename": "digi_kr_06_EMAPA31045_ureteric_tree_terminal_branch_excluding_tip_itself.stl",
+      "sizeBytes": 5984,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kl_7",
+      "index": 280,
+      "emapaId": "EMAPA:27949",
+      "name": "Left Kidney: maturing glomerular tuft",
+      "color": [
+        204,
+        0,
+        0
+      ],
+      "hex": "#cc0000",
+      "category": "visceral",
+      "file": "surfaces/digi_kl_07_EMAPA27949_maturing_glomerular_tuft.stl",
+      "filename": "digi_kl_07_EMAPA27949_maturing_glomerular_tuft.stl",
+      "sizeBytes": 3584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kr_7",
+      "index": 281,
+      "emapaId": "EMAPA:27949",
+      "name": "Right Kidney: maturing glomerular tuft",
+      "color": [
+        204,
+        0,
+        0
+      ],
+      "hex": "#cc0000",
+      "category": "visceral",
+      "file": "surfaces/digi_kr_07_EMAPA27949_maturing_glomerular_tuft.stl",
+      "filename": "digi_kr_07_EMAPA27949_maturing_glomerular_tuft.stl",
+      "sizeBytes": 3584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kl_8",
+      "index": 282,
+      "emapaId": "EMAPA:31281",
+      "name": "Left Kidney: anlage of loop of Henle of cortical renal tubule",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "category": "visceral",
+      "file": "surfaces/digi_kl_08_EMAPA31281_anlage_of_loop_of_Henle_of_cortical_renal_tubule.stl",
+      "filename": "digi_kl_08_EMAPA31281_anlage_of_loop_of_Henle_of_cortical_renal_tubule.stl",
+      "sizeBytes": 2534,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kr_8",
+      "index": 283,
+      "emapaId": "EMAPA:31281",
+      "name": "Right Kidney: anlage of loop of Henle of cortical renal tubule",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "category": "visceral",
+      "file": "surfaces/digi_kr_08_EMAPA31281_anlage_of_loop_of_Henle_of_cortical_renal_tubule.stl",
+      "filename": "digi_kr_08_EMAPA31281_anlage_of_loop_of_Henle_of_cortical_renal_tubule.stl",
+      "sizeBytes": 2534,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kl_9",
+      "index": 284,
+      "emapaId": "EMAPA:28399",
+      "name": "Left Kidney: macula densa",
+      "color": [
+        178,
+        153,
+        25
+      ],
+      "hex": "#b29919",
+      "category": "visceral",
+      "file": "surfaces/digi_kl_09_EMAPA28399_macula_densa.stl",
+      "filename": "digi_kl_09_EMAPA28399_macula_densa.stl",
+      "sizeBytes": 2334,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kr_9",
+      "index": 285,
+      "emapaId": "EMAPA:28399",
+      "name": "Right Kidney: macula densa",
+      "color": [
+        178,
+        153,
+        25
+      ],
+      "hex": "#b29919",
+      "category": "visceral",
+      "file": "surfaces/digi_kr_09_EMAPA28399_macula_densa.stl",
+      "filename": "digi_kr_09_EMAPA28399_macula_densa.stl",
+      "sizeBytes": 2334,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kl_10",
+      "index": 286,
+      "emapaId": "EMAPA:28284",
+      "name": "Left Kidney: early proximal tubule",
+      "color": [
+        255,
+        25,
+        51
+      ],
+      "hex": "#ff1933",
+      "category": "visceral",
+      "file": "surfaces/digi_kl_10_EMAPA28284_early_proximal_tubule.stl",
+      "filename": "digi_kl_10_EMAPA28284_early_proximal_tubule.stl",
+      "sizeBytes": 2334,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kr_10",
+      "index": 287,
+      "emapaId": "EMAPA:28284",
+      "name": "Right Kidney: early proximal tubule",
+      "color": [
+        255,
+        25,
+        51
+      ],
+      "hex": "#ff1933",
+      "category": "visceral",
+      "file": "surfaces/digi_kr_10_EMAPA28284_early_proximal_tubule.stl",
+      "filename": "digi_kr_10_EMAPA28284_early_proximal_tubule.stl",
+      "sizeBytes": 2334,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kl_11",
+      "index": 288,
+      "emapaId": "EMAPA:28328",
+      "name": "Left Kidney: thin ascending limb of outer medulla",
+      "color": [
+        76,
+        204,
+        204
+      ],
+      "hex": "#4ccccc",
+      "category": "visceral",
+      "file": "surfaces/digi_kl_11_EMAPA28328_thin_ascending_limb_of_outer_medulla.stl",
+      "filename": "digi_kl_11_EMAPA28328_thin_ascending_limb_of_outer_medulla.stl",
+      "sizeBytes": 89084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kr_11",
+      "index": 289,
+      "emapaId": "EMAPA:28328",
+      "name": "Right Kidney: thin ascending limb of outer medulla",
+      "color": [
+        76,
+        204,
+        204
+      ],
+      "hex": "#4ccccc",
+      "category": "visceral",
+      "file": "surfaces/digi_kr_11_EMAPA28328_thin_ascending_limb_of_outer_medulla.stl",
+      "filename": "digi_kr_11_EMAPA28328_thin_ascending_limb_of_outer_medulla.stl",
+      "sizeBytes": 89084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kl_12",
+      "index": 290,
+      "emapaId": "EMAPA:28355",
+      "name": "Left Kidney: thin descending limb of inner medulla",
+      "color": [
+        25,
+        153,
+        25
+      ],
+      "hex": "#199919",
+      "category": "visceral",
+      "file": "surfaces/digi_kl_12_EMAPA28355_thin_descending_limb_of_inner_medulla.stl",
+      "filename": "digi_kl_12_EMAPA28355_thin_descending_limb_of_inner_medulla.stl",
+      "sizeBytes": 41184,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kr_12",
+      "index": 291,
+      "emapaId": "EMAPA:28355",
+      "name": "Right Kidney: thin descending limb of inner medulla",
+      "color": [
+        25,
+        153,
+        25
+      ],
+      "hex": "#199919",
+      "category": "visceral",
+      "file": "surfaces/digi_kr_12_EMAPA28355_thin_descending_limb_of_inner_medulla.stl",
+      "filename": "digi_kr_12_EMAPA28355_thin_descending_limb_of_inner_medulla.stl",
+      "sizeBytes": 41184,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kl_13",
+      "index": 292,
+      "emapaId": "EMAPA:28358",
+      "name": "Left Kidney: bend of loop of Henle inner medullary portion",
+      "color": [
+        76,
+        102,
+        127
+      ],
+      "hex": "#4c667f",
+      "category": "visceral",
+      "file": "surfaces/digi_kl_13_EMAPA28358_bend_of_loop_of_Henle_inner_medullary_portion.stl",
+      "filename": "digi_kl_13_EMAPA28358_bend_of_loop_of_Henle_inner_medullary_portion.stl",
+      "sizeBytes": 136784,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kr_13",
+      "index": 293,
+      "emapaId": "EMAPA:28358",
+      "name": "Right Kidney: bend of loop of Henle inner medullary portion",
+      "color": [
+        76,
+        102,
+        127
+      ],
+      "hex": "#4c667f",
+      "category": "visceral",
+      "file": "surfaces/digi_kr_13_EMAPA28358_bend_of_loop_of_Henle_inner_medullary_portion.stl",
+      "filename": "digi_kr_13_EMAPA28358_bend_of_loop_of_Henle_inner_medullary_portion.stl",
+      "sizeBytes": 136784,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kl_14",
+      "index": 294,
+      "emapaId": "EMAPA:28361",
+      "name": "Left Kidney: thin ascending limb of inner medulla",
+      "color": [
+        178,
+        204,
+        229
+      ],
+      "hex": "#b2cce5",
+      "category": "visceral",
+      "file": "surfaces/digi_kl_14_EMAPA28361_thin_ascending_limb_of_inner_medulla.stl",
+      "filename": "digi_kl_14_EMAPA28361_thin_ascending_limb_of_inner_medulla.stl",
+      "sizeBytes": 24534,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kr_14",
+      "index": 295,
+      "emapaId": "EMAPA:28361",
+      "name": "Right Kidney: thin ascending limb of inner medulla",
+      "color": [
+        178,
+        204,
+        229
+      ],
+      "hex": "#b2cce5",
+      "category": "visceral",
+      "file": "surfaces/digi_kr_14_EMAPA28361_thin_ascending_limb_of_inner_medulla.stl",
+      "filename": "digi_kr_14_EMAPA28361_thin_ascending_limb_of_inner_medulla.stl",
+      "sizeBytes": 24534,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kl_15",
+      "index": 296,
+      "emapaId": "EMAPA:28281",
+      "name": "Left Kidney: renal proximal tubule",
+      "color": [
+        0,
+        127,
+        127
+      ],
+      "hex": "#007f7f",
+      "category": "visceral",
+      "file": "surfaces/digi_kl_15_EMAPA28281_renal_proximal_tubule.stl",
+      "filename": "digi_kl_15_EMAPA28281_renal_proximal_tubule.stl",
+      "sizeBytes": 86034,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kr_15",
+      "index": 297,
+      "emapaId": "EMAPA:28281",
+      "name": "Right Kidney: renal proximal tubule",
+      "color": [
+        0,
+        127,
+        127
+      ],
+      "hex": "#007f7f",
+      "category": "visceral",
+      "file": "surfaces/digi_kr_15_EMAPA28281_renal_proximal_tubule.stl",
+      "filename": "digi_kr_15_EMAPA28281_renal_proximal_tubule.stl",
+      "sizeBytes": 86034,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kl_16",
+      "index": 298,
+      "emapaId": "EMAPA:28278",
+      "name": "Left Kidney: extraglomerular mesangium",
+      "color": [
+        0,
+        204,
+        127
+      ],
+      "hex": "#00cc7f",
+      "category": "visceral",
+      "file": "surfaces/digi_kl_16_EMAPA28278_extraglomerular_mesangium.stl",
+      "filename": "digi_kl_16_EMAPA28278_extraglomerular_mesangium.stl",
+      "sizeBytes": 80484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kr_16",
+      "index": 299,
+      "emapaId": "EMAPA:28278",
+      "name": "Right Kidney: extraglomerular mesangium",
+      "color": [
+        0,
+        204,
+        127
+      ],
+      "hex": "#00cc7f",
+      "category": "visceral",
+      "file": "surfaces/digi_kr_16_EMAPA28278_extraglomerular_mesangium.stl",
+      "filename": "digi_kr_16_EMAPA28278_extraglomerular_mesangium.stl",
+      "sizeBytes": 80484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kl_17",
+      "index": 300,
+      "emapaId": "EMAPA:28239",
+      "name": "Left Kidney: glomerular tuft",
+      "color": [
+        255,
+        102,
+        76
+      ],
+      "hex": "#ff664c",
+      "category": "visceral",
+      "file": "surfaces/digi_kl_17_EMAPA28239_glomerular_tuft.stl",
+      "filename": "digi_kl_17_EMAPA28239_glomerular_tuft.stl",
+      "sizeBytes": 211034,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kr_17",
+      "index": 301,
+      "emapaId": "EMAPA:28239",
+      "name": "Right Kidney: glomerular tuft",
+      "color": [
+        255,
+        102,
+        76
+      ],
+      "hex": "#ff664c",
+      "category": "visceral",
+      "file": "surfaces/digi_kr_17_EMAPA28239_glomerular_tuft.stl",
+      "filename": "digi_kr_17_EMAPA28239_glomerular_tuft.stl",
+      "sizeBytes": 211034,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kl_18",
+      "index": 302,
+      "emapaId": "EMAPA:28257",
+      "name": "Left Kidney: Bowman's capsule of mature renal corpuscle",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "category": "visceral",
+      "file": "surfaces/digi_kl_18_EMAPA28257_Bowmans_capsule_of_mature_renal_corpuscle.stl",
+      "filename": "digi_kl_18_EMAPA28257_Bowmans_capsule_of_mature_renal_corpuscle.stl",
+      "sizeBytes": 125934,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kr_18",
+      "index": 303,
+      "emapaId": "EMAPA:28257",
+      "name": "Right Kidney: Bowman's capsule of mature renal corpuscle",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "category": "visceral",
+      "file": "surfaces/digi_kr_18_EMAPA28257_Bowmans_capsule_of_mature_renal_corpuscle.stl",
+      "filename": "digi_kr_18_EMAPA28257_Bowmans_capsule_of_mature_renal_corpuscle.stl",
+      "sizeBytes": 125934,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kl_19",
+      "index": 304,
+      "emapaId": "EMAPA:18676",
+      "name": "Left Kidney: kidney calyx",
+      "color": [
+        204,
+        0,
+        0
+      ],
+      "hex": "#cc0000",
+      "category": "visceral",
+      "file": "surfaces/digi_kl_19_EMAPA18676_kidney_calyx.stl",
+      "filename": "digi_kl_19_EMAPA18676_kidney_calyx.stl",
+      "sizeBytes": 67184,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kr_19",
+      "index": 305,
+      "emapaId": "EMAPA:18676",
+      "name": "Right Kidney: kidney calyx",
+      "color": [
+        204,
+        0,
+        0
+      ],
+      "hex": "#cc0000",
+      "category": "visceral",
+      "file": "surfaces/digi_kr_19_EMAPA18676_kidney_calyx.stl",
+      "filename": "digi_kr_19_EMAPA18676_kidney_calyx.stl",
+      "sizeBytes": 67184,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kl_20",
+      "index": 306,
+      "emapaId": "EMAPA:27621",
+      "name": "Left Kidney: cap mesenchyme",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "category": "visceral",
+      "file": "surfaces/digi_kl_20_EMAPA27621_cap_mesenchyme.stl",
+      "filename": "digi_kl_20_EMAPA27621_cap_mesenchyme.stl",
+      "sizeBytes": 22034,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kr_20",
+      "index": 307,
+      "emapaId": "EMAPA:27621",
+      "name": "Right Kidney: cap mesenchyme",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "category": "visceral",
+      "file": "surfaces/digi_kr_20_EMAPA27621_cap_mesenchyme.stl",
+      "filename": "digi_kr_20_EMAPA27621_cap_mesenchyme.stl",
+      "sizeBytes": 22034,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kl_21",
+      "index": 308,
+      "emapaId": "EMAPA:27979",
+      "name": "Left Kidney: parietal epithelium of maturing renal corpuscle",
+      "color": [
+        76,
+        25,
+        204
+      ],
+      "hex": "#4c19cc",
+      "category": "visceral",
+      "file": "surfaces/digi_kl_21_EMAPA27979_parietal_epithelium_of_maturing_renal_corpuscle.stl",
+      "filename": "digi_kl_21_EMAPA27979_parietal_epithelium_of_maturing_renal_corpuscle.stl",
+      "sizeBytes": 176584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kr_21",
+      "index": 309,
+      "emapaId": "EMAPA:27979",
+      "name": "Right Kidney: parietal epithelium of maturing renal corpuscle",
+      "color": [
+        76,
+        25,
+        204
+      ],
+      "hex": "#4c19cc",
+      "category": "visceral",
+      "file": "surfaces/digi_kr_21_EMAPA27979_parietal_epithelium_of_maturing_renal_corpuscle.stl",
+      "filename": "digi_kr_21_EMAPA27979_parietal_epithelium_of_maturing_renal_corpuscle.stl",
+      "sizeBytes": 176584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kl_22",
+      "index": 310,
+      "emapaId": "EMAPA:27780",
+      "name": "Left Kidney: presumptive endothelium of capillary loop renal corpuscle",
+      "color": [
+        127,
+        204,
+        153
+      ],
+      "hex": "#7fcc99",
+      "category": "visceral",
+      "file": "surfaces/digi_kl_22_EMAPA27780_presumptive_endothelium_of_capillary_loop_renal_corpuscle.stl",
+      "filename": "digi_kl_22_EMAPA27780_presumptive_endothelium_of_capillary_loop_renal_corpuscle.stl",
+      "sizeBytes": 55034,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kr_22",
+      "index": 311,
+      "emapaId": "EMAPA:27780",
+      "name": "Right Kidney: presumptive endothelium of capillary loop renal corpuscle",
+      "color": [
+        127,
+        204,
+        153
+      ],
+      "hex": "#7fcc99",
+      "category": "visceral",
+      "file": "surfaces/digi_kr_22_EMAPA27780_presumptive_endothelium_of_capillary_loop_renal_corpuscle.stl",
+      "filename": "digi_kr_22_EMAPA27780_presumptive_endothelium_of_capillary_loop_renal_corpuscle.stl",
+      "sizeBytes": 55034,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kl_23",
+      "index": 312,
+      "emapaId": "EMAPA:27760",
+      "name": "Left Kidney: distal segment of s-shaped body",
+      "color": [
+        255,
+        51,
+        178
+      ],
+      "hex": "#ff33b2",
+      "category": "visceral",
+      "file": "surfaces/digi_kl_23_EMAPA27760_distal_segment_of_s-shaped_body.stl",
+      "filename": "digi_kl_23_EMAPA27760_distal_segment_of_s-shaped_body.stl",
+      "sizeBytes": 125734,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kr_23",
+      "index": 313,
+      "emapaId": "EMAPA:27760",
+      "name": "Right Kidney: distal segment of s-shaped body",
+      "color": [
+        255,
+        51,
+        178
+      ],
+      "hex": "#ff33b2",
+      "category": "visceral",
+      "file": "surfaces/digi_kr_23_EMAPA27760_distal_segment_of_s-shaped_body.stl",
+      "filename": "digi_kr_23_EMAPA27760_distal_segment_of_s-shaped_body.stl",
+      "sizeBytes": 125734,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kl_24",
+      "index": 314,
+      "emapaId": "EMAPA:27762",
+      "name": "Left Kidney: medial segment of s-shaped body",
+      "color": [
+        51,
+        51,
+        76
+      ],
+      "hex": "#33334c",
+      "category": "visceral",
+      "file": "surfaces/digi_kl_24_EMAPA27762_medial_segment_of_s-shaped_body.stl",
+      "filename": "digi_kl_24_EMAPA27762_medial_segment_of_s-shaped_body.stl",
+      "sizeBytes": 110784,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kr_24",
+      "index": 315,
+      "emapaId": "EMAPA:27762",
+      "name": "Right Kidney: medial segment of s-shaped body",
+      "color": [
+        51,
+        51,
+        76
+      ],
+      "hex": "#33334c",
+      "category": "visceral",
+      "file": "surfaces/digi_kr_24_EMAPA27762_medial_segment_of_s-shaped_body.stl",
+      "filename": "digi_kr_24_EMAPA27762_medial_segment_of_s-shaped_body.stl",
+      "sizeBytes": 110784,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kl_25",
+      "index": 316,
+      "emapaId": "EMAPA:27764",
+      "name": "Left Kidney: proximal segment of s-shaped body",
+      "color": [
+        255,
+        255,
+        178
+      ],
+      "hex": "#ffffb2",
+      "category": "visceral",
+      "file": "surfaces/digi_kl_25_EMAPA27764_proximal_segment_of_s-shaped_body.stl",
+      "filename": "digi_kl_25_EMAPA27764_proximal_segment_of_s-shaped_body.stl",
+      "sizeBytes": 196484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kr_25",
+      "index": 317,
+      "emapaId": "EMAPA:27764",
+      "name": "Right Kidney: proximal segment of s-shaped body",
+      "color": [
+        255,
+        255,
+        178
+      ],
+      "hex": "#ffffb2",
+      "category": "visceral",
+      "file": "surfaces/digi_kr_25_EMAPA27764_proximal_segment_of_s-shaped_body.stl",
+      "filename": "digi_kr_25_EMAPA27764_proximal_segment_of_s-shaped_body.stl",
+      "sizeBytes": 196484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kl_26",
+      "index": 318,
+      "emapaId": "EMAPA:27756",
+      "name": "Left Kidney: s-shaped body",
+      "color": [
+        76,
+        229,
+        76
+      ],
+      "hex": "#4ce54c",
+      "category": "visceral",
+      "file": "surfaces/digi_kl_26_EMAPA27756_s-shaped_body.stl",
+      "filename": "digi_kl_26_EMAPA27756_s-shaped_body.stl",
+      "sizeBytes": 4234,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kr_26",
+      "index": 319,
+      "emapaId": "EMAPA:27756",
+      "name": "Right Kidney: s-shaped body",
+      "color": [
+        76,
+        229,
+        76
+      ],
+      "hex": "#4ce54c",
+      "category": "visceral",
+      "file": "surfaces/digi_kr_26_EMAPA27756_s-shaped_body.stl",
+      "filename": "digi_kr_26_EMAPA27756_s-shaped_body.stl",
+      "sizeBytes": 4234,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kl_27",
+      "index": 320,
+      "emapaId": "EMAPA:17950",
+      "name": "Left Kidney: ureter",
+      "color": [
+        102,
+        76,
+        204
+      ],
+      "hex": "#664ccc",
+      "category": "visceral",
+      "file": "surfaces/digi_kl_27_EMAPA17950_ureter.stl",
+      "filename": "digi_kl_27_EMAPA17950_ureter.stl",
+      "sizeBytes": 10834,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kr_27",
+      "index": 321,
+      "emapaId": "EMAPA:17950",
+      "name": "Right Kidney: ureter",
+      "color": [
+        102,
+        76,
+        204
+      ],
+      "hex": "#664ccc",
+      "category": "visceral",
+      "file": "surfaces/digi_kr_27_EMAPA17950_ureter.stl",
+      "filename": "digi_kr_27_EMAPA17950_ureter.stl",
+      "sizeBytes": 10834,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kl_28",
+      "index": 322,
+      "emapaId": "EMAPA:35970",
+      "name": "Left Kidney: metanephros visceral epithelium",
+      "color": [
+        51,
+        178,
+        178
+      ],
+      "hex": "#33b2b2",
+      "category": "visceral",
+      "file": "surfaces/digi_kl_28_EMAPA35970_metanephros_visceral_epithelium.stl",
+      "filename": "digi_kl_28_EMAPA35970_metanephros_visceral_epithelium.stl",
+      "sizeBytes": 182684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_kr_28",
+      "index": 323,
+      "emapaId": "EMAPA:35970",
+      "name": "Right Kidney: metanephros visceral epithelium",
+      "color": [
+        51,
+        178,
+        178
+      ],
+      "hex": "#33b2b2",
+      "category": "visceral",
+      "file": "surfaces/digi_kr_28_EMAPA35970_metanephros_visceral_epithelium.stl",
+      "filename": "digi_kr_28_EMAPA35970_metanephros_visceral_epithelium.stl",
+      "sizeBytes": 182684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_trachea",
+      "index": 589,
+      "emapaId": "EMAPA:16766",
+      "name": "Trachea (Windpipe)",
+      "color": [
+        56,
+        189,
+        248
+      ],
+      "hex": "#38bdf8",
+      "category": "visceral",
+      "file": "surfaces/digi_trachea.stl",
+      "filename": "digi_trachea.stl",
+      "sizeBytes": 18084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_bronch_l",
+      "index": 590,
+      "emapaId": "EMAPA:16773",
+      "name": "Left Main Bronchus",
+      "color": [
+        125,
+        211,
+        252
+      ],
+      "hex": "#7dd3fc",
+      "category": "visceral",
+      "file": "surfaces/digi_bronch_l.stl",
+      "filename": "digi_bronch_l.stl",
+      "sizeBytes": 15084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_bronch_r",
+      "index": 591,
+      "emapaId": "EMAPA:16773",
+      "name": "Right Main Bronchus",
+      "color": [
+        125,
+        211,
+        252
+      ],
+      "hex": "#7dd3fc",
+      "category": "visceral",
+      "file": "surfaces/digi_bronch_r.stl",
+      "filename": "digi_bronch_r.stl",
+      "sizeBytes": 15084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_thymus",
+      "index": 592,
+      "emapaId": "EMAPA:18040",
+      "name": "Thymus Gland",
+      "color": [
+        250,
+        204,
+        21
+      ],
+      "hex": "#facc15",
+      "category": "visceral",
+      "file": "surfaces/digi_thymus.stl",
+      "filename": "digi_thymus.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_thyroid",
+      "index": 593,
+      "emapaId": "EMAPA:17173",
+      "name": "Thyroid Gland",
+      "color": [
+        251,
+        146,
+        60
+      ],
+      "hex": "#fb923c",
+      "category": "visceral",
+      "file": "surfaces/digi_thyroid.stl",
+      "filename": "digi_thyroid.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_esophagus",
+      "index": 595,
+      "emapaId": "EMAPA:16992",
+      "name": "Esophagus",
+      "color": [
+        244,
+        114,
+        182
+      ],
+      "hex": "#f472b6",
+      "category": "visceral",
+      "file": "surfaces/digi_esophagus.stl",
+      "filename": "digi_esophagus.stl",
+      "sizeBytes": 29084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_duodenum",
+      "index": 596,
+      "emapaId": "EMAPA:17025",
+      "name": "Duodenum (Small Intestine)",
+      "color": [
+        251,
+        191,
+        36
+      ],
+      "hex": "#fbbf24",
+      "category": "visceral",
+      "file": "surfaces/digi_duodenum.stl",
+      "filename": "digi_duodenum.stl",
+      "sizeBytes": 26484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_jejunum",
+      "index": 597,
+      "emapaId": "EMAPA:17027",
+      "name": "Jejunum & Ileum (Small Intestine)",
+      "color": [
+        245,
+        158,
+        11
+      ],
+      "hex": "#f59e0b",
+      "category": "visceral",
+      "file": "surfaces/digi_jejunum.stl",
+      "filename": "digi_jejunum.stl",
+      "sizeBytes": 73284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_cecum",
+      "index": 598,
+      "emapaId": "EMAPA:17033",
+      "name": "Cecum (Large Intestine)",
+      "color": [
+        163,
+        230,
+        53
+      ],
+      "hex": "#a3e635",
+      "category": "visceral",
+      "file": "surfaces/digi_cecum.stl",
+      "filename": "digi_cecum.stl",
+      "sizeBytes": 26484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_colon",
+      "index": 599,
+      "emapaId": "EMAPA:17035",
+      "name": "Colon & Rectum",
+      "color": [
+        132,
+        204,
+        22
+      ],
+      "hex": "#84cc16",
+      "category": "visceral",
+      "file": "surfaces/digi_colon.stl",
+      "filename": "digi_colon.stl",
+      "sizeBytes": 34884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_gallbladder",
+      "index": 600,
+      "emapaId": "EMAPA:16998",
+      "name": "Gallbladder",
+      "color": [
+        16,
+        185,
+        129
+      ],
+      "hex": "#10b981",
+      "category": "visceral",
+      "file": "surfaces/digi_gallbladder.stl",
+      "filename": "digi_gallbladder.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_adrenal_l",
+      "index": 601,
+      "emapaId": "EMAPA:18426",
+      "name": "Left Adrenal Gland",
+      "color": [
+        253,
+        224,
+        71
+      ],
+      "hex": "#fde047",
+      "category": "visceral",
+      "file": "surfaces/digi_adrenal_l.stl",
+      "filename": "digi_adrenal_l.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_adrenal_r",
+      "index": 602,
+      "emapaId": "EMAPA:18426",
+      "name": "Right Adrenal Gland",
+      "color": [
+        253,
+        224,
+        71
+      ],
+      "hex": "#fde047",
+      "category": "visceral",
+      "file": "surfaces/digi_adrenal_r.stl",
+      "filename": "digi_adrenal_r.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ureter_l",
+      "index": 603,
+      "emapaId": "EMAPA:17379",
+      "name": "Left Ureter",
+      "color": [
+        56,
+        189,
+        248
+      ],
+      "hex": "#38bdf8",
+      "category": "visceral",
+      "file": "surfaces/digi_ureter_l.stl",
+      "filename": "digi_ureter_l.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ureter_r",
+      "index": 604,
+      "emapaId": "EMAPA:17379",
+      "name": "Right Ureter",
+      "color": [
+        56,
+        189,
+        248
+      ],
+      "hex": "#38bdf8",
+      "category": "visceral",
+      "file": "surfaces/digi_ureter_r.stl",
+      "filename": "digi_ureter_r.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_brown_fat",
+      "index": 605,
+      "emapaId": "EMAPA:19209",
+      "name": "Interscapular Brown Fat",
+      "color": [
+        132,
+        204,
+        22
+      ],
+      "hex": "#84cc16",
+      "category": "visceral",
+      "file": "surfaces/digi_brown_fat.stl",
+      "filename": "digi_brown_fat.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_saliv_l",
+      "index": 614,
+      "emapaId": "EMAPA:17985",
+      "name": "Left Salivary Gland",
+      "color": [
+        253,
+        164,
+        175
+      ],
+      "hex": "#fda4af",
+      "category": "visceral",
+      "file": "surfaces/digi_saliv_l.stl",
+      "filename": "digi_saliv_l.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_saliv_r",
+      "index": 615,
+      "emapaId": "EMAPA:17985",
+      "name": "Right Salivary Gland",
+      "color": [
+        253,
+        164,
+        175
+      ],
+      "hex": "#fda4af",
+      "category": "visceral",
+      "file": "surfaces/digi_saliv_r.stl",
+      "filename": "digi_saliv_r.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_harderian_l",
+      "index": 695,
+      "emapaId": "EMAPA:19186",
+      "name": "Left Harderian Gland (Retro-orbital)",
+      "color": [
+        251,
+        113,
+        133
+      ],
+      "hex": "#fb7185",
+      "category": "visceral",
+      "file": "surfaces/digi_harderian_l.stl",
+      "filename": "digi_harderian_l.stl",
+      "sizeBytes": 15084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_harderian_r",
+      "index": 696,
+      "emapaId": "EMAPA:19186",
+      "name": "Right Harderian Gland (Retro-orbital)",
+      "color": [
+        251,
+        113,
+        133
+      ],
+      "hex": "#fb7185",
+      "category": "visceral",
+      "file": "surfaces/digi_harderian_r.stl",
+      "filename": "digi_harderian_r.stl",
+      "sizeBytes": 15084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_lacrimal_l",
+      "index": 697,
+      "emapaId": "EMAPA:19185",
+      "name": "Left Exorbital Lacrimal Gland",
+      "color": [
+        249,
+        168,
+        212
+      ],
+      "hex": "#f9a8d4",
+      "category": "visceral",
+      "file": "surfaces/digi_lacrimal_l.stl",
+      "filename": "digi_lacrimal_l.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_lacrimal_r",
+      "index": 698,
+      "emapaId": "EMAPA:19185",
+      "name": "Right Exorbital Lacrimal Gland",
+      "color": [
+        249,
+        168,
+        212
+      ],
+      "hex": "#f9a8d4",
+      "category": "visceral",
+      "file": "surfaces/digi_lacrimal_r.stl",
+      "filename": "digi_lacrimal_r.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_rep_epi_l",
+      "index": 717,
+      "emapaId": "EMAPA:17408",
+      "name": "Left Epididymis (Male)",
+      "color": [
+        168,
+        85,
+        247
+      ],
+      "hex": "#a855f7",
+      "category": "visceral",
+      "file": "surfaces/digi_rep_epi_l.stl",
+      "filename": "digi_rep_epi_l.stl",
+      "sizeBytes": 15084,
+      "isOuterShell": false,
+      "sex": "male"
+    },
+    {
+      "id": "digi_rep_epi_r",
+      "index": 718,
+      "emapaId": "EMAPA:17408",
+      "name": "Right Epididymis (Male)",
+      "color": [
+        168,
+        85,
+        247
+      ],
+      "hex": "#a855f7",
+      "category": "visceral",
+      "file": "surfaces/digi_rep_epi_r.stl",
+      "filename": "digi_rep_epi_r.stl",
+      "sizeBytes": 15084,
+      "isOuterShell": false,
+      "sex": "male"
+    },
+    {
+      "id": "digi_rep_vas_l",
+      "index": 719,
+      "emapaId": "EMAPA:17410",
+      "name": "Left Vas Deferens (Male)",
+      "color": [
+        192,
+        132,
+        252
+      ],
+      "hex": "#c084fc",
+      "category": "visceral",
+      "file": "surfaces/digi_rep_vas_l.stl",
+      "filename": "digi_rep_vas_l.stl",
+      "sizeBytes": 17684,
+      "isOuterShell": false,
+      "sex": "male"
+    },
+    {
+      "id": "digi_rep_vas_r",
+      "index": 720,
+      "emapaId": "EMAPA:17410",
+      "name": "Right Vas Deferens (Male)",
+      "color": [
+        192,
+        132,
+        252
+      ],
+      "hex": "#c084fc",
+      "category": "visceral",
+      "file": "surfaces/digi_rep_vas_r.stl",
+      "filename": "digi_rep_vas_r.stl",
+      "sizeBytes": 17684,
+      "isOuterShell": false,
+      "sex": "male"
+    },
+    {
+      "id": "digi_rep_sv_l",
+      "index": 721,
+      "emapaId": "EMAPA:17412",
+      "name": "Left Seminal Vesicle (Male)",
+      "color": [
+        245,
+        208,
+        254
+      ],
+      "hex": "#f5d0fe",
+      "category": "visceral",
+      "file": "surfaces/digi_rep_sv_l.stl",
+      "filename": "digi_rep_sv_l.stl",
+      "sizeBytes": 22084,
+      "isOuterShell": false,
+      "sex": "male"
+    },
+    {
+      "id": "digi_rep_sv_r",
+      "index": 722,
+      "emapaId": "EMAPA:17412",
+      "name": "Right Seminal Vesicle (Male)",
+      "color": [
+        245,
+        208,
+        254
+      ],
+      "hex": "#f5d0fe",
+      "category": "visceral",
+      "file": "surfaces/digi_rep_sv_r.stl",
+      "filename": "digi_rep_sv_r.stl",
+      "sizeBytes": 22084,
+      "isOuterShell": false,
+      "sex": "male"
+    },
+    {
+      "id": "digi_rep_prostate",
+      "index": 723,
+      "emapaId": "EMAPA:17414",
+      "name": "Prostate Gland (Male)",
+      "color": [
+        217,
+        70,
+        239
+      ],
+      "hex": "#d946ef",
+      "category": "visceral",
+      "file": "surfaces/digi_rep_prostate.stl",
+      "filename": "digi_rep_prostate.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false,
+      "sex": "male"
+    },
+    {
+      "id": "digi_rep_cowper_l",
+      "index": 724,
+      "emapaId": "EMAPA:17416",
+      "name": "Left Bulbourethral Gland (Male)",
+      "color": [
+        232,
+        121,
+        249
+      ],
+      "hex": "#e879f9",
+      "category": "visceral",
+      "file": "surfaces/digi_rep_cowper_l.stl",
+      "filename": "digi_rep_cowper_l.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false,
+      "sex": "male"
+    },
+    {
+      "id": "digi_rep_cowper_r",
+      "index": 725,
+      "emapaId": "EMAPA:17416",
+      "name": "Right Bulbourethral Gland (Male)",
+      "color": [
+        232,
+        121,
+        249
+      ],
+      "hex": "#e879f9",
+      "category": "visceral",
+      "file": "surfaces/digi_rep_cowper_r.stl",
+      "filename": "digi_rep_cowper_r.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false,
+      "sex": "male"
+    },
+    {
+      "id": "digi_rep_penis",
+      "index": 726,
+      "emapaId": "EMAPA:17418",
+      "name": "Penis & Preputial Glands (Male)",
+      "color": [
+        240,
+        171,
+        252
+      ],
+      "hex": "#f0abfc",
+      "category": "visceral",
+      "file": "surfaces/digi_rep_penis.stl",
+      "filename": "digi_rep_penis.stl",
+      "sizeBytes": 15084,
+      "isOuterShell": false,
+      "sex": "male"
+    },
+    {
+      "id": "digi_rep_ovary_l",
+      "index": 727,
+      "emapaId": "EMAPA:17395",
+      "name": "Left Ovary (Female)",
+      "color": [
+        236,
+        72,
+        153
+      ],
+      "hex": "#ec4899",
+      "category": "visceral",
+      "file": "surfaces/digi_rep_ovary_l.stl",
+      "filename": "digi_rep_ovary_l.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false,
+      "sex": "female",
+      "defaultHidden": true
+    },
+    {
+      "id": "digi_rep_ovary_r",
+      "index": 728,
+      "emapaId": "EMAPA:17395",
+      "name": "Right Ovary (Female)",
+      "color": [
+        236,
+        72,
+        153
+      ],
+      "hex": "#ec4899",
+      "category": "visceral",
+      "file": "surfaces/digi_rep_ovary_r.stl",
+      "filename": "digi_rep_ovary_r.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false,
+      "sex": "female",
+      "defaultHidden": true
+    },
+    {
+      "id": "digi_rep_oviduct_l",
+      "index": 729,
+      "emapaId": "EMAPA:17397",
+      "name": "Left Oviduct / Fallopian Tube (Female)",
+      "color": [
+        244,
+        114,
+        182
+      ],
+      "hex": "#f472b6",
+      "category": "visceral",
+      "file": "surfaces/digi_rep_oviduct_l.stl",
+      "filename": "digi_rep_oviduct_l.stl",
+      "sizeBytes": 17684,
+      "isOuterShell": false,
+      "sex": "female",
+      "defaultHidden": true
+    },
+    {
+      "id": "digi_rep_oviduct_r",
+      "index": 730,
+      "emapaId": "EMAPA:17397",
+      "name": "Right Oviduct / Fallopian Tube (Female)",
+      "color": [
+        244,
+        114,
+        182
+      ],
+      "hex": "#f472b6",
+      "category": "visceral",
+      "file": "surfaces/digi_rep_oviduct_r.stl",
+      "filename": "digi_rep_oviduct_r.stl",
+      "sizeBytes": 17684,
+      "isOuterShell": false,
+      "sex": "female",
+      "defaultHidden": true
+    },
+    {
+      "id": "digi_rep_uhorn_l",
+      "index": 731,
+      "emapaId": "EMAPA:17399",
+      "name": "Left Uterine Horn \u2014 Bicornuate Uterus (Female)",
+      "color": [
+        219,
+        39,
+        119
+      ],
+      "hex": "#db2777",
+      "category": "visceral",
+      "file": "surfaces/digi_rep_uhorn_l.stl",
+      "filename": "digi_rep_uhorn_l.stl",
+      "sizeBytes": 22084,
+      "isOuterShell": false,
+      "sex": "female",
+      "defaultHidden": true
+    },
+    {
+      "id": "digi_rep_uhorn_r",
+      "index": 732,
+      "emapaId": "EMAPA:17399",
+      "name": "Right Uterine Horn \u2014 Bicornuate Uterus (Female)",
+      "color": [
+        219,
+        39,
+        119
+      ],
+      "hex": "#db2777",
+      "category": "visceral",
+      "file": "surfaces/digi_rep_uhorn_r.stl",
+      "filename": "digi_rep_uhorn_r.stl",
+      "sizeBytes": 22084,
+      "isOuterShell": false,
+      "sex": "female",
+      "defaultHidden": true
+    },
+    {
+      "id": "digi_rep_cervix",
+      "index": 733,
+      "emapaId": "EMAPA:17401",
+      "name": "Cervix & Vagina (Female)",
+      "color": [
+        244,
+        114,
+        182
+      ],
+      "hex": "#f472b6",
+      "category": "visceral",
+      "file": "surfaces/digi_rep_cervix.stl",
+      "filename": "digi_rep_cervix.stl",
+      "sizeBytes": 15084,
+      "isOuterShell": false,
+      "sex": "female",
+      "defaultHidden": true
+    },
+    {
+      "id": "digi_rep_mammary_l",
+      "index": 734,
+      "emapaId": "EMAPA:18670",
+      "name": "Left Mammary Glands \u2014 5-Gland Chain (Female)",
+      "color": [
+        251,
+        207,
+        232
+      ],
+      "hex": "#fbcfe8",
+      "category": "visceral",
+      "file": "surfaces/digi_rep_mammary_l.stl",
+      "filename": "digi_rep_mammary_l.stl",
+      "sizeBytes": 99084,
+      "isOuterShell": false,
+      "sex": "female",
+      "defaultHidden": true
+    },
+    {
+      "id": "digi_rep_mammary_r",
+      "index": 735,
+      "emapaId": "EMAPA:18670",
+      "name": "Right Mammary Glands \u2014 5-Gland Chain (Female)",
+      "color": [
+        251,
+        207,
+        232
+      ],
+      "hex": "#fbcfe8",
+      "category": "visceral",
+      "file": "surfaces/digi_rep_mammary_r.stl",
+      "filename": "digi_rep_mammary_r.stl",
+      "sizeBytes": 99084,
+      "isOuterShell": false,
+      "sex": "female",
+      "defaultHidden": true
+    },
+    {
+      "id": "digi_nasal",
+      "index": 736,
+      "emapaId": "EMAPA:17097",
+      "name": "Nasal Cavity & Turbinates",
+      "color": [
+        125,
+        211,
+        252
+      ],
+      "hex": "#7dd3fc",
+      "category": "visceral",
+      "file": "surfaces/digi_nasal.stl",
+      "filename": "digi_nasal.stl",
+      "sizeBytes": 18084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_pharynx",
+      "index": 738,
+      "emapaId": "EMAPA:17670",
+      "name": "Pharynx (Nasopharynx & Oropharynx)",
+      "color": [
+        103,
+        232,
+        249
+      ],
+      "hex": "#67e8f9",
+      "category": "visceral",
+      "file": "surfaces/digi_pharynx.stl",
+      "filename": "digi_pharynx.stl",
+      "sizeBytes": 15084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_larynx",
+      "index": 739,
+      "emapaId": "EMAPA:16765",
+      "name": "Larynx (Voice Box)",
+      "color": [
+        34,
+        211,
+        238
+      ],
+      "hex": "#22d3ee",
+      "category": "visceral",
+      "file": "surfaces/digi_larynx.stl",
+      "filename": "digi_larynx.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_brtree_l",
+      "index": 740,
+      "emapaId": "EMAPA:16774",
+      "name": "Left Intrapulmonary Bronchial Tree",
+      "color": [
+        186,
+        230,
+        253
+      ],
+      "hex": "#bae6fd",
+      "category": "visceral",
+      "file": "surfaces/digi_brtree_l.stl",
+      "filename": "digi_brtree_l.stl",
+      "sizeBytes": 36084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_brtree_r",
+      "index": 741,
+      "emapaId": "EMAPA:16774",
+      "name": "Right Intrapulmonary Bronchial Tree (4 Lobes)",
+      "color": [
+        186,
+        230,
+        253
+      ],
+      "hex": "#bae6fd",
+      "category": "visceral",
+      "file": "surfaces/digi_brtree_r.stl",
+      "filename": "digi_brtree_r.stl",
+      "sizeBytes": 48084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_parathyroid",
+      "index": 746,
+      "emapaId": "EMAPA:17174",
+      "name": "Parathyroid Glands (4 Glandules)",
+      "color": [
+        253,
+        224,
+        71
+      ],
+      "hex": "#fde047",
+      "category": "visceral",
+      "file": "surfaces/digi_parathyroid.stl",
+      "filename": "digi_parathyroid.stl",
+      "sizeBytes": 79284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_bile_duct",
+      "index": 747,
+      "emapaId": "EMAPA:16999",
+      "name": "Common Bile & Pancreatic Duct",
+      "color": [
+        5,
+        150,
+        105
+      ],
+      "hex": "#059669",
+      "category": "visceral",
+      "file": "surfaces/digi_bile_duct.stl",
+      "filename": "digi_bile_duct.stl",
+      "sizeBytes": 24084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_urethra",
+      "index": 748,
+      "emapaId": "EMAPA:17384",
+      "name": "Urethra",
+      "color": [
+        14,
+        165,
+        233
+      ],
+      "hex": "#0ea5e9",
+      "category": "visceral",
+      "file": "surfaces/digi_urethra.stl",
+      "filename": "digi_urethra.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    }
+  ],
+  "meshCount": 120,
+  "nifti": {
+    "reference": null,
+    "anatomy": null,
+    "others": []
+  },
+  "availableNifti": [],
+  "texts": {
+    "modelInfo": "Full Adult Mouse Visceral & Reproductive 3D Atlas (120 smooth 3D parts)\n\n- Respiratory: Nasal Cavity, Pharynx, Larynx, Trachea, Bronchi, Intrapulmonary Trees & Lungs\n- Digestive & Endocrine: Esophagus, Stomach, Liver, Gallbladder, Bile Ducts, Small & Large Intestine, Pancreas, Thyroid, Parathyroids, Adrenals\n- Urinary: Left & Right Kidneys (58 individual microscopic nephron/tubule parts), Ureters, Bladder & Urethra\n- Male & Female Reproductive (1-click Sex Toggle): Testes, Epididymis, Vas Deferens, Seminal Vesicles, Prostate OR Ovaries, Oviducts, Bicornuate Uterus, Cervix & 5-Pair Mammary Glands",
+    "citation": "Built from open-access USC Digimouse Adult Whole-Body CT, Allen Institute Adult Mouse Brain CCFv3 (P56), Edinburgh eMouseAtlas (CC BY 4.0), and standard mouse anatomical references.",
+    "readme": "Standalone focused 3D system atlas inside the translucent Standing Adult Mouse outline.",
+    "url": "https://neuroimage.usc.edu/neuro/Digimouse"
+  },
+  "thumbnail": "",
+  "images": [],
+  "pdfs": [],
+  "allBitstreams": [],
+  "skippedFiles": []
+}

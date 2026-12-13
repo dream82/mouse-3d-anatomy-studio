@@ -1,0 +1,5362 @@
+{
+  "uuid": "00000000-0000-4000-8000-000000000006",
+  "loadedAt": "2026-12-13T22:33:05Z",
+  "displayRotation": [
+    -1.57079632679,
+    0.0,
+    0.0
+  ],
+  "item": {
+    "uuid": "00000000-0000-4000-8000-000000000006",
+    "title": "Full Adult Mouse Skeleton & Muscles 3D Atlas (Skull, Spine, 13 Rib Pairs, Tail, Trunk & All 4 Limbs)",
+    "emaId": "MUSCULO-ATLAS",
+    "theilerStage": "Adult",
+    "theilerNum": 28,
+    "age": "Adult (P56\u2013P84, 8\u201312 wk, 28 g)",
+    "specimenType": "Musculoskeletal 3D Atlas",
+    "collectionKey": "late",
+    "collectionLabel": "Adult Mouse System 3D Atlases",
+    "category": "3D Models",
+    "handle": "",
+    "handleUrl": "https://atlas.brain-map.org/",
+    "doi": "",
+    "datashareUrl": "https://neuroimage.usc.edu/neuro/Digimouse",
+    "citation": "Built from open-access USC Digimouse Adult Whole-Body CT, Allen Institute Adult Mouse Brain CCFv3 (P56), Edinburgh eMouseAtlas (CC BY 4.0), and standard mouse anatomical references.",
+    "abstract": "Dedicated Adult Mouse Musculoskeletal Atlas (312 smooth structures): Split Skull, Spine, Pelvis, 13 Rib Pairs, Sternum, Clavicles, Patellae, Rodent Incisors & Molars, Smooth Tail, Major Trunk Muscles (Pectoralis, Trapezius, Latissimus Dorsi, Erector Spinae, Rectus Abdominis, Obliques, Intercostals, Diaphragm, Sternocleidomastoid, Temporalis, Masseter) plus individual Left & Right Forelimb and Hindlimb bones & muscles.",
+    "subjects": [
+      "Adult Mouse",
+      "Musculoskeletal 3D Atlas",
+      "3D Anatomy"
+    ],
+    "creators": [
+      "USC Digimouse + Allen Brain Institute + eMouseAtlas 3D Studio"
+    ],
+    "rights": "Open Access Scientific Research Data",
+    "featured": true
+  },
+  "domains": [],
+  "meshes": [
+    {
+      "id": "digi_1",
+      "index": 1,
+      "emapaId": "EMAPA:17525",
+      "name": "Body Shell / Skin (Adult Mouse)",
+      "color": [
+        203,
+        213,
+        225
+      ],
+      "hex": "#cbd5e1",
+      "category": "outer_shell",
+      "file": "surfaces/digimouse_01_body_shell_skin_adult_mouse.stl",
+      "filename": "digimouse_01_body_shell_skin_adult_mouse.stl",
+      "sizeBytes": 1616284,
+      "isOuterShell": true
+    },
+    {
+      "id": "digi_14",
+      "index": 11,
+      "emapaId": "EMAPA:25135",
+      "name": "Left Masseter Muscle",
+      "color": [
+        249,
+        115,
+        22
+      ],
+      "hex": "#f97316",
+      "category": "muscular",
+      "file": "surfaces/digimouse_14_left_masseter_muscle.stl",
+      "filename": "digimouse_14_left_masseter_muscle.stl",
+      "sizeBytes": 36684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_15",
+      "index": 11,
+      "emapaId": "EMAPA:25135",
+      "name": "Right Masseter Muscle",
+      "color": [
+        234,
+        88,
+        12
+      ],
+      "hex": "#ea580c",
+      "category": "muscular",
+      "file": "surfaces/digimouse_15_right_masseter_muscle.stl",
+      "filename": "digimouse_15_right_masseter_muscle.stl",
+      "sizeBytes": 19484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_skel_skull",
+      "index": 200,
+      "emapaId": "EMAPA:17440",
+      "name": "Adult Skull & Cranium",
+      "color": [
+        248,
+        250,
+        252
+      ],
+      "hex": "#f8fafc",
+      "category": "skeletal",
+      "file": "surfaces/digi_skel_skull.stl",
+      "filename": "digi_skel_skull.stl",
+      "sizeBytes": 305134,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_skel_thoracic",
+      "index": 201,
+      "emapaId": "EMAPA:17704",
+      "name": "Adult Cervical & Thoracic Spine",
+      "color": [
+        226,
+        232,
+        240
+      ],
+      "hex": "#e2e8f0",
+      "category": "skeletal",
+      "file": "surfaces/digi_skel_thoracic.stl",
+      "filename": "digi_skel_thoracic.stl",
+      "sizeBytes": 70784,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_skel_lumbar",
+      "index": 202,
+      "emapaId": "EMAPA:17713",
+      "name": "Adult Lumbar Spine",
+      "color": [
+        203,
+        213,
+        225
+      ],
+      "hex": "#cbd5e1",
+      "category": "skeletal",
+      "file": "surfaces/digi_skel_lumbar.stl",
+      "filename": "digi_skel_lumbar.stl",
+      "sizeBytes": 47984,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_skel_pelvis",
+      "index": 203,
+      "emapaId": "EMAPA:18725",
+      "name": "Adult Pelvis & Sacrum",
+      "color": [
+        241,
+        245,
+        249
+      ],
+      "hex": "#f1f5f9",
+      "category": "skeletal",
+      "file": "surfaces/digi_skel_pelvis.stl",
+      "filename": "digi_skel_pelvis.stl",
+      "sizeBytes": 106434,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_tail_bone",
+      "index": 204,
+      "emapaId": "EMAPA:16748",
+      "name": "Adult Tail (Caudal Vertebrae)",
+      "color": [
+        226,
+        232,
+        240
+      ],
+      "hex": "#e2e8f0",
+      "category": "skeletal",
+      "file": "surfaces/digi_tail_caudal_vertebrae.stl",
+      "filename": "digi_tail_caudal_vertebrae.stl",
+      "sizeBytes": 64484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_tail_skin",
+      "index": 205,
+      "emapaId": "EMAPA:16748",
+      "name": "Adult Tail Skin (Outer Shell)",
+      "color": [
+        203,
+        213,
+        225
+      ],
+      "hex": "#cbd5e1",
+      "category": "outer_shell",
+      "file": "surfaces/digi_tail_outer_skin.stl",
+      "filename": "digi_tail_outer_skin.stl",
+      "sizeBytes": 66684,
+      "isOuterShell": true
+    },
+    {
+      "id": "digi_sternum",
+      "index": 206,
+      "emapaId": "EMAPA:18015",
+      "name": "Adult Sternum",
+      "color": [
+        241,
+        245,
+        249
+      ],
+      "hex": "#f1f5f9",
+      "category": "skeletal",
+      "file": "surfaces/digi_sternum.stl",
+      "filename": "digi_sternum.stl",
+      "sizeBytes": 16084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_rib_l_1",
+      "index": 207,
+      "emapaId": "EMAPA:18010",
+      "name": "Left Rib 1",
+      "color": [
+        233,
+        213,
+        255
+      ],
+      "hex": "#e9d5ff",
+      "category": "skeletal",
+      "file": "surfaces/digi_rib_l_01.stl",
+      "filename": "digi_rib_l_01.stl",
+      "sizeBytes": 13684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_rib_r_1",
+      "index": 208,
+      "emapaId": "EMAPA:18010",
+      "name": "Right Rib 1",
+      "color": [
+        233,
+        213,
+        255
+      ],
+      "hex": "#e9d5ff",
+      "category": "skeletal",
+      "file": "surfaces/digi_rib_r_01.stl",
+      "filename": "digi_rib_r_01.stl",
+      "sizeBytes": 13684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_rib_l_2",
+      "index": 209,
+      "emapaId": "EMAPA:18010",
+      "name": "Left Rib 2",
+      "color": [
+        233,
+        213,
+        255
+      ],
+      "hex": "#e9d5ff",
+      "category": "skeletal",
+      "file": "surfaces/digi_rib_l_02.stl",
+      "filename": "digi_rib_l_02.stl",
+      "sizeBytes": 13684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_rib_r_2",
+      "index": 210,
+      "emapaId": "EMAPA:18010",
+      "name": "Right Rib 2",
+      "color": [
+        233,
+        213,
+        255
+      ],
+      "hex": "#e9d5ff",
+      "category": "skeletal",
+      "file": "surfaces/digi_rib_r_02.stl",
+      "filename": "digi_rib_r_02.stl",
+      "sizeBytes": 13684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_rib_l_3",
+      "index": 211,
+      "emapaId": "EMAPA:18010",
+      "name": "Left Rib 3",
+      "color": [
+        233,
+        213,
+        255
+      ],
+      "hex": "#e9d5ff",
+      "category": "skeletal",
+      "file": "surfaces/digi_rib_l_03.stl",
+      "filename": "digi_rib_l_03.stl",
+      "sizeBytes": 13684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_rib_r_3",
+      "index": 212,
+      "emapaId": "EMAPA:18010",
+      "name": "Right Rib 3",
+      "color": [
+        233,
+        213,
+        255
+      ],
+      "hex": "#e9d5ff",
+      "category": "skeletal",
+      "file": "surfaces/digi_rib_r_03.stl",
+      "filename": "digi_rib_r_03.stl",
+      "sizeBytes": 13684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_rib_l_4",
+      "index": 213,
+      "emapaId": "EMAPA:18010",
+      "name": "Left Rib 4",
+      "color": [
+        233,
+        213,
+        255
+      ],
+      "hex": "#e9d5ff",
+      "category": "skeletal",
+      "file": "surfaces/digi_rib_l_04.stl",
+      "filename": "digi_rib_l_04.stl",
+      "sizeBytes": 13684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_rib_r_4",
+      "index": 214,
+      "emapaId": "EMAPA:18010",
+      "name": "Right Rib 4",
+      "color": [
+        233,
+        213,
+        255
+      ],
+      "hex": "#e9d5ff",
+      "category": "skeletal",
+      "file": "surfaces/digi_rib_r_04.stl",
+      "filename": "digi_rib_r_04.stl",
+      "sizeBytes": 13684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_rib_l_5",
+      "index": 215,
+      "emapaId": "EMAPA:18010",
+      "name": "Left Rib 5",
+      "color": [
+        233,
+        213,
+        255
+      ],
+      "hex": "#e9d5ff",
+      "category": "skeletal",
+      "file": "surfaces/digi_rib_l_05.stl",
+      "filename": "digi_rib_l_05.stl",
+      "sizeBytes": 13684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_rib_r_5",
+      "index": 216,
+      "emapaId": "EMAPA:18010",
+      "name": "Right Rib 5",
+      "color": [
+        233,
+        213,
+        255
+      ],
+      "hex": "#e9d5ff",
+      "category": "skeletal",
+      "file": "surfaces/digi_rib_r_05.stl",
+      "filename": "digi_rib_r_05.stl",
+      "sizeBytes": 13684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_rib_l_6",
+      "index": 217,
+      "emapaId": "EMAPA:18010",
+      "name": "Left Rib 6",
+      "color": [
+        233,
+        213,
+        255
+      ],
+      "hex": "#e9d5ff",
+      "category": "skeletal",
+      "file": "surfaces/digi_rib_l_06.stl",
+      "filename": "digi_rib_l_06.stl",
+      "sizeBytes": 13684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_rib_r_6",
+      "index": 218,
+      "emapaId": "EMAPA:18010",
+      "name": "Right Rib 6",
+      "color": [
+        233,
+        213,
+        255
+      ],
+      "hex": "#e9d5ff",
+      "category": "skeletal",
+      "file": "surfaces/digi_rib_r_06.stl",
+      "filename": "digi_rib_r_06.stl",
+      "sizeBytes": 13684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_rib_l_7",
+      "index": 219,
+      "emapaId": "EMAPA:18010",
+      "name": "Left Rib 7",
+      "color": [
+        233,
+        213,
+        255
+      ],
+      "hex": "#e9d5ff",
+      "category": "skeletal",
+      "file": "surfaces/digi_rib_l_07.stl",
+      "filename": "digi_rib_l_07.stl",
+      "sizeBytes": 13684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_rib_r_7",
+      "index": 220,
+      "emapaId": "EMAPA:18010",
+      "name": "Right Rib 7",
+      "color": [
+        233,
+        213,
+        255
+      ],
+      "hex": "#e9d5ff",
+      "category": "skeletal",
+      "file": "surfaces/digi_rib_r_07.stl",
+      "filename": "digi_rib_r_07.stl",
+      "sizeBytes": 13684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_rib_l_8",
+      "index": 221,
+      "emapaId": "EMAPA:18010",
+      "name": "Left Rib 8",
+      "color": [
+        233,
+        213,
+        255
+      ],
+      "hex": "#e9d5ff",
+      "category": "skeletal",
+      "file": "surfaces/digi_rib_l_08.stl",
+      "filename": "digi_rib_l_08.stl",
+      "sizeBytes": 13684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_rib_r_8",
+      "index": 222,
+      "emapaId": "EMAPA:18010",
+      "name": "Right Rib 8",
+      "color": [
+        233,
+        213,
+        255
+      ],
+      "hex": "#e9d5ff",
+      "category": "skeletal",
+      "file": "surfaces/digi_rib_r_08.stl",
+      "filename": "digi_rib_r_08.stl",
+      "sizeBytes": 13684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_rib_l_9",
+      "index": 223,
+      "emapaId": "EMAPA:18010",
+      "name": "Left Rib 9",
+      "color": [
+        233,
+        213,
+        255
+      ],
+      "hex": "#e9d5ff",
+      "category": "skeletal",
+      "file": "surfaces/digi_rib_l_09.stl",
+      "filename": "digi_rib_l_09.stl",
+      "sizeBytes": 13684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_rib_r_9",
+      "index": 224,
+      "emapaId": "EMAPA:18010",
+      "name": "Right Rib 9",
+      "color": [
+        233,
+        213,
+        255
+      ],
+      "hex": "#e9d5ff",
+      "category": "skeletal",
+      "file": "surfaces/digi_rib_r_09.stl",
+      "filename": "digi_rib_r_09.stl",
+      "sizeBytes": 13684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_rib_l_10",
+      "index": 225,
+      "emapaId": "EMAPA:18010",
+      "name": "Left Rib 10",
+      "color": [
+        233,
+        213,
+        255
+      ],
+      "hex": "#e9d5ff",
+      "category": "skeletal",
+      "file": "surfaces/digi_rib_l_10.stl",
+      "filename": "digi_rib_l_10.stl",
+      "sizeBytes": 13684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_rib_r_10",
+      "index": 226,
+      "emapaId": "EMAPA:18010",
+      "name": "Right Rib 10",
+      "color": [
+        233,
+        213,
+        255
+      ],
+      "hex": "#e9d5ff",
+      "category": "skeletal",
+      "file": "surfaces/digi_rib_r_10.stl",
+      "filename": "digi_rib_r_10.stl",
+      "sizeBytes": 13684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_rib_l_11",
+      "index": 227,
+      "emapaId": "EMAPA:18010",
+      "name": "Left Rib 11",
+      "color": [
+        233,
+        213,
+        255
+      ],
+      "hex": "#e9d5ff",
+      "category": "skeletal",
+      "file": "surfaces/digi_rib_l_11.stl",
+      "filename": "digi_rib_l_11.stl",
+      "sizeBytes": 13684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_rib_r_11",
+      "index": 228,
+      "emapaId": "EMAPA:18010",
+      "name": "Right Rib 11",
+      "color": [
+        233,
+        213,
+        255
+      ],
+      "hex": "#e9d5ff",
+      "category": "skeletal",
+      "file": "surfaces/digi_rib_r_11.stl",
+      "filename": "digi_rib_r_11.stl",
+      "sizeBytes": 13684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_rib_l_12",
+      "index": 229,
+      "emapaId": "EMAPA:18010",
+      "name": "Left Rib 12",
+      "color": [
+        233,
+        213,
+        255
+      ],
+      "hex": "#e9d5ff",
+      "category": "skeletal",
+      "file": "surfaces/digi_rib_l_12.stl",
+      "filename": "digi_rib_l_12.stl",
+      "sizeBytes": 13684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_rib_r_12",
+      "index": 230,
+      "emapaId": "EMAPA:18010",
+      "name": "Right Rib 12",
+      "color": [
+        233,
+        213,
+        255
+      ],
+      "hex": "#e9d5ff",
+      "category": "skeletal",
+      "file": "surfaces/digi_rib_r_12.stl",
+      "filename": "digi_rib_r_12.stl",
+      "sizeBytes": 13684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_rib_l_13",
+      "index": 231,
+      "emapaId": "EMAPA:18010",
+      "name": "Left Rib 13",
+      "color": [
+        233,
+        213,
+        255
+      ],
+      "hex": "#e9d5ff",
+      "category": "skeletal",
+      "file": "surfaces/digi_rib_l_13.stl",
+      "filename": "digi_rib_l_13.stl",
+      "sizeBytes": 13684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_rib_r_13",
+      "index": 232,
+      "emapaId": "EMAPA:18010",
+      "name": "Right Rib 13",
+      "color": [
+        233,
+        213,
+        255
+      ],
+      "hex": "#e9d5ff",
+      "category": "skeletal",
+      "file": "surfaces/digi_rib_r_13.stl",
+      "filename": "digi_rib_r_13.stl",
+      "sizeBytes": 13684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_1",
+      "index": 324,
+      "emapaId": "EMAPA:36169",
+      "name": "Left Forelimb: capitate",
+      "color": [
+        229,
+        102,
+        229
+      ],
+      "hex": "#e566e5",
+      "category": "skeletal",
+      "file": "surfaces/digi_fore_l_01_EMAPA36169_capitate.stl",
+      "filename": "digi_fore_l_01_EMAPA36169_capitate.stl",
+      "sizeBytes": 54434,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_1",
+      "index": 325,
+      "emapaId": "EMAPA:36169",
+      "name": "Right Forelimb: capitate",
+      "color": [
+        229,
+        102,
+        229
+      ],
+      "hex": "#e566e5",
+      "category": "skeletal",
+      "file": "surfaces/digi_fore_r_01_EMAPA36169_capitate.stl",
+      "filename": "digi_fore_r_01_EMAPA36169_capitate.stl",
+      "sizeBytes": 54434,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_2",
+      "index": 326,
+      "emapaId": "EMAPA:36170",
+      "name": "Left Forelimb: centrale",
+      "color": [
+        229,
+        229,
+        225
+      ],
+      "hex": "#e5e5e1",
+      "category": "skeletal",
+      "file": "surfaces/digi_fore_l_02_EMAPA36170_centrale.stl",
+      "filename": "digi_fore_l_02_EMAPA36170_centrale.stl",
+      "sizeBytes": 65884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_2",
+      "index": 327,
+      "emapaId": "EMAPA:36170",
+      "name": "Right Forelimb: centrale",
+      "color": [
+        229,
+        229,
+        225
+      ],
+      "hex": "#e5e5e1",
+      "category": "skeletal",
+      "file": "surfaces/digi_fore_r_02_EMAPA36170_centrale.stl",
+      "filename": "digi_fore_r_02_EMAPA36170_centrale.stl",
+      "sizeBytes": 65884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_3",
+      "index": 328,
+      "emapaId": "EMAPA:36171",
+      "name": "Left Forelimb: falciform",
+      "color": [
+        178,
+        178,
+        102
+      ],
+      "hex": "#b2b266",
+      "category": "skeletal",
+      "file": "surfaces/digi_fore_l_03_EMAPA36171_falciform.stl",
+      "filename": "digi_fore_l_03_EMAPA36171_falciform.stl",
+      "sizeBytes": 95684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_3",
+      "index": 329,
+      "emapaId": "EMAPA:36171",
+      "name": "Right Forelimb: falciform",
+      "color": [
+        178,
+        178,
+        102
+      ],
+      "hex": "#b2b266",
+      "category": "skeletal",
+      "file": "surfaces/digi_fore_r_03_EMAPA36171_falciform.stl",
+      "filename": "digi_fore_r_03_EMAPA36171_falciform.stl",
+      "sizeBytes": 95684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_4",
+      "index": 330,
+      "emapaId": "EMAPA:36172",
+      "name": "Left Forelimb: hamate",
+      "color": [
+        255,
+        153,
+        0
+      ],
+      "hex": "#ff9900",
+      "category": "skeletal",
+      "file": "surfaces/digi_fore_l_04_EMAPA36172_hamate.stl",
+      "filename": "digi_fore_l_04_EMAPA36172_hamate.stl",
+      "sizeBytes": 132484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_4",
+      "index": 331,
+      "emapaId": "EMAPA:36172",
+      "name": "Right Forelimb: hamate",
+      "color": [
+        255,
+        153,
+        0
+      ],
+      "hex": "#ff9900",
+      "category": "skeletal",
+      "file": "surfaces/digi_fore_r_04_EMAPA36172_hamate.stl",
+      "filename": "digi_fore_r_04_EMAPA36172_hamate.stl",
+      "sizeBytes": 132484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_5",
+      "index": 332,
+      "emapaId": "EMAPA:36158",
+      "name": "Left Forelimb: metacarpal bone",
+      "color": [
+        51,
+        127,
+        76
+      ],
+      "hex": "#337f4c",
+      "category": "skeletal",
+      "file": "surfaces/digi_fore_l_05_EMAPA36158_metacarpal_bone.stl",
+      "filename": "digi_fore_l_05_EMAPA36158_metacarpal_bone.stl",
+      "sizeBytes": 45134,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_5",
+      "index": 333,
+      "emapaId": "EMAPA:36158",
+      "name": "Right Forelimb: metacarpal bone",
+      "color": [
+        51,
+        127,
+        76
+      ],
+      "hex": "#337f4c",
+      "category": "skeletal",
+      "file": "surfaces/digi_fore_r_05_EMAPA36158_metacarpal_bone.stl",
+      "filename": "digi_fore_r_05_EMAPA36158_metacarpal_bone.stl",
+      "sizeBytes": 45134,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_6",
+      "index": 334,
+      "emapaId": "EMAPA:35933",
+      "name": "Left Forelimb: forelimb bone",
+      "color": [
+        178,
+        229,
+        102
+      ],
+      "hex": "#b2e566",
+      "category": "skeletal",
+      "file": "surfaces/digi_fore_l_06_EMAPA35933_forelimb_bone.stl",
+      "filename": "digi_fore_l_06_EMAPA35933_forelimb_bone.stl",
+      "sizeBytes": 13934,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_6",
+      "index": 335,
+      "emapaId": "EMAPA:35933",
+      "name": "Right Forelimb: forelimb bone",
+      "color": [
+        178,
+        229,
+        102
+      ],
+      "hex": "#b2e566",
+      "category": "skeletal",
+      "file": "surfaces/digi_fore_r_06_EMAPA35933_forelimb_bone.stl",
+      "filename": "digi_fore_r_06_EMAPA35933_forelimb_bone.stl",
+      "sizeBytes": 13934,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_7",
+      "index": 336,
+      "emapaId": "EMAPA:36166",
+      "name": "Left Forelimb: scapholunate",
+      "color": [
+        127,
+        76,
+        0
+      ],
+      "hex": "#7f4c00",
+      "category": "skeletal",
+      "file": "surfaces/digi_fore_l_07_EMAPA36166_scapholunate.stl",
+      "filename": "digi_fore_l_07_EMAPA36166_scapholunate.stl",
+      "sizeBytes": 146684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_7",
+      "index": 337,
+      "emapaId": "EMAPA:36166",
+      "name": "Right Forelimb: scapholunate",
+      "color": [
+        127,
+        76,
+        0
+      ],
+      "hex": "#7f4c00",
+      "category": "skeletal",
+      "file": "surfaces/digi_fore_r_07_EMAPA36166_scapholunate.stl",
+      "filename": "digi_fore_r_07_EMAPA36166_scapholunate.stl",
+      "sizeBytes": 146684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_8",
+      "index": 338,
+      "emapaId": "EMAPA:36173",
+      "name": "Left Forelimb: trapezium",
+      "color": [
+        255,
+        102,
+        76
+      ],
+      "hex": "#ff664c",
+      "category": "skeletal",
+      "file": "surfaces/digi_fore_l_08_EMAPA36173_trapezium.stl",
+      "filename": "digi_fore_l_08_EMAPA36173_trapezium.stl",
+      "sizeBytes": 53334,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_8",
+      "index": 339,
+      "emapaId": "EMAPA:36173",
+      "name": "Right Forelimb: trapezium",
+      "color": [
+        255,
+        102,
+        76
+      ],
+      "hex": "#ff664c",
+      "category": "skeletal",
+      "file": "surfaces/digi_fore_r_08_EMAPA36173_trapezium.stl",
+      "filename": "digi_fore_r_08_EMAPA36173_trapezium.stl",
+      "sizeBytes": 53334,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_9",
+      "index": 340,
+      "emapaId": "EMAPA:36174",
+      "name": "Left Forelimb: trapezoid",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "category": "skeletal",
+      "file": "surfaces/digi_fore_l_09_EMAPA36174_trapezoid.stl",
+      "filename": "digi_fore_l_09_EMAPA36174_trapezoid.stl",
+      "sizeBytes": 98384,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_9",
+      "index": 341,
+      "emapaId": "EMAPA:36174",
+      "name": "Right Forelimb: trapezoid",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "category": "skeletal",
+      "file": "surfaces/digi_fore_r_09_EMAPA36174_trapezoid.stl",
+      "filename": "digi_fore_r_09_EMAPA36174_trapezoid.stl",
+      "sizeBytes": 98384,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_10",
+      "index": 342,
+      "emapaId": "EMAPA:36167",
+      "name": "Left Forelimb: triquetrum",
+      "color": [
+        178,
+        204,
+        229
+      ],
+      "hex": "#b2cce5",
+      "category": "skeletal",
+      "file": "surfaces/digi_fore_l_10_EMAPA36167_triquetrum.stl",
+      "filename": "digi_fore_l_10_EMAPA36167_triquetrum.stl",
+      "sizeBytes": 224734,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_10",
+      "index": 343,
+      "emapaId": "EMAPA:36167",
+      "name": "Right Forelimb: triquetrum",
+      "color": [
+        178,
+        204,
+        229
+      ],
+      "hex": "#b2cce5",
+      "category": "skeletal",
+      "file": "surfaces/digi_fore_r_10_EMAPA36167_triquetrum.stl",
+      "filename": "digi_fore_r_10_EMAPA36167_triquetrum.stl",
+      "sizeBytes": 224734,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_11",
+      "index": 344,
+      "emapaId": "EMAPA:36212",
+      "name": "Left Forelimb: abductor digiti quinti of hand",
+      "color": [
+        0,
+        178,
+        255
+      ],
+      "hex": "#00b2ff",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_l_11_EMAPA36212_abductor_digiti_quinti_of_hand.stl",
+      "filename": "digi_fore_l_11_EMAPA36212_abductor_digiti_quinti_of_hand.stl",
+      "sizeBytes": 104084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_11",
+      "index": 345,
+      "emapaId": "EMAPA:36212",
+      "name": "Right Forelimb: abductor digiti quinti of hand",
+      "color": [
+        0,
+        178,
+        255
+      ],
+      "hex": "#00b2ff",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_r_11_EMAPA36212_abductor_digiti_quinti_of_hand.stl",
+      "filename": "digi_fore_r_11_EMAPA36212_abductor_digiti_quinti_of_hand.stl",
+      "sizeBytes": 104084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_12",
+      "index": 346,
+      "emapaId": "EMAPA:36209",
+      "name": "Left Forelimb: abductor pollucis",
+      "color": [
+        0,
+        127,
+        127
+      ],
+      "hex": "#007f7f",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_l_12_EMAPA36209_abductor_pollucis.stl",
+      "filename": "digi_fore_l_12_EMAPA36209_abductor_pollucis.stl",
+      "sizeBytes": 156384,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_12",
+      "index": 347,
+      "emapaId": "EMAPA:36209",
+      "name": "Right Forelimb: abductor pollucis",
+      "color": [
+        0,
+        127,
+        127
+      ],
+      "hex": "#007f7f",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_r_12_EMAPA36209_abductor_pollucis.stl",
+      "filename": "digi_fore_r_12_EMAPA36209_abductor_pollucis.stl",
+      "sizeBytes": 156384,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_13",
+      "index": 348,
+      "emapaId": "EMAPA:36213",
+      "name": "Left Forelimb: adductor pollicis",
+      "color": [
+        0,
+        204,
+        127
+      ],
+      "hex": "#00cc7f",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_l_13_EMAPA36213_adductor_pollicis.stl",
+      "filename": "digi_fore_l_13_EMAPA36213_adductor_pollicis.stl",
+      "sizeBytes": 73084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_13",
+      "index": 349,
+      "emapaId": "EMAPA:36213",
+      "name": "Right Forelimb: adductor pollicis",
+      "color": [
+        0,
+        204,
+        127
+      ],
+      "hex": "#00cc7f",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_r_13_EMAPA36213_adductor_pollicis.stl",
+      "filename": "digi_fore_r_13_EMAPA36213_adductor_pollicis.stl",
+      "sizeBytes": 73084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_14",
+      "index": 350,
+      "emapaId": "EMAPA:36214",
+      "name": "Left Forelimb: flexor digiti primi brevis of hand",
+      "color": [
+        127,
+        0,
+        127
+      ],
+      "hex": "#7f007f",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_l_14_EMAPA36214_flexor_digiti_primi_brevis_of_hand.stl",
+      "filename": "digi_fore_l_14_EMAPA36214_flexor_digiti_primi_brevis_of_hand.stl",
+      "sizeBytes": 69084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_14",
+      "index": 351,
+      "emapaId": "EMAPA:36214",
+      "name": "Right Forelimb: flexor digiti primi brevis of hand",
+      "color": [
+        127,
+        0,
+        127
+      ],
+      "hex": "#7f007f",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_r_14_EMAPA36214_flexor_digiti_primi_brevis_of_hand.stl",
+      "filename": "digi_fore_r_14_EMAPA36214_flexor_digiti_primi_brevis_of_hand.stl",
+      "sizeBytes": 69084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_15",
+      "index": 352,
+      "emapaId": "EMAPA:36215",
+      "name": "Left Forelimb: flexor digiti quinti brevis",
+      "color": [
+        102,
+        76,
+        204
+      ],
+      "hex": "#664ccc",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_l_15_EMAPA36215_flexor_digiti_quinti_brevis.stl",
+      "filename": "digi_fore_l_15_EMAPA36215_flexor_digiti_quinti_brevis.stl",
+      "sizeBytes": 97134,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_15",
+      "index": 353,
+      "emapaId": "EMAPA:36215",
+      "name": "Right Forelimb: flexor digiti quinti brevis",
+      "color": [
+        102,
+        76,
+        204
+      ],
+      "hex": "#664ccc",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_r_15_EMAPA36215_flexor_digiti_quinti_brevis.stl",
+      "filename": "digi_fore_r_15_EMAPA36215_flexor_digiti_quinti_brevis.stl",
+      "sizeBytes": 97134,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_16",
+      "index": 354,
+      "emapaId": "EMAPA:36216",
+      "name": "Left Forelimb: interosseus muscle of hand",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_l_16_EMAPA36216_interosseus_muscle_of_hand.stl",
+      "filename": "digi_fore_l_16_EMAPA36216_interosseus_muscle_of_hand.stl",
+      "sizeBytes": 92934,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_16",
+      "index": 355,
+      "emapaId": "EMAPA:36216",
+      "name": "Right Forelimb: interosseus muscle of hand",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_r_16_EMAPA36216_interosseus_muscle_of_hand.stl",
+      "filename": "digi_fore_r_16_EMAPA36216_interosseus_muscle_of_hand.stl",
+      "sizeBytes": 92934,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_17",
+      "index": 356,
+      "emapaId": "EMAPA:36217",
+      "name": "Left Forelimb: lumbrical muscle of hand",
+      "color": [
+        51,
+        178,
+        51
+      ],
+      "hex": "#33b233",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_l_17_EMAPA36217_lumbrical_muscle_of_hand.stl",
+      "filename": "digi_fore_l_17_EMAPA36217_lumbrical_muscle_of_hand.stl",
+      "sizeBytes": 72734,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_17",
+      "index": 357,
+      "emapaId": "EMAPA:36217",
+      "name": "Right Forelimb: lumbrical muscle of hand",
+      "color": [
+        51,
+        178,
+        51
+      ],
+      "hex": "#33b233",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_r_17_EMAPA36217_lumbrical_muscle_of_hand.stl",
+      "filename": "digi_fore_r_17_EMAPA36217_lumbrical_muscle_of_hand.stl",
+      "sizeBytes": 72734,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_18",
+      "index": 358,
+      "emapaId": "EMAPA:36218",
+      "name": "Left Forelimb: opponens digiti quinti",
+      "color": [
+        204,
+        76,
+        204
+      ],
+      "hex": "#cc4ccc",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_l_18_EMAPA36218_opponens_digiti_quinti.stl",
+      "filename": "digi_fore_l_18_EMAPA36218_opponens_digiti_quinti.stl",
+      "sizeBytes": 82834,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_18",
+      "index": 359,
+      "emapaId": "EMAPA:36218",
+      "name": "Right Forelimb: opponens digiti quinti",
+      "color": [
+        204,
+        76,
+        204
+      ],
+      "hex": "#cc4ccc",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_r_18_EMAPA36218_opponens_digiti_quinti.stl",
+      "filename": "digi_fore_r_18_EMAPA36218_opponens_digiti_quinti.stl",
+      "sizeBytes": 82834,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_19",
+      "index": 360,
+      "emapaId": "EMAPA:36202",
+      "name": "Left Forelimb: flexor digitorum superficialis",
+      "color": [
+        178,
+        153,
+        25
+      ],
+      "hex": "#b29919",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_l_19_EMAPA36202_flexor_digitorum_superficialis.stl",
+      "filename": "digi_fore_l_19_EMAPA36202_flexor_digitorum_superficialis.stl",
+      "sizeBytes": 103684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_19",
+      "index": 361,
+      "emapaId": "EMAPA:36202",
+      "name": "Right Forelimb: flexor digitorum superficialis",
+      "color": [
+        178,
+        153,
+        25
+      ],
+      "hex": "#b29919",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_r_19_EMAPA36202_flexor_digitorum_superficialis.stl",
+      "filename": "digi_fore_r_19_EMAPA36202_flexor_digitorum_superficialis.stl",
+      "sizeBytes": 103684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_20",
+      "index": 362,
+      "emapaId": "EMAPA:19103",
+      "name": "Left Forelimb: radius",
+      "color": [
+        255,
+        25,
+        51
+      ],
+      "hex": "#ff1933",
+      "category": "skeletal",
+      "file": "surfaces/digi_fore_l_20_EMAPA19103_radius.stl",
+      "filename": "digi_fore_l_20_EMAPA19103_radius.stl",
+      "sizeBytes": 27084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_20",
+      "index": 363,
+      "emapaId": "EMAPA:19103",
+      "name": "Right Forelimb: radius",
+      "color": [
+        255,
+        25,
+        51
+      ],
+      "hex": "#ff1933",
+      "category": "skeletal",
+      "file": "surfaces/digi_fore_r_20_EMAPA19103_radius.stl",
+      "filename": "digi_fore_r_20_EMAPA19103_radius.stl",
+      "sizeBytes": 27084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_21",
+      "index": 364,
+      "emapaId": "EMAPA:19104",
+      "name": "Left Forelimb: ulna",
+      "color": [
+        76,
+        255,
+        76
+      ],
+      "hex": "#4cff4c",
+      "category": "skeletal",
+      "file": "surfaces/digi_fore_l_21_EMAPA19104_ulna.stl",
+      "filename": "digi_fore_l_21_EMAPA19104_ulna.stl",
+      "sizeBytes": 17334,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_21",
+      "index": 365,
+      "emapaId": "EMAPA:19104",
+      "name": "Right Forelimb: ulna",
+      "color": [
+        76,
+        255,
+        76
+      ],
+      "hex": "#4cff4c",
+      "category": "skeletal",
+      "file": "surfaces/digi_fore_r_21_EMAPA19104_ulna.stl",
+      "filename": "digi_fore_r_21_EMAPA19104_ulna.stl",
+      "sizeBytes": 17334,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_22",
+      "index": 366,
+      "emapaId": "EMAPA:36188",
+      "name": "Left Forelimb: extensor carpi radialis brevis",
+      "color": [
+        76,
+        204,
+        204
+      ],
+      "hex": "#4ccccc",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_l_22_EMAPA36188_extensor_carpi_radialis_brevis.stl",
+      "filename": "digi_fore_l_22_EMAPA36188_extensor_carpi_radialis_brevis.stl",
+      "sizeBytes": 8884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_22",
+      "index": 367,
+      "emapaId": "EMAPA:36188",
+      "name": "Right Forelimb: extensor carpi radialis brevis",
+      "color": [
+        76,
+        204,
+        204
+      ],
+      "hex": "#4ccccc",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_r_22_EMAPA36188_extensor_carpi_radialis_brevis.stl",
+      "filename": "digi_fore_r_22_EMAPA36188_extensor_carpi_radialis_brevis.stl",
+      "sizeBytes": 8884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_23",
+      "index": 368,
+      "emapaId": "EMAPA:36190",
+      "name": "Left Forelimb: extensor carpi ulnaris",
+      "color": [
+        76,
+        25,
+        204
+      ],
+      "hex": "#4c19cc",
+      "category": "skeletal",
+      "file": "surfaces/digi_fore_l_23_EMAPA36190_extensor_carpi_ulnaris.stl",
+      "filename": "digi_fore_l_23_EMAPA36190_extensor_carpi_ulnaris.stl",
+      "sizeBytes": 11134,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_23",
+      "index": 369,
+      "emapaId": "EMAPA:36190",
+      "name": "Right Forelimb: extensor carpi ulnaris",
+      "color": [
+        76,
+        25,
+        204
+      ],
+      "hex": "#4c19cc",
+      "category": "skeletal",
+      "file": "surfaces/digi_fore_r_23_EMAPA36190_extensor_carpi_ulnaris.stl",
+      "filename": "digi_fore_r_23_EMAPA36190_extensor_carpi_ulnaris.stl",
+      "sizeBytes": 11134,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_24",
+      "index": 370,
+      "emapaId": "EMAPA:36191",
+      "name": "Left Forelimb: extensor digitorum communis",
+      "color": [
+        127,
+        204,
+        153
+      ],
+      "hex": "#7fcc99",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_l_24_EMAPA36191_extensor_digitorum_communis.stl",
+      "filename": "digi_fore_l_24_EMAPA36191_extensor_digitorum_communis.stl",
+      "sizeBytes": 6184,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_24",
+      "index": 371,
+      "emapaId": "EMAPA:36191",
+      "name": "Right Forelimb: extensor digitorum communis",
+      "color": [
+        127,
+        204,
+        153
+      ],
+      "hex": "#7fcc99",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_r_24_EMAPA36191_extensor_digitorum_communis.stl",
+      "filename": "digi_fore_r_24_EMAPA36191_extensor_digitorum_communis.stl",
+      "sizeBytes": 6184,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_25",
+      "index": 372,
+      "emapaId": "EMAPA:36192",
+      "name": "Left Forelimb: extensor digitorum lateralis",
+      "color": [
+        255,
+        51,
+        178
+      ],
+      "hex": "#ff33b2",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_l_25_EMAPA36192_extensor_digitorum_lateralis.stl",
+      "filename": "digi_fore_l_25_EMAPA36192_extensor_digitorum_lateralis.stl",
+      "sizeBytes": 4784,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_25",
+      "index": 373,
+      "emapaId": "EMAPA:36192",
+      "name": "Right Forelimb: extensor digitorum lateralis",
+      "color": [
+        255,
+        51,
+        178
+      ],
+      "hex": "#ff33b2",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_r_25_EMAPA36192_extensor_digitorum_lateralis.stl",
+      "filename": "digi_fore_r_25_EMAPA36192_extensor_digitorum_lateralis.stl",
+      "sizeBytes": 4784,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_26",
+      "index": 374,
+      "emapaId": "EMAPA:36193",
+      "name": "Left Forelimb: extensor indicis proprius",
+      "color": [
+        255,
+        255,
+        178
+      ],
+      "hex": "#ffffb2",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_l_26_EMAPA36193_extensor_indicis_proprius.stl",
+      "filename": "digi_fore_l_26_EMAPA36193_extensor_indicis_proprius.stl",
+      "sizeBytes": 15684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_26",
+      "index": 375,
+      "emapaId": "EMAPA:36193",
+      "name": "Right Forelimb: extensor indicis proprius",
+      "color": [
+        255,
+        255,
+        178
+      ],
+      "hex": "#ffffb2",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_r_26_EMAPA36193_extensor_indicis_proprius.stl",
+      "filename": "digi_fore_r_26_EMAPA36193_extensor_indicis_proprius.stl",
+      "sizeBytes": 15684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_27",
+      "index": 376,
+      "emapaId": "EMAPA:36194",
+      "name": "Left Forelimb: extensor pollicis",
+      "color": [
+        51,
+        51,
+        76
+      ],
+      "hex": "#33334c",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_l_27_EMAPA36194_extensor_pollicis.stl",
+      "filename": "digi_fore_l_27_EMAPA36194_extensor_pollicis.stl",
+      "sizeBytes": 30584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_27",
+      "index": 377,
+      "emapaId": "EMAPA:36194",
+      "name": "Right Forelimb: extensor pollicis",
+      "color": [
+        51,
+        51,
+        76
+      ],
+      "hex": "#33334c",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_r_27_EMAPA36194_extensor_pollicis.stl",
+      "filename": "digi_fore_r_27_EMAPA36194_extensor_pollicis.stl",
+      "sizeBytes": 30584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_28",
+      "index": 378,
+      "emapaId": "EMAPA:36197",
+      "name": "Left Forelimb: flexor carpi radialis",
+      "color": [
+        204,
+        153,
+        76
+      ],
+      "hex": "#cc994c",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_l_28_EMAPA36197_flexor_carpi_radialis.stl",
+      "filename": "digi_fore_l_28_EMAPA36197_flexor_carpi_radialis.stl",
+      "sizeBytes": 24284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_28",
+      "index": 379,
+      "emapaId": "EMAPA:36197",
+      "name": "Right Forelimb: flexor carpi radialis",
+      "color": [
+        204,
+        153,
+        76
+      ],
+      "hex": "#cc994c",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_r_28_EMAPA36197_flexor_carpi_radialis.stl",
+      "filename": "digi_fore_r_28_EMAPA36197_flexor_carpi_radialis.stl",
+      "sizeBytes": 24284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_29",
+      "index": 380,
+      "emapaId": "EMAPA:36198",
+      "name": "Left Forelimb: flexor carpi ulnaris",
+      "color": [
+        76,
+        229,
+        76
+      ],
+      "hex": "#4ce54c",
+      "category": "skeletal",
+      "file": "surfaces/digi_fore_l_29_EMAPA36198_flexor_carpi_ulnaris.stl",
+      "filename": "digi_fore_l_29_EMAPA36198_flexor_carpi_ulnaris.stl",
+      "sizeBytes": 14784,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_29",
+      "index": 381,
+      "emapaId": "EMAPA:36198",
+      "name": "Right Forelimb: flexor carpi ulnaris",
+      "color": [
+        76,
+        229,
+        76
+      ],
+      "hex": "#4ce54c",
+      "category": "skeletal",
+      "file": "surfaces/digi_fore_r_29_EMAPA36198_flexor_carpi_ulnaris.stl",
+      "filename": "digi_fore_r_29_EMAPA36198_flexor_carpi_ulnaris.stl",
+      "sizeBytes": 14784,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_30",
+      "index": 382,
+      "emapaId": "EMAPA:36199",
+      "name": "Left Forelimb: humeral head of flexor digitorum profundus",
+      "color": [
+        76,
+        178,
+        153
+      ],
+      "hex": "#4cb299",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_l_30_EMAPA36199_humeral_head_of_flexor_digitorum_profundus.stl",
+      "filename": "digi_fore_l_30_EMAPA36199_humeral_head_of_flexor_digitorum_profundus.stl",
+      "sizeBytes": 34084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_30",
+      "index": 383,
+      "emapaId": "EMAPA:36199",
+      "name": "Right Forelimb: humeral head of flexor digitorum profundus",
+      "color": [
+        76,
+        178,
+        153
+      ],
+      "hex": "#4cb299",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_r_30_EMAPA36199_humeral_head_of_flexor_digitorum_profundus.stl",
+      "filename": "digi_fore_r_30_EMAPA36199_humeral_head_of_flexor_digitorum_profundus.stl",
+      "sizeBytes": 34084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_31",
+      "index": 384,
+      "emapaId": "EMAPA:36200",
+      "name": "Left Forelimb: radial head of flexor digitorum profundus",
+      "color": [
+        51,
+        178,
+        178
+      ],
+      "hex": "#33b2b2",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_l_31_EMAPA36200_radial_head_of_flexor_digitorum_profundus.stl",
+      "filename": "digi_fore_l_31_EMAPA36200_radial_head_of_flexor_digitorum_profundus.stl",
+      "sizeBytes": 26284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_31",
+      "index": 385,
+      "emapaId": "EMAPA:36200",
+      "name": "Right Forelimb: radial head of flexor digitorum profundus",
+      "color": [
+        51,
+        178,
+        178
+      ],
+      "hex": "#33b2b2",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_r_31_EMAPA36200_radial_head_of_flexor_digitorum_profundus.stl",
+      "filename": "digi_fore_r_31_EMAPA36200_radial_head_of_flexor_digitorum_profundus.stl",
+      "sizeBytes": 26284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_32",
+      "index": 386,
+      "emapaId": "EMAPA:19319",
+      "name": "Left Forelimb: flexor digitorum profundus",
+      "color": [
+        25,
+        76,
+        76
+      ],
+      "hex": "#194c4c",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_l_32_EMAPA19319_flexor_digitorum_profundus.stl",
+      "filename": "digi_fore_l_32_EMAPA19319_flexor_digitorum_profundus.stl",
+      "sizeBytes": 72434,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_32",
+      "index": 387,
+      "emapaId": "EMAPA:19319",
+      "name": "Right Forelimb: flexor digitorum profundus",
+      "color": [
+        25,
+        76,
+        76
+      ],
+      "hex": "#194c4c",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_r_32_EMAPA19319_flexor_digitorum_profundus.stl",
+      "filename": "digi_fore_r_32_EMAPA19319_flexor_digitorum_profundus.stl",
+      "sizeBytes": 72434,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_33",
+      "index": 388,
+      "emapaId": "EMAPA:36201",
+      "name": "Left Forelimb: ulnar head of flexor digitorum profundus",
+      "color": [
+        76,
+        178,
+        178
+      ],
+      "hex": "#4cb2b2",
+      "category": "skeletal",
+      "file": "surfaces/digi_fore_l_33_EMAPA36201_ulnar_head_of_flexor_digitorum_profundus.stl",
+      "filename": "digi_fore_l_33_EMAPA36201_ulnar_head_of_flexor_digitorum_profundus.stl",
+      "sizeBytes": 16234,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_33",
+      "index": 389,
+      "emapaId": "EMAPA:36201",
+      "name": "Right Forelimb: ulnar head of flexor digitorum profundus",
+      "color": [
+        76,
+        178,
+        178
+      ],
+      "hex": "#4cb2b2",
+      "category": "skeletal",
+      "file": "surfaces/digi_fore_r_33_EMAPA36201_ulnar_head_of_flexor_digitorum_profundus.stl",
+      "filename": "digi_fore_r_33_EMAPA36201_ulnar_head_of_flexor_digitorum_profundus.stl",
+      "sizeBytes": 16234,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_34",
+      "index": 390,
+      "emapaId": "EMAPA:36203",
+      "name": "Left Forelimb: flexor digitorum superficialis 1",
+      "color": [
+        127,
+        255,
+        127
+      ],
+      "hex": "#7fff7f",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_l_34_EMAPA36203_flexor_digitorum_superficialis_1.stl",
+      "filename": "digi_fore_l_34_EMAPA36203_flexor_digitorum_superficialis_1.stl",
+      "sizeBytes": 25684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_34",
+      "index": 391,
+      "emapaId": "EMAPA:36203",
+      "name": "Right Forelimb: flexor digitorum superficialis 1",
+      "color": [
+        127,
+        255,
+        127
+      ],
+      "hex": "#7fff7f",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_r_34_EMAPA36203_flexor_digitorum_superficialis_1.stl",
+      "filename": "digi_fore_r_34_EMAPA36203_flexor_digitorum_superficialis_1.stl",
+      "sizeBytes": 25684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_35",
+      "index": 392,
+      "emapaId": "EMAPA:36204",
+      "name": "Left Forelimb: flexor digitorum superficialis 2",
+      "color": [
+        25,
+        135,
+        25
+      ],
+      "hex": "#198719",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_l_35_EMAPA36204_flexor_digitorum_superficialis_2.stl",
+      "filename": "digi_fore_l_35_EMAPA36204_flexor_digitorum_superficialis_2.stl",
+      "sizeBytes": 32534,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_35",
+      "index": 393,
+      "emapaId": "EMAPA:36204",
+      "name": "Right Forelimb: flexor digitorum superficialis 2",
+      "color": [
+        25,
+        135,
+        25
+      ],
+      "hex": "#198719",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_r_35_EMAPA36204_flexor_digitorum_superficialis_2.stl",
+      "filename": "digi_fore_r_35_EMAPA36204_flexor_digitorum_superficialis_2.stl",
+      "sizeBytes": 32534,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_36",
+      "index": 394,
+      "emapaId": "EMAPA:36205",
+      "name": "Left Forelimb: palmaris longus",
+      "color": [
+        178,
+        178,
+        102
+      ],
+      "hex": "#b2b266",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_l_36_EMAPA36205_palmaris_longus.stl",
+      "filename": "digi_fore_l_36_EMAPA36205_palmaris_longus.stl",
+      "sizeBytes": 19534,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_36",
+      "index": 395,
+      "emapaId": "EMAPA:36205",
+      "name": "Right Forelimb: palmaris longus",
+      "color": [
+        178,
+        178,
+        102
+      ],
+      "hex": "#b2b266",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_r_36_EMAPA36205_palmaris_longus.stl",
+      "filename": "digi_fore_r_36_EMAPA36205_palmaris_longus.stl",
+      "sizeBytes": 19534,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_37",
+      "index": 396,
+      "emapaId": "EMAPA:36206",
+      "name": "Left Forelimb: pronator quadratus",
+      "color": [
+        255,
+        153,
+        0
+      ],
+      "hex": "#ff9900",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_l_37_EMAPA36206_pronator_quadratus.stl",
+      "filename": "digi_fore_l_37_EMAPA36206_pronator_quadratus.stl",
+      "sizeBytes": 52884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_37",
+      "index": 397,
+      "emapaId": "EMAPA:36206",
+      "name": "Right Forelimb: pronator quadratus",
+      "color": [
+        255,
+        153,
+        0
+      ],
+      "hex": "#ff9900",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_r_37_EMAPA36206_pronator_quadratus.stl",
+      "filename": "digi_fore_r_37_EMAPA36206_pronator_quadratus.stl",
+      "sizeBytes": 52884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_38",
+      "index": 398,
+      "emapaId": "EMAPA:36207",
+      "name": "Left Forelimb: pronator teres",
+      "color": [
+        51,
+        127,
+        76
+      ],
+      "hex": "#337f4c",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_l_38_EMAPA36207_pronator_teres.stl",
+      "filename": "digi_fore_l_38_EMAPA36207_pronator_teres.stl",
+      "sizeBytes": 44284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_38",
+      "index": 399,
+      "emapaId": "EMAPA:36207",
+      "name": "Right Forelimb: pronator teres",
+      "color": [
+        51,
+        127,
+        76
+      ],
+      "hex": "#337f4c",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_r_38_EMAPA36207_pronator_teres.stl",
+      "filename": "digi_fore_r_38_EMAPA36207_pronator_teres.stl",
+      "sizeBytes": 44284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_39",
+      "index": 400,
+      "emapaId": "EMAPA:36208",
+      "name": "Left Forelimb: supinator",
+      "color": [
+        178,
+        229,
+        102
+      ],
+      "hex": "#b2e566",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_l_39_EMAPA36208_supinator.stl",
+      "filename": "digi_fore_l_39_EMAPA36208_supinator.stl",
+      "sizeBytes": 135184,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_39",
+      "index": 401,
+      "emapaId": "EMAPA:36208",
+      "name": "Right Forelimb: supinator",
+      "color": [
+        178,
+        229,
+        102
+      ],
+      "hex": "#b2e566",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_r_39_EMAPA36208_supinator.stl",
+      "filename": "digi_fore_r_39_EMAPA36208_supinator.stl",
+      "sizeBytes": 135184,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_40",
+      "index": 402,
+      "emapaId": "EMAPA:18722",
+      "name": "Left Forelimb: scapula",
+      "color": [
+        127,
+        76,
+        0
+      ],
+      "hex": "#7f4c00",
+      "category": "skeletal",
+      "file": "surfaces/digi_fore_l_40_EMAPA18722_scapula.stl",
+      "filename": "digi_fore_l_40_EMAPA18722_scapula.stl",
+      "sizeBytes": 47234,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_40",
+      "index": 403,
+      "emapaId": "EMAPA:18722",
+      "name": "Right Forelimb: scapula",
+      "color": [
+        127,
+        76,
+        0
+      ],
+      "hex": "#7f4c00",
+      "category": "skeletal",
+      "file": "surfaces/digi_fore_r_40_EMAPA18722_scapula.stl",
+      "filename": "digi_fore_r_40_EMAPA18722_scapula.stl",
+      "sizeBytes": 47234,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_41",
+      "index": 404,
+      "emapaId": "EMAPA:18526",
+      "name": "Left Forelimb: infraspinatus",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_l_41_EMAPA18526_infraspinatus.stl",
+      "filename": "digi_fore_l_41_EMAPA18526_infraspinatus.stl",
+      "sizeBytes": 28634,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_41",
+      "index": 405,
+      "emapaId": "EMAPA:18526",
+      "name": "Right Forelimb: infraspinatus",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_r_41_EMAPA18526_infraspinatus.stl",
+      "filename": "digi_fore_r_41_EMAPA18526_infraspinatus.stl",
+      "sizeBytes": 28634,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_42",
+      "index": 406,
+      "emapaId": "EMAPA:18178",
+      "name": "Left Forelimb: latissimus dorsi",
+      "color": [
+        204,
+        0,
+        0
+      ],
+      "hex": "#cc0000",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_l_42_EMAPA18178_latissimus_dorsi.stl",
+      "filename": "digi_fore_l_42_EMAPA18178_latissimus_dorsi.stl",
+      "sizeBytes": 21434,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_42",
+      "index": 407,
+      "emapaId": "EMAPA:18178",
+      "name": "Right Forelimb: latissimus dorsi",
+      "color": [
+        204,
+        0,
+        0
+      ],
+      "hex": "#cc0000",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_r_42_EMAPA18178_latissimus_dorsi.stl",
+      "filename": "digi_fore_r_42_EMAPA18178_latissimus_dorsi.stl",
+      "sizeBytes": 21434,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_43",
+      "index": 408,
+      "emapaId": "EMAPA:36163",
+      "name": "Left Forelimb: pars scapularis of deltoid",
+      "color": [
+        178,
+        204,
+        229
+      ],
+      "hex": "#b2cce5",
+      "category": "skeletal",
+      "file": "surfaces/digi_fore_l_43_EMAPA36163_pars_scapularis_of_deltoid.stl",
+      "filename": "digi_fore_l_43_EMAPA36163_pars_scapularis_of_deltoid.stl",
+      "sizeBytes": 15484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_43",
+      "index": 409,
+      "emapaId": "EMAPA:36163",
+      "name": "Right Forelimb: pars scapularis of deltoid",
+      "color": [
+        178,
+        204,
+        229
+      ],
+      "hex": "#b2cce5",
+      "category": "skeletal",
+      "file": "surfaces/digi_fore_r_43_EMAPA36163_pars_scapularis_of_deltoid.stl",
+      "filename": "digi_fore_r_43_EMAPA36163_pars_scapularis_of_deltoid.stl",
+      "sizeBytes": 15484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_44",
+      "index": 410,
+      "emapaId": "EMAPA:18181",
+      "name": "Left Forelimb: subscapularis",
+      "color": [
+        0,
+        178,
+        255
+      ],
+      "hex": "#00b2ff",
+      "category": "skeletal",
+      "file": "surfaces/digi_fore_l_44_EMAPA18181_subscapularis.stl",
+      "filename": "digi_fore_l_44_EMAPA18181_subscapularis.stl",
+      "sizeBytes": 36784,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_44",
+      "index": 411,
+      "emapaId": "EMAPA:18181",
+      "name": "Right Forelimb: subscapularis",
+      "color": [
+        0,
+        178,
+        255
+      ],
+      "hex": "#00b2ff",
+      "category": "skeletal",
+      "file": "surfaces/digi_fore_r_44_EMAPA18181_subscapularis.stl",
+      "filename": "digi_fore_r_44_EMAPA18181_subscapularis.stl",
+      "sizeBytes": 36784,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_45",
+      "index": 412,
+      "emapaId": "EMAPA:18182",
+      "name": "Left Forelimb: supraspinatus",
+      "color": [
+        0,
+        127,
+        127
+      ],
+      "hex": "#007f7f",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_l_45_EMAPA18182_supraspinatus.stl",
+      "filename": "digi_fore_l_45_EMAPA18182_supraspinatus.stl",
+      "sizeBytes": 24884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_45",
+      "index": 413,
+      "emapaId": "EMAPA:18182",
+      "name": "Right Forelimb: supraspinatus",
+      "color": [
+        0,
+        127,
+        127
+      ],
+      "hex": "#007f7f",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_r_45_EMAPA18182_supraspinatus.stl",
+      "filename": "digi_fore_r_45_EMAPA18182_supraspinatus.stl",
+      "sizeBytes": 24884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_46",
+      "index": 414,
+      "emapaId": "EMAPA:19110",
+      "name": "Left Forelimb: teres major",
+      "color": [
+        0,
+        204,
+        127
+      ],
+      "hex": "#00cc7f",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_l_46_EMAPA19110_teres_major.stl",
+      "filename": "digi_fore_l_46_EMAPA19110_teres_major.stl",
+      "sizeBytes": 25834,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_46",
+      "index": 415,
+      "emapaId": "EMAPA:19110",
+      "name": "Right Forelimb: teres major",
+      "color": [
+        0,
+        204,
+        127
+      ],
+      "hex": "#00cc7f",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_r_46_EMAPA19110_teres_major.stl",
+      "filename": "digi_fore_r_46_EMAPA19110_teres_major.stl",
+      "sizeBytes": 25834,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_47",
+      "index": 416,
+      "emapaId": "EMAPA:36156",
+      "name": "Left Forelimb: teres minor",
+      "color": [
+        127,
+        0,
+        127
+      ],
+      "hex": "#7f007f",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_l_47_EMAPA36156_teres_minor.stl",
+      "filename": "digi_fore_l_47_EMAPA36156_teres_minor.stl",
+      "sizeBytes": 85384,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_47",
+      "index": 417,
+      "emapaId": "EMAPA:36156",
+      "name": "Right Forelimb: teres minor",
+      "color": [
+        127,
+        0,
+        127
+      ],
+      "hex": "#7f007f",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_r_47_EMAPA36156_teres_minor.stl",
+      "filename": "digi_fore_r_47_EMAPA36156_teres_minor.stl",
+      "sizeBytes": 85384,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_48",
+      "index": 418,
+      "emapaId": "EMAPA:19106",
+      "name": "Left Forelimb: humerus",
+      "color": [
+        102,
+        76,
+        204
+      ],
+      "hex": "#664ccc",
+      "category": "skeletal",
+      "file": "surfaces/digi_fore_l_48_EMAPA19106_humerus.stl",
+      "filename": "digi_fore_l_48_EMAPA19106_humerus.stl",
+      "sizeBytes": 49884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_48",
+      "index": 419,
+      "emapaId": "EMAPA:19106",
+      "name": "Right Forelimb: humerus",
+      "color": [
+        102,
+        76,
+        204
+      ],
+      "hex": "#664ccc",
+      "category": "skeletal",
+      "file": "surfaces/digi_fore_r_48_EMAPA19106_humerus.stl",
+      "filename": "digi_fore_r_48_EMAPA19106_humerus.stl",
+      "sizeBytes": 49884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_49",
+      "index": 420,
+      "emapaId": "EMAPA:36181",
+      "name": "Left Forelimb: anconeus",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_l_49_EMAPA36181_anconeus.stl",
+      "filename": "digi_fore_l_49_EMAPA36181_anconeus.stl",
+      "sizeBytes": 193184,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_49",
+      "index": 421,
+      "emapaId": "EMAPA:36181",
+      "name": "Right Forelimb: anconeus",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_r_49_EMAPA36181_anconeus.stl",
+      "filename": "digi_fore_r_49_EMAPA36181_anconeus.stl",
+      "sizeBytes": 193184,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_50",
+      "index": 422,
+      "emapaId": "EMAPA:25054",
+      "name": "Left Forelimb: long head of biceps brachii",
+      "color": [
+        51,
+        178,
+        51
+      ],
+      "hex": "#33b233",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_l_50_EMAPA25054_long_head_of_biceps_brachii.stl",
+      "filename": "digi_fore_l_50_EMAPA25054_long_head_of_biceps_brachii.stl",
+      "sizeBytes": 13184,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_50",
+      "index": 423,
+      "emapaId": "EMAPA:25054",
+      "name": "Right Forelimb: long head of biceps brachii",
+      "color": [
+        51,
+        178,
+        51
+      ],
+      "hex": "#33b233",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_r_50_EMAPA25054_long_head_of_biceps_brachii.stl",
+      "filename": "digi_fore_r_50_EMAPA25054_long_head_of_biceps_brachii.stl",
+      "sizeBytes": 13184,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_51",
+      "index": 424,
+      "emapaId": "EMAPA:25055",
+      "name": "Left Forelimb: short head of biceps brachii",
+      "color": [
+        204,
+        76,
+        204
+      ],
+      "hex": "#cc4ccc",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_l_51_EMAPA25055_short_head_of_biceps_brachii.stl",
+      "filename": "digi_fore_l_51_EMAPA25055_short_head_of_biceps_brachii.stl",
+      "sizeBytes": 25284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_51",
+      "index": 425,
+      "emapaId": "EMAPA:25055",
+      "name": "Right Forelimb: short head of biceps brachii",
+      "color": [
+        204,
+        76,
+        204
+      ],
+      "hex": "#cc4ccc",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_r_51_EMAPA25055_short_head_of_biceps_brachii.stl",
+      "filename": "digi_fore_r_51_EMAPA25055_short_head_of_biceps_brachii.stl",
+      "sizeBytes": 25284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_52",
+      "index": 426,
+      "emapaId": "EMAPA:19109",
+      "name": "Left Forelimb: brachialis",
+      "color": [
+        178,
+        153,
+        25
+      ],
+      "hex": "#b29919",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_l_52_EMAPA19109_brachialis.stl",
+      "filename": "digi_fore_l_52_EMAPA19109_brachialis.stl",
+      "sizeBytes": 30734,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_52",
+      "index": 427,
+      "emapaId": "EMAPA:19109",
+      "name": "Right Forelimb: brachialis",
+      "color": [
+        178,
+        153,
+        25
+      ],
+      "hex": "#b29919",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_r_52_EMAPA19109_brachialis.stl",
+      "filename": "digi_fore_r_52_EMAPA19109_brachialis.stl",
+      "sizeBytes": 30734,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_53",
+      "index": 428,
+      "emapaId": "EMAPA:36182",
+      "name": "Left Forelimb: coracobrachialis",
+      "color": [
+        255,
+        25,
+        51
+      ],
+      "hex": "#ff1933",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_l_53_EMAPA36182_coracobrachialis.stl",
+      "filename": "digi_fore_l_53_EMAPA36182_coracobrachialis.stl",
+      "sizeBytes": 47284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_53",
+      "index": 429,
+      "emapaId": "EMAPA:36182",
+      "name": "Right Forelimb: coracobrachialis",
+      "color": [
+        255,
+        25,
+        51
+      ],
+      "hex": "#ff1933",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_r_53_EMAPA36182_coracobrachialis.stl",
+      "filename": "digi_fore_r_53_EMAPA36182_coracobrachialis.stl",
+      "sizeBytes": 47284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_54",
+      "index": 430,
+      "emapaId": "EMAPA:36183",
+      "name": "Left Forelimb: tensor fasciae antebrachii",
+      "color": [
+        76,
+        255,
+        76
+      ],
+      "hex": "#4cff4c",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_l_54_EMAPA36183_tensor_fasciae_antebrachii.stl",
+      "filename": "digi_fore_l_54_EMAPA36183_tensor_fasciae_antebrachii.stl",
+      "sizeBytes": 42584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_54",
+      "index": 431,
+      "emapaId": "EMAPA:36183",
+      "name": "Right Forelimb: tensor fasciae antebrachii",
+      "color": [
+        76,
+        255,
+        76
+      ],
+      "hex": "#4cff4c",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_r_54_EMAPA36183_tensor_fasciae_antebrachii.stl",
+      "filename": "digi_fore_r_54_EMAPA36183_tensor_fasciae_antebrachii.stl",
+      "sizeBytes": 42584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_55",
+      "index": 432,
+      "emapaId": "EMAPA:36184",
+      "name": "Left Forelimb: lateral head of triceps brachii",
+      "color": [
+        76,
+        204,
+        204
+      ],
+      "hex": "#4ccccc",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_l_55_EMAPA36184_lateral_head_of_triceps_brachii.stl",
+      "filename": "digi_fore_l_55_EMAPA36184_lateral_head_of_triceps_brachii.stl",
+      "sizeBytes": 27784,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_55",
+      "index": 433,
+      "emapaId": "EMAPA:36184",
+      "name": "Right Forelimb: lateral head of triceps brachii",
+      "color": [
+        76,
+        204,
+        204
+      ],
+      "hex": "#4ccccc",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_r_55_EMAPA36184_lateral_head_of_triceps_brachii.stl",
+      "filename": "digi_fore_r_55_EMAPA36184_lateral_head_of_triceps_brachii.stl",
+      "sizeBytes": 27784,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_56",
+      "index": 434,
+      "emapaId": "EMAPA:36185",
+      "name": "Left Forelimb: long head of triceps brachii",
+      "color": [
+        76,
+        25,
+        204
+      ],
+      "hex": "#4c19cc",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_l_56_EMAPA36185_long_head_of_triceps_brachii.stl",
+      "filename": "digi_fore_l_56_EMAPA36185_long_head_of_triceps_brachii.stl",
+      "sizeBytes": 37934,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_56",
+      "index": 435,
+      "emapaId": "EMAPA:36185",
+      "name": "Right Forelimb: long head of triceps brachii",
+      "color": [
+        76,
+        25,
+        204
+      ],
+      "hex": "#4c19cc",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_r_56_EMAPA36185_long_head_of_triceps_brachii.stl",
+      "filename": "digi_fore_r_56_EMAPA36185_long_head_of_triceps_brachii.stl",
+      "sizeBytes": 37934,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_57",
+      "index": 436,
+      "emapaId": "EMAPA:36186",
+      "name": "Left Forelimb: medial head of triceps brachii",
+      "color": [
+        127,
+        204,
+        153
+      ],
+      "hex": "#7fcc99",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_l_57_EMAPA36186_medial_head_of_triceps_brachii.stl",
+      "filename": "digi_fore_l_57_EMAPA36186_medial_head_of_triceps_brachii.stl",
+      "sizeBytes": 41884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_57",
+      "index": 437,
+      "emapaId": "EMAPA:36186",
+      "name": "Right Forelimb: medial head of triceps brachii",
+      "color": [
+        127,
+        204,
+        153
+      ],
+      "hex": "#7fcc99",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_r_57_EMAPA36186_medial_head_of_triceps_brachii.stl",
+      "filename": "digi_fore_r_57_EMAPA36186_medial_head_of_triceps_brachii.stl",
+      "sizeBytes": 41884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_l_58",
+      "index": 438,
+      "emapaId": "EMAPA:36161",
+      "name": "Left Forelimb: pars acromialis of deltoid",
+      "color": [
+        45,
+        212,
+        191
+      ],
+      "hex": "#2dd4bf",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_l_58_EMAPA36161_pars_acromialis_of_deltoid.stl",
+      "filename": "digi_fore_l_58_EMAPA36161_pars_acromialis_of_deltoid.stl",
+      "sizeBytes": 48684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_fore_r_58",
+      "index": 439,
+      "emapaId": "EMAPA:36161",
+      "name": "Right Forelimb: pars acromialis of deltoid",
+      "color": [
+        45,
+        212,
+        191
+      ],
+      "hex": "#2dd4bf",
+      "category": "muscular",
+      "file": "surfaces/digi_fore_r_58_EMAPA36161_pars_acromialis_of_deltoid.stl",
+      "filename": "digi_fore_r_58_EMAPA36161_pars_acromialis_of_deltoid.stl",
+      "sizeBytes": 48684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_1",
+      "index": 440,
+      "emapaId": "EMAPA:19134",
+      "name": "Left Hindlimb: calcaneus",
+      "color": [
+        229,
+        102,
+        229
+      ],
+      "hex": "#e566e5",
+      "category": "skeletal",
+      "file": "surfaces/digi_hind_l_01_EMAPA19134_calcaneus.stl",
+      "filename": "digi_hind_l_01_EMAPA19134_calcaneus.stl",
+      "sizeBytes": 71234,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_1",
+      "index": 441,
+      "emapaId": "EMAPA:19134",
+      "name": "Right Hindlimb: calcaneus",
+      "color": [
+        229,
+        102,
+        229
+      ],
+      "hex": "#e566e5",
+      "category": "skeletal",
+      "file": "surfaces/digi_hind_r_01_EMAPA19134_calcaneus.stl",
+      "filename": "digi_hind_r_01_EMAPA19134_calcaneus.stl",
+      "sizeBytes": 71234,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_2",
+      "index": 442,
+      "emapaId": "EMAPA:36175",
+      "name": "Left Hindlimb: cuboid",
+      "color": [
+        229,
+        229,
+        225
+      ],
+      "hex": "#e5e5e1",
+      "category": "skeletal",
+      "file": "surfaces/digi_hind_l_02_EMAPA36175_cuboid.stl",
+      "filename": "digi_hind_l_02_EMAPA36175_cuboid.stl",
+      "sizeBytes": 200984,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_2",
+      "index": 443,
+      "emapaId": "EMAPA:36175",
+      "name": "Right Hindlimb: cuboid",
+      "color": [
+        229,
+        229,
+        225
+      ],
+      "hex": "#e5e5e1",
+      "category": "skeletal",
+      "file": "surfaces/digi_hind_r_02_EMAPA36175_cuboid.stl",
+      "filename": "digi_hind_r_02_EMAPA36175_cuboid.stl",
+      "sizeBytes": 200984,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_3",
+      "index": 444,
+      "emapaId": "EMAPA:36177",
+      "name": "Left Hindlimb: intermediate cuneiform",
+      "color": [
+        178,
+        178,
+        102
+      ],
+      "hex": "#b2b266",
+      "category": "skeletal",
+      "file": "surfaces/digi_hind_l_03_EMAPA36177_intermediate_cuneiform.stl",
+      "filename": "digi_hind_l_03_EMAPA36177_intermediate_cuneiform.stl",
+      "sizeBytes": 102984,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_3",
+      "index": 445,
+      "emapaId": "EMAPA:36177",
+      "name": "Right Hindlimb: intermediate cuneiform",
+      "color": [
+        178,
+        178,
+        102
+      ],
+      "hex": "#b2b266",
+      "category": "skeletal",
+      "file": "surfaces/digi_hind_r_03_EMAPA36177_intermediate_cuneiform.stl",
+      "filename": "digi_hind_r_03_EMAPA36177_intermediate_cuneiform.stl",
+      "sizeBytes": 102984,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_4",
+      "index": 446,
+      "emapaId": "EMAPA:36178",
+      "name": "Left Hindlimb: lateral cuneiform",
+      "color": [
+        255,
+        153,
+        0
+      ],
+      "hex": "#ff9900",
+      "category": "skeletal",
+      "file": "surfaces/digi_hind_l_04_EMAPA36178_lateral_cuneiform.stl",
+      "filename": "digi_hind_l_04_EMAPA36178_lateral_cuneiform.stl",
+      "sizeBytes": 163184,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_4",
+      "index": 447,
+      "emapaId": "EMAPA:36178",
+      "name": "Right Hindlimb: lateral cuneiform",
+      "color": [
+        255,
+        153,
+        0
+      ],
+      "hex": "#ff9900",
+      "category": "skeletal",
+      "file": "surfaces/digi_hind_r_04_EMAPA36178_lateral_cuneiform.stl",
+      "filename": "digi_hind_r_04_EMAPA36178_lateral_cuneiform.stl",
+      "sizeBytes": 163184,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_5",
+      "index": 448,
+      "emapaId": "EMAPA:36176",
+      "name": "Left Hindlimb: medial cuneiform",
+      "color": [
+        51,
+        127,
+        76
+      ],
+      "hex": "#337f4c",
+      "category": "skeletal",
+      "file": "surfaces/digi_hind_l_05_EMAPA36176_medial_cuneiform.stl",
+      "filename": "digi_hind_l_05_EMAPA36176_medial_cuneiform.stl",
+      "sizeBytes": 157184,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_5",
+      "index": 449,
+      "emapaId": "EMAPA:36176",
+      "name": "Right Hindlimb: medial cuneiform",
+      "color": [
+        51,
+        127,
+        76
+      ],
+      "hex": "#337f4c",
+      "category": "skeletal",
+      "file": "surfaces/digi_hind_r_05_EMAPA36176_medial_cuneiform.stl",
+      "filename": "digi_hind_r_05_EMAPA36176_medial_cuneiform.stl",
+      "sizeBytes": 157184,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_6",
+      "index": 450,
+      "emapaId": "EMAPA:36159",
+      "name": "Left Hindlimb: metatarsal bone",
+      "color": [
+        178,
+        229,
+        102
+      ],
+      "hex": "#b2e566",
+      "category": "skeletal",
+      "file": "surfaces/digi_hind_l_06_EMAPA36159_metatarsal_bone.stl",
+      "filename": "digi_hind_l_06_EMAPA36159_metatarsal_bone.stl",
+      "sizeBytes": 60784,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_6",
+      "index": 451,
+      "emapaId": "EMAPA:36159",
+      "name": "Right Hindlimb: metatarsal bone",
+      "color": [
+        178,
+        229,
+        102
+      ],
+      "hex": "#b2e566",
+      "category": "skeletal",
+      "file": "surfaces/digi_hind_r_06_EMAPA36159_metatarsal_bone.stl",
+      "filename": "digi_hind_r_06_EMAPA36159_metatarsal_bone.stl",
+      "sizeBytes": 60784,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_7",
+      "index": 452,
+      "emapaId": "EMAPA:36180",
+      "name": "Left Hindlimb: navicular",
+      "color": [
+        127,
+        76,
+        0
+      ],
+      "hex": "#7f4c00",
+      "category": "skeletal",
+      "file": "surfaces/digi_hind_l_07_EMAPA36180_navicular.stl",
+      "filename": "digi_hind_l_07_EMAPA36180_navicular.stl",
+      "sizeBytes": 171784,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_7",
+      "index": 453,
+      "emapaId": "EMAPA:36180",
+      "name": "Right Hindlimb: navicular",
+      "color": [
+        127,
+        76,
+        0
+      ],
+      "hex": "#7f4c00",
+      "category": "skeletal",
+      "file": "surfaces/digi_hind_r_07_EMAPA36180_navicular.stl",
+      "filename": "digi_hind_r_07_EMAPA36180_navicular.stl",
+      "sizeBytes": 171784,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_8",
+      "index": 454,
+      "emapaId": "EMAPA:32941",
+      "name": "Left Hindlimb: hindlimb phalanx",
+      "color": [
+        255,
+        102,
+        76
+      ],
+      "hex": "#ff664c",
+      "category": "skeletal",
+      "file": "surfaces/digi_hind_l_08_EMAPA32941_hindlimb_phalanx.stl",
+      "filename": "digi_hind_l_08_EMAPA32941_hindlimb_phalanx.stl",
+      "sizeBytes": 16734,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_8",
+      "index": 455,
+      "emapaId": "EMAPA:32941",
+      "name": "Right Hindlimb: hindlimb phalanx",
+      "color": [
+        255,
+        102,
+        76
+      ],
+      "hex": "#ff664c",
+      "category": "skeletal",
+      "file": "surfaces/digi_hind_r_08_EMAPA32941_hindlimb_phalanx.stl",
+      "filename": "digi_hind_r_08_EMAPA32941_hindlimb_phalanx.stl",
+      "sizeBytes": 16734,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_9",
+      "index": 456,
+      "emapaId": "EMAPA:19135",
+      "name": "Left Hindlimb: talus",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "category": "skeletal",
+      "file": "surfaces/digi_hind_l_09_EMAPA19135_talus.stl",
+      "filename": "digi_hind_l_09_EMAPA19135_talus.stl",
+      "sizeBytes": 126734,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_9",
+      "index": 457,
+      "emapaId": "EMAPA:19135",
+      "name": "Right Hindlimb: talus",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "category": "skeletal",
+      "file": "surfaces/digi_hind_r_09_EMAPA19135_talus.stl",
+      "filename": "digi_hind_r_09_EMAPA19135_talus.stl",
+      "sizeBytes": 126734,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_10",
+      "index": 458,
+      "emapaId": "EMAPA:36179",
+      "name": "Left Hindlimb: tibiale",
+      "color": [
+        204,
+        0,
+        0
+      ],
+      "hex": "#cc0000",
+      "category": "skeletal",
+      "file": "surfaces/digi_hind_l_10_EMAPA36179_tibiale.stl",
+      "filename": "digi_hind_l_10_EMAPA36179_tibiale.stl",
+      "sizeBytes": 48184,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_10",
+      "index": 459,
+      "emapaId": "EMAPA:36179",
+      "name": "Right Hindlimb: tibiale",
+      "color": [
+        204,
+        0,
+        0
+      ],
+      "hex": "#cc0000",
+      "category": "skeletal",
+      "file": "surfaces/digi_hind_r_10_EMAPA36179_tibiale.stl",
+      "filename": "digi_hind_r_10_EMAPA36179_tibiale.stl",
+      "sizeBytes": 48184,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_11",
+      "index": 460,
+      "emapaId": "EMAPA:36256",
+      "name": "Left Hindlimb: abductor digiti quinti of foot",
+      "color": [
+        178,
+        204,
+        229
+      ],
+      "hex": "#b2cce5",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_11_EMAPA36256_abductor_digiti_quinti_of_foot.stl",
+      "filename": "digi_hind_l_11_EMAPA36256_abductor_digiti_quinti_of_foot.stl",
+      "sizeBytes": 107334,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_11",
+      "index": 461,
+      "emapaId": "EMAPA:36256",
+      "name": "Right Hindlimb: abductor digiti quinti of foot",
+      "color": [
+        178,
+        204,
+        229
+      ],
+      "hex": "#b2cce5",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_11_EMAPA36256_abductor_digiti_quinti_of_foot.stl",
+      "filename": "digi_hind_r_11_EMAPA36256_abductor_digiti_quinti_of_foot.stl",
+      "sizeBytes": 107334,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_12",
+      "index": 462,
+      "emapaId": "EMAPA:36257",
+      "name": "Left Hindlimb: adductor indicis",
+      "color": [
+        0,
+        178,
+        255
+      ],
+      "hex": "#00b2ff",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_12_EMAPA36257_adductor_indicis.stl",
+      "filename": "digi_hind_l_12_EMAPA36257_adductor_indicis.stl",
+      "sizeBytes": 57884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_12",
+      "index": 463,
+      "emapaId": "EMAPA:36257",
+      "name": "Right Hindlimb: adductor indicis",
+      "color": [
+        0,
+        178,
+        255
+      ],
+      "hex": "#00b2ff",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_12_EMAPA36257_adductor_indicis.stl",
+      "filename": "digi_hind_r_12_EMAPA36257_adductor_indicis.stl",
+      "sizeBytes": 57884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_13",
+      "index": 464,
+      "emapaId": "EMAPA:36258",
+      "name": "Left Hindlimb: extensor digitorum brevis",
+      "color": [
+        0,
+        127,
+        127
+      ],
+      "hex": "#007f7f",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_13_EMAPA36258_extensor_digitorum_brevis.stl",
+      "filename": "digi_hind_l_13_EMAPA36258_extensor_digitorum_brevis.stl",
+      "sizeBytes": 16484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_13",
+      "index": 465,
+      "emapaId": "EMAPA:36258",
+      "name": "Right Hindlimb: extensor digitorum brevis",
+      "color": [
+        0,
+        127,
+        127
+      ],
+      "hex": "#007f7f",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_13_EMAPA36258_extensor_digitorum_brevis.stl",
+      "filename": "digi_hind_r_13_EMAPA36258_extensor_digitorum_brevis.stl",
+      "sizeBytes": 16484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_14",
+      "index": 466,
+      "emapaId": "EMAPA:36259",
+      "name": "Left Hindlimb: flexor digiti primi brevis of foot",
+      "color": [
+        0,
+        204,
+        127
+      ],
+      "hex": "#00cc7f",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_14_EMAPA36259_flexor_digiti_primi_brevis_of_foot.stl",
+      "filename": "digi_hind_l_14_EMAPA36259_flexor_digiti_primi_brevis_of_foot.stl",
+      "sizeBytes": 168284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_14",
+      "index": 467,
+      "emapaId": "EMAPA:36259",
+      "name": "Right Hindlimb: flexor digiti primi brevis of foot",
+      "color": [
+        0,
+        204,
+        127
+      ],
+      "hex": "#00cc7f",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_14_EMAPA36259_flexor_digiti_primi_brevis_of_foot.stl",
+      "filename": "digi_hind_r_14_EMAPA36259_flexor_digiti_primi_brevis_of_foot.stl",
+      "sizeBytes": 168284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_15",
+      "index": 468,
+      "emapaId": "EMAPA:36262",
+      "name": "Left Hindlimb: interosseus muscle of foot",
+      "color": [
+        102,
+        76,
+        204
+      ],
+      "hex": "#664ccc",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_15_EMAPA36262_interosseus_muscle_of_foot.stl",
+      "filename": "digi_hind_l_15_EMAPA36262_interosseus_muscle_of_foot.stl",
+      "sizeBytes": 79984,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_15",
+      "index": 469,
+      "emapaId": "EMAPA:36262",
+      "name": "Right Hindlimb: interosseus muscle of foot",
+      "color": [
+        102,
+        76,
+        204
+      ],
+      "hex": "#664ccc",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_15_EMAPA36262_interosseus_muscle_of_foot.stl",
+      "filename": "digi_hind_r_15_EMAPA36262_interosseus_muscle_of_foot.stl",
+      "sizeBytes": 79984,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_16",
+      "index": 470,
+      "emapaId": "EMAPA:36263",
+      "name": "Left Hindlimb: lumbrical muscle of foot",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_16_EMAPA36263_lumbrical_muscle_of_foot.stl",
+      "filename": "digi_hind_l_16_EMAPA36263_lumbrical_muscle_of_foot.stl",
+      "sizeBytes": 62484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_16",
+      "index": 471,
+      "emapaId": "EMAPA:36263",
+      "name": "Right Hindlimb: lumbrical muscle of foot",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_16_EMAPA36263_lumbrical_muscle_of_foot.stl",
+      "filename": "digi_hind_r_16_EMAPA36263_lumbrical_muscle_of_foot.stl",
+      "sizeBytes": 62484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_17",
+      "index": 472,
+      "emapaId": "EMAPA:36264",
+      "name": "Left Hindlimb: quadratus plantae",
+      "color": [
+        51,
+        178,
+        51
+      ],
+      "hex": "#33b233",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_17_EMAPA36264_quadratus_plantae.stl",
+      "filename": "digi_hind_l_17_EMAPA36264_quadratus_plantae.stl",
+      "sizeBytes": 75034,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_17",
+      "index": 473,
+      "emapaId": "EMAPA:36264",
+      "name": "Right Hindlimb: quadratus plantae",
+      "color": [
+        51,
+        178,
+        51
+      ],
+      "hex": "#33b233",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_17_EMAPA36264_quadratus_plantae.stl",
+      "filename": "digi_hind_r_17_EMAPA36264_quadratus_plantae.stl",
+      "sizeBytes": 75034,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_18",
+      "index": 474,
+      "emapaId": "EMAPA:36265",
+      "name": "Left Hindlimb: tensor aponeurosis plantaris",
+      "color": [
+        204,
+        76,
+        204
+      ],
+      "hex": "#cc4ccc",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_18_EMAPA36265_tensor_aponeurosis_plantaris.stl",
+      "filename": "digi_hind_l_18_EMAPA36265_tensor_aponeurosis_plantaris.stl",
+      "sizeBytes": 15834,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_18",
+      "index": 475,
+      "emapaId": "EMAPA:36265",
+      "name": "Right Hindlimb: tensor aponeurosis plantaris",
+      "color": [
+        204,
+        76,
+        204
+      ],
+      "hex": "#cc4ccc",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_18_EMAPA36265_tensor_aponeurosis_plantaris.stl",
+      "filename": "digi_hind_r_18_EMAPA36265_tensor_aponeurosis_plantaris.stl",
+      "sizeBytes": 15834,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_19",
+      "index": 476,
+      "emapaId": "EMAPA:19141",
+      "name": "Left Hindlimb: fibula",
+      "color": [
+        178,
+        153,
+        25
+      ],
+      "hex": "#b29919",
+      "category": "skeletal",
+      "file": "surfaces/digi_hind_l_19_EMAPA19141_fibula.stl",
+      "filename": "digi_hind_l_19_EMAPA19141_fibula.stl",
+      "sizeBytes": 16584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_19",
+      "index": 477,
+      "emapaId": "EMAPA:19141",
+      "name": "Right Hindlimb: fibula",
+      "color": [
+        178,
+        153,
+        25
+      ],
+      "hex": "#b29919",
+      "category": "skeletal",
+      "file": "surfaces/digi_hind_r_19_EMAPA19141_fibula.stl",
+      "filename": "digi_hind_r_19_EMAPA19141_fibula.stl",
+      "sizeBytes": 16584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_20",
+      "index": 478,
+      "emapaId": "EMAPA:19142",
+      "name": "Left Hindlimb: tibia",
+      "color": [
+        255,
+        25,
+        51
+      ],
+      "hex": "#ff1933",
+      "category": "skeletal",
+      "file": "surfaces/digi_hind_l_20_EMAPA19142_tibia.stl",
+      "filename": "digi_hind_l_20_EMAPA19142_tibia.stl",
+      "sizeBytes": 32884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_20",
+      "index": 479,
+      "emapaId": "EMAPA:19142",
+      "name": "Right Hindlimb: tibia",
+      "color": [
+        255,
+        25,
+        51
+      ],
+      "hex": "#ff1933",
+      "category": "skeletal",
+      "file": "surfaces/digi_hind_r_20_EMAPA19142_tibia.stl",
+      "filename": "digi_hind_r_20_EMAPA19142_tibia.stl",
+      "sizeBytes": 32884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_21",
+      "index": 480,
+      "emapaId": "EMAPA:35330",
+      "name": "Left Hindlimb: extensor digitorum longus",
+      "color": [
+        76,
+        255,
+        76
+      ],
+      "hex": "#4cff4c",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_21_EMAPA35330_extensor_digitorum_longus.stl",
+      "filename": "digi_hind_l_21_EMAPA35330_extensor_digitorum_longus.stl",
+      "sizeBytes": 7434,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_21",
+      "index": 481,
+      "emapaId": "EMAPA:35330",
+      "name": "Right Hindlimb: extensor digitorum longus",
+      "color": [
+        76,
+        255,
+        76
+      ],
+      "hex": "#4cff4c",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_21_EMAPA35330_extensor_digitorum_longus.stl",
+      "filename": "digi_hind_r_21_EMAPA35330_extensor_digitorum_longus.stl",
+      "sizeBytes": 7434,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_22",
+      "index": 482,
+      "emapaId": "EMAPA:36246",
+      "name": "Left Hindlimb: extensor hallucis longus",
+      "color": [
+        76,
+        204,
+        204
+      ],
+      "hex": "#4ccccc",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_22_EMAPA36246_extensor_hallucis_longus.stl",
+      "filename": "digi_hind_l_22_EMAPA36246_extensor_hallucis_longus.stl",
+      "sizeBytes": 9184,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_22",
+      "index": 483,
+      "emapaId": "EMAPA:36246",
+      "name": "Right Hindlimb: extensor hallucis longus",
+      "color": [
+        76,
+        204,
+        204
+      ],
+      "hex": "#4ccccc",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_22_EMAPA36246_extensor_hallucis_longus.stl",
+      "filename": "digi_hind_r_22_EMAPA36246_extensor_hallucis_longus.stl",
+      "sizeBytes": 9184,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_23",
+      "index": 484,
+      "emapaId": "EMAPA:36247",
+      "name": "Left Hindlimb: flexor digitorum brevis",
+      "color": [
+        76,
+        25,
+        204
+      ],
+      "hex": "#4c19cc",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_23_EMAPA36247_flexor_digitorum_brevis.stl",
+      "filename": "digi_hind_l_23_EMAPA36247_flexor_digitorum_brevis.stl",
+      "sizeBytes": 16684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_23",
+      "index": 485,
+      "emapaId": "EMAPA:36247",
+      "name": "Right Hindlimb: flexor digitorum brevis",
+      "color": [
+        76,
+        25,
+        204
+      ],
+      "hex": "#4c19cc",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_23_EMAPA36247_flexor_digitorum_brevis.stl",
+      "filename": "digi_hind_r_23_EMAPA36247_flexor_digitorum_brevis.stl",
+      "sizeBytes": 16684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_24",
+      "index": 486,
+      "emapaId": "EMAPA:36248",
+      "name": "Left Hindlimb: flexor digitorum longus",
+      "color": [
+        127,
+        204,
+        153
+      ],
+      "hex": "#7fcc99",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_24_EMAPA36248_flexor_digitorum_longus.stl",
+      "filename": "digi_hind_l_24_EMAPA36248_flexor_digitorum_longus.stl",
+      "sizeBytes": 7234,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_24",
+      "index": 487,
+      "emapaId": "EMAPA:36248",
+      "name": "Right Hindlimb: flexor digitorum longus",
+      "color": [
+        127,
+        204,
+        153
+      ],
+      "hex": "#7fcc99",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_24_EMAPA36248_flexor_digitorum_longus.stl",
+      "filename": "digi_hind_r_24_EMAPA36248_flexor_digitorum_longus.stl",
+      "sizeBytes": 7234,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_25",
+      "index": 488,
+      "emapaId": "EMAPA:36249",
+      "name": "Left Hindlimb: lateral head of gastrocnemius",
+      "color": [
+        255,
+        51,
+        178
+      ],
+      "hex": "#ff33b2",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_25_EMAPA36249_lateral_head_of_gastrocnemius.stl",
+      "filename": "digi_hind_l_25_EMAPA36249_lateral_head_of_gastrocnemius.stl",
+      "sizeBytes": 16734,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_25",
+      "index": 489,
+      "emapaId": "EMAPA:36249",
+      "name": "Right Hindlimb: lateral head of gastrocnemius",
+      "color": [
+        255,
+        51,
+        178
+      ],
+      "hex": "#ff33b2",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_25_EMAPA36249_lateral_head_of_gastrocnemius.stl",
+      "filename": "digi_hind_r_25_EMAPA36249_lateral_head_of_gastrocnemius.stl",
+      "sizeBytes": 16734,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_26",
+      "index": 490,
+      "emapaId": "EMAPA:36250",
+      "name": "Left Hindlimb: medial head of gastrocnemius",
+      "color": [
+        255,
+        255,
+        178
+      ],
+      "hex": "#ffffb2",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_26_EMAPA36250_medial_head_of_gastrocnemius.stl",
+      "filename": "digi_hind_l_26_EMAPA36250_medial_head_of_gastrocnemius.stl",
+      "sizeBytes": 18334,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_26",
+      "index": 491,
+      "emapaId": "EMAPA:36250",
+      "name": "Right Hindlimb: medial head of gastrocnemius",
+      "color": [
+        255,
+        255,
+        178
+      ],
+      "hex": "#ffffb2",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_26_EMAPA36250_medial_head_of_gastrocnemius.stl",
+      "filename": "digi_hind_r_26_EMAPA36250_medial_head_of_gastrocnemius.stl",
+      "sizeBytes": 18334,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_27",
+      "index": 492,
+      "emapaId": "EMAPA:36252",
+      "name": "Left Hindlimb: peroneus brevis",
+      "color": [
+        51,
+        51,
+        76
+      ],
+      "hex": "#33334c",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_27_EMAPA36252_peroneus_brevis.stl",
+      "filename": "digi_hind_l_27_EMAPA36252_peroneus_brevis.stl",
+      "sizeBytes": 13084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_27",
+      "index": 493,
+      "emapaId": "EMAPA:36252",
+      "name": "Right Hindlimb: peroneus brevis",
+      "color": [
+        51,
+        51,
+        76
+      ],
+      "hex": "#33334c",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_27_EMAPA36252_peroneus_brevis.stl",
+      "filename": "digi_hind_r_27_EMAPA36252_peroneus_brevis.stl",
+      "sizeBytes": 13084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_28",
+      "index": 494,
+      "emapaId": "EMAPA:36260",
+      "name": "Left Hindlimb: peroneus digiti quarti",
+      "color": [
+        204,
+        153,
+        76
+      ],
+      "hex": "#cc994c",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_28_EMAPA36260_peroneus_digiti_quarti.stl",
+      "filename": "digi_hind_l_28_EMAPA36260_peroneus_digiti_quarti.stl",
+      "sizeBytes": 3434,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_28",
+      "index": 495,
+      "emapaId": "EMAPA:36260",
+      "name": "Right Hindlimb: peroneus digiti quarti",
+      "color": [
+        204,
+        153,
+        76
+      ],
+      "hex": "#cc994c",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_28_EMAPA36260_peroneus_digiti_quarti.stl",
+      "filename": "digi_hind_r_28_EMAPA36260_peroneus_digiti_quarti.stl",
+      "sizeBytes": 3434,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_29",
+      "index": 496,
+      "emapaId": "EMAPA:36261",
+      "name": "Left Hindlimb: peroneus digiti quinti",
+      "color": [
+        76,
+        229,
+        76
+      ],
+      "hex": "#4ce54c",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_29_EMAPA36261_peroneus_digiti_quinti.stl",
+      "filename": "digi_hind_l_29_EMAPA36261_peroneus_digiti_quinti.stl",
+      "sizeBytes": 5384,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_29",
+      "index": 497,
+      "emapaId": "EMAPA:36261",
+      "name": "Right Hindlimb: peroneus digiti quinti",
+      "color": [
+        76,
+        229,
+        76
+      ],
+      "hex": "#4ce54c",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_29_EMAPA36261_peroneus_digiti_quinti.stl",
+      "filename": "digi_hind_r_29_EMAPA36261_peroneus_digiti_quinti.stl",
+      "sizeBytes": 5384,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_30",
+      "index": 498,
+      "emapaId": "EMAPA:36253",
+      "name": "Left Hindlimb: peroneus longus",
+      "color": [
+        238,
+        130,
+        238
+      ],
+      "hex": "#ee82ee",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_30_EMAPA36253_peroneus_longus.stl",
+      "filename": "digi_hind_l_30_EMAPA36253_peroneus_longus.stl",
+      "sizeBytes": 12584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_30",
+      "index": 499,
+      "emapaId": "EMAPA:36253",
+      "name": "Right Hindlimb: peroneus longus",
+      "color": [
+        238,
+        130,
+        238
+      ],
+      "hex": "#ee82ee",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_30_EMAPA36253_peroneus_longus.stl",
+      "filename": "digi_hind_r_30_EMAPA36253_peroneus_longus.stl",
+      "sizeBytes": 12584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_31",
+      "index": 500,
+      "emapaId": "EMAPA:36254",
+      "name": "Left Hindlimb: plantaris",
+      "color": [
+        51,
+        178,
+        178
+      ],
+      "hex": "#33b2b2",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_31_EMAPA36254_plantaris.stl",
+      "filename": "digi_hind_l_31_EMAPA36254_plantaris.stl",
+      "sizeBytes": 24584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_31",
+      "index": 501,
+      "emapaId": "EMAPA:36254",
+      "name": "Right Hindlimb: plantaris",
+      "color": [
+        51,
+        178,
+        178
+      ],
+      "hex": "#33b2b2",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_31_EMAPA36254_plantaris.stl",
+      "filename": "digi_hind_r_31_EMAPA36254_plantaris.stl",
+      "sizeBytes": 24584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_32",
+      "index": 502,
+      "emapaId": "EMAPA:35786",
+      "name": "Left Hindlimb: soleus",
+      "color": [
+        25,
+        76,
+        76
+      ],
+      "hex": "#194c4c",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_32_EMAPA35786_soleus.stl",
+      "filename": "digi_hind_l_32_EMAPA35786_soleus.stl",
+      "sizeBytes": 20334,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_32",
+      "index": 503,
+      "emapaId": "EMAPA:35786",
+      "name": "Right Hindlimb: soleus",
+      "color": [
+        25,
+        76,
+        76
+      ],
+      "hex": "#194c4c",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_32_EMAPA35786_soleus.stl",
+      "filename": "digi_hind_r_32_EMAPA35786_soleus.stl",
+      "sizeBytes": 20334,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_33",
+      "index": 504,
+      "emapaId": "EMAPA:35866",
+      "name": "Left Hindlimb: tibialis anterior",
+      "color": [
+        127,
+        255,
+        127
+      ],
+      "hex": "#7fff7f",
+      "category": "skeletal",
+      "file": "surfaces/digi_hind_l_33_EMAPA35866_tibialis_anterior.stl",
+      "filename": "digi_hind_l_33_EMAPA35866_tibialis_anterior.stl",
+      "sizeBytes": 10834,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_33",
+      "index": 505,
+      "emapaId": "EMAPA:35866",
+      "name": "Right Hindlimb: tibialis anterior",
+      "color": [
+        127,
+        255,
+        127
+      ],
+      "hex": "#7fff7f",
+      "category": "skeletal",
+      "file": "surfaces/digi_hind_r_33_EMAPA35866_tibialis_anterior.stl",
+      "filename": "digi_hind_r_33_EMAPA35866_tibialis_anterior.stl",
+      "sizeBytes": 10834,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_34",
+      "index": 506,
+      "emapaId": "EMAPA:36255",
+      "name": "Left Hindlimb: tibialis posterior",
+      "color": [
+        25,
+        135,
+        25
+      ],
+      "hex": "#198719",
+      "category": "skeletal",
+      "file": "surfaces/digi_hind_l_34_EMAPA36255_tibialis_posterior.stl",
+      "filename": "digi_hind_l_34_EMAPA36255_tibialis_posterior.stl",
+      "sizeBytes": 12534,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_34",
+      "index": 507,
+      "emapaId": "EMAPA:36255",
+      "name": "Right Hindlimb: tibialis posterior",
+      "color": [
+        25,
+        135,
+        25
+      ],
+      "hex": "#198719",
+      "category": "skeletal",
+      "file": "surfaces/digi_hind_r_34_EMAPA36255_tibialis_posterior.stl",
+      "filename": "digi_hind_r_34_EMAPA36255_tibialis_posterior.stl",
+      "sizeBytes": 12534,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_35",
+      "index": 508,
+      "emapaId": "EMAPA:19143",
+      "name": "Left Hindlimb: femur",
+      "color": [
+        229,
+        229,
+        225
+      ],
+      "hex": "#e5e5e1",
+      "category": "skeletal",
+      "file": "surfaces/digi_hind_l_35_EMAPA19143_femur.stl",
+      "filename": "digi_hind_l_35_EMAPA19143_femur.stl",
+      "sizeBytes": 37434,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_35",
+      "index": 509,
+      "emapaId": "EMAPA:19143",
+      "name": "Right Hindlimb: femur",
+      "color": [
+        229,
+        229,
+        225
+      ],
+      "hex": "#e5e5e1",
+      "category": "skeletal",
+      "file": "surfaces/digi_hind_r_35_EMAPA19143_femur.stl",
+      "filename": "digi_hind_r_35_EMAPA19143_femur.stl",
+      "sizeBytes": 37434,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_36",
+      "index": 510,
+      "emapaId": "EMAPA:36219",
+      "name": "Left Hindlimb: adductor brevis",
+      "color": [
+        51,
+        127,
+        76
+      ],
+      "hex": "#337f4c",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_36_EMAPA36219_adductor_brevis.stl",
+      "filename": "digi_hind_l_36_EMAPA36219_adductor_brevis.stl",
+      "sizeBytes": 47484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_36",
+      "index": 511,
+      "emapaId": "EMAPA:36219",
+      "name": "Right Hindlimb: adductor brevis",
+      "color": [
+        51,
+        127,
+        76
+      ],
+      "hex": "#337f4c",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_36_EMAPA36219_adductor_brevis.stl",
+      "filename": "digi_hind_r_36_EMAPA36219_adductor_brevis.stl",
+      "sizeBytes": 47484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_37",
+      "index": 512,
+      "emapaId": "EMAPA:36220",
+      "name": "Left Hindlimb: adductor longus",
+      "color": [
+        178,
+        229,
+        102
+      ],
+      "hex": "#b2e566",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_37_EMAPA36220_adductor_longus.stl",
+      "filename": "digi_hind_l_37_EMAPA36220_adductor_longus.stl",
+      "sizeBytes": 84234,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_37",
+      "index": 513,
+      "emapaId": "EMAPA:36220",
+      "name": "Right Hindlimb: adductor longus",
+      "color": [
+        178,
+        229,
+        102
+      ],
+      "hex": "#b2e566",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_37_EMAPA36220_adductor_longus.stl",
+      "filename": "digi_hind_r_37_EMAPA36220_adductor_longus.stl",
+      "sizeBytes": 84234,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_38",
+      "index": 514,
+      "emapaId": "EMAPA:36221",
+      "name": "Left Hindlimb: adductor magnus",
+      "color": [
+        127,
+        76,
+        0
+      ],
+      "hex": "#7f4c00",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_38_EMAPA36221_adductor_magnus.stl",
+      "filename": "digi_hind_l_38_EMAPA36221_adductor_magnus.stl",
+      "sizeBytes": 23684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_38",
+      "index": 515,
+      "emapaId": "EMAPA:36221",
+      "name": "Right Hindlimb: adductor magnus",
+      "color": [
+        127,
+        76,
+        0
+      ],
+      "hex": "#7f4c00",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_38_EMAPA36221_adductor_magnus.stl",
+      "filename": "digi_hind_r_38_EMAPA36221_adductor_magnus.stl",
+      "sizeBytes": 23684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_39",
+      "index": 516,
+      "emapaId": "EMAPA:36223",
+      "name": "Left Hindlimb: accessory head of biceps femoris",
+      "color": [
+        255,
+        102,
+        76
+      ],
+      "hex": "#ff664c",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_39_EMAPA36223_accessory_head_of_biceps_femoris.stl",
+      "filename": "digi_hind_l_39_EMAPA36223_accessory_head_of_biceps_femoris.stl",
+      "sizeBytes": 19134,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_39",
+      "index": 517,
+      "emapaId": "EMAPA:36223",
+      "name": "Right Hindlimb: accessory head of biceps femoris",
+      "color": [
+        255,
+        102,
+        76
+      ],
+      "hex": "#ff664c",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_39_EMAPA36223_accessory_head_of_biceps_femoris.stl",
+      "filename": "digi_hind_r_39_EMAPA36223_accessory_head_of_biceps_femoris.stl",
+      "sizeBytes": 19134,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_40",
+      "index": 518,
+      "emapaId": "EMAPA:36224",
+      "name": "Left Hindlimb: anterior head of biceps femoris",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_40_EMAPA36224_anterior_head_of_biceps_femoris.stl",
+      "filename": "digi_hind_l_40_EMAPA36224_anterior_head_of_biceps_femoris.stl",
+      "sizeBytes": 10934,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_40",
+      "index": 519,
+      "emapaId": "EMAPA:36224",
+      "name": "Right Hindlimb: anterior head of biceps femoris",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_40_EMAPA36224_anterior_head_of_biceps_femoris.stl",
+      "filename": "digi_hind_r_40_EMAPA36224_anterior_head_of_biceps_femoris.stl",
+      "sizeBytes": 10934,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_41",
+      "index": 520,
+      "emapaId": "EMAPA:36225",
+      "name": "Left Hindlimb: posterior head of biceps femoris",
+      "color": [
+        204,
+        0,
+        0
+      ],
+      "hex": "#cc0000",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_41_EMAPA36225_posterior_head_of_biceps_femoris.stl",
+      "filename": "digi_hind_l_41_EMAPA36225_posterior_head_of_biceps_femoris.stl",
+      "sizeBytes": 27934,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_41",
+      "index": 521,
+      "emapaId": "EMAPA:36225",
+      "name": "Right Hindlimb: posterior head of biceps femoris",
+      "color": [
+        204,
+        0,
+        0
+      ],
+      "hex": "#cc0000",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_41_EMAPA36225_posterior_head_of_biceps_femoris.stl",
+      "filename": "digi_hind_r_41_EMAPA36225_posterior_head_of_biceps_femoris.stl",
+      "sizeBytes": 27934,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_42",
+      "index": 522,
+      "emapaId": "EMAPA:36226",
+      "name": "Left Hindlimb: caudofemoralis",
+      "color": [
+        178,
+        204,
+        229
+      ],
+      "hex": "#b2cce5",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_42_EMAPA36226_caudofemoralis.stl",
+      "filename": "digi_hind_l_42_EMAPA36226_caudofemoralis.stl",
+      "sizeBytes": 11034,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_42",
+      "index": 523,
+      "emapaId": "EMAPA:36226",
+      "name": "Right Hindlimb: caudofemoralis",
+      "color": [
+        178,
+        204,
+        229
+      ],
+      "hex": "#b2cce5",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_42_EMAPA36226_caudofemoralis.stl",
+      "filename": "digi_hind_r_42_EMAPA36226_caudofemoralis.stl",
+      "sizeBytes": 11034,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_43",
+      "index": 524,
+      "emapaId": "EMAPA:36228",
+      "name": "Left Hindlimb: gemellus inferior",
+      "color": [
+        0,
+        178,
+        255
+      ],
+      "hex": "#00b2ff",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_43_EMAPA36228_gemellus_inferior.stl",
+      "filename": "digi_hind_l_43_EMAPA36228_gemellus_inferior.stl",
+      "sizeBytes": 103634,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_43",
+      "index": 525,
+      "emapaId": "EMAPA:36228",
+      "name": "Right Hindlimb: gemellus inferior",
+      "color": [
+        0,
+        178,
+        255
+      ],
+      "hex": "#00b2ff",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_43_EMAPA36228_gemellus_inferior.stl",
+      "filename": "digi_hind_r_43_EMAPA36228_gemellus_inferior.stl",
+      "sizeBytes": 103634,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_44",
+      "index": 526,
+      "emapaId": "EMAPA:36229",
+      "name": "Left Hindlimb: gemellus superior",
+      "color": [
+        0,
+        127,
+        127
+      ],
+      "hex": "#007f7f",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_44_EMAPA36229_gemellus_superior.stl",
+      "filename": "digi_hind_l_44_EMAPA36229_gemellus_superior.stl",
+      "sizeBytes": 185384,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_44",
+      "index": 527,
+      "emapaId": "EMAPA:36229",
+      "name": "Right Hindlimb: gemellus superior",
+      "color": [
+        0,
+        127,
+        127
+      ],
+      "hex": "#007f7f",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_44_EMAPA36229_gemellus_superior.stl",
+      "filename": "digi_hind_r_44_EMAPA36229_gemellus_superior.stl",
+      "sizeBytes": 185384,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_45",
+      "index": 528,
+      "emapaId": "EMAPA:18527",
+      "name": "Left Hindlimb: gluteus maximus",
+      "color": [
+        0,
+        204,
+        127
+      ],
+      "hex": "#00cc7f",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_45_EMAPA18527_gluteus_maximus.stl",
+      "filename": "digi_hind_l_45_EMAPA18527_gluteus_maximus.stl",
+      "sizeBytes": 46234,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_45",
+      "index": 529,
+      "emapaId": "EMAPA:18527",
+      "name": "Right Hindlimb: gluteus maximus",
+      "color": [
+        0,
+        204,
+        127
+      ],
+      "hex": "#00cc7f",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_45_EMAPA18527_gluteus_maximus.stl",
+      "filename": "digi_hind_r_45_EMAPA18527_gluteus_maximus.stl",
+      "sizeBytes": 46234,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_46",
+      "index": 530,
+      "emapaId": "EMAPA:19163",
+      "name": "Left Hindlimb: gluteus medius",
+      "color": [
+        127,
+        0,
+        127
+      ],
+      "hex": "#7f007f",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_46_EMAPA19163_gluteus_medius.stl",
+      "filename": "digi_hind_l_46_EMAPA19163_gluteus_medius.stl",
+      "sizeBytes": 31084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_46",
+      "index": 531,
+      "emapaId": "EMAPA:19163",
+      "name": "Right Hindlimb: gluteus medius",
+      "color": [
+        127,
+        0,
+        127
+      ],
+      "hex": "#7f007f",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_46_EMAPA19163_gluteus_medius.stl",
+      "filename": "digi_hind_r_46_EMAPA19163_gluteus_medius.stl",
+      "sizeBytes": 31084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_47",
+      "index": 532,
+      "emapaId": "EMAPA:36230",
+      "name": "Left Hindlimb: gluteus minimus",
+      "color": [
+        102,
+        76,
+        204
+      ],
+      "hex": "#664ccc",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_47_EMAPA36230_gluteus_minimus.stl",
+      "filename": "digi_hind_l_47_EMAPA36230_gluteus_minimus.stl",
+      "sizeBytes": 70334,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_47",
+      "index": 533,
+      "emapaId": "EMAPA:36230",
+      "name": "Right Hindlimb: gluteus minimus",
+      "color": [
+        102,
+        76,
+        204
+      ],
+      "hex": "#664ccc",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_47_EMAPA36230_gluteus_minimus.stl",
+      "filename": "digi_hind_r_47_EMAPA36230_gluteus_minimus.stl",
+      "sizeBytes": 70334,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_48",
+      "index": 534,
+      "emapaId": "EMAPA:36232",
+      "name": "Left Hindlimb: gracilis anticus",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_48_EMAPA36232_gracilis_anticus.stl",
+      "filename": "digi_hind_l_48_EMAPA36232_gracilis_anticus.stl",
+      "sizeBytes": 18484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_48",
+      "index": 535,
+      "emapaId": "EMAPA:36232",
+      "name": "Right Hindlimb: gracilis anticus",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_48_EMAPA36232_gracilis_anticus.stl",
+      "filename": "digi_hind_r_48_EMAPA36232_gracilis_anticus.stl",
+      "sizeBytes": 18484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_49",
+      "index": 536,
+      "emapaId": "EMAPA:36233",
+      "name": "Left Hindlimb: gracilis posticus",
+      "color": [
+        51,
+        178,
+        51
+      ],
+      "hex": "#33b233",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_49_EMAPA36233_gracilis_posticus.stl",
+      "filename": "digi_hind_l_49_EMAPA36233_gracilis_posticus.stl",
+      "sizeBytes": 17034,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_49",
+      "index": 537,
+      "emapaId": "EMAPA:36233",
+      "name": "Right Hindlimb: gracilis posticus",
+      "color": [
+        51,
+        178,
+        51
+      ],
+      "hex": "#33b233",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_49_EMAPA36233_gracilis_posticus.stl",
+      "filename": "digi_hind_r_49_EMAPA36233_gracilis_posticus.stl",
+      "sizeBytes": 17034,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_50",
+      "index": 538,
+      "emapaId": "EMAPA:19164",
+      "name": "Left Hindlimb: iliacus",
+      "color": [
+        204,
+        76,
+        204
+      ],
+      "hex": "#cc4ccc",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_50_EMAPA19164_iliacus.stl",
+      "filename": "digi_hind_l_50_EMAPA19164_iliacus.stl",
+      "sizeBytes": 23234,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_50",
+      "index": 539,
+      "emapaId": "EMAPA:19164",
+      "name": "Right Hindlimb: iliacus",
+      "color": [
+        204,
+        76,
+        204
+      ],
+      "hex": "#cc4ccc",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_50_EMAPA19164_iliacus.stl",
+      "filename": "digi_hind_r_50_EMAPA19164_iliacus.stl",
+      "sizeBytes": 23234,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_51",
+      "index": 540,
+      "emapaId": "EMAPA:18509",
+      "name": "Left Hindlimb: ligamentum patellae",
+      "color": [
+        178,
+        153,
+        25
+      ],
+      "hex": "#b29919",
+      "category": "skeletal",
+      "file": "surfaces/digi_hind_l_51_EMAPA18509_ligamentum_patellae.stl",
+      "filename": "digi_hind_l_51_EMAPA18509_ligamentum_patellae.stl",
+      "sizeBytes": 35284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_51",
+      "index": 541,
+      "emapaId": "EMAPA:18509",
+      "name": "Right Hindlimb: ligamentum patellae",
+      "color": [
+        178,
+        153,
+        25
+      ],
+      "hex": "#b29919",
+      "category": "skeletal",
+      "file": "surfaces/digi_hind_r_51_EMAPA18509_ligamentum_patellae.stl",
+      "filename": "digi_hind_r_51_EMAPA18509_ligamentum_patellae.stl",
+      "sizeBytes": 35284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_52",
+      "index": 542,
+      "emapaId": "EMAPA:36236",
+      "name": "Left Hindlimb: obturator externus",
+      "color": [
+        255,
+        25,
+        51
+      ],
+      "hex": "#ff1933",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_52_EMAPA36236_obturator_externus.stl",
+      "filename": "digi_hind_l_52_EMAPA36236_obturator_externus.stl",
+      "sizeBytes": 163434,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_52",
+      "index": 543,
+      "emapaId": "EMAPA:36236",
+      "name": "Right Hindlimb: obturator externus",
+      "color": [
+        255,
+        25,
+        51
+      ],
+      "hex": "#ff1933",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_52_EMAPA36236_obturator_externus.stl",
+      "filename": "digi_hind_r_52_EMAPA36236_obturator_externus.stl",
+      "sizeBytes": 163434,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_53",
+      "index": 544,
+      "emapaId": "EMAPA:36237",
+      "name": "Left Hindlimb: obturator internus",
+      "color": [
+        76,
+        255,
+        76
+      ],
+      "hex": "#4cff4c",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_53_EMAPA36237_obturator_internus.stl",
+      "filename": "digi_hind_l_53_EMAPA36237_obturator_internus.stl",
+      "sizeBytes": 88384,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_53",
+      "index": 545,
+      "emapaId": "EMAPA:36237",
+      "name": "Right Hindlimb: obturator internus",
+      "color": [
+        76,
+        255,
+        76
+      ],
+      "hex": "#4cff4c",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_53_EMAPA36237_obturator_internus.stl",
+      "filename": "digi_hind_r_53_EMAPA36237_obturator_internus.stl",
+      "sizeBytes": 88384,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_54",
+      "index": 546,
+      "emapaId": "EMAPA:36238",
+      "name": "Left Hindlimb: pectineus",
+      "color": [
+        76,
+        204,
+        204
+      ],
+      "hex": "#4ccccc",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_54_EMAPA36238_pectineus.stl",
+      "filename": "digi_hind_l_54_EMAPA36238_pectineus.stl",
+      "sizeBytes": 94284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_54",
+      "index": 547,
+      "emapaId": "EMAPA:36238",
+      "name": "Right Hindlimb: pectineus",
+      "color": [
+        76,
+        204,
+        204
+      ],
+      "hex": "#4ccccc",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_54_EMAPA36238_pectineus.stl",
+      "filename": "digi_hind_r_54_EMAPA36238_pectineus.stl",
+      "sizeBytes": 94284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_55",
+      "index": 548,
+      "emapaId": "EMAPA:36239",
+      "name": "Left Hindlimb: piriformis",
+      "color": [
+        76,
+        25,
+        204
+      ],
+      "hex": "#4c19cc",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_55_EMAPA36239_piriformis.stl",
+      "filename": "digi_hind_l_55_EMAPA36239_piriformis.stl",
+      "sizeBytes": 61034,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_55",
+      "index": 549,
+      "emapaId": "EMAPA:36239",
+      "name": "Right Hindlimb: piriformis",
+      "color": [
+        76,
+        25,
+        204
+      ],
+      "hex": "#4c19cc",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_55_EMAPA36239_piriformis.stl",
+      "filename": "digi_hind_r_55_EMAPA36239_piriformis.stl",
+      "sizeBytes": 61034,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_56",
+      "index": 550,
+      "emapaId": "EMAPA:36240",
+      "name": "Left Hindlimb: popliteus",
+      "color": [
+        127,
+        204,
+        153
+      ],
+      "hex": "#7fcc99",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_56_EMAPA36240_popliteus.stl",
+      "filename": "digi_hind_l_56_EMAPA36240_popliteus.stl",
+      "sizeBytes": 61134,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_56",
+      "index": 551,
+      "emapaId": "EMAPA:36240",
+      "name": "Right Hindlimb: popliteus",
+      "color": [
+        127,
+        204,
+        153
+      ],
+      "hex": "#7fcc99",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_56_EMAPA36240_popliteus.stl",
+      "filename": "digi_hind_r_56_EMAPA36240_popliteus.stl",
+      "sizeBytes": 61134,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_57",
+      "index": 552,
+      "emapaId": "EMAPA:18169",
+      "name": "Left Hindlimb: psoas major",
+      "color": [
+        255,
+        51,
+        178
+      ],
+      "hex": "#ff33b2",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_57_EMAPA18169_psoas_major.stl",
+      "filename": "digi_hind_l_57_EMAPA18169_psoas_major.stl",
+      "sizeBytes": 22334,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_57",
+      "index": 553,
+      "emapaId": "EMAPA:18169",
+      "name": "Right Hindlimb: psoas major",
+      "color": [
+        255,
+        51,
+        178
+      ],
+      "hex": "#ff33b2",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_57_EMAPA18169_psoas_major.stl",
+      "filename": "digi_hind_r_57_EMAPA18169_psoas_major.stl",
+      "sizeBytes": 22334,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_58",
+      "index": 554,
+      "emapaId": "EMAPA:18170",
+      "name": "Left Hindlimb: psoas minor",
+      "color": [
+        255,
+        255,
+        178
+      ],
+      "hex": "#ffffb2",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_58_EMAPA18170_psoas_minor.stl",
+      "filename": "digi_hind_l_58_EMAPA18170_psoas_minor.stl",
+      "sizeBytes": 24234,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_58",
+      "index": 555,
+      "emapaId": "EMAPA:18170",
+      "name": "Right Hindlimb: psoas minor",
+      "color": [
+        255,
+        255,
+        178
+      ],
+      "hex": "#ffffb2",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_58_EMAPA18170_psoas_minor.stl",
+      "filename": "digi_hind_r_58_EMAPA18170_psoas_minor.stl",
+      "sizeBytes": 24234,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_59",
+      "index": 556,
+      "emapaId": "EMAPA:36241",
+      "name": "Left Hindlimb: quadratus femoris",
+      "color": [
+        51,
+        51,
+        76
+      ],
+      "hex": "#33334c",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_59_EMAPA36241_quadratus_femoris.stl",
+      "filename": "digi_hind_l_59_EMAPA36241_quadratus_femoris.stl",
+      "sizeBytes": 44234,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_59",
+      "index": 557,
+      "emapaId": "EMAPA:36241",
+      "name": "Right Hindlimb: quadratus femoris",
+      "color": [
+        51,
+        51,
+        76
+      ],
+      "hex": "#33334c",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_59_EMAPA36241_quadratus_femoris.stl",
+      "filename": "digi_hind_r_59_EMAPA36241_quadratus_femoris.stl",
+      "sizeBytes": 44234,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_60",
+      "index": 558,
+      "emapaId": "EMAPA:36242",
+      "name": "Left Hindlimb: semimembranosus",
+      "color": [
+        204,
+        153,
+        76
+      ],
+      "hex": "#cc994c",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_60_EMAPA36242_semimembranosus.stl",
+      "filename": "digi_hind_l_60_EMAPA36242_semimembranosus.stl",
+      "sizeBytes": 19034,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_60",
+      "index": 559,
+      "emapaId": "EMAPA:36242",
+      "name": "Right Hindlimb: semimembranosus",
+      "color": [
+        204,
+        153,
+        76
+      ],
+      "hex": "#cc994c",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_60_EMAPA36242_semimembranosus.stl",
+      "filename": "digi_hind_r_60_EMAPA36242_semimembranosus.stl",
+      "sizeBytes": 19034,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_61",
+      "index": 560,
+      "emapaId": "EMAPA:35762",
+      "name": "Left Hindlimb: semitendinosus",
+      "color": [
+        76,
+        229,
+        76
+      ],
+      "hex": "#4ce54c",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_61_EMAPA35762_semitendinosus.stl",
+      "filename": "digi_hind_l_61_EMAPA35762_semitendinosus.stl",
+      "sizeBytes": 6984,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_61",
+      "index": 561,
+      "emapaId": "EMAPA:35762",
+      "name": "Right Hindlimb: semitendinosus",
+      "color": [
+        76,
+        229,
+        76
+      ],
+      "hex": "#4ce54c",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_61_EMAPA35762_semitendinosus.stl",
+      "filename": "digi_hind_r_61_EMAPA35762_semitendinosus.stl",
+      "sizeBytes": 6984,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_62",
+      "index": 562,
+      "emapaId": "EMAPA:35855",
+      "name": "Left Hindlimb: tensor fasciae lata",
+      "color": [
+        76,
+        178,
+        153
+      ],
+      "hex": "#4cb299",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_62_EMAPA35855_tensor_fasciae_lata.stl",
+      "filename": "digi_hind_l_62_EMAPA35855_tensor_fasciae_lata.stl",
+      "sizeBytes": 63934,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_62",
+      "index": 563,
+      "emapaId": "EMAPA:35855",
+      "name": "Right Hindlimb: tensor fasciae lata",
+      "color": [
+        76,
+        178,
+        153
+      ],
+      "hex": "#4cb299",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_62_EMAPA35855_tensor_fasciae_lata.stl",
+      "filename": "digi_hind_r_62_EMAPA35855_tensor_fasciae_lata.stl",
+      "sizeBytes": 63934,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_63",
+      "index": 564,
+      "emapaId": "EMAPA:36243",
+      "name": "Left Hindlimb: vastus intermedius",
+      "color": [
+        51,
+        178,
+        178
+      ],
+      "hex": "#33b2b2",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_63_EMAPA36243_vastus_intermedius.stl",
+      "filename": "digi_hind_l_63_EMAPA36243_vastus_intermedius.stl",
+      "sizeBytes": 22734,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_63",
+      "index": 565,
+      "emapaId": "EMAPA:36243",
+      "name": "Right Hindlimb: vastus intermedius",
+      "color": [
+        51,
+        178,
+        178
+      ],
+      "hex": "#33b2b2",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_63_EMAPA36243_vastus_intermedius.stl",
+      "filename": "digi_hind_r_63_EMAPA36243_vastus_intermedius.stl",
+      "sizeBytes": 22734,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_64",
+      "index": 566,
+      "emapaId": "EMAPA:36244",
+      "name": "Left Hindlimb: vastus lateralis",
+      "color": [
+        25,
+        76,
+        76
+      ],
+      "hex": "#194c4c",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_64_EMAPA36244_vastus_lateralis.stl",
+      "filename": "digi_hind_l_64_EMAPA36244_vastus_lateralis.stl",
+      "sizeBytes": 30784,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_64",
+      "index": 567,
+      "emapaId": "EMAPA:36244",
+      "name": "Right Hindlimb: vastus lateralis",
+      "color": [
+        25,
+        76,
+        76
+      ],
+      "hex": "#194c4c",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_64_EMAPA36244_vastus_lateralis.stl",
+      "filename": "digi_hind_r_64_EMAPA36244_vastus_lateralis.stl",
+      "sizeBytes": 30784,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_65",
+      "index": 568,
+      "emapaId": "EMAPA:36245",
+      "name": "Left Hindlimb: vastus medialis",
+      "color": [
+        76,
+        178,
+        178
+      ],
+      "hex": "#4cb2b2",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_l_65_EMAPA36245_vastus_medialis.stl",
+      "filename": "digi_hind_l_65_EMAPA36245_vastus_medialis.stl",
+      "sizeBytes": 22884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_65",
+      "index": 569,
+      "emapaId": "EMAPA:36245",
+      "name": "Right Hindlimb: vastus medialis",
+      "color": [
+        76,
+        178,
+        178
+      ],
+      "hex": "#4cb2b2",
+      "category": "muscular",
+      "file": "surfaces/digi_hind_r_65_EMAPA36245_vastus_medialis.stl",
+      "filename": "digi_hind_r_65_EMAPA36245_vastus_medialis.stl",
+      "sizeBytes": 22884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_l_66",
+      "index": 570,
+      "emapaId": "EMAPA:35668",
+      "name": "Left Hindlimb: patella",
+      "color": [
+        251,
+        191,
+        36
+      ],
+      "hex": "#fbbf24",
+      "category": "skeletal",
+      "file": "surfaces/digi_hind_l_66_EMAPA35668_patella.stl",
+      "filename": "digi_hind_l_66_EMAPA35668_patella.stl",
+      "sizeBytes": 137584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_hind_r_66",
+      "index": 571,
+      "emapaId": "EMAPA:35668",
+      "name": "Right Hindlimb: patella",
+      "color": [
+        251,
+        191,
+        36
+      ],
+      "hex": "#fbbf24",
+      "category": "skeletal",
+      "file": "surfaces/digi_hind_r_66_EMAPA35668_patella.stl",
+      "filename": "digi_hind_r_66_EMAPA35668_patella.stl",
+      "sizeBytes": 137584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_diaphragm",
+      "index": 594,
+      "emapaId": "EMAPA:17701",
+      "name": "Diaphragm",
+      "color": [
+        249,
+        115,
+        22
+      ],
+      "hex": "#f97316",
+      "category": "muscular",
+      "file": "surfaces/digi_diaphragm.stl",
+      "filename": "digi_diaphragm.stl",
+      "sizeBytes": 28084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_tongue",
+      "index": 613,
+      "emapaId": "EMAPA:17266",
+      "name": "Tongue",
+      "color": [
+        251,
+        113,
+        133
+      ],
+      "hex": "#fb7185",
+      "category": "muscular",
+      "file": "surfaces/digi_tongue.stl",
+      "filename": "digi_tongue.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_pectoralis_l",
+      "index": 699,
+      "emapaId": "EMAPA:18622",
+      "name": "Left Pectoralis Major & Minor",
+      "color": [
+        225,
+        29,
+        72
+      ],
+      "hex": "#e11d48",
+      "category": "muscular",
+      "file": "surfaces/digi_m_pectoralis_l.stl",
+      "filename": "digi_m_pectoralis_l.stl",
+      "sizeBytes": 15684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_pectoralis_r",
+      "index": 700,
+      "emapaId": "EMAPA:18622",
+      "name": "Right Pectoralis Major & Minor",
+      "color": [
+        225,
+        29,
+        72
+      ],
+      "hex": "#e11d48",
+      "category": "muscular",
+      "file": "surfaces/digi_m_pectoralis_r.stl",
+      "filename": "digi_m_pectoralis_r.stl",
+      "sizeBytes": 15684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_trapezius_l",
+      "index": 701,
+      "emapaId": "EMAPA:18621",
+      "name": "Left Trapezius Muscle",
+      "color": [
+        244,
+        63,
+        94
+      ],
+      "hex": "#f43f5e",
+      "category": "muscular",
+      "file": "surfaces/digi_m_trapezius_l.stl",
+      "filename": "digi_m_trapezius_l.stl",
+      "sizeBytes": 15684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_trapezius_r",
+      "index": 702,
+      "emapaId": "EMAPA:18621",
+      "name": "Right Trapezius Muscle",
+      "color": [
+        244,
+        63,
+        94
+      ],
+      "hex": "#f43f5e",
+      "category": "muscular",
+      "file": "surfaces/digi_m_trapezius_r.stl",
+      "filename": "digi_m_trapezius_r.stl",
+      "sizeBytes": 15684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_latissimus_l",
+      "index": 703,
+      "emapaId": "EMAPA:18623",
+      "name": "Left Latissimus Dorsi Muscle",
+      "color": [
+        190,
+        18,
+        60
+      ],
+      "hex": "#be123c",
+      "category": "muscular",
+      "file": "surfaces/digi_m_latissimus_l.stl",
+      "filename": "digi_m_latissimus_l.stl",
+      "sizeBytes": 15684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_latissimus_r",
+      "index": 704,
+      "emapaId": "EMAPA:18623",
+      "name": "Right Latissimus Dorsi Muscle",
+      "color": [
+        190,
+        18,
+        60
+      ],
+      "hex": "#be123c",
+      "category": "muscular",
+      "file": "surfaces/digi_m_latissimus_r.stl",
+      "filename": "digi_m_latissimus_r.stl",
+      "sizeBytes": 15684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_erector_l",
+      "index": 705,
+      "emapaId": "EMAPA:18624",
+      "name": "Left Erector Spinae (Longissimus Dorsi)",
+      "color": [
+        251,
+        113,
+        133
+      ],
+      "hex": "#fb7185",
+      "category": "muscular",
+      "file": "surfaces/digi_m_erector_l.stl",
+      "filename": "digi_m_erector_l.stl",
+      "sizeBytes": 43084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_erector_r",
+      "index": 706,
+      "emapaId": "EMAPA:18624",
+      "name": "Right Erector Spinae (Longissimus Dorsi)",
+      "color": [
+        251,
+        113,
+        133
+      ],
+      "hex": "#fb7185",
+      "category": "muscular",
+      "file": "surfaces/digi_m_erector_r.stl",
+      "filename": "digi_m_erector_r.stl",
+      "sizeBytes": 43084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_rectus_abd_l",
+      "index": 707,
+      "emapaId": "EMAPA:18625",
+      "name": "Left Rectus Abdominis Muscle",
+      "color": [
+        249,
+        115,
+        22
+      ],
+      "hex": "#f97316",
+      "category": "muscular",
+      "file": "surfaces/digi_m_rectus_abd_l.stl",
+      "filename": "digi_m_rectus_abd_l.stl",
+      "sizeBytes": 15684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_rectus_abd_r",
+      "index": 708,
+      "emapaId": "EMAPA:18625",
+      "name": "Right Rectus Abdominis Muscle",
+      "color": [
+        249,
+        115,
+        22
+      ],
+      "hex": "#f97316",
+      "category": "muscular",
+      "file": "surfaces/digi_m_rectus_abd_r.stl",
+      "filename": "digi_m_rectus_abd_r.stl",
+      "sizeBytes": 15684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_oblique_l",
+      "index": 709,
+      "emapaId": "EMAPA:18626",
+      "name": "Left Abdominal Oblique Muscles (Ext & Int)",
+      "color": [
+        234,
+        88,
+        12
+      ],
+      "hex": "#ea580c",
+      "category": "muscular",
+      "file": "surfaces/digi_m_oblique_l.stl",
+      "filename": "digi_m_oblique_l.stl",
+      "sizeBytes": 15684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_oblique_r",
+      "index": 710,
+      "emapaId": "EMAPA:18626",
+      "name": "Right Abdominal Oblique Muscles (Ext & Int)",
+      "color": [
+        234,
+        88,
+        12
+      ],
+      "hex": "#ea580c",
+      "category": "muscular",
+      "file": "surfaces/digi_m_oblique_r.stl",
+      "filename": "digi_m_oblique_r.stl",
+      "sizeBytes": 15684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_intercostal_l",
+      "index": 711,
+      "emapaId": "EMAPA:18627",
+      "name": "Left Intercostal Muscles",
+      "color": [
+        251,
+        146,
+        60
+      ],
+      "hex": "#fb923c",
+      "category": "muscular",
+      "file": "surfaces/digi_m_intercostal_l.stl",
+      "filename": "digi_m_intercostal_l.stl",
+      "sizeBytes": 15684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_intercostal_r",
+      "index": 712,
+      "emapaId": "EMAPA:18627",
+      "name": "Right Intercostal Muscles",
+      "color": [
+        251,
+        146,
+        60
+      ],
+      "hex": "#fb923c",
+      "category": "muscular",
+      "file": "surfaces/digi_m_intercostal_r.stl",
+      "filename": "digi_m_intercostal_r.stl",
+      "sizeBytes": 15684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_scm_l",
+      "index": 713,
+      "emapaId": "EMAPA:18628",
+      "name": "Left Sternocleidomastoid Muscle",
+      "color": [
+        244,
+        63,
+        94
+      ],
+      "hex": "#f43f5e",
+      "category": "muscular",
+      "file": "surfaces/digi_m_scm_l.stl",
+      "filename": "digi_m_scm_l.stl",
+      "sizeBytes": 15084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_scm_r",
+      "index": 714,
+      "emapaId": "EMAPA:18628",
+      "name": "Right Sternocleidomastoid Muscle",
+      "color": [
+        244,
+        63,
+        94
+      ],
+      "hex": "#f43f5e",
+      "category": "muscular",
+      "file": "surfaces/digi_m_scm_r.stl",
+      "filename": "digi_m_scm_r.stl",
+      "sizeBytes": 15084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_temporalis_l",
+      "index": 715,
+      "emapaId": "EMAPA:18629",
+      "name": "Left Temporalis Muscle",
+      "color": [
+        225,
+        29,
+        72
+      ],
+      "hex": "#e11d48",
+      "category": "muscular",
+      "file": "surfaces/digi_m_temporalis_l.stl",
+      "filename": "digi_m_temporalis_l.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_temporalis_r",
+      "index": 716,
+      "emapaId": "EMAPA:18629",
+      "name": "Right Temporalis Muscle",
+      "color": [
+        225,
+        29,
+        72
+      ],
+      "hex": "#e11d48",
+      "category": "muscular",
+      "file": "surfaces/digi_m_temporalis_r.stl",
+      "filename": "digi_m_temporalis_r.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_incisors_u",
+      "index": 742,
+      "emapaId": "EMAPA:17924",
+      "name": "Upper Rodent Incisors (Teeth)",
+      "color": [
+        254,
+        252,
+        232
+      ],
+      "hex": "#fefce8",
+      "category": "skeletal",
+      "file": "surfaces/digi_incisors_u.stl",
+      "filename": "digi_incisors_u.stl",
+      "sizeBytes": 24084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_incisors_l",
+      "index": 743,
+      "emapaId": "EMAPA:17925",
+      "name": "Lower Rodent Incisors (Teeth)",
+      "color": [
+        254,
+        252,
+        232
+      ],
+      "hex": "#fefce8",
+      "category": "skeletal",
+      "file": "surfaces/digi_incisors_l.stl",
+      "filename": "digi_incisors_l.stl",
+      "sizeBytes": 24084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_molars_l",
+      "index": 744,
+      "emapaId": "EMAPA:17926",
+      "name": "Left Molar Tooth Row",
+      "color": [
+        254,
+        249,
+        195
+      ],
+      "hex": "#fef9c3",
+      "category": "skeletal",
+      "file": "surfaces/digi_molars_l.stl",
+      "filename": "digi_molars_l.stl",
+      "sizeBytes": 6484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_molars_r",
+      "index": 745,
+      "emapaId": "EMAPA:17926",
+      "name": "Right Molar Tooth Row",
+      "color": [
+        254,
+        249,
+        195
+      ],
+      "hex": "#fef9c3",
+      "category": "skeletal",
+      "file": "surfaces/digi_molars_r.stl",
+      "filename": "digi_molars_r.stl",
+      "sizeBytes": 6484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_clavicle_l",
+      "index": 753,
+      "emapaId": "EMAPA:18721",
+      "name": "Left Clavicle (Collarbone)",
+      "color": [
+        248,
+        250,
+        252
+      ],
+      "hex": "#f8fafc",
+      "category": "skeletal",
+      "file": "surfaces/digi_clavicle_l.stl",
+      "filename": "digi_clavicle_l.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_clavicle_r",
+      "index": 754,
+      "emapaId": "EMAPA:18721",
+      "name": "Right Clavicle (Collarbone)",
+      "color": [
+        248,
+        250,
+        252
+      ],
+      "hex": "#f8fafc",
+      "category": "skeletal",
+      "file": "surfaces/digi_clavicle_r.stl",
+      "filename": "digi_clavicle_r.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_patella_l",
+      "index": 755,
+      "emapaId": "EMAPA:19145",
+      "name": "Left Patella (Kneecap)",
+      "color": [
+        248,
+        250,
+        252
+      ],
+      "hex": "#f8fafc",
+      "category": "skeletal",
+      "file": "surfaces/digi_patella_l.stl",
+      "filename": "digi_patella_l.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_patella_r",
+      "index": 756,
+      "emapaId": "EMAPA:19145",
+      "name": "Right Patella (Kneecap)",
+      "color": [
+        248,
+        250,
+        252
+      ],
+      "hex": "#f8fafc",
+      "category": "skeletal",
+      "file": "surfaces/digi_patella_r.stl",
+      "filename": "digi_patella_r.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    }
+  ],
+  "meshCount": 312,
+  "nifti": {
+    "reference": null,
+    "anatomy": null,
+    "others": []
+  },
+  "availableNifti": [],
+  "texts": {
+    "modelInfo": "Full Adult Mouse Musculoskeletal 3D Atlas (312 smooth 3D parts)\n\n- Complete Skeleton: Skull, Cervical/Thoracic/Lumbar Spine, Pelvis, 13 Rib Pairs, Sternum, Clavicles, Patellae, Incisors, Molars & Tail\n- Complete Muscular System: Trunk/Back/Chest/Abdominal/Neck/Jaw muscles + Diaphragm + Individual Left & Right Forelimb & Hindlimb muscles",
+    "citation": "Built from open-access USC Digimouse Adult Whole-Body CT, Allen Institute Adult Mouse Brain CCFv3 (P56), Edinburgh eMouseAtlas (CC BY 4.0), and standard mouse anatomical references.",
+    "readme": "Standalone focused 3D system atlas inside the translucent Standing Adult Mouse outline.",
+    "url": "https://neuroimage.usc.edu/neuro/Digimouse"
+  },
+  "thumbnail": "",
+  "images": [],
+  "pdfs": [],
+  "allBitstreams": [],
+  "skippedFiles": []
+}

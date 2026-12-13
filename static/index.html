@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>eMouseAtlas 3D Studio — Global 3D Mouse Atlas, Histology &amp; Gene Expression</title>
+  <link rel="stylesheet" href="/styles.css?v=11" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "/vendor/three/three.module.js",
+        "three/addons/": "/vendor/three/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="app">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 28 28" fill="none">
+            <circle cx="14" cy="14" r="12" stroke="url(#g1)" stroke-width="2" />
+            <ellipse cx="14" cy="14" rx="12" ry="5" stroke="url(#g1)" stroke-width="1.4" transform="rotate(-32 14 14)" />
+            <ellipse cx="14" cy="14" rx="12" ry="5" stroke="url(#g2)" stroke-width="1.4" transform="rotate(32 14 14)" />
+            <circle cx="14" cy="14" r="3" fill="#38bdf8" />
+            <defs>
+              <linearGradient id="g1" x1="2" y1="2" x2="26" y2="26">
+                <stop stop-color="#38bdf8" />
+                <stop offset="1" stop-color="#818cf8" />
+              </linearGradient>
+              <linearGradient id="g2" x1="26" y1="2" x2="2" y2="26">
+                <stop stop-color="#34d399" />
+                <stop offset="1" stop-color="#38bdf8" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title">eMouseAtlas <span>Global 3D Studio</span></div>
+          <div class="brand-sub" id="activeModelSubtitle">Loading Global Mouse Atlas...</div>
+        </div>
+      </div>
+
+      <!-- View Mode Switcher -->
+      <nav class="mode-tabs" role="tablist">
+        <button class="mode-tab" data-mode="hub" role="tab">
+          <span class="dot dot-amber"></span> Whole Mouse Hub
+        </button>
+        <button class="mode-tab" data-mode="3d" role="tab">
+          <span class="dot dot-cyan"></span> 3D Anatomy
+        </button>
+        <button class="mode-tab active" data-mode="split" role="tab">
+          <span class="dot dot-indigo"></span> 3D + CT Atlas
+        </button>
+        <button class="mode-tab" data-mode="slices" role="tab">
+          <span class="dot dot-sky"></span> Full CT Atlas
+        </button>
+        <button class="mode-tab" data-mode="histology" role="tab">
+          <span class="dot dot-rose"></span> Histology
+        </button>
+        <button class="mode-tab" data-mode="genes" role="tab">
+          <span class="dot dot-emerald"></span> Genes
+        </button>
+        <button class="mode-tab" data-mode="global" role="tab">
+          <span class="dot dot-sky"></span> Global Banks
+        </button>
+      </nav>
+
+      <!-- Quick Actions -->
+      <div class="topbar-actions">
+        <button id="btnFullMouseNow" class="btn btn-accent" title="Smooth Full-Body Fetal Mouse (EMA147+ • E15 • 340 smooth 3D parts including 12/12 Cranial Nerves & Lymph Nodes)">
+          🐭 Full Mouse
+        </button>
+        <button id="btnAdultMouseNow" class="btn btn-accent" style="background:linear-gradient(135deg,#0ea5e9,#10b981);" title="Complete Standing Adult Lab Mouse (8–12 wk, 28 g • 573 smooth 3D parts + Live CT)">
+          🐀 Adult Mouse
+        </button>
+        <button id="btnOpenImport" class="btn btn-ghost" title="Load any Edinburgh DataShare URL or UUID">
+          + URL
+        </button>
+        <button id="btnRefreshCatalog" class="btn btn-ghost" title="Sync full catalog from Edinburgh DataShare">
+          ↻ Sync
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Workspace -->
+    <div class="workspace">
+      <!-- Left Sidebar -->
+      <aside class="sidebar">
+        <div class="sidebar-tabs">
+          <button class="sidebar-tab active" data-side="anatomy">
+            Anatomy <span class="badge" id="anatomyCountBadge">0</span>
+          </button>
+          <button class="sidebar-tab" data-side="catalog">
+            All Models <span class="badge" id="catalogCountBadge">0</span>
+          </button>
+        </div>
+
+        <!-- TAB 1: ANATOMY EXPLORER -->
+        <section class="sidebar-panel active" id="panelAnatomy">
+          <div class="panel-controls">
+            <input id="anatomySearch" type="search" class="input" placeholder="Search bones, muscles, organs, EMAPA..." />
+            <div class="timeline-box" style="padding:5px 7px;">
+              <div class="timeline-head" style="margin-bottom:4px;">
+                <span>Body Region</span>
+                <strong id="regionFilterLabel">Full Body</strong>
+              </div>
+              <div class="chip-row" id="bodyRegionChips">
+                <button class="chip active" data-region="all">Full Body</button>
+                <button class="chip" data-region="head">Head</button>
+                <button class="chip" data-region="thorax">Thorax</button>
+                <button class="chip" data-region="abdomen">Abdomen</button>
+                <button class="chip" data-region="forelimb">Forelimb</button>
+                <button class="chip" data-region="hindlimb">Hindlimb</button>
+                <button class="chip" data-region="tail_spine">Tail &amp; Spine</button>
+              </div>
+            </div>
+            <div class="chip-row" id="anatomyCategoryChips"></div>
+            <div class="mini-actions">
+              <button id="btnShowAll" class="btn-mini">Show Full Body</button>
+              <button id="btnHideAll" class="btn-mini">Hide All</button>
+              <button id="btnResetSolo" class="btn-mini">Clear Solo</button>
+            </div>
+          </div>
+
+          <div class="anatomy-list" id="anatomyList">
+            <div class="empty-state">Select a 3D model to inspect its anatomical structures.</div>
+          </div>
+        </section>
+
+        <!-- TAB 2: UNIFIED EMOUSEATLAS CATALOG -->
+        <section class="sidebar-panel" id="panelCatalog">
+          <div class="panel-controls">
+            <input id="catalogSearch" type="search" class="input" placeholder="Search EMA108, forelimb, hindlimb, kidney, Wnt..." />
+            <div class="chip-row" id="catalogCollectionChips">
+              <button class="chip active" data-col="all">All</button>
+              <button class="chip" data-col="adult_ct">Adult CT</button>
+              <button class="chip" data-col="early">Early</button>
+              <button class="chip" data-col="mid">Mid</button>
+              <button class="chip" data-col="late">Late</button>
+              <button class="chip" data-col="emage_opt">Wnt 3D Genes</button>
+              <button class="chip" data-col="ehistology">eHistology</button>
+              <button class="chip" data-col="histology">Sections</button>
+              <button class="chip" data-col="cached">Cached</button>
+            </div>
+
+            <!-- Theiler Stage Timeline Scrubber -->
+            <div class="timeline-box">
+              <div class="timeline-head">
+                <span>Theiler Stage Filter</span>
+                <strong id="stageFilterLabel">All Stages</strong>
+              </div>
+              <div class="stage-pills" id="stagePills"></div>
+            </div>
+          </div>
+
+          <div class="catalog-list" id="catalogList">
+            <div class="empty-state">Loading eMouseAtlas catalog...</div>
+          </div>
+        </section>
+      </aside>
+
+      <!-- Main Stage Area -->
+      <main class="stage mode-3d" id="stageArea">
+        <!-- PANE 0: WHOLE MOUSE HUB -->
+        <section class="pane pane-hub" id="paneHub">
+          <div class="hub-container" id="hubContainer"></div>
+        </section>
+
+        <!-- PANE 1: 3D VIEWPORT -->
+        <section class="pane pane-3d" id="pane3d">
+          <div id="threeContainer" class="three-container"></div>
+
+          <!-- Hover Tooltip -->
+          <div id="hoverTooltip" class="hover-tooltip hidden"></div>
+
+          <!-- Selected Structure Inspector Card (with live EMBL-EBI Ontology + EMAGE Gene Link!) -->
+          <div id="selectedCard" class="selected-card hidden">
+            <div class="selected-head">
+              <span class="swatch-lg" id="selSwatch"></span>
+              <div style="flex:1;min-width:0;">
+                <div class="sel-name" id="selName">—</div>
+                <div class="sel-meta" id="selMeta">—</div>
+              </div>
+              <button id="selClose" class="icon-btn" title="Clear selection">✕</button>
+            </div>
+            <div class="selected-controls">
+              <button id="selDissectBtn" class="btn-mini" title="Slice right through this organ and look inside">🔪 Open Inside</button>
+              <button id="selSoloBtn" class="btn-mini">Isolate</button>
+              <button id="selHideBtn" class="btn-mini">Hide</button>
+              <button id="selFocusBtn" class="btn-mini">Zoom</button>
+            </div>
+            <label class="slider-inline">
+              <span>Opacity</span>
+              <input id="selOpacity" type="range" min="0.05" max="1" step="0.05" value="1" />
+              <span id="selOpacityVal">100%</span>
+            </label>
+            <div id="selGlobalInfo" class="sel-global-info"></div>
+          </div>
+
+          <!-- Bottom Floating 3D Controls Dock -->
+          <div class="hud-dock">
+            <div class="hud-group">
+              <button class="hud-btn" data-cam="front" title="Front View">Front</button>
+              <button class="hud-btn" data-cam="back" title="Back / Dorsal View">Back</button>
+              <button class="hud-btn" data-cam="side" title="Side View">Side</button>
+              <button class="hud-btn" data-cam="top" title="Top View">Top</button>
+              <button class="hud-btn" data-cam="iso" title="Center &amp; Reset">Center</button>
+              <button class="hud-btn" id="btnAutoRotate" title="Toggle Auto-Rotate">↻ Spin</button>
+              <button class="hud-btn" id="btnToggle3DLabels" title="Click to cycle: 360° Camera-Facing Labels -> ALL Visible Labels -> Off">🏷️ Labels</button>
+              <button class="hud-btn hidden" id="btnSexToggle" title="Switch Adult Mouse Reproductive System between Male and Female">♂ Male</button>
+            </div>
+
+            <div class="hud-divider"></div>
+
+            <div class="hud-group">
+              <label class="hud-slider" title="Outer shell transparency (see bones &amp; muscles inside)">
+                <span>Shell</span>
+                <input id="shellOpacitySlider" type="range" min="0" max="1" step="0.05" value="0.22" />
+              </label>
+              <label class="hud-slider" title="Explode parts radially to inspect internal anatomy">
+                <span>Explode</span>
+                <input id="explodeSlider" type="range" min="0" max="1" step="0.02" value="0" />
+              </label>
+              <label class="hud-slider" title="Cross-section clipping slice to open inside any organ">
+                <span>Cut</span>
+                <select id="clipAxisSelect" class="mini-select">
+                  <option value="none">Off</option>
+                  <option value="z">Front/Back (Z)</option>
+                  <option value="x">Left/Right (X)</option>
+                  <option value="y">Top/Bottom (Y)</option>
+                </select>
+                <input id="clipSlider" type="range" min="-1" max="1" step="0.02" value="0" disabled />
+              </label>
+              <button class="hud-btn" id="btnDissectOpen" title="Slice open right through the center to look inside">🔪 Open Inside</button>
+              <button class="hud-btn" id="btnClipFlip" title="Flip which half of the cut organ is shown">⇄ Flip</button>
+              <button class="hud-btn" id="btnPeelLayer" title="Peel away the outermost layer to reveal deeper organs">🧅 Peel</button>
+            </div>
+
+            <div class="hud-divider"></div>
+
+            <div class="hud-group">
+              <select id="shadingSelect" class="mini-select" title="3D Rendering Style">
+                <option value="pbr">Solid PBR</option>
+                <option value="xray">X-Ray</option>
+                <option value="wireframe">Wireframe</option>
+              </select>
+              <button class="hud-btn" id="btnExportGLB" title="Export full 3D model as .GLB (Blender/Unity/AR)">⬇ .GLB</button>
+              <button class="hud-btn" id="btnSnapshot" title="Download PNG screenshot">📷</button>
+            </div>
+          </div>
+
+          <!-- 3D Status Overlay -->
+          <div id="viewer3dBanner" class="viewer-banner hidden"></div>
+        </section>
+
+        <!-- PANE 2: CLINICAL CT ATLAS & NIFTI MULTI-PLANAR SLICES -->
+        <section class="pane pane-slices" id="paneSlices">
+          <div class="slice-toolbar">
+            <div class="slice-title">
+              <strong>Clinical Mouse CT Atlas</strong>
+              <span id="niftiDimsBadge" class="badge">Not loaded</span>
+            </div>
+            <div class="slice-controls">
+              <button id="btnLoadNiftiNow" class="btn btn-accent btn-sm hidden">Load CT Volume</button>
+              <select id="ctWindowSelect" class="mini-select" title="Radiology CT Window Preset">
+                <option value="default">Window: Balanced</option>
+                <option value="soft">Soft Tissue</option>
+                <option value="bone">Bone / Skeleton</option>
+                <option value="lung">Lung / Air</option>
+                <option value="contrast">High Contrast</option>
+              </select>
+              <button id="btnCinePlay" class="btn-mini" title="Auto-scroll through CT slices">▶ Cine</button>
+              <button id="btnQuizMode" class="btn-mini" title="Interactive Anatomy Self-Test Quiz">🎓 Quiz</button>
+              <label class="ctrl-inline" title="Show IMAIOS-style anatomical callout labels on CT">
+                <input type="checkbox" id="chkSliceLabels" checked />
+                <span>Labels</span>
+              </label>
+              <label class="ctrl-inline" title="Show color-coded organ mask overlay">
+                <input type="checkbox" id="chkAnatomyOverlay" checked />
+                <span>Mask</span>
+              </label>
+              <label class="ctrl-inline">
+                <span>Alpha</span>
+                <input id="overlayOpacitySlider" type="range" min="0" max="1" step="0.05" value="0.45" />
+              </label>
+              <label class="ctrl-inline">
+                <span>Bright</span>
+                <input id="niftiBrightness" type="range" min="-0.5" max="0.5" step="0.02" value="0" />
+              </label>
+              <label class="ctrl-inline">
+                <span>Contrast</span>
+                <input id="niftiContrast" type="range" min="0.4" max="3.0" step="0.05" value="1.2" />
+              </label>
+            </div>
+          </div>
+
+          <!-- Interactive Anatomy Quiz Bar (shown when Quiz Mode is active) -->
+          <div id="quizBar" class="quiz-bar hidden">
+            <div class="quiz-head">
+              <div>
+                <strong>🎓 Anatomy Quiz Mode</strong> — Identify the highlighted organ on the CT &amp; 3D model:
+              </div>
+              <div style="display:flex;align-items:center;gap:8px;">
+                <span id="quizScoreBadge" class="badge">Score: 0 / 0</span>
+                <button id="btnQuizNext" class="btn-mini">Next Question →</button>
+                <button id="btnQuizClose" class="icon-btn" title="Exit Quiz">✕</button>
+              </div>
+            </div>
+            <div id="quizChoices" class="quiz-choices"></div>
+            <div id="quizFeedback" class="quiz-feedback"></div>
+          </div>
+
+          <div class="slice-readout" id="sliceReadout">
+            <span>Hover or click any organ on the CT slices, or scroll mouse wheel to navigate.</span>
+          </div>
+
+          <div class="slice-grid" id="sliceGrid">
+            <div class="slice-card" data-plane-card="axial">
+              <div class="slice-card-head">
+                <span class="plane-tag plane-axial">TRANSVERSE / AXIAL (Z)</span>
+                <div style="display:flex;align-items:center;gap:6px;">
+                  <span class="slice-idx" id="axialIdx">—</span>
+                  <button class="anat-btn btn-expand-plane" data-expand="axial" title="Maximize / Restore plane">⤢</button>
+                </div>
+              </div>
+              <div class="canvas-wrap"><canvas id="canvasAxial"></canvas></div>
+              <input id="sliderAxial" type="range" min="0" max="100" value="50" class="slice-slider" />
+            </div>
+
+            <div class="slice-card" data-plane-card="coronal">
+              <div class="slice-card-head">
+                <span class="plane-tag plane-coronal">DORSAL / CORONAL (Y)</span>
+                <div style="display:flex;align-items:center;gap:6px;">
+                  <span class="slice-idx" id="coronalIdx">—</span>
+                  <button class="anat-btn btn-expand-plane" data-expand="coronal" title="Maximize / Restore plane">⤢</button>
+                </div>
+              </div>
+              <div class="canvas-wrap"><canvas id="canvasCoronal"></canvas></div>
+              <input id="sliderCoronal" type="range" min="0" max="100" value="50" class="slice-slider" />
+            </div>
+
+            <div class="slice-card" data-plane-card="sagittal">
+              <div class="slice-card-head">
+                <span class="plane-tag plane-sagittal">SAGITTAL (X)</span>
+                <div style="display:flex;align-items:center;gap:6px;">
+                  <span class="slice-idx" id="sagittalIdx">—</span>
+                  <button class="anat-btn btn-expand-plane" data-expand="sagittal" title="Maximize / Restore plane">⤢</button>
+                </div>
+              </div>
+              <div class="canvas-wrap"><canvas id="canvasSagittal"></canvas></div>
+              <input id="sliderSagittal" type="range" min="0" max="100" value="50" class="slice-slider" />
+            </div>
+          </div>
+
+          <div id="niftiEmptyOverlay" class="nifti-overlay hidden">
+            <div class="nifti-overlay-card">
+              <h3 id="niftiOverlayTitle">NIfTI 3D Volume</h3>
+              <p id="niftiOverlayMsg">Click to load the full 3D reference scan and anatomy segmentation volume.</p>
+              <button id="btnOverlayLoadNifti" class="btn btn-accent">Load NIfTI Volume Now</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- PANE 3: HISTOLOGY & KAUFMAN PLATES -->
+        <section class="pane pane-histology" id="paneHistology">
+          <div class="hub-container" id="histologyContainer"></div>
+        </section>
+
+        <!-- PANE 4: GLOBAL GENE EXPRESSION HUB -->
+        <section class="pane pane-genes" id="paneGenes">
+          <div class="hub-container" id="genesContainer">
+            <div class="hub-hero">
+              <div>
+                <h2>Global Mouse Gene Expression Explorer</h2>
+                <p>Search any mouse gene or anatomical structure simultaneously across <strong>EMAGE (~32,600 assays, University of Edinburgh UK)</strong>, <strong>Allen Developing Mouse Brain Atlas (Seattle, USA)</strong>, and <strong>IMPC International Mouse Phenotyping Consortium (Global)</strong>.</p>
+              </div>
+              <div class="gene-search-bar">
+                <input id="geneSearchInput" type="search" class="input" placeholder="Enter mouse gene (e.g. Shh, Fgf8, Bmp4, Sox9, Pax6, Wnt3a, Tbx5)..." value="Shh" />
+                <button id="btnSearchGene" class="btn btn-accent">Search Global Banks</button>
+              </div>
+              <div class="gene-search-bar" style="margin-top:8px;">
+                <input id="anatomyGeneInput" type="search" class="input" placeholder="Or search EMAGE by organ/tissue (e.g. forelimb, hindlimb, heart, brain, kidney)..." />
+                <button id="btnSearchAnatomyGenes" class="btn btn-ghost">Find Genes in Organ</button>
+              </div>
+              <div class="chip-row" style="margin-top:10px;" id="quickGeneChips">
+                <span style="color:var(--text-2);font-size:11px;margin-right:4px;">Popular developmental genes:</span>
+                <button class="chip" data-gene="Shh">Shh</button>
+                <button class="chip" data-gene="Fgf8">Fgf8</button>
+                <button class="chip" data-gene="Bmp4">Bmp4</button>
+                <button class="chip" data-gene="Sox9">Sox9</button>
+                <button class="chip" data-gene="Pax6">Pax6</button>
+                <button class="chip" data-gene="Wnt3a">Wnt3a</button>
+                <button class="chip" data-gene="Tbx5">Tbx5 (Forelimb)</button>
+                <button class="chip" data-gene="Tbx4">Tbx4 (Hindlimb)</button>
+                <button class="chip" data-gene="Hoxd13">Hoxd13</button>
+                <button class="chip" data-gene="Hand1">Hand1 (Heart)</button>
+              </div>
+            </div>
+            <div id="geneResultsArea"></div>
+          </div>
+        </section>
+
+        <!-- PANE 5: GLOBAL DATA BANKS (ZENODO + WORLD ATLASES + ACTIVE DATASET INFO) -->
+        <section class="pane pane-global" id="paneGlobal">
+          <div class="hub-container">
+            <div class="hub-hero">
+              <div>
+                <h2>Global 3D Mouse Data Banks &amp; Open Repositories</h2>
+                <p>Live search across international open-science data banks (<strong>Zenodo / CERN</strong>, <strong>Edinburgh DataShare</strong>, <strong>Allen Institute</strong>, <strong>EMBL-EBI / IMPC</strong>, <strong>MGI Jackson Lab</strong>, <strong>HDBR</strong>, <strong>GenePaint</strong>).</p>
+              </div>
+              <div class="gene-search-bar">
+                <input id="zenodoSearchInput" type="search" class="input" placeholder="Search Zenodo worldwide (e.g. mouse embryo 3D, mouse micro-CT, eMouseAtlas STL)..." value="mouse embryo 3D" />
+                <button id="btnSearchZenodo" class="btn btn-accent">Search Zenodo Global</button>
+              </div>
+              <div class="chip-row" style="margin-top:8px;" id="quickZenodoChips">
+                <button class="chip" data-zq="mouse anatomy 3D">Mouse Anatomy 3D</button>
+                <button class="chip" data-zq="mouse embryo 3D">Mouse Embryo 3D</button>
+                <button class="chip" data-zq="mouse micro-CT anatomy">Mouse Micro-CT</button>
+                <button class="chip" data-zq="mouse brain 3D atlas">Mouse Brain 3D</button>
+                <button class="chip" data-zq="mouse limb 3D">Mouse Limb 3D</button>
+              </div>
+            </div>
+            <div id="zenodoResultsArea"></div>
+            <div id="infoContainer" class="info-container" style="margin-top:18px;"></div>
+          </div>
+        </section>
+
+        <!-- Global Download / Extraction Overlay -->
+        <div id="loadingOverlay" class="loading-overlay hidden">
+          <div class="loading-card">
+            <div class="spinner"></div>
+            <h3 id="loadingTitle">Downloading dataset from Edinburgh DataShare...</h3>
+            <p id="loadingMsg">Preparing...</p>
+            <div class="progress-track">
+              <div class="progress-fill" id="loadingBar" style="width: 5%"></div>
+            </div>
+            <div class="loading-pct" id="loadingPct">5%</div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Import Any DataShare URL Modal -->
+  <div id="importModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" id="importBackdrop"></div>
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3>Load Any Edinburgh DataShare Model</h3>
+        <button id="importClose" class="icon-btn">✕</button>
+      </div>
+      <p class="modal-desc">
+        Paste any <strong>datashare.ed.ac.uk/items/...</strong> URL or dataset UUID from the eMouseAtlas archive to download, extract 3D surfaces &amp; NIfTI volumes, and open it here.
+      </p>
+      <input
+        id="importUrlInput"
+        type="text"
+        class="input"
+        placeholder="https://datashare.ed.ac.uk/items/431e48dd-d970-47e0-ac82-ea799dc90bf3"
+      />
+      <label class="ctrl-inline" style="margin-top: 10px;">
+        <input type="checkbox" id="importIncludeNifti" />
+        <span>Also download large 3D NIfTI volumes (.nii) immediately</span>
+      </label>
+      <div id="importError" class="error-text hidden"></div>
+      <div class="modal-actions">
+        <button id="importCancel" class="btn btn-ghost">Cancel</button>
+        <button id="importSubmit" class="btn btn-accent">Download &amp; Open in 3D</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/app.js?v=27"></script>
+</body>
+</html>

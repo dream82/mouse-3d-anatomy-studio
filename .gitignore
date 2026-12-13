@@ -1,0 +1,21 @@
+# Python / macOS clutter
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.log
+
+# Exclude raw downloaded archives (5+ GB) & uncompressed TSV (we ship compressed .tsv.gz)
+data/digimouse_raw/
+data/emage_assays.tsv
+data/models/*
+
+# Explicitly keep our 8 Flagship Smooth 3D Mouse Models (~146 MB total)
+!data/models/00000000-0000-4000-8000-000000000001/
+!data/models/00000000-0000-4000-8000-000000000002/
+!data/models/00000000-0000-4000-8000-000000000003/
+!data/models/00000000-0000-4000-8000-000000000004/
+!data/models/00000000-0000-4000-8000-000000000005/
+!data/models/00000000-0000-4000-8000-000000000006/
+!data/models/00000000-0000-4000-8000-000000000007/
+!data/models/00000000-0000-4000-8000-000000000147/

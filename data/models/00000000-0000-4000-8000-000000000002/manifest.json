@@ -1,0 +1,882 @@
+{
+  "uuid": "00000000-0000-4000-8000-000000000002",
+  "loadedAt": "2026-12-13T15:20:34Z",
+  "item": {
+    "uuid": "00000000-0000-4000-8000-000000000002",
+    "title": "Adult Mouse Brain 3D & Slice Atlas (Allen Institute CCFv3, P56 C57BL/6J)",
+    "emaId": "ADULT-BRAIN",
+    "theilerStage": "ADULT",
+    "theilerNum": 28,
+    "age": "Adult P56",
+    "specimenType": "Adult Mouse Brain",
+    "collectionKey": "adult_ct",
+    "collectionLabel": "Allen Institute Adult Mouse Brain CCFv3",
+    "category": "3D Models",
+    "handle": "",
+    "handleUrl": "",
+    "doi": "https://doi.org/10.1016/j.cell.2020.04.007",
+    "datashareUrl": "https://portal.brain-map.org/",
+    "citation": "Wang, Q., Ding, S. L., Li, Y., Royall, J., Feng, D., Lesnar, P., ... & Ng, L. (2020). The Allen Mouse Brain Common Coordinate Framework: a 3D reference atlas. Cell, 181(4), 936-953.",
+    "abstract": "Official P56 Adult C57BL/6J Mouse Brain 3D Reference Atlas (Allen Institute for Brain Science CCFv3) featuring 26 segmented 3D brain structures (Isocortex, Hippocampus, Cerebellum, Thalamus, Hypothalamus, Striatum, Amygdala, Ventricles, Fiber Tracts, Midbrain, Pons, Medulla, Olfactory Bulb, Substantia Nigra, VTA, Motor/Sensory/Visual/Auditory Cortex) plus a real 100\u00b5m 3D two-photon serial tomography brain volume.",
+    "subjects": [
+      "Adult Mouse",
+      "CCFv3",
+      "Brain Atlas",
+      "3D Anatomy",
+      "Allen Institute"
+    ],
+    "creators": [
+      "Allen Institute for Brain Science (Seattle, USA)"
+    ],
+    "rights": "Allen Institute Open Access Terms of Use",
+    "featured": true
+  },
+  "domains": [
+    {
+      "index": 1,
+      "emapaId": "ABA:997",
+      "name": "Adult Whole Brain Shell (CCFv3)",
+      "rawLabel": "ABA:997 Adult Whole Brain Shell (CCFv3)",
+      "color": [
+        203,
+        213,
+        225
+      ],
+      "hex": "#cbd5e1",
+      "alpha": 1.0,
+      "category": "outer_shell"
+    },
+    {
+      "index": 2,
+      "emapaId": "ABA:315",
+      "name": "Isocortex (Neocortex)",
+      "rawLabel": "ABA:315 Isocortex (Neocortex)",
+      "color": [
+        56,
+        189,
+        248
+      ],
+      "hex": "#38bdf8",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 3,
+      "emapaId": "ABA:1089",
+      "name": "Hippocampal Formation (Hippocampus)",
+      "rawLabel": "ABA:1089 Hippocampal Formation (Hippocampus)",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 4,
+      "emapaId": "ABA:512",
+      "name": "Cerebellum",
+      "rawLabel": "ABA:512 Cerebellum",
+      "color": [
+        244,
+        114,
+        182
+      ],
+      "hex": "#f472b6",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 5,
+      "emapaId": "ABA:549",
+      "name": "Thalamus",
+      "rawLabel": "ABA:549 Thalamus",
+      "color": [
+        251,
+        146,
+        60
+      ],
+      "hex": "#fb923c",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 6,
+      "emapaId": "ABA:1097",
+      "name": "Hypothalamus",
+      "rawLabel": "ABA:1097 Hypothalamus",
+      "color": [
+        250,
+        204,
+        21
+      ],
+      "hex": "#facc15",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 7,
+      "emapaId": "ABA:672",
+      "name": "Caudoputamen (Striatum)",
+      "rawLabel": "ABA:672 Caudoputamen (Striatum)",
+      "color": [
+        167,
+        139,
+        250
+      ],
+      "hex": "#a78bfa",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 8,
+      "emapaId": "ABA:56",
+      "name": "Nucleus Accumbens",
+      "rawLabel": "ABA:56 Nucleus Accumbens",
+      "color": [
+        192,
+        132,
+        252
+      ],
+      "hex": "#c084fc",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 9,
+      "emapaId": "ABA:803",
+      "name": "Pallidum",
+      "rawLabel": "ABA:803 Pallidum",
+      "color": [
+        129,
+        140,
+        248
+      ],
+      "hex": "#818cf8",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 10,
+      "emapaId": "ABA:313",
+      "name": "Midbrain",
+      "rawLabel": "ABA:313 Midbrain",
+      "color": [
+        251,
+        113,
+        133
+      ],
+      "hex": "#fb7185",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 11,
+      "emapaId": "ABA:771",
+      "name": "Pons",
+      "rawLabel": "ABA:771 Pons",
+      "color": [
+        249,
+        115,
+        22
+      ],
+      "hex": "#f97316",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 12,
+      "emapaId": "ABA:354",
+      "name": "Medulla Oblongata",
+      "rawLabel": "ABA:354 Medulla Oblongata",
+      "color": [
+        236,
+        72,
+        153
+      ],
+      "hex": "#ec4899",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 13,
+      "emapaId": "ABA:507",
+      "name": "Main Olfactory Bulb",
+      "rawLabel": "ABA:507 Main Olfactory Bulb",
+      "color": [
+        45,
+        212,
+        191
+      ],
+      "hex": "#2dd4bf",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 14,
+      "emapaId": "ABA:703",
+      "name": "Cortical Subplate (Amygdala)",
+      "rawLabel": "ABA:703 Cortical Subplate (Amygdala)",
+      "color": [
+        232,
+        121,
+        249
+      ],
+      "hex": "#e879f9",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 15,
+      "emapaId": "ABA:73",
+      "name": "Ventricular Systems (Brain Ventricles)",
+      "rawLabel": "ABA:73 Ventricular Systems (Brain Ventricles)",
+      "color": [
+        34,
+        211,
+        238
+      ],
+      "hex": "#22d3ee",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 16,
+      "emapaId": "ABA:1009",
+      "name": "Fiber Tracts (Corpus Callosum)",
+      "rawLabel": "ABA:1009 Fiber Tracts (Corpus Callosum)",
+      "color": [
+        226,
+        232,
+        240
+      ],
+      "hex": "#e2e8f0",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 17,
+      "emapaId": "ABA:302",
+      "name": "Superior Colliculus",
+      "rawLabel": "ABA:302 Superior Colliculus",
+      "color": [
+        245,
+        158,
+        11
+      ],
+      "hex": "#f59e0b",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 18,
+      "emapaId": "ABA:4",
+      "name": "Inferior Colliculus",
+      "rawLabel": "ABA:4 Inferior Colliculus",
+      "color": [
+        239,
+        68,
+        68
+      ],
+      "hex": "#ef4444",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 19,
+      "emapaId": "ABA:381",
+      "name": "Substantia Nigra",
+      "rawLabel": "ABA:381 Substantia Nigra",
+      "color": [
+        99,
+        102,
+        241
+      ],
+      "hex": "#6366f1",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 20,
+      "emapaId": "ABA:749",
+      "name": "Ventral Tegmental Area (VTA)",
+      "rawLabel": "ABA:749 Ventral Tegmental Area (VTA)",
+      "color": [
+        20,
+        184,
+        166
+      ],
+      "hex": "#14b8a6",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 21,
+      "emapaId": "ABA:961",
+      "name": "Piriform Cortex",
+      "rawLabel": "ABA:961 Piriform Cortex",
+      "color": [
+        132,
+        204,
+        22
+      ],
+      "hex": "#84cc16",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 22,
+      "emapaId": "ABA:453",
+      "name": "Somatosensory Cortex",
+      "rawLabel": "ABA:453 Somatosensory Cortex",
+      "color": [
+        14,
+        165,
+        233
+      ],
+      "hex": "#0ea5e9",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 23,
+      "emapaId": "ABA:500",
+      "name": "Somatomotor Cortex",
+      "rawLabel": "ABA:500 Somatomotor Cortex",
+      "color": [
+        6,
+        182,
+        212
+      ],
+      "hex": "#06b6d4",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 24,
+      "emapaId": "ABA:669",
+      "name": "Visual Cortex",
+      "rawLabel": "ABA:669 Visual Cortex",
+      "color": [
+        16,
+        185,
+        129
+      ],
+      "hex": "#10b981",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 25,
+      "emapaId": "ABA:247",
+      "name": "Auditory Cortex",
+      "rawLabel": "ABA:247 Auditory Cortex",
+      "color": [
+        234,
+        179,
+        8
+      ],
+      "hex": "#eab308",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 26,
+      "emapaId": "ABA:31",
+      "name": "Anterior Cingulate Cortex",
+      "rawLabel": "ABA:31 Anterior Cingulate Cortex",
+      "color": [
+        244,
+        63,
+        94
+      ],
+      "hex": "#f43f5e",
+      "alpha": 1.0,
+      "category": "nervous"
+    }
+  ],
+  "meshes": [
+    {
+      "id": "allen_997",
+      "index": 1,
+      "emapaId": "ABA:997",
+      "name": "Adult Whole Brain Shell (CCFv3)",
+      "color": [
+        203,
+        213,
+        225
+      ],
+      "hex": "#cbd5e1",
+      "category": "outer_shell",
+      "file": "surfaces/allen_997_adult_whole_brain_shell_ccfv3.stl",
+      "filename": "allen_997_adult_whole_brain_shell_ccfv3.stl",
+      "sizeBytes": 126984,
+      "isOuterShell": true
+    },
+    {
+      "id": "allen_315",
+      "index": 2,
+      "emapaId": "ABA:315",
+      "name": "Isocortex (Neocortex)",
+      "color": [
+        56,
+        189,
+        248
+      ],
+      "hex": "#38bdf8",
+      "category": "nervous",
+      "file": "surfaces/allen_315_isocortex_neocortex.stl",
+      "filename": "allen_315_isocortex_neocortex.stl",
+      "sizeBytes": 76184,
+      "isOuterShell": false
+    },
+    {
+      "id": "allen_1089",
+      "index": 3,
+      "emapaId": "ABA:1089",
+      "name": "Hippocampal Formation (Hippocampus)",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "nervous",
+      "file": "surfaces/allen_1089_hippocampal_formation_hippocampus.stl",
+      "filename": "allen_1089_hippocampal_formation_hippocampus.stl",
+      "sizeBytes": 73684,
+      "isOuterShell": false
+    },
+    {
+      "id": "allen_512",
+      "index": 4,
+      "emapaId": "ABA:512",
+      "name": "Cerebellum",
+      "color": [
+        244,
+        114,
+        182
+      ],
+      "hex": "#f472b6",
+      "category": "nervous",
+      "file": "surfaces/allen_512_cerebellum.stl",
+      "filename": "allen_512_cerebellum.stl",
+      "sizeBytes": 90684,
+      "isOuterShell": false
+    },
+    {
+      "id": "allen_549",
+      "index": 5,
+      "emapaId": "ABA:549",
+      "name": "Thalamus",
+      "color": [
+        251,
+        146,
+        60
+      ],
+      "hex": "#fb923c",
+      "category": "nervous",
+      "file": "surfaces/allen_549_thalamus.stl",
+      "filename": "allen_549_thalamus.stl",
+      "sizeBytes": 208484,
+      "isOuterShell": false
+    },
+    {
+      "id": "allen_1097",
+      "index": 6,
+      "emapaId": "ABA:1097",
+      "name": "Hypothalamus",
+      "color": [
+        250,
+        204,
+        21
+      ],
+      "hex": "#facc15",
+      "category": "nervous",
+      "file": "surfaces/allen_1097_hypothalamus.stl",
+      "filename": "allen_1097_hypothalamus.stl",
+      "sizeBytes": 250134,
+      "isOuterShell": false
+    },
+    {
+      "id": "allen_672",
+      "index": 7,
+      "emapaId": "ABA:672",
+      "name": "Caudoputamen (Striatum)",
+      "color": [
+        167,
+        139,
+        250
+      ],
+      "hex": "#a78bfa",
+      "category": "nervous",
+      "file": "surfaces/allen_672_caudoputamen_striatum.stl",
+      "filename": "allen_672_caudoputamen_striatum.stl",
+      "sizeBytes": 125434,
+      "isOuterShell": false
+    },
+    {
+      "id": "allen_56",
+      "index": 8,
+      "emapaId": "ABA:56",
+      "name": "Nucleus Accumbens",
+      "color": [
+        192,
+        132,
+        252
+      ],
+      "hex": "#c084fc",
+      "category": "nervous",
+      "file": "surfaces/allen_56_nucleus_accumbens.stl",
+      "filename": "allen_56_nucleus_accumbens.stl",
+      "sizeBytes": 189034,
+      "isOuterShell": false
+    },
+    {
+      "id": "allen_803",
+      "index": 9,
+      "emapaId": "ABA:803",
+      "name": "Pallidum",
+      "color": [
+        129,
+        140,
+        248
+      ],
+      "hex": "#818cf8",
+      "category": "nervous",
+      "file": "surfaces/allen_803_pallidum.stl",
+      "filename": "allen_803_pallidum.stl",
+      "sizeBytes": 175834,
+      "isOuterShell": false
+    },
+    {
+      "id": "allen_313",
+      "index": 10,
+      "emapaId": "ABA:313",
+      "name": "Midbrain",
+      "color": [
+        251,
+        113,
+        133
+      ],
+      "hex": "#fb7185",
+      "category": "nervous",
+      "file": "surfaces/allen_313_midbrain.stl",
+      "filename": "allen_313_midbrain.stl",
+      "sizeBytes": 277634,
+      "isOuterShell": false
+    },
+    {
+      "id": "allen_771",
+      "index": 11,
+      "emapaId": "ABA:771",
+      "name": "Pons",
+      "color": [
+        249,
+        115,
+        22
+      ],
+      "hex": "#f97316",
+      "category": "nervous",
+      "file": "surfaces/allen_771_pons.stl",
+      "filename": "allen_771_pons.stl",
+      "sizeBytes": 236234,
+      "isOuterShell": false
+    },
+    {
+      "id": "allen_354",
+      "index": 12,
+      "emapaId": "ABA:354",
+      "name": "Medulla Oblongata",
+      "color": [
+        236,
+        72,
+        153
+      ],
+      "hex": "#ec4899",
+      "category": "nervous",
+      "file": "surfaces/allen_354_medulla_oblongata.stl",
+      "filename": "allen_354_medulla_oblongata.stl",
+      "sizeBytes": 205334,
+      "isOuterShell": false
+    },
+    {
+      "id": "allen_507",
+      "index": 13,
+      "emapaId": "ABA:507",
+      "name": "Main Olfactory Bulb",
+      "color": [
+        45,
+        212,
+        191
+      ],
+      "hex": "#2dd4bf",
+      "category": "nervous",
+      "file": "surfaces/allen_507_main_olfactory_bulb.stl",
+      "filename": "allen_507_main_olfactory_bulb.stl",
+      "sizeBytes": 343984,
+      "isOuterShell": false
+    },
+    {
+      "id": "allen_703",
+      "index": 14,
+      "emapaId": "ABA:703",
+      "name": "Cortical Subplate (Amygdala)",
+      "color": [
+        232,
+        121,
+        249
+      ],
+      "hex": "#e879f9",
+      "category": "nervous",
+      "file": "surfaces/allen_703_cortical_subplate_amygdala.stl",
+      "filename": "allen_703_cortical_subplate_amygdala.stl",
+      "sizeBytes": 102534,
+      "isOuterShell": false
+    },
+    {
+      "id": "allen_73",
+      "index": 15,
+      "emapaId": "ABA:73",
+      "name": "Ventricular Systems (Brain Ventricles)",
+      "color": [
+        34,
+        211,
+        238
+      ],
+      "hex": "#22d3ee",
+      "category": "nervous",
+      "file": "surfaces/allen_73_ventricular_systems_brain_ventricles.stl",
+      "filename": "allen_73_ventricular_systems_brain_ventricles.stl",
+      "sizeBytes": 100184,
+      "isOuterShell": false
+    },
+    {
+      "id": "allen_1009",
+      "index": 16,
+      "emapaId": "ABA:1009",
+      "name": "Fiber Tracts (Corpus Callosum)",
+      "color": [
+        226,
+        232,
+        240
+      ],
+      "hex": "#e2e8f0",
+      "category": "nervous",
+      "file": "surfaces/allen_1009_fiber_tracts_corpus_callosum.stl",
+      "filename": "allen_1009_fiber_tracts_corpus_callosum.stl",
+      "sizeBytes": 78234,
+      "isOuterShell": false
+    },
+    {
+      "id": "allen_302",
+      "index": 17,
+      "emapaId": "ABA:302",
+      "name": "Superior Colliculus",
+      "color": [
+        245,
+        158,
+        11
+      ],
+      "hex": "#f59e0b",
+      "category": "nervous",
+      "file": "surfaces/allen_302_superior_colliculus.stl",
+      "filename": "allen_302_superior_colliculus.stl",
+      "sizeBytes": 176084,
+      "isOuterShell": false
+    },
+    {
+      "id": "allen_4",
+      "index": 18,
+      "emapaId": "ABA:4",
+      "name": "Inferior Colliculus",
+      "color": [
+        239,
+        68,
+        68
+      ],
+      "hex": "#ef4444",
+      "category": "nervous",
+      "file": "surfaces/allen_4_inferior_colliculus.stl",
+      "filename": "allen_4_inferior_colliculus.stl",
+      "sizeBytes": 204584,
+      "isOuterShell": false
+    },
+    {
+      "id": "allen_381",
+      "index": 19,
+      "emapaId": "ABA:381",
+      "name": "Substantia Nigra",
+      "color": [
+        99,
+        102,
+        241
+      ],
+      "hex": "#6366f1",
+      "category": "nervous",
+      "file": "surfaces/allen_381_substantia_nigra.stl",
+      "filename": "allen_381_substantia_nigra.stl",
+      "sizeBytes": 137384,
+      "isOuterShell": false
+    },
+    {
+      "id": "allen_749",
+      "index": 20,
+      "emapaId": "ABA:749",
+      "name": "Ventral Tegmental Area (VTA)",
+      "color": [
+        20,
+        184,
+        166
+      ],
+      "hex": "#14b8a6",
+      "category": "nervous",
+      "file": "surfaces/allen_749_ventral_tegmental_area_vta.stl",
+      "filename": "allen_749_ventral_tegmental_area_vta.stl",
+      "sizeBytes": 66284,
+      "isOuterShell": false
+    },
+    {
+      "id": "allen_961",
+      "index": 21,
+      "emapaId": "ABA:961",
+      "name": "Piriform Cortex",
+      "color": [
+        132,
+        204,
+        22
+      ],
+      "hex": "#84cc16",
+      "category": "nervous",
+      "file": "surfaces/allen_961_piriform_cortex.stl",
+      "filename": "allen_961_piriform_cortex.stl",
+      "sizeBytes": 84384,
+      "isOuterShell": false
+    },
+    {
+      "id": "allen_453",
+      "index": 22,
+      "emapaId": "ABA:453",
+      "name": "Somatosensory Cortex",
+      "color": [
+        14,
+        165,
+        233
+      ],
+      "hex": "#0ea5e9",
+      "category": "nervous",
+      "file": "surfaces/allen_453_somatosensory_cortex.stl",
+      "filename": "allen_453_somatosensory_cortex.stl",
+      "sizeBytes": 79284,
+      "isOuterShell": false
+    },
+    {
+      "id": "allen_500",
+      "index": 23,
+      "emapaId": "ABA:500",
+      "name": "Somatomotor Cortex",
+      "color": [
+        6,
+        182,
+        212
+      ],
+      "hex": "#06b6d4",
+      "category": "nervous",
+      "file": "surfaces/allen_500_somatomotor_cortex.stl",
+      "filename": "allen_500_somatomotor_cortex.stl",
+      "sizeBytes": 145634,
+      "isOuterShell": false
+    },
+    {
+      "id": "allen_669",
+      "index": 24,
+      "emapaId": "ABA:669",
+      "name": "Visual Cortex",
+      "color": [
+        16,
+        185,
+        129
+      ],
+      "hex": "#10b981",
+      "category": "nervous",
+      "file": "surfaces/allen_669_visual_cortex.stl",
+      "filename": "allen_669_visual_cortex.stl",
+      "sizeBytes": 85834,
+      "isOuterShell": false
+    },
+    {
+      "id": "allen_247",
+      "index": 25,
+      "emapaId": "ABA:247",
+      "name": "Auditory Cortex",
+      "color": [
+        234,
+        179,
+        8
+      ],
+      "hex": "#eab308",
+      "category": "nervous",
+      "file": "surfaces/allen_247_auditory_cortex.stl",
+      "filename": "allen_247_auditory_cortex.stl",
+      "sizeBytes": 68384,
+      "isOuterShell": false
+    },
+    {
+      "id": "allen_31",
+      "index": 26,
+      "emapaId": "ABA:31",
+      "name": "Anterior Cingulate Cortex",
+      "color": [
+        244,
+        63,
+        94
+      ],
+      "hex": "#f43f5e",
+      "category": "nervous",
+      "file": "surfaces/allen_31_anterior_cingulate_cortex.stl",
+      "filename": "allen_31_anterior_cingulate_cortex.stl",
+      "sizeBytes": 234734,
+      "isOuterShell": false
+    }
+  ],
+  "meshCount": 26,
+  "nifti": {
+    "reference": {
+      "file": "allen_adult_brain_100um_reference.nii",
+      "sizeBytes": 1204192
+    },
+    "anatomy": null,
+    "others": []
+  },
+  "availableNifti": [
+    {
+      "name": "allen_adult_brain_100um_reference.nii",
+      "sizeBytes": 1204192,
+      "url": "https://download.alleninstitute.org/informatics-archive/current-release/mouse_ccf/average_template/average_template_100.nrrd"
+    }
+  ],
+  "texts": {
+    "modelInfo": "Allen Institute Adult Mouse Brain Common Coordinate Framework v3 (P56 C57BL/6J Adult Mouse)\n\nContains 26 major segmented adult brain structures in 3D plus the 100\u00b5m 3D serial two-photon tomography brain volume.",
+    "citation": "Wang, Q., Ding, S. L., Li, Y., Royall, J., Feng, D., Lesnar, P., ... & Ng, L. (2020). The Allen Mouse Brain Common Coordinate Framework: a 3D reference atlas. Cell, 181(4), 936-953.",
+    "readme": "Downloaded directly from Allen Institute open-access S3 archive (download.alleninstitute.org).",
+    "url": "https://portal.brain-map.org/"
+  },
+  "thumbnail": "",
+  "images": [],
+  "pdfs": [],
+  "allBitstreams": [
+    {
+      "name": "average_template_100.nrrd (Adult Mouse Brain 3D Volume)",
+      "sizeBytes": 749680,
+      "url": "https://download.alleninstitute.org/informatics-archive/current-release/mouse_ccf/average_template/average_template_100.nrrd"
+    },
+    {
+      "name": "CCFv3 Structure Meshes (26 3D Brain Regions)",
+      "sizeBytes": 3943184,
+      "url": "https://download.alleninstitute.org/informatics-archive/current-release/mouse_ccf/annotation/ccf_2017/structure_meshes/"
+    }
+  ],
+  "skippedFiles": []
+}

@@ -1,0 +1,6971 @@
+{
+  "uuid": "00000000-0000-4000-8000-000000000147",
+  "loadedAt": "2026-12-13T22:32:58Z",
+  "item": {
+    "uuid": "00000000-0000-4000-8000-000000000147",
+    "title": "Complete Smooth Full-Body Mouse (EMA147 + Forelimbs + Hindlimbs + Kidneys + Heart Chambers)",
+    "emaId": "FULL-MOUSE",
+    "theilerStage": "TS23",
+    "theilerNum": 23,
+    "age": "E14.5\u2013E15.0",
+    "specimenType": "Complete Smooth Full Mouse",
+    "collectionKey": "late",
+    "collectionLabel": "Unified Smooth Full-Body Mouse Atlas",
+    "category": "3D Models",
+    "handle": "10283/2808",
+    "handleUrl": "https://hdl.handle.net/10283/2808",
+    "doi": "https://doi.org/10.7488/ds/2159",
+    "datashareUrl": "https://datashare.ed.ac.uk/handle/10283/821",
+    "citation": "Combined open-access eMouseAtlas 3D reconstructions (CC BY 4.0): EMA147 Whole Mouse (TS23) + EMA108 Forelimb (TS23) + EMA109 Hindlimb (TS23) + EMA103 Kidney (TS25) + EMA102 Heart Chambers & Valves (TS26). University of Edinburgh.",
+    "abstract": "100% smooth, gap-free unified full-body mouse anatomy (340 3D structures inside ONE mouse body): EMA147 smooth whole body (77 organs) with EMA108 Forelimb muscles & hand bones aligned to both shoulders, EMA109 Hindlimb muscles & foot bones aligned to both hips, EMA103 29 microscopic kidney tubules fitted inside both kidneys, and smooth Heart Chambers & all 4 Heart Valves fitted inside the heart.",
+    "subjects": [
+      "Complete Mouse",
+      "3D Anatomy",
+      "Forelimb",
+      "Hindlimb",
+      "Kidney",
+      "Heart Chambers",
+      "Smooth 3D"
+    ],
+    "creators": [
+      "eMouseAtlas Project (University of Edinburgh)"
+    ],
+    "rights": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+    "featured": true
+  },
+  "domains": [
+    {
+      "index": 1,
+      "emapaId": "EMAPA:18010",
+      "name": "rib",
+      "rawLabel": "EMAPA:18010 rib",
+      "color": [
+        229,
+        102,
+        229
+      ],
+      "hex": "#e566e5",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 2,
+      "emapaId": "EMAPA:25135",
+      "name": "masseter",
+      "rawLabel": "EMAPA:25135 masseter",
+      "color": [
+        178,
+        178,
+        102
+      ],
+      "hex": "#b2b266",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 3,
+      "emapaId": "EMAPA:25765",
+      "name": "mouse",
+      "rawLabel": "EMAPA:25765 mouse",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "hex": "#00ff00",
+      "alpha": 1.0,
+      "category": "other"
+    },
+    {
+      "index": 4,
+      "emapaId": "EMAPA:17670",
+      "name": "nasopharynx",
+      "rawLabel": "EMAPA:17670 nasopharynx",
+      "color": [
+        76,
+        204,
+        204
+      ],
+      "hex": "#4ccccc",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 5,
+      "emapaId": "EMAPA:19209",
+      "name": "brown fat",
+      "rawLabel": "EMAPA:19209 brown fat",
+      "color": [
+        76,
+        255,
+        76
+      ],
+      "hex": "#4cff4c",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 6,
+      "emapaId": "EMAPA:28601",
+      "name": "urothelium of bladder",
+      "rawLabel": "EMAPA:28601 urothelium of bladder",
+      "color": [
+        76,
+        178,
+        178
+      ],
+      "hex": "#4cb2b2",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 7,
+      "emapaId": "EMAPA:16057",
+      "name": "Reichert's membrane",
+      "rawLabel": "EMAPA:16057 Reichert's membrane",
+      "color": [
+        255,
+        255,
+        0
+      ],
+      "hex": "#ffff00",
+      "alpha": 1.0,
+      "category": "embryonic"
+    },
+    {
+      "index": 8,
+      "emapaId": "EMAPA:17701",
+      "name": "diaphragm",
+      "rawLabel": "EMAPA:17701 diaphragm",
+      "color": [
+        255,
+        153,
+        0
+      ],
+      "hex": "#ff9900",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 9,
+      "emapaId": "EMAPA:19103",
+      "name": "radius",
+      "rawLabel": "EMAPA:19103 radius",
+      "color": [
+        0,
+        204,
+        127
+      ],
+      "hex": "#00cc7f",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 10,
+      "emapaId": "EMAPA:19104",
+      "name": "ulna",
+      "rawLabel": "EMAPA:19104 ulna",
+      "color": [
+        127,
+        0,
+        127
+      ],
+      "hex": "#7f007f",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 11,
+      "emapaId": "EMAPA:19106",
+      "name": "humerus",
+      "rawLabel": "EMAPA:19106 humerus",
+      "color": [
+        0,
+        127,
+        127
+      ],
+      "hex": "#007f7f",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 12,
+      "emapaId": "EMAPA:19134",
+      "name": "calcaneus",
+      "rawLabel": "EMAPA:19134 calcaneus",
+      "color": [
+        128,
+        128,
+        0
+      ],
+      "hex": "#808000",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 13,
+      "emapaId": "EMAPA:19141",
+      "name": "fibula",
+      "rawLabel": "EMAPA:19141 fibula",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 14,
+      "emapaId": "EMAPA:19142",
+      "name": "tibia",
+      "rawLabel": "EMAPA:19142 tibia",
+      "color": [
+        51,
+        178,
+        51
+      ],
+      "hex": "#33b233",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 15,
+      "emapaId": "EMAPA:19143",
+      "name": "femur",
+      "rawLabel": "EMAPA:19143 femur",
+      "color": [
+        204,
+        76,
+        204
+      ],
+      "hex": "#cc4ccc",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 16,
+      "emapaId": "EMAPA:16098",
+      "name": "head mesenchyme",
+      "rawLabel": "EMAPA:16098 head mesenchyme",
+      "color": [
+        178,
+        153,
+        25
+      ],
+      "hex": "#b29919",
+      "alpha": 1.0,
+      "category": "embryonic"
+    },
+    {
+      "index": 17,
+      "emapaId": "EMAPA:18426",
+      "name": "adrenal gland",
+      "rawLabel": "EMAPA:18426 adrenal gland",
+      "color": [
+        255,
+        25,
+        51
+      ],
+      "hex": "#ff1933",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 18,
+      "emapaId": "EMAPA:18535",
+      "name": "spleen primordium",
+      "rawLabel": "EMAPA:18535 spleen primordium",
+      "color": [
+        76,
+        255,
+        76
+      ],
+      "hex": "#4cff4c",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 19,
+      "emapaId": "EMAPA:16247",
+      "name": "gut",
+      "rawLabel": "EMAPA:16247 gut",
+      "color": [
+        76,
+        204,
+        204
+      ],
+      "hex": "#4ccccc",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 20,
+      "emapaId": "EMAPA:17503",
+      "name": "pancreas",
+      "rawLabel": "EMAPA:17503 pancreas",
+      "color": [
+        76,
+        25,
+        204
+      ],
+      "hex": "#4c19cc",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 21,
+      "emapaId": "EMAPA:16896",
+      "name": "diencephalon",
+      "rawLabel": "EMAPA:16896 diencephalon",
+      "color": [
+        51,
+        127,
+        76
+      ],
+      "hex": "#337f4c",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 22,
+      "emapaId": "EMAPA:35998",
+      "name": "pituitary gland",
+      "rawLabel": "EMAPA:35998 pituitary gland",
+      "color": [
+        178,
+        229,
+        102
+      ],
+      "hex": "#b2e566",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 23,
+      "emapaId": "EMAPA:17525",
+      "name": "skin",
+      "rawLabel": "EMAPA:17525 skin",
+      "color": [
+        255,
+        25,
+        51
+      ],
+      "hex": "#ff1933",
+      "alpha": 1.0,
+      "category": "embryonic"
+    },
+    {
+      "index": 24,
+      "emapaId": "EMAPA:32718",
+      "name": "diencephalon mantle layer",
+      "rawLabel": "EMAPA:32718 diencephalon mantle layer",
+      "color": [
+        222,
+        184,
+        135
+      ],
+      "hex": "#deb887",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 25,
+      "emapaId": "EMAPA:32710",
+      "name": "diencephalon ventricular layer",
+      "rawLabel": "EMAPA:32710 diencephalon ventricular layer",
+      "color": [
+        220,
+        20,
+        60
+      ],
+      "hex": "#dc143c",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 26,
+      "emapaId": "EMAPA:18544",
+      "name": "pineal primordium",
+      "rawLabel": "EMAPA:18544 pineal primordium",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 27,
+      "emapaId": "EMAPA:17544",
+      "name": "cerebral cortex",
+      "rawLabel": "EMAPA:17544 cerebral cortex",
+      "color": [
+        204,
+        0,
+        0
+      ],
+      "hex": "#cc0000",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 28,
+      "emapaId": "EMAPA:17550",
+      "name": "medulla oblongata",
+      "rawLabel": "EMAPA:17550 medulla oblongata",
+      "color": [
+        178,
+        204,
+        229
+      ],
+      "hex": "#b2cce5",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 29,
+      "emapaId": "EMAPA:17787",
+      "name": "cerebellum",
+      "rawLabel": "EMAPA:17787 cerebellum",
+      "color": [
+        0,
+        178,
+        255
+      ],
+      "hex": "#00b2ff",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 30,
+      "emapaId": "EMAPA:17563",
+      "name": "pons",
+      "rawLabel": "EMAPA:17563 pons",
+      "color": [
+        0,
+        127,
+        127
+      ],
+      "hex": "#007f7f",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 31,
+      "emapaId": "EMAPA:16974",
+      "name": "midbrain",
+      "rawLabel": "EMAPA:16974 midbrain",
+      "color": [
+        0,
+        204,
+        127
+      ],
+      "hex": "#00cc7f",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 32,
+      "emapaId": "EMAPA:16978",
+      "name": "midbrain marginal layer",
+      "rawLabel": "EMAPA:16978 midbrain marginal layer",
+      "color": [
+        188,
+        143,
+        143
+      ],
+      "hex": "#bc8f8f",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 33,
+      "emapaId": "EMAPA:16797",
+      "name": "trigeminal V ganglion",
+      "rawLabel": "EMAPA:16797 trigeminal V ganglion",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 34,
+      "emapaId": "EMAPA:17576",
+      "name": "trigeminal V nerve",
+      "rawLabel": "EMAPA:17576 trigeminal V nerve",
+      "color": [
+        51,
+        178,
+        51
+      ],
+      "hex": "#33b233",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 35,
+      "emapaId": "EMAPA:17577",
+      "name": "spinal cord",
+      "rawLabel": "EMAPA:17577 spinal cord",
+      "color": [
+        204,
+        76,
+        204
+      ],
+      "hex": "#cc4ccc",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 36,
+      "emapaId": "EMAPA:16668",
+      "name": "dorsal root ganglion",
+      "rawLabel": "EMAPA:16668 dorsal root ganglion",
+      "color": [
+        178,
+        153,
+        25
+      ],
+      "hex": "#b29919",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 37,
+      "emapaId": "EMAPA:17824",
+      "name": "ossicle",
+      "rawLabel": "EMAPA:17824 ossicle",
+      "color": [
+        255,
+        51,
+        178
+      ],
+      "hex": "#ff33b2",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 38,
+      "emapaId": "EMAPA:17161",
+      "name": "cornea",
+      "rawLabel": "EMAPA:17161 cornea",
+      "color": [
+        51,
+        51,
+        76
+      ],
+      "hex": "#33334c",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 39,
+      "emapaId": "EMAPA:16678",
+      "name": "optic stalk",
+      "rawLabel": "EMAPA:16678 optic stalk",
+      "color": [
+        204,
+        153,
+        76
+      ],
+      "hex": "#cc994c",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 40,
+      "emapaId": "EMAPA:17302",
+      "name": "hyaloid cavity",
+      "rawLabel": "EMAPA:17302 hyaloid cavity",
+      "color": [
+        76,
+        229,
+        76
+      ],
+      "hex": "#4ce54c",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 41,
+      "emapaId": "EMAPA:17838",
+      "name": "lens",
+      "rawLabel": "EMAPA:17838 lens",
+      "color": [
+        76,
+        178,
+        153
+      ],
+      "hex": "#4cb299",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 42,
+      "emapaId": "EMAPA:17167",
+      "name": "perioptic mesenchyme",
+      "rawLabel": "EMAPA:17167 perioptic mesenchyme",
+      "color": [
+        51,
+        178,
+        178
+      ],
+      "hex": "#33b2b2",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 43,
+      "emapaId": "EMAPA:18590",
+      "name": "neural retina",
+      "rawLabel": "EMAPA:18590 neural retina",
+      "color": [
+        25,
+        76,
+        76
+      ],
+      "hex": "#194c4c",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 44,
+      "emapaId": "EMAPA:17172",
+      "name": "pigmented retinal epithelium",
+      "rawLabel": "EMAPA:17172 pigmented retinal epithelium",
+      "color": [
+        76,
+        178,
+        178
+      ],
+      "hex": "#4cb2b2",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 45,
+      "emapaId": "EMAPA:17852",
+      "name": "nasal capsule",
+      "rawLabel": "EMAPA:17852 nasal capsule",
+      "color": [
+        76,
+        25,
+        204
+      ],
+      "hex": "#4c19cc",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 46,
+      "emapaId": "EMAPA:17608",
+      "name": "nasal septum",
+      "rawLabel": "EMAPA:17608 nasal septum",
+      "color": [
+        127,
+        204,
+        153
+      ],
+      "hex": "#7fcc99",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 47,
+      "emapaId": "EMAPA:18601",
+      "name": "aorta",
+      "rawLabel": "EMAPA:18601 aorta",
+      "color": [
+        127,
+        255,
+        127
+      ],
+      "hex": "#7fff7f",
+      "alpha": 1.0,
+      "category": "cardiovascular"
+    },
+    {
+      "index": 48,
+      "emapaId": "EMAPA:17307",
+      "name": "basilar artery",
+      "rawLabel": "EMAPA:17307 basilar artery",
+      "color": [
+        25,
+        135,
+        25
+      ],
+      "hex": "#198719",
+      "alpha": 1.0,
+      "category": "cardiovascular"
+    },
+    {
+      "index": 49,
+      "emapaId": "EMAPA:16105",
+      "name": "heart",
+      "rawLabel": "EMAPA:16105 heart",
+      "color": [
+        229,
+        102,
+        229
+      ],
+      "hex": "#e566e5",
+      "alpha": 1.0,
+      "category": "cardiovascular"
+    },
+    {
+      "index": 50,
+      "emapaId": "EMAPA:18415",
+      "name": "vena cava",
+      "rawLabel": "EMAPA:18415 vena cava",
+      "color": [
+        229,
+        229,
+        225
+      ],
+      "hex": "#e5e5e1",
+      "alpha": 1.0,
+      "category": "cardiovascular"
+    },
+    {
+      "index": 51,
+      "emapaId": "EMAPA:16706",
+      "name": "pharynx",
+      "rawLabel": "EMAPA:16706 pharynx",
+      "color": [
+        127,
+        204,
+        153
+      ],
+      "hex": "#7fcc99",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 52,
+      "emapaId": "EMAPA:16833",
+      "name": "esophagus",
+      "rawLabel": "EMAPA:16833 esophagus",
+      "color": [
+        255,
+        255,
+        178
+      ],
+      "hex": "#ffffb2",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 53,
+      "emapaId": "EMAPA:17185",
+      "name": "tongue",
+      "rawLabel": "EMAPA:17185 tongue",
+      "color": [
+        255,
+        51,
+        178
+      ],
+      "hex": "#ff33b2",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 54,
+      "emapaId": "EMAPA:17021",
+      "name": "stomach",
+      "rawLabel": "EMAPA:17021 stomach",
+      "color": [
+        51,
+        51,
+        76
+      ],
+      "hex": "#33334c",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 55,
+      "emapaId": "EMAPA:17023",
+      "name": "stomach epithelium",
+      "rawLabel": "EMAPA:17023 stomach epithelium",
+      "color": [
+        255,
+        255,
+        0
+      ],
+      "hex": "#ffff00",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 56,
+      "emapaId": "EMAPA:18290",
+      "name": "mandible",
+      "rawLabel": "EMAPA:18290 mandible",
+      "color": [
+        76,
+        229,
+        76
+      ],
+      "hex": "#4ce54c",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 57,
+      "emapaId": "EMAPA:17635",
+      "name": "Meckel's cartilage",
+      "rawLabel": "EMAPA:17635 Meckel's cartilage",
+      "color": [
+        76,
+        178,
+        153
+      ],
+      "hex": "#4cb299",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 58,
+      "emapaId": "EMAPA:17639",
+      "name": "maxilla",
+      "rawLabel": "EMAPA:17639 maxilla",
+      "color": [
+        51,
+        178,
+        178
+      ],
+      "hex": "#33b2b2",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 59,
+      "emapaId": "EMAPA:16846",
+      "name": "liver",
+      "rawLabel": "EMAPA:16846 liver",
+      "color": [
+        25,
+        135,
+        25
+      ],
+      "hex": "#198719",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 60,
+      "emapaId": "EMAPA:18321",
+      "name": "bladder",
+      "rawLabel": "EMAPA:18321 bladder",
+      "color": [
+        25,
+        76,
+        76
+      ],
+      "hex": "#194c4c",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 61,
+      "emapaId": "EMAPA:17373",
+      "name": "metanephros",
+      "rawLabel": "EMAPA:17373 metanephros",
+      "color": [
+        127,
+        255,
+        127
+      ],
+      "hex": "#7fff7f",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 62,
+      "emapaId": "EMAPA:18328",
+      "name": "Mullerian tubercle",
+      "rawLabel": "EMAPA:18328 Mullerian tubercle",
+      "color": [
+        229,
+        102,
+        229
+      ],
+      "hex": "#e566e5",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 63,
+      "emapaId": "EMAPA:17962",
+      "name": "ovary",
+      "rawLabel": "EMAPA:17962 ovary",
+      "color": [
+        229,
+        229,
+        225
+      ],
+      "hex": "#e5e5e1",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 64,
+      "emapaId": "EMAPA:16728",
+      "name": "lung",
+      "rawLabel": "EMAPA:16728 lung",
+      "color": [
+        178,
+        178,
+        102
+      ],
+      "hex": "#b2b266",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 65,
+      "emapaId": "EMAPA:16849",
+      "name": "main bronchus",
+      "rawLabel": "EMAPA:16849 main bronchus",
+      "color": [
+        255,
+        153,
+        0
+      ],
+      "hex": "#ff9900",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 66,
+      "emapaId": "EMAPA:32740",
+      "name": "vertebra",
+      "rawLabel": "EMAPA:32740 vertebra",
+      "color": [
+        255,
+        105,
+        180
+      ],
+      "hex": "#ff69b4",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 67,
+      "emapaId": "EMAPA:19431",
+      "name": "C1 vertebra",
+      "rawLabel": "EMAPA:19431 C1 vertebra",
+      "color": [
+        178,
+        178,
+        102
+      ],
+      "hex": "#b2b266",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 68,
+      "emapaId": "EMAPA:19432",
+      "name": "C2 vertebra",
+      "rawLabel": "EMAPA:19432 C2 vertebra",
+      "color": [
+        255,
+        153,
+        0
+      ],
+      "hex": "#ff9900",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 69,
+      "emapaId": "EMAPA:18705",
+      "name": "basioccipital bone",
+      "rawLabel": "EMAPA:18705 basioccipital bone",
+      "color": [
+        51,
+        127,
+        76
+      ],
+      "hex": "#337f4c",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 70,
+      "emapaId": "EMAPA:18708",
+      "name": "exoccipital bone",
+      "rawLabel": "EMAPA:18708 exoccipital bone",
+      "color": [
+        178,
+        229,
+        102
+      ],
+      "hex": "#b2e566",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 71,
+      "emapaId": "EMAPA:18017",
+      "name": "frontal bone primordium",
+      "rawLabel": "EMAPA:18017 frontal bone primordium",
+      "color": [
+        127,
+        76,
+        0
+      ],
+      "hex": "#7f4c00",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 72,
+      "emapaId": "EMAPA:17682",
+      "name": "temporal bone",
+      "rawLabel": "EMAPA:17682 temporal bone",
+      "color": [
+        255,
+        102,
+        76
+      ],
+      "hex": "#ff664c",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 73,
+      "emapaId": "EMAPA:18721",
+      "name": "clavicle",
+      "rawLabel": "EMAPA:18721 clavicle",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 74,
+      "emapaId": "EMAPA:18722",
+      "name": "scapula",
+      "rawLabel": "EMAPA:18722 scapula",
+      "color": [
+        204,
+        0,
+        0
+      ],
+      "hex": "#cc0000",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 75,
+      "emapaId": "EMAPA:18344",
+      "name": "sternum",
+      "rawLabel": "EMAPA:18344 sternum",
+      "color": [
+        178,
+        204,
+        229
+      ],
+      "hex": "#b2cce5",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 76,
+      "emapaId": "EMAPA:18028",
+      "name": "pelvic girdle skeleton",
+      "rawLabel": "EMAPA:18028 pelvic girdle skeleton",
+      "color": [
+        0,
+        178,
+        255
+      ],
+      "hex": "#00b2ff",
+      "alpha": 1.0,
+      "category": "skeletal"
+    }
+  ],
+  "meshes": [
+    {
+      "id": "super_body_0",
+      "index": 0,
+      "emapaId": "",
+      "name": "Reference Surface (Outer Shell)",
+      "color": [
+        203,
+        213,
+        225
+      ],
+      "hex": "#cbd5e1",
+      "category": "outer_shell",
+      "file": "surfaces/body_00_reference.stl",
+      "filename": "body_00_reference.stl",
+      "sizeBytes": 999634,
+      "isOuterShell": true
+    },
+    {
+      "id": "super_body_1",
+      "index": 1,
+      "emapaId": "EMAPA:18010",
+      "name": "rib",
+      "color": [
+        229,
+        102,
+        229
+      ],
+      "hex": "#e566e5",
+      "category": "skeletal",
+      "file": "surfaces/body_01_EMAPA18010_rib.stl",
+      "filename": "body_01_EMAPA18010_rib.stl",
+      "sizeBytes": 676534,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_2",
+      "index": 2,
+      "emapaId": "EMAPA:25135",
+      "name": "masseter",
+      "color": [
+        178,
+        178,
+        102
+      ],
+      "hex": "#b2b266",
+      "category": "muscular",
+      "file": "surfaces/body_02_EMAPA25135_masseter.stl",
+      "filename": "body_02_EMAPA25135_masseter.stl",
+      "sizeBytes": 135484,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_3",
+      "index": 4,
+      "emapaId": "EMAPA:17670",
+      "name": "nasopharynx",
+      "color": [
+        76,
+        204,
+        204
+      ],
+      "hex": "#4ccccc",
+      "category": "visceral",
+      "file": "surfaces/body_03_EMAPA17670_nasopharynx.stl",
+      "filename": "body_03_EMAPA17670_nasopharynx.stl",
+      "sizeBytes": 21884,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_4",
+      "index": 5,
+      "emapaId": "EMAPA:19209",
+      "name": "brown fat",
+      "color": [
+        76,
+        255,
+        76
+      ],
+      "hex": "#4cff4c",
+      "category": "visceral",
+      "file": "surfaces/body_04_EMAPA19209_brown_fat.stl",
+      "filename": "body_04_EMAPA19209_brown_fat.stl",
+      "sizeBytes": 129434,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_5",
+      "index": 6,
+      "emapaId": "EMAPA:28601",
+      "name": "urothelium of bladder",
+      "color": [
+        76,
+        178,
+        178
+      ],
+      "hex": "#4cb2b2",
+      "category": "visceral",
+      "file": "surfaces/body_05_EMAPA28601_urothelium_of_bladder.stl",
+      "filename": "body_05_EMAPA28601_urothelium_of_bladder.stl",
+      "sizeBytes": 14684,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_6",
+      "index": 8,
+      "emapaId": "EMAPA:17701",
+      "name": "diaphragm",
+      "color": [
+        255,
+        153,
+        0
+      ],
+      "hex": "#ff9900",
+      "category": "muscular",
+      "file": "surfaces/body_06_EMAPA17701_diaphragm.stl",
+      "filename": "body_06_EMAPA17701_diaphragm.stl",
+      "sizeBytes": 787384,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_7",
+      "index": 9,
+      "emapaId": "EMAPA:19103",
+      "name": "radius",
+      "color": [
+        0,
+        204,
+        127
+      ],
+      "hex": "#00cc7f",
+      "category": "skeletal",
+      "file": "surfaces/body_07_EMAPA19103_radius.stl",
+      "filename": "body_07_EMAPA19103_radius.stl",
+      "sizeBytes": 85134,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_8",
+      "index": 10,
+      "emapaId": "EMAPA:19104",
+      "name": "ulna",
+      "color": [
+        127,
+        0,
+        127
+      ],
+      "hex": "#7f007f",
+      "category": "skeletal",
+      "file": "surfaces/body_08_EMAPA19104_ulna.stl",
+      "filename": "body_08_EMAPA19104_ulna.stl",
+      "sizeBytes": 108684,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_9",
+      "index": 11,
+      "emapaId": "EMAPA:19106",
+      "name": "humerus",
+      "color": [
+        0,
+        127,
+        127
+      ],
+      "hex": "#007f7f",
+      "category": "skeletal",
+      "file": "surfaces/body_09_EMAPA19106_humerus.stl",
+      "filename": "body_09_EMAPA19106_humerus.stl",
+      "sizeBytes": 195434,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_10",
+      "index": 13,
+      "emapaId": "EMAPA:19141",
+      "name": "fibula",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "category": "skeletal",
+      "file": "surfaces/body_10_EMAPA19141_fibula.stl",
+      "filename": "body_10_EMAPA19141_fibula.stl",
+      "sizeBytes": 52884,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_11",
+      "index": 14,
+      "emapaId": "EMAPA:19142",
+      "name": "tibia",
+      "color": [
+        51,
+        178,
+        51
+      ],
+      "hex": "#33b233",
+      "category": "skeletal",
+      "file": "surfaces/body_11_EMAPA19142_tibia.stl",
+      "filename": "body_11_EMAPA19142_tibia.stl",
+      "sizeBytes": 141084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_12",
+      "index": 15,
+      "emapaId": "EMAPA:19143",
+      "name": "femur",
+      "color": [
+        204,
+        76,
+        204
+      ],
+      "hex": "#cc4ccc",
+      "category": "skeletal",
+      "file": "surfaces/body_12_EMAPA19143_femur.stl",
+      "filename": "body_12_EMAPA19143_femur.stl",
+      "sizeBytes": 166434,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_13",
+      "index": 16,
+      "emapaId": "EMAPA:16098",
+      "name": "head mesenchyme",
+      "color": [
+        178,
+        153,
+        25
+      ],
+      "hex": "#b29919",
+      "category": "embryonic",
+      "file": "surfaces/body_13_EMAPA16098_head_mesenchyme.stl",
+      "filename": "body_13_EMAPA16098_head_mesenchyme.stl",
+      "sizeBytes": 1000034,
+      "isOuterShell": false,
+      "defaultHidden": true
+    },
+    {
+      "id": "super_body_14",
+      "index": 17,
+      "emapaId": "EMAPA:18426",
+      "name": "adrenal gland",
+      "color": [
+        255,
+        25,
+        51
+      ],
+      "hex": "#ff1933",
+      "category": "visceral",
+      "file": "surfaces/body_14_EMAPA18426_adrenal_gland.stl",
+      "filename": "body_14_EMAPA18426_adrenal_gland.stl",
+      "sizeBytes": 36184,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_15",
+      "index": 18,
+      "emapaId": "EMAPA:18535",
+      "name": "spleen primordium",
+      "color": [
+        76,
+        255,
+        76
+      ],
+      "hex": "#4cff4c",
+      "category": "visceral",
+      "file": "surfaces/body_15_EMAPA18535_spleen_primordium.stl",
+      "filename": "body_15_EMAPA18535_spleen_primordium.stl",
+      "sizeBytes": 39684,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_16",
+      "index": 19,
+      "emapaId": "EMAPA:16247",
+      "name": "gut",
+      "color": [
+        76,
+        204,
+        204
+      ],
+      "hex": "#4ccccc",
+      "category": "visceral",
+      "file": "surfaces/body_16_EMAPA16247_gut.stl",
+      "filename": "body_16_EMAPA16247_gut.stl",
+      "sizeBytes": 587284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_17",
+      "index": 20,
+      "emapaId": "EMAPA:17503",
+      "name": "pancreas",
+      "color": [
+        76,
+        25,
+        204
+      ],
+      "hex": "#4c19cc",
+      "category": "visceral",
+      "file": "surfaces/body_17_EMAPA17503_pancreas.stl",
+      "filename": "body_17_EMAPA17503_pancreas.stl",
+      "sizeBytes": 156234,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_18",
+      "index": 21,
+      "emapaId": "EMAPA:16896",
+      "name": "diencephalon",
+      "color": [
+        51,
+        127,
+        76
+      ],
+      "hex": "#337f4c",
+      "category": "nervous",
+      "file": "surfaces/body_18_EMAPA16896_diencephalon.stl",
+      "filename": "body_18_EMAPA16896_diencephalon.stl",
+      "sizeBytes": 303934,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_19",
+      "index": 22,
+      "emapaId": "EMAPA:35998",
+      "name": "pituitary gland",
+      "color": [
+        178,
+        229,
+        102
+      ],
+      "hex": "#b2e566",
+      "category": "nervous",
+      "file": "surfaces/body_19_EMAPA35998_pituitary_gland.stl",
+      "filename": "body_19_EMAPA35998_pituitary_gland.stl",
+      "sizeBytes": 43384,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_20",
+      "index": 23,
+      "emapaId": "EMAPA:17525",
+      "name": "skin",
+      "color": [
+        255,
+        25,
+        51
+      ],
+      "hex": "#ff1933",
+      "category": "embryonic",
+      "file": "surfaces/body_20_EMAPA17525_skin.stl",
+      "filename": "body_20_EMAPA17525_skin.stl",
+      "sizeBytes": 992534,
+      "isOuterShell": false,
+      "defaultHidden": true
+    },
+    {
+      "id": "super_body_21",
+      "index": 26,
+      "emapaId": "EMAPA:18544",
+      "name": "pineal primordium",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "category": "nervous",
+      "file": "surfaces/body_21_EMAPA18544_pineal_primordium.stl",
+      "filename": "body_21_EMAPA18544_pineal_primordium.stl",
+      "sizeBytes": 11734,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_22",
+      "index": 27,
+      "emapaId": "EMAPA:17544",
+      "name": "cerebral cortex",
+      "color": [
+        204,
+        0,
+        0
+      ],
+      "hex": "#cc0000",
+      "category": "nervous",
+      "file": "surfaces/body_22_EMAPA17544_cerebral_cortex.stl",
+      "filename": "body_22_EMAPA17544_cerebral_cortex.stl",
+      "sizeBytes": 925084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_23",
+      "index": 28,
+      "emapaId": "EMAPA:17550",
+      "name": "medulla oblongata",
+      "color": [
+        178,
+        204,
+        229
+      ],
+      "hex": "#b2cce5",
+      "category": "nervous",
+      "file": "surfaces/body_23_EMAPA17550_medulla_oblongata.stl",
+      "filename": "body_23_EMAPA17550_medulla_oblongata.stl",
+      "sizeBytes": 305834,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_24",
+      "index": 29,
+      "emapaId": "EMAPA:17787",
+      "name": "cerebellum",
+      "color": [
+        0,
+        178,
+        255
+      ],
+      "hex": "#00b2ff",
+      "category": "nervous",
+      "file": "surfaces/body_24_EMAPA17787_cerebellum.stl",
+      "filename": "body_24_EMAPA17787_cerebellum.stl",
+      "sizeBytes": 166734,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_25",
+      "index": 30,
+      "emapaId": "EMAPA:17563",
+      "name": "pons",
+      "color": [
+        0,
+        127,
+        127
+      ],
+      "hex": "#007f7f",
+      "category": "nervous",
+      "file": "surfaces/body_25_EMAPA17563_pons.stl",
+      "filename": "body_25_EMAPA17563_pons.stl",
+      "sizeBytes": 165284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_26",
+      "index": 31,
+      "emapaId": "EMAPA:16974",
+      "name": "midbrain",
+      "color": [
+        0,
+        204,
+        127
+      ],
+      "hex": "#00cc7f",
+      "category": "nervous",
+      "file": "surfaces/body_26_EMAPA16974_midbrain.stl",
+      "filename": "body_26_EMAPA16974_midbrain.stl",
+      "sizeBytes": 470484,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_27",
+      "index": 31,
+      "emapaId": "EMAPA:16974",
+      "name": "midbrain",
+      "color": [
+        0,
+        204,
+        127
+      ],
+      "hex": "#00cc7f",
+      "category": "nervous",
+      "file": "surfaces/body_27_EMAPA16979_midbrain_ventricular_layer.stl",
+      "filename": "body_27_EMAPA16979_midbrain_ventricular_layer.stl",
+      "sizeBytes": 130484,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_28",
+      "index": 33,
+      "emapaId": "EMAPA:16797",
+      "name": "trigeminal V ganglion",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "category": "nervous",
+      "file": "surfaces/body_28_EMAPA16797_trigeminal_V_ganglion.stl",
+      "filename": "body_28_EMAPA16797_trigeminal_V_ganglion.stl",
+      "sizeBytes": 81934,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_29",
+      "index": 34,
+      "emapaId": "EMAPA:17576",
+      "name": "trigeminal V nerve",
+      "color": [
+        51,
+        178,
+        51
+      ],
+      "hex": "#33b233",
+      "category": "nervous",
+      "file": "surfaces/body_29_EMAPA17576_trigeminal_V_nerve.stl",
+      "filename": "body_29_EMAPA17576_trigeminal_V_nerve.stl",
+      "sizeBytes": 23184,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_30",
+      "index": 35,
+      "emapaId": "EMAPA:17577",
+      "name": "spinal cord",
+      "color": [
+        204,
+        76,
+        204
+      ],
+      "hex": "#cc4ccc",
+      "category": "nervous",
+      "file": "surfaces/body_30_EMAPA17577_spinal_cord.stl",
+      "filename": "body_30_EMAPA17577_spinal_cord.stl",
+      "sizeBytes": 510884,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_31",
+      "index": 36,
+      "emapaId": "EMAPA:16668",
+      "name": "dorsal root ganglion",
+      "color": [
+        178,
+        153,
+        25
+      ],
+      "hex": "#b29919",
+      "category": "nervous",
+      "file": "surfaces/body_31_EMAPA16668_dorsal_root_ganglion.stl",
+      "filename": "body_31_EMAPA16668_dorsal_root_ganglion.stl",
+      "sizeBytes": 299684,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_32",
+      "index": 37,
+      "emapaId": "EMAPA:17824",
+      "name": "ossicle",
+      "color": [
+        255,
+        51,
+        178
+      ],
+      "hex": "#ff33b2",
+      "category": "skeletal",
+      "file": "surfaces/body_32_EMAPA17824_ossicle.stl",
+      "filename": "body_32_EMAPA17824_ossicle.stl",
+      "sizeBytes": 44034,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_33",
+      "index": 38,
+      "emapaId": "EMAPA:17161",
+      "name": "cornea",
+      "color": [
+        51,
+        51,
+        76
+      ],
+      "hex": "#33334c",
+      "category": "nervous",
+      "file": "surfaces/body_33_EMAPA17161_cornea.stl",
+      "filename": "body_33_EMAPA17161_cornea.stl",
+      "sizeBytes": 37784,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_34",
+      "index": 39,
+      "emapaId": "EMAPA:16678",
+      "name": "optic stalk",
+      "color": [
+        204,
+        153,
+        76
+      ],
+      "hex": "#cc994c",
+      "category": "nervous",
+      "file": "surfaces/body_34_EMAPA16678_optic_stalk.stl",
+      "filename": "body_34_EMAPA16678_optic_stalk.stl",
+      "sizeBytes": 4684,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_35",
+      "index": 40,
+      "emapaId": "EMAPA:17302",
+      "name": "hyaloid cavity",
+      "color": [
+        76,
+        229,
+        76
+      ],
+      "hex": "#4ce54c",
+      "category": "nervous",
+      "file": "surfaces/body_35_EMAPA17302_hyaloid_cavity.stl",
+      "filename": "body_35_EMAPA17302_hyaloid_cavity.stl",
+      "sizeBytes": 52284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_36",
+      "index": 41,
+      "emapaId": "EMAPA:17838",
+      "name": "lens",
+      "color": [
+        76,
+        178,
+        153
+      ],
+      "hex": "#4cb299",
+      "category": "nervous",
+      "file": "surfaces/body_36_EMAPA17838_lens.stl",
+      "filename": "body_36_EMAPA17838_lens.stl",
+      "sizeBytes": 36684,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_37",
+      "index": 42,
+      "emapaId": "EMAPA:17167",
+      "name": "perioptic mesenchyme",
+      "color": [
+        51,
+        178,
+        178
+      ],
+      "hex": "#33b2b2",
+      "category": "nervous",
+      "file": "surfaces/body_37_EMAPA17167_perioptic_mesenchyme.stl",
+      "filename": "body_37_EMAPA17167_perioptic_mesenchyme.stl",
+      "sizeBytes": 267984,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_38",
+      "index": 43,
+      "emapaId": "EMAPA:18590",
+      "name": "neural retina",
+      "color": [
+        25,
+        76,
+        76
+      ],
+      "hex": "#194c4c",
+      "category": "nervous",
+      "file": "surfaces/body_38_EMAPA18590_neural_retina.stl",
+      "filename": "body_38_EMAPA18590_neural_retina.stl",
+      "sizeBytes": 132334,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_39",
+      "index": 44,
+      "emapaId": "EMAPA:17172",
+      "name": "pigmented retinal epithelium",
+      "color": [
+        76,
+        178,
+        178
+      ],
+      "hex": "#4cb2b2",
+      "category": "nervous",
+      "file": "surfaces/body_39_EMAPA17172_pigmented_retinal_epithelium.stl",
+      "filename": "body_39_EMAPA17172_pigmented_retinal_epithelium.stl",
+      "sizeBytes": 69584,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_40",
+      "index": 45,
+      "emapaId": "EMAPA:17852",
+      "name": "nasal capsule",
+      "color": [
+        76,
+        25,
+        204
+      ],
+      "hex": "#4c19cc",
+      "category": "skeletal",
+      "file": "surfaces/body_40_EMAPA17852_nasal_capsule.stl",
+      "filename": "body_40_EMAPA17852_nasal_capsule.stl",
+      "sizeBytes": 351634,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_41",
+      "index": 46,
+      "emapaId": "EMAPA:17608",
+      "name": "nasal septum",
+      "color": [
+        127,
+        204,
+        153
+      ],
+      "hex": "#7fcc99",
+      "category": "skeletal",
+      "file": "surfaces/body_41_EMAPA17608_nasal_septum.stl",
+      "filename": "body_41_EMAPA17608_nasal_septum.stl",
+      "sizeBytes": 57184,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_42",
+      "index": 47,
+      "emapaId": "EMAPA:18601",
+      "name": "aorta",
+      "color": [
+        127,
+        255,
+        127
+      ],
+      "hex": "#7fff7f",
+      "category": "cardiovascular",
+      "file": "surfaces/body_42_EMAPA18601_aorta.stl",
+      "filename": "body_42_EMAPA18601_aorta.stl",
+      "sizeBytes": 80584,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_43",
+      "index": 48,
+      "emapaId": "EMAPA:17307",
+      "name": "basilar artery",
+      "color": [
+        25,
+        135,
+        25
+      ],
+      "hex": "#198719",
+      "category": "cardiovascular",
+      "file": "surfaces/body_43_EMAPA17307_basilar_artery.stl",
+      "filename": "body_43_EMAPA17307_basilar_artery.stl",
+      "sizeBytes": 2084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_44",
+      "index": 49,
+      "emapaId": "EMAPA:16105",
+      "name": "heart",
+      "color": [
+        229,
+        102,
+        229
+      ],
+      "hex": "#e566e5",
+      "category": "cardiovascular",
+      "file": "surfaces/body_44_EMAPA16105_heart.stl",
+      "filename": "body_44_EMAPA16105_heart.stl",
+      "sizeBytes": 300184,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_45",
+      "index": 50,
+      "emapaId": "EMAPA:18415",
+      "name": "vena cava",
+      "color": [
+        229,
+        229,
+        225
+      ],
+      "hex": "#e5e5e1",
+      "category": "cardiovascular",
+      "file": "surfaces/body_45_EMAPA18415_vena_cava.stl",
+      "filename": "body_45_EMAPA18415_vena_cava.stl",
+      "sizeBytes": 111484,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_46",
+      "index": 51,
+      "emapaId": "EMAPA:16706",
+      "name": "pharynx",
+      "color": [
+        127,
+        204,
+        153
+      ],
+      "hex": "#7fcc99",
+      "category": "visceral",
+      "file": "surfaces/body_46_EMAPA16706_pharynx.stl",
+      "filename": "body_46_EMAPA16706_pharynx.stl",
+      "sizeBytes": 30884,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_47",
+      "index": 52,
+      "emapaId": "EMAPA:16833",
+      "name": "esophagus",
+      "color": [
+        255,
+        255,
+        178
+      ],
+      "hex": "#ffffb2",
+      "category": "visceral",
+      "file": "surfaces/body_47_EMAPA16833_esophagus.stl",
+      "filename": "body_47_EMAPA16833_esophagus.stl",
+      "sizeBytes": 75184,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_48",
+      "index": 53,
+      "emapaId": "EMAPA:17185",
+      "name": "tongue",
+      "color": [
+        255,
+        51,
+        178
+      ],
+      "hex": "#ff33b2",
+      "category": "muscular",
+      "file": "surfaces/body_48_EMAPA17185_tongue.stl",
+      "filename": "body_48_EMAPA17185_tongue.stl",
+      "sizeBytes": 165984,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_49",
+      "index": 54,
+      "emapaId": "EMAPA:17021",
+      "name": "stomach",
+      "color": [
+        51,
+        51,
+        76
+      ],
+      "hex": "#33334c",
+      "category": "visceral",
+      "file": "surfaces/body_49_EMAPA17021_stomach.stl",
+      "filename": "body_49_EMAPA17021_stomach.stl",
+      "sizeBytes": 234834,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_50",
+      "index": 54,
+      "emapaId": "EMAPA:17021",
+      "name": "stomach",
+      "color": [
+        51,
+        51,
+        76
+      ],
+      "hex": "#33334c",
+      "category": "visceral",
+      "file": "surfaces/body_50_EMAPA17888_stomach_fundus_epithelium.stl",
+      "filename": "body_50_EMAPA17888_stomach_fundus_epithelium.stl",
+      "sizeBytes": 78984,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_51",
+      "index": 56,
+      "emapaId": "EMAPA:18290",
+      "name": "mandible",
+      "color": [
+        76,
+        229,
+        76
+      ],
+      "hex": "#4ce54c",
+      "category": "skeletal",
+      "file": "surfaces/body_51_EMAPA18290_mandible.stl",
+      "filename": "body_51_EMAPA18290_mandible.stl",
+      "sizeBytes": 200584,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_52",
+      "index": 57,
+      "emapaId": "EMAPA:17635",
+      "name": "Meckel's cartilage",
+      "color": [
+        76,
+        178,
+        153
+      ],
+      "hex": "#4cb299",
+      "category": "skeletal",
+      "file": "surfaces/body_52_EMAPA17635_Meckel_s_cartilage.stl",
+      "filename": "body_52_EMAPA17635_Meckel_s_cartilage.stl",
+      "sizeBytes": 48884,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_53",
+      "index": 58,
+      "emapaId": "EMAPA:17639",
+      "name": "maxilla",
+      "color": [
+        51,
+        178,
+        178
+      ],
+      "hex": "#33b2b2",
+      "category": "skeletal",
+      "file": "surfaces/body_53_EMAPA17639_maxilla.stl",
+      "filename": "body_53_EMAPA17639_maxilla.stl",
+      "sizeBytes": 67384,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_54",
+      "index": 59,
+      "emapaId": "EMAPA:16846",
+      "name": "liver",
+      "color": [
+        25,
+        135,
+        25
+      ],
+      "hex": "#198719",
+      "category": "visceral",
+      "file": "surfaces/body_54_EMAPA16846_liver.stl",
+      "filename": "body_54_EMAPA16846_liver.stl",
+      "sizeBytes": 1000084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_55",
+      "index": 60,
+      "emapaId": "EMAPA:18321",
+      "name": "bladder",
+      "color": [
+        25,
+        76,
+        76
+      ],
+      "hex": "#194c4c",
+      "category": "visceral",
+      "file": "surfaces/body_55_EMAPA18321_bladder.stl",
+      "filename": "body_55_EMAPA18321_bladder.stl",
+      "sizeBytes": 87134,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_56",
+      "index": 61,
+      "emapaId": "EMAPA:17373",
+      "name": "metanephros",
+      "color": [
+        127,
+        255,
+        127
+      ],
+      "hex": "#7fff7f",
+      "category": "visceral",
+      "file": "surfaces/body_56_EMAPA17373_metanephros.stl",
+      "filename": "body_56_EMAPA17373_metanephros.stl",
+      "sizeBytes": 213584,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_57",
+      "index": 62,
+      "emapaId": "EMAPA:18328",
+      "name": "Mullerian tubercle",
+      "color": [
+        229,
+        102,
+        229
+      ],
+      "hex": "#e566e5",
+      "category": "visceral",
+      "file": "surfaces/body_57_EMAPA18328_Mullerian_tubercle.stl",
+      "filename": "body_57_EMAPA18328_Mullerian_tubercle.stl",
+      "sizeBytes": 103234,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_58",
+      "index": 63,
+      "emapaId": "EMAPA:17962",
+      "name": "ovary",
+      "color": [
+        229,
+        229,
+        225
+      ],
+      "hex": "#e5e5e1",
+      "category": "visceral",
+      "file": "surfaces/body_58_EMAPA17962_ovary.stl",
+      "filename": "body_58_EMAPA17962_ovary.stl",
+      "sizeBytes": 31884,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_59",
+      "index": 64,
+      "emapaId": "EMAPA:16728",
+      "name": "lung",
+      "color": [
+        178,
+        178,
+        102
+      ],
+      "hex": "#b2b266",
+      "category": "visceral",
+      "file": "surfaces/body_59_EMAPA16728_lung.stl",
+      "filename": "body_59_EMAPA16728_lung.stl",
+      "sizeBytes": 583734,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_60",
+      "index": 65,
+      "emapaId": "EMAPA:16849",
+      "name": "main bronchus",
+      "color": [
+        255,
+        153,
+        0
+      ],
+      "hex": "#ff9900",
+      "category": "visceral",
+      "file": "surfaces/body_60_EMAPA16849_main_bronchus.stl",
+      "filename": "body_60_EMAPA16849_main_bronchus.stl",
+      "sizeBytes": 62584,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_61",
+      "index": 66,
+      "emapaId": "EMAPA:32740",
+      "name": "vertebra",
+      "color": [
+        255,
+        105,
+        180
+      ],
+      "hex": "#ff69b4",
+      "category": "skeletal",
+      "file": "surfaces/body_61_EMAPA17674_cervical_vertebra.stl",
+      "filename": "body_61_EMAPA17674_cervical_vertebra.stl",
+      "sizeBytes": 879884,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_62",
+      "index": 67,
+      "emapaId": "EMAPA:19431",
+      "name": "C1 vertebra",
+      "color": [
+        178,
+        178,
+        102
+      ],
+      "hex": "#b2b266",
+      "category": "skeletal",
+      "file": "surfaces/body_62_EMAPA19431_C1_vertebra.stl",
+      "filename": "body_62_EMAPA19431_C1_vertebra.stl",
+      "sizeBytes": 21384,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_63",
+      "index": 68,
+      "emapaId": "EMAPA:19432",
+      "name": "C2 vertebra",
+      "color": [
+        255,
+        153,
+        0
+      ],
+      "hex": "#ff9900",
+      "category": "skeletal",
+      "file": "surfaces/body_63_EMAPA19432_C2_vertebra.stl",
+      "filename": "body_63_EMAPA19432_C2_vertebra.stl",
+      "sizeBytes": 92984,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_64",
+      "index": 69,
+      "emapaId": "EMAPA:18705",
+      "name": "basioccipital bone",
+      "color": [
+        51,
+        127,
+        76
+      ],
+      "hex": "#337f4c",
+      "category": "skeletal",
+      "file": "surfaces/body_64_EMAPA18705_basioccipital_bone.stl",
+      "filename": "body_64_EMAPA18705_basioccipital_bone.stl",
+      "sizeBytes": 124284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_65",
+      "index": 70,
+      "emapaId": "EMAPA:18708",
+      "name": "exoccipital bone",
+      "color": [
+        178,
+        229,
+        102
+      ],
+      "hex": "#b2e566",
+      "category": "skeletal",
+      "file": "surfaces/body_65_EMAPA18708_exoccipital_bone.stl",
+      "filename": "body_65_EMAPA18708_exoccipital_bone.stl",
+      "sizeBytes": 48234,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_66",
+      "index": 71,
+      "emapaId": "EMAPA:18017",
+      "name": "frontal bone primordium",
+      "color": [
+        127,
+        76,
+        0
+      ],
+      "hex": "#7f4c00",
+      "category": "skeletal",
+      "file": "surfaces/body_66_EMAPA18017_frontal_bone_primordium.stl",
+      "filename": "body_66_EMAPA18017_frontal_bone_primordium.stl",
+      "sizeBytes": 771084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_67",
+      "index": 72,
+      "emapaId": "EMAPA:17682",
+      "name": "temporal bone",
+      "color": [
+        255,
+        102,
+        76
+      ],
+      "hex": "#ff664c",
+      "category": "skeletal",
+      "file": "surfaces/body_67_EMAPA17682_temporal_bone.stl",
+      "filename": "body_67_EMAPA17682_temporal_bone.stl",
+      "sizeBytes": 472084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_68",
+      "index": 73,
+      "emapaId": "EMAPA:18721",
+      "name": "clavicle",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "category": "skeletal",
+      "file": "surfaces/body_68_EMAPA18721_clavicle.stl",
+      "filename": "body_68_EMAPA18721_clavicle.stl",
+      "sizeBytes": 16684,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_69",
+      "index": 74,
+      "emapaId": "EMAPA:18722",
+      "name": "scapula",
+      "color": [
+        204,
+        0,
+        0
+      ],
+      "hex": "#cc0000",
+      "category": "skeletal",
+      "file": "surfaces/body_69_EMAPA18722_scapula.stl",
+      "filename": "body_69_EMAPA18722_scapula.stl",
+      "sizeBytes": 236534,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_70",
+      "index": 75,
+      "emapaId": "EMAPA:18344",
+      "name": "sternum",
+      "color": [
+        178,
+        204,
+        229
+      ],
+      "hex": "#b2cce5",
+      "category": "skeletal",
+      "file": "surfaces/body_70_EMAPA18344_sternum.stl",
+      "filename": "body_70_EMAPA18344_sternum.stl",
+      "sizeBytes": 66084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_71",
+      "index": 76,
+      "emapaId": "EMAPA:18028",
+      "name": "pelvic girdle skeleton",
+      "color": [
+        0,
+        178,
+        255
+      ],
+      "hex": "#00b2ff",
+      "category": "skeletal",
+      "file": "surfaces/body_71_EMAPA18028_pelvic_girdle_skeleton.stl",
+      "filename": "body_71_EMAPA18028_pelvic_girdle_skeleton.stl",
+      "sizeBytes": 85084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_72",
+      "index": 1019,
+      "emapaId": "EMAPA:17296",
+      "name": "posterior semicircular canal",
+      "color": [
+        74,
+        222,
+        128
+      ],
+      "hex": "#4ade80",
+      "category": "nervous",
+      "file": "surfaces/body_72_EMAPA17296_posterior_semicircular_canal.stl",
+      "filename": "body_72_EMAPA17296_posterior_semicircular_canal.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_73",
+      "index": 1025,
+      "emapaId": "EMAPA:17533",
+      "name": "epithalamus mantle layer",
+      "color": [
+        251,
+        113,
+        133
+      ],
+      "hex": "#fb7185",
+      "category": "nervous",
+      "file": "surfaces/body_73_EMAPA17533_epithalamus_mantle_layer.stl",
+      "filename": "body_73_EMAPA17533_epithalamus_mantle_layer.stl",
+      "sizeBytes": 1000084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_74",
+      "index": 1026,
+      "emapaId": "EMAPA:17535",
+      "name": "epithalamus ventricular layer",
+      "color": [
+        45,
+        212,
+        191
+      ],
+      "hex": "#2dd4bf",
+      "category": "nervous",
+      "file": "surfaces/body_74_EMAPA17535_epithalamus_ventricular_layer.stl",
+      "filename": "body_74_EMAPA17535_epithalamus_ventricular_layer.stl",
+      "sizeBytes": 593384,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_75",
+      "index": 1040,
+      "emapaId": "EMAPA:17795",
+      "name": "cerebral aqueduct",
+      "color": [
+        96,
+        165,
+        250
+      ],
+      "hex": "#60a5fa",
+      "category": "nervous",
+      "file": "surfaces/body_75_EMAPA17795_cerebral_aqueduct.stl",
+      "filename": "body_75_EMAPA17795_cerebral_aqueduct.stl",
+      "sizeBytes": 2884,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_body_76",
+      "index": 1049,
+      "emapaId": "EMAPA:18143",
+      "name": "calcaneum cartilage condensation",
+      "color": [
+        74,
+        222,
+        128
+      ],
+      "hex": "#4ade80",
+      "category": "skeletal",
+      "file": "surfaces/body_76_EMAPA18143_calcaneum_cartilage_condensation.stl",
+      "filename": "body_76_EMAPA18143_calcaneum_cartilage_condensation.stl",
+      "sizeBytes": 21184,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_1",
+      "index": 1001,
+      "emapaId": "EMAPA:36169",
+      "name": "Forelimb: capitate",
+      "color": [
+        229,
+        102,
+        229
+      ],
+      "hex": "#e566e5",
+      "category": "skeletal",
+      "file": "surfaces/fore_01_EMAPA36169_capitate.stl",
+      "filename": "fore_01_EMAPA36169_capitate.stl",
+      "sizeBytes": 108784,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_2",
+      "index": 1002,
+      "emapaId": "EMAPA:36170",
+      "name": "Forelimb: centrale",
+      "color": [
+        229,
+        229,
+        225
+      ],
+      "hex": "#e5e5e1",
+      "category": "skeletal",
+      "file": "surfaces/fore_02_EMAPA36170_centrale.stl",
+      "filename": "fore_02_EMAPA36170_centrale.stl",
+      "sizeBytes": 131684,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_3",
+      "index": 1003,
+      "emapaId": "EMAPA:36171",
+      "name": "Forelimb: falciform",
+      "color": [
+        178,
+        178,
+        102
+      ],
+      "hex": "#b2b266",
+      "category": "skeletal",
+      "file": "surfaces/fore_03_EMAPA36171_falciform.stl",
+      "filename": "fore_03_EMAPA36171_falciform.stl",
+      "sizeBytes": 191284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_4",
+      "index": 1004,
+      "emapaId": "EMAPA:36172",
+      "name": "Forelimb: hamate",
+      "color": [
+        255,
+        153,
+        0
+      ],
+      "hex": "#ff9900",
+      "category": "skeletal",
+      "file": "surfaces/fore_04_EMAPA36172_hamate.stl",
+      "filename": "fore_04_EMAPA36172_hamate.stl",
+      "sizeBytes": 264884,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_5",
+      "index": 1005,
+      "emapaId": "EMAPA:36158",
+      "name": "Forelimb: metacarpal bone",
+      "color": [
+        51,
+        127,
+        76
+      ],
+      "hex": "#337f4c",
+      "category": "skeletal",
+      "file": "surfaces/fore_05_EMAPA36158_metacarpal_bone.stl",
+      "filename": "fore_05_EMAPA36158_metacarpal_bone.stl",
+      "sizeBytes": 224584,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_6",
+      "index": 1006,
+      "emapaId": "EMAPA:35933",
+      "name": "Forelimb: forelimb bone",
+      "color": [
+        178,
+        229,
+        102
+      ],
+      "hex": "#b2e566",
+      "category": "skeletal",
+      "file": "surfaces/fore_06_EMAPA35933_forelimb_bone.stl",
+      "filename": "fore_06_EMAPA35933_forelimb_bone.stl",
+      "sizeBytes": 78084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_7",
+      "index": 1007,
+      "emapaId": "EMAPA:36166",
+      "name": "Forelimb: scapholunate",
+      "color": [
+        127,
+        76,
+        0
+      ],
+      "hex": "#7f4c00",
+      "category": "skeletal",
+      "file": "surfaces/fore_07_EMAPA36166_scapholunate.stl",
+      "filename": "fore_07_EMAPA36166_scapholunate.stl",
+      "sizeBytes": 295484,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_8",
+      "index": 1008,
+      "emapaId": "EMAPA:36173",
+      "name": "Forelimb: trapezium",
+      "color": [
+        255,
+        102,
+        76
+      ],
+      "hex": "#ff664c",
+      "category": "skeletal",
+      "file": "surfaces/fore_08_EMAPA36173_trapezium.stl",
+      "filename": "fore_08_EMAPA36173_trapezium.stl",
+      "sizeBytes": 106584,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_9",
+      "index": 1009,
+      "emapaId": "EMAPA:36174",
+      "name": "Forelimb: trapezoid",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "category": "skeletal",
+      "file": "surfaces/fore_09_EMAPA36174_trapezoid.stl",
+      "filename": "fore_09_EMAPA36174_trapezoid.stl",
+      "sizeBytes": 196984,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_10",
+      "index": 1010,
+      "emapaId": "EMAPA:36167",
+      "name": "Forelimb: triquetrum",
+      "color": [
+        178,
+        204,
+        229
+      ],
+      "hex": "#b2cce5",
+      "category": "skeletal",
+      "file": "surfaces/fore_10_EMAPA36167_triquetrum.stl",
+      "filename": "fore_10_EMAPA36167_triquetrum.stl",
+      "sizeBytes": 475184,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_11",
+      "index": 1011,
+      "emapaId": "EMAPA:36212",
+      "name": "Forelimb: abductor digiti quinti of hand",
+      "color": [
+        0,
+        178,
+        255
+      ],
+      "hex": "#00b2ff",
+      "category": "muscular",
+      "file": "surfaces/fore_11_EMAPA36212_abductor_digiti_quinti_of_hand.stl",
+      "filename": "fore_11_EMAPA36212_abductor_digiti_quinti_of_hand.stl",
+      "sizeBytes": 210284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_12",
+      "index": 1012,
+      "emapaId": "EMAPA:36209",
+      "name": "Forelimb: abductor pollucis",
+      "color": [
+        0,
+        127,
+        127
+      ],
+      "hex": "#007f7f",
+      "category": "muscular",
+      "file": "surfaces/fore_12_EMAPA36209_abductor_pollucis.stl",
+      "filename": "fore_12_EMAPA36209_abductor_pollucis.stl",
+      "sizeBytes": 379884,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_13",
+      "index": 1013,
+      "emapaId": "EMAPA:36213",
+      "name": "Forelimb: adductor pollicis",
+      "color": [
+        0,
+        204,
+        127
+      ],
+      "hex": "#00cc7f",
+      "category": "muscular",
+      "file": "surfaces/fore_13_EMAPA36213_adductor_pollicis.stl",
+      "filename": "fore_13_EMAPA36213_adductor_pollicis.stl",
+      "sizeBytes": 146084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_14",
+      "index": 1014,
+      "emapaId": "EMAPA:36214",
+      "name": "Forelimb: flexor digiti primi brevis of hand",
+      "color": [
+        127,
+        0,
+        127
+      ],
+      "hex": "#7f007f",
+      "category": "muscular",
+      "file": "surfaces/fore_14_EMAPA36214_flexor_digiti_primi_brevis_of_hand.stl",
+      "filename": "fore_14_EMAPA36214_flexor_digiti_primi_brevis_of_hand.stl",
+      "sizeBytes": 138084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_15",
+      "index": 1015,
+      "emapaId": "EMAPA:36215",
+      "name": "Forelimb: flexor digiti quinti brevis",
+      "color": [
+        102,
+        76,
+        204
+      ],
+      "hex": "#664ccc",
+      "category": "muscular",
+      "file": "surfaces/fore_15_EMAPA36215_flexor_digiti_quinti_brevis.stl",
+      "filename": "fore_15_EMAPA36215_flexor_digiti_quinti_brevis.stl",
+      "sizeBytes": 194584,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_16",
+      "index": 1016,
+      "emapaId": "EMAPA:36216",
+      "name": "Forelimb: interosseus muscle of hand",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "category": "muscular",
+      "file": "surfaces/fore_16_EMAPA36216_interosseus_muscle_of_hand.stl",
+      "filename": "fore_16_EMAPA36216_interosseus_muscle_of_hand.stl",
+      "sizeBytes": 372484,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_17",
+      "index": 1017,
+      "emapaId": "EMAPA:36217",
+      "name": "Forelimb: lumbrical muscle of hand",
+      "color": [
+        51,
+        178,
+        51
+      ],
+      "hex": "#33b233",
+      "category": "muscular",
+      "file": "surfaces/fore_17_EMAPA36217_lumbrical_muscle_of_hand.stl",
+      "filename": "fore_17_EMAPA36217_lumbrical_muscle_of_hand.stl",
+      "sizeBytes": 320684,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_18",
+      "index": 1018,
+      "emapaId": "EMAPA:36218",
+      "name": "Forelimb: opponens digiti quinti",
+      "color": [
+        204,
+        76,
+        204
+      ],
+      "hex": "#cc4ccc",
+      "category": "muscular",
+      "file": "surfaces/fore_18_EMAPA36218_opponens_digiti_quinti.stl",
+      "filename": "fore_18_EMAPA36218_opponens_digiti_quinti.stl",
+      "sizeBytes": 165684,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_19",
+      "index": 1019,
+      "emapaId": "EMAPA:36202",
+      "name": "Forelimb: flexor digitorum superficialis",
+      "color": [
+        178,
+        153,
+        25
+      ],
+      "hex": "#b29919",
+      "category": "muscular",
+      "file": "surfaces/fore_19_EMAPA36202_flexor_digitorum_superficialis.stl",
+      "filename": "fore_19_EMAPA36202_flexor_digitorum_superficialis.stl",
+      "sizeBytes": 446884,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_22",
+      "index": 1022,
+      "emapaId": "EMAPA:36188",
+      "name": "Forelimb: extensor carpi radialis brevis",
+      "color": [
+        76,
+        204,
+        204
+      ],
+      "hex": "#4ccccc",
+      "category": "muscular",
+      "file": "surfaces/fore_22_EMAPA36188_extensor_carpi_radialis_brevis.stl",
+      "filename": "fore_22_EMAPA36188_extensor_carpi_radialis_brevis.stl",
+      "sizeBytes": 57484,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_23",
+      "index": 1023,
+      "emapaId": "EMAPA:36190",
+      "name": "Forelimb: extensor carpi ulnaris",
+      "color": [
+        76,
+        25,
+        204
+      ],
+      "hex": "#4c19cc",
+      "category": "skeletal",
+      "file": "surfaces/fore_23_EMAPA36190_extensor_carpi_ulnaris.stl",
+      "filename": "fore_23_EMAPA36190_extensor_carpi_ulnaris.stl",
+      "sizeBytes": 57284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_24",
+      "index": 1024,
+      "emapaId": "EMAPA:36191",
+      "name": "Forelimb: extensor digitorum communis",
+      "color": [
+        127,
+        204,
+        153
+      ],
+      "hex": "#7fcc99",
+      "category": "muscular",
+      "file": "surfaces/fore_24_EMAPA36191_extensor_digitorum_communis.stl",
+      "filename": "fore_24_EMAPA36191_extensor_digitorum_communis.stl",
+      "sizeBytes": 38384,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_25",
+      "index": 1025,
+      "emapaId": "EMAPA:36192",
+      "name": "Forelimb: extensor digitorum lateralis",
+      "color": [
+        255,
+        51,
+        178
+      ],
+      "hex": "#ff33b2",
+      "category": "muscular",
+      "file": "surfaces/fore_25_EMAPA36192_extensor_digitorum_lateralis.stl",
+      "filename": "fore_25_EMAPA36192_extensor_digitorum_lateralis.stl",
+      "sizeBytes": 22884,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_26",
+      "index": 1026,
+      "emapaId": "EMAPA:36193",
+      "name": "Forelimb: extensor indicis proprius",
+      "color": [
+        255,
+        255,
+        178
+      ],
+      "hex": "#ffffb2",
+      "category": "muscular",
+      "file": "surfaces/fore_26_EMAPA36193_extensor_indicis_proprius.stl",
+      "filename": "fore_26_EMAPA36193_extensor_indicis_proprius.stl",
+      "sizeBytes": 81784,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_27",
+      "index": 1027,
+      "emapaId": "EMAPA:36194",
+      "name": "Forelimb: extensor pollicis",
+      "color": [
+        51,
+        51,
+        76
+      ],
+      "hex": "#33334c",
+      "category": "muscular",
+      "file": "surfaces/fore_27_EMAPA36194_extensor_pollicis.stl",
+      "filename": "fore_27_EMAPA36194_extensor_pollicis.stl",
+      "sizeBytes": 146084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_28",
+      "index": 1028,
+      "emapaId": "EMAPA:36197",
+      "name": "Forelimb: flexor carpi radialis",
+      "color": [
+        204,
+        153,
+        76
+      ],
+      "hex": "#cc994c",
+      "category": "muscular",
+      "file": "surfaces/fore_28_EMAPA36197_flexor_carpi_radialis.stl",
+      "filename": "fore_28_EMAPA36197_flexor_carpi_radialis.stl",
+      "sizeBytes": 123384,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_29",
+      "index": 1029,
+      "emapaId": "EMAPA:36198",
+      "name": "Forelimb: flexor carpi ulnaris",
+      "color": [
+        76,
+        229,
+        76
+      ],
+      "hex": "#4ce54c",
+      "category": "skeletal",
+      "file": "surfaces/fore_29_EMAPA36198_flexor_carpi_ulnaris.stl",
+      "filename": "fore_29_EMAPA36198_flexor_carpi_ulnaris.stl",
+      "sizeBytes": 80284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_30",
+      "index": 1030,
+      "emapaId": "EMAPA:36199",
+      "name": "Forelimb: humeral head of flexor digitorum profundus",
+      "color": [
+        76,
+        178,
+        153
+      ],
+      "hex": "#4cb299",
+      "category": "muscular",
+      "file": "surfaces/fore_30_EMAPA36199_humeral_head_of_flexor_digitorum_profundus.stl",
+      "filename": "fore_30_EMAPA36199_humeral_head_of_flexor_digitorum_profundus.stl",
+      "sizeBytes": 158084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_31",
+      "index": 1031,
+      "emapaId": "EMAPA:36200",
+      "name": "Forelimb: radial head of flexor digitorum profundus",
+      "color": [
+        51,
+        178,
+        178
+      ],
+      "hex": "#33b2b2",
+      "category": "muscular",
+      "file": "surfaces/fore_31_EMAPA36200_radial_head_of_flexor_digitorum_profundus.stl",
+      "filename": "fore_31_EMAPA36200_radial_head_of_flexor_digitorum_profundus.stl",
+      "sizeBytes": 128284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_32",
+      "index": 1032,
+      "emapaId": "EMAPA:19319",
+      "name": "Forelimb: flexor digitorum profundus",
+      "color": [
+        25,
+        76,
+        76
+      ],
+      "hex": "#194c4c",
+      "category": "muscular",
+      "file": "surfaces/fore_32_EMAPA19319_flexor_digitorum_profundus.stl",
+      "filename": "fore_32_EMAPA19319_flexor_digitorum_profundus.stl",
+      "sizeBytes": 337384,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_33",
+      "index": 1033,
+      "emapaId": "EMAPA:36201",
+      "name": "Forelimb: ulnar head of flexor digitorum profundus",
+      "color": [
+        76,
+        178,
+        178
+      ],
+      "hex": "#4cb2b2",
+      "category": "skeletal",
+      "file": "surfaces/fore_33_EMAPA36201_ulnar_head_of_flexor_digitorum_profundus.stl",
+      "filename": "fore_33_EMAPA36201_ulnar_head_of_flexor_digitorum_profundus.stl",
+      "sizeBytes": 81084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_34",
+      "index": 1034,
+      "emapaId": "EMAPA:36203",
+      "name": "Forelimb: flexor digitorum superficialis 1",
+      "color": [
+        127,
+        255,
+        127
+      ],
+      "hex": "#7fff7f",
+      "category": "muscular",
+      "file": "surfaces/fore_34_EMAPA36203_flexor_digitorum_superficialis_1.stl",
+      "filename": "fore_34_EMAPA36203_flexor_digitorum_superficialis_1.stl",
+      "sizeBytes": 125384,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_35",
+      "index": 1035,
+      "emapaId": "EMAPA:36204",
+      "name": "Forelimb: flexor digitorum superficialis 2",
+      "color": [
+        25,
+        135,
+        25
+      ],
+      "hex": "#198719",
+      "category": "muscular",
+      "file": "surfaces/fore_35_EMAPA36204_flexor_digitorum_superficialis_2.stl",
+      "filename": "fore_35_EMAPA36204_flexor_digitorum_superficialis_2.stl",
+      "sizeBytes": 158384,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_36",
+      "index": 1036,
+      "emapaId": "EMAPA:36205",
+      "name": "Forelimb: palmaris longus",
+      "color": [
+        178,
+        178,
+        102
+      ],
+      "hex": "#b2b266",
+      "category": "muscular",
+      "file": "surfaces/fore_36_EMAPA36205_palmaris_longus.stl",
+      "filename": "fore_36_EMAPA36205_palmaris_longus.stl",
+      "sizeBytes": 90984,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_37",
+      "index": 1037,
+      "emapaId": "EMAPA:36206",
+      "name": "Forelimb: pronator quadratus",
+      "color": [
+        255,
+        153,
+        0
+      ],
+      "hex": "#ff9900",
+      "category": "muscular",
+      "file": "surfaces/fore_37_EMAPA36206_pronator_quadratus.stl",
+      "filename": "fore_37_EMAPA36206_pronator_quadratus.stl",
+      "sizeBytes": 233784,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_38",
+      "index": 1038,
+      "emapaId": "EMAPA:36207",
+      "name": "Forelimb: pronator teres",
+      "color": [
+        51,
+        127,
+        76
+      ],
+      "hex": "#337f4c",
+      "category": "muscular",
+      "file": "surfaces/fore_38_EMAPA36207_pronator_teres.stl",
+      "filename": "fore_38_EMAPA36207_pronator_teres.stl",
+      "sizeBytes": 232684,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_39",
+      "index": 1039,
+      "emapaId": "EMAPA:36208",
+      "name": "Forelimb: supinator",
+      "color": [
+        178,
+        229,
+        102
+      ],
+      "hex": "#b2e566",
+      "category": "muscular",
+      "file": "surfaces/fore_39_EMAPA36208_supinator.stl",
+      "filename": "fore_39_EMAPA36208_supinator.stl",
+      "sizeBytes": 509284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_41",
+      "index": 1041,
+      "emapaId": "EMAPA:18526",
+      "name": "Forelimb: infraspinatus",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "category": "muscular",
+      "file": "surfaces/fore_41_EMAPA18526_infraspinatus.stl",
+      "filename": "fore_41_EMAPA18526_infraspinatus.stl",
+      "sizeBytes": 147984,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_42",
+      "index": 1042,
+      "emapaId": "EMAPA:18178",
+      "name": "Forelimb: latissimus dorsi",
+      "color": [
+        204,
+        0,
+        0
+      ],
+      "hex": "#cc0000",
+      "category": "muscular",
+      "file": "surfaces/fore_42_EMAPA18178_latissimus_dorsi.stl",
+      "filename": "fore_42_EMAPA18178_latissimus_dorsi.stl",
+      "sizeBytes": 119084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_43",
+      "index": 1043,
+      "emapaId": "EMAPA:36163",
+      "name": "Forelimb: pars scapularis of deltoid",
+      "color": [
+        178,
+        204,
+        229
+      ],
+      "hex": "#b2cce5",
+      "category": "skeletal",
+      "file": "surfaces/fore_43_EMAPA36163_pars_scapularis_of_deltoid.stl",
+      "filename": "fore_43_EMAPA36163_pars_scapularis_of_deltoid.stl",
+      "sizeBytes": 84484,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_44",
+      "index": 1044,
+      "emapaId": "EMAPA:18181",
+      "name": "Forelimb: subscapularis",
+      "color": [
+        0,
+        178,
+        255
+      ],
+      "hex": "#00b2ff",
+      "category": "skeletal",
+      "file": "surfaces/fore_44_EMAPA18181_subscapularis.stl",
+      "filename": "fore_44_EMAPA18181_subscapularis.stl",
+      "sizeBytes": 195584,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_45",
+      "index": 1045,
+      "emapaId": "EMAPA:18182",
+      "name": "Forelimb: supraspinatus",
+      "color": [
+        0,
+        127,
+        127
+      ],
+      "hex": "#007f7f",
+      "category": "muscular",
+      "file": "surfaces/fore_45_EMAPA18182_supraspinatus.stl",
+      "filename": "fore_45_EMAPA18182_supraspinatus.stl",
+      "sizeBytes": 134284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_46",
+      "index": 1046,
+      "emapaId": "EMAPA:19110",
+      "name": "Forelimb: teres major",
+      "color": [
+        0,
+        204,
+        127
+      ],
+      "hex": "#00cc7f",
+      "category": "muscular",
+      "file": "surfaces/fore_46_EMAPA19110_teres_major.stl",
+      "filename": "fore_46_EMAPA19110_teres_major.stl",
+      "sizeBytes": 135184,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_47",
+      "index": 1047,
+      "emapaId": "EMAPA:36156",
+      "name": "Forelimb: teres minor",
+      "color": [
+        127,
+        0,
+        127
+      ],
+      "hex": "#7f007f",
+      "category": "muscular",
+      "file": "surfaces/fore_47_EMAPA36156_teres_minor.stl",
+      "filename": "fore_47_EMAPA36156_teres_minor.stl",
+      "sizeBytes": 370084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_49",
+      "index": 1049,
+      "emapaId": "EMAPA:36181",
+      "name": "Forelimb: anconeus",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "category": "muscular",
+      "file": "surfaces/fore_49_EMAPA36181_anconeus.stl",
+      "filename": "fore_49_EMAPA36181_anconeus.stl",
+      "sizeBytes": 395884,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_50",
+      "index": 1050,
+      "emapaId": "EMAPA:25054",
+      "name": "Forelimb: long head of biceps brachii",
+      "color": [
+        51,
+        178,
+        51
+      ],
+      "hex": "#33b233",
+      "category": "muscular",
+      "file": "surfaces/fore_50_EMAPA25054_long_head_of_biceps_brachii.stl",
+      "filename": "fore_50_EMAPA25054_long_head_of_biceps_brachii.stl",
+      "sizeBytes": 74784,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_51",
+      "index": 1051,
+      "emapaId": "EMAPA:25055",
+      "name": "Forelimb: short head of biceps brachii",
+      "color": [
+        204,
+        76,
+        204
+      ],
+      "hex": "#cc4ccc",
+      "category": "muscular",
+      "file": "surfaces/fore_51_EMAPA25055_short_head_of_biceps_brachii.stl",
+      "filename": "fore_51_EMAPA25055_short_head_of_biceps_brachii.stl",
+      "sizeBytes": 132784,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_52",
+      "index": 1052,
+      "emapaId": "EMAPA:19109",
+      "name": "Forelimb: brachialis",
+      "color": [
+        178,
+        153,
+        25
+      ],
+      "hex": "#b29919",
+      "category": "muscular",
+      "file": "surfaces/fore_52_EMAPA19109_brachialis.stl",
+      "filename": "fore_52_EMAPA19109_brachialis.stl",
+      "sizeBytes": 156584,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_53",
+      "index": 1053,
+      "emapaId": "EMAPA:36182",
+      "name": "Forelimb: coracobrachialis",
+      "color": [
+        255,
+        25,
+        51
+      ],
+      "hex": "#ff1933",
+      "category": "muscular",
+      "file": "surfaces/fore_53_EMAPA36182_coracobrachialis.stl",
+      "filename": "fore_53_EMAPA36182_coracobrachialis.stl",
+      "sizeBytes": 218784,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_54",
+      "index": 1054,
+      "emapaId": "EMAPA:36183",
+      "name": "Forelimb: tensor fasciae antebrachii",
+      "color": [
+        76,
+        255,
+        76
+      ],
+      "hex": "#4cff4c",
+      "category": "muscular",
+      "file": "surfaces/fore_54_EMAPA36183_tensor_fasciae_antebrachii.stl",
+      "filename": "fore_54_EMAPA36183_tensor_fasciae_antebrachii.stl",
+      "sizeBytes": 219984,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_55",
+      "index": 1055,
+      "emapaId": "EMAPA:36184",
+      "name": "Forelimb: lateral head of triceps brachii",
+      "color": [
+        76,
+        204,
+        204
+      ],
+      "hex": "#4ccccc",
+      "category": "muscular",
+      "file": "surfaces/fore_55_EMAPA36184_lateral_head_of_triceps_brachii.stl",
+      "filename": "fore_55_EMAPA36184_lateral_head_of_triceps_brachii.stl",
+      "sizeBytes": 149284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_56",
+      "index": 1056,
+      "emapaId": "EMAPA:36185",
+      "name": "Forelimb: long head of triceps brachii",
+      "color": [
+        76,
+        25,
+        204
+      ],
+      "hex": "#4c19cc",
+      "category": "muscular",
+      "file": "surfaces/fore_56_EMAPA36185_long_head_of_triceps_brachii.stl",
+      "filename": "fore_56_EMAPA36185_long_head_of_triceps_brachii.stl",
+      "sizeBytes": 195284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_57",
+      "index": 1057,
+      "emapaId": "EMAPA:36186",
+      "name": "Forelimb: medial head of triceps brachii",
+      "color": [
+        127,
+        204,
+        153
+      ],
+      "hex": "#7fcc99",
+      "category": "muscular",
+      "file": "surfaces/fore_57_EMAPA36186_medial_head_of_triceps_brachii.stl",
+      "filename": "fore_57_EMAPA36186_medial_head_of_triceps_brachii.stl",
+      "sizeBytes": 222484,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_fore_58",
+      "index": 1058,
+      "emapaId": "EMAPA:36161",
+      "name": "Forelimb: pars acromialis of deltoid",
+      "color": [
+        45,
+        212,
+        191
+      ],
+      "hex": "#2dd4bf",
+      "category": "muscular",
+      "file": "surfaces/fore_58_EMAPA36161_pars_acromialis_of_deltoid.stl",
+      "filename": "fore_58_EMAPA36161_pars_acromialis_of_deltoid.stl",
+      "sizeBytes": 241584,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_1",
+      "index": 2001,
+      "emapaId": "EMAPA:19134",
+      "name": "Hindlimb: calcaneus",
+      "color": [
+        229,
+        102,
+        229
+      ],
+      "hex": "#e566e5",
+      "category": "skeletal",
+      "file": "surfaces/hind_01_EMAPA19134_calcaneus.stl",
+      "filename": "hind_01_EMAPA19134_calcaneus.stl",
+      "sizeBytes": 353084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_2",
+      "index": 2002,
+      "emapaId": "EMAPA:36175",
+      "name": "Hindlimb: cuboid",
+      "color": [
+        229,
+        229,
+        225
+      ],
+      "hex": "#e5e5e1",
+      "category": "skeletal",
+      "file": "surfaces/hind_02_EMAPA36175_cuboid.stl",
+      "filename": "hind_02_EMAPA36175_cuboid.stl",
+      "sizeBytes": 403684,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_3",
+      "index": 2003,
+      "emapaId": "EMAPA:36177",
+      "name": "Hindlimb: intermediate cuneiform",
+      "color": [
+        178,
+        178,
+        102
+      ],
+      "hex": "#b2b266",
+      "category": "skeletal",
+      "file": "surfaces/hind_03_EMAPA36177_intermediate_cuneiform.stl",
+      "filename": "hind_03_EMAPA36177_intermediate_cuneiform.stl",
+      "sizeBytes": 206084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_4",
+      "index": 2004,
+      "emapaId": "EMAPA:36178",
+      "name": "Hindlimb: lateral cuneiform",
+      "color": [
+        255,
+        153,
+        0
+      ],
+      "hex": "#ff9900",
+      "category": "skeletal",
+      "file": "surfaces/hind_04_EMAPA36178_lateral_cuneiform.stl",
+      "filename": "hind_04_EMAPA36178_lateral_cuneiform.stl",
+      "sizeBytes": 327084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_5",
+      "index": 2005,
+      "emapaId": "EMAPA:36176",
+      "name": "Hindlimb: medial cuneiform",
+      "color": [
+        51,
+        127,
+        76
+      ],
+      "hex": "#337f4c",
+      "category": "skeletal",
+      "file": "surfaces/hind_05_EMAPA36176_medial_cuneiform.stl",
+      "filename": "hind_05_EMAPA36176_medial_cuneiform.stl",
+      "sizeBytes": 325684,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_6",
+      "index": 2006,
+      "emapaId": "EMAPA:36159",
+      "name": "Hindlimb: metatarsal bone",
+      "color": [
+        178,
+        229,
+        102
+      ],
+      "hex": "#b2e566",
+      "category": "skeletal",
+      "file": "surfaces/hind_06_EMAPA36159_metatarsal_bone.stl",
+      "filename": "hind_06_EMAPA36159_metatarsal_bone.stl",
+      "sizeBytes": 307684,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_7",
+      "index": 2007,
+      "emapaId": "EMAPA:36180",
+      "name": "Hindlimb: navicular",
+      "color": [
+        127,
+        76,
+        0
+      ],
+      "hex": "#7f4c00",
+      "category": "skeletal",
+      "file": "surfaces/hind_07_EMAPA36180_navicular.stl",
+      "filename": "hind_07_EMAPA36180_navicular.stl",
+      "sizeBytes": 349684,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_8",
+      "index": 2008,
+      "emapaId": "EMAPA:32941",
+      "name": "Hindlimb: hindlimb phalanx",
+      "color": [
+        255,
+        102,
+        76
+      ],
+      "hex": "#ff664c",
+      "category": "skeletal",
+      "file": "surfaces/hind_08_EMAPA32941_hindlimb_phalanx.stl",
+      "filename": "hind_08_EMAPA32941_hindlimb_phalanx.stl",
+      "sizeBytes": 86784,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_9",
+      "index": 2009,
+      "emapaId": "EMAPA:19135",
+      "name": "Hindlimb: talus",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "category": "skeletal",
+      "file": "surfaces/hind_09_EMAPA19135_talus.stl",
+      "filename": "hind_09_EMAPA19135_talus.stl",
+      "sizeBytes": 587284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_10",
+      "index": 2010,
+      "emapaId": "EMAPA:36179",
+      "name": "Hindlimb: tibiale",
+      "color": [
+        204,
+        0,
+        0
+      ],
+      "hex": "#cc0000",
+      "category": "skeletal",
+      "file": "surfaces/hind_10_EMAPA36179_tibiale.stl",
+      "filename": "hind_10_EMAPA36179_tibiale.stl",
+      "sizeBytes": 96284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_11",
+      "index": 2011,
+      "emapaId": "EMAPA:36256",
+      "name": "Hindlimb: abductor digiti quinti of foot",
+      "color": [
+        178,
+        204,
+        229
+      ],
+      "hex": "#b2cce5",
+      "category": "muscular",
+      "file": "surfaces/hind_11_EMAPA36256_abductor_digiti_quinti_of_foot.stl",
+      "filename": "hind_11_EMAPA36256_abductor_digiti_quinti_of_foot.stl",
+      "sizeBytes": 369484,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_12",
+      "index": 2012,
+      "emapaId": "EMAPA:36257",
+      "name": "Hindlimb: adductor indicis",
+      "color": [
+        0,
+        178,
+        255
+      ],
+      "hex": "#00b2ff",
+      "category": "muscular",
+      "file": "surfaces/hind_12_EMAPA36257_adductor_indicis.stl",
+      "filename": "hind_12_EMAPA36257_adductor_indicis.stl",
+      "sizeBytes": 115684,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_13",
+      "index": 2013,
+      "emapaId": "EMAPA:36258",
+      "name": "Hindlimb: extensor digitorum brevis",
+      "color": [
+        0,
+        127,
+        127
+      ],
+      "hex": "#007f7f",
+      "category": "muscular",
+      "file": "surfaces/hind_13_EMAPA36258_extensor_digitorum_brevis.stl",
+      "filename": "hind_13_EMAPA36258_extensor_digitorum_brevis.stl",
+      "sizeBytes": 78784,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_14",
+      "index": 2014,
+      "emapaId": "EMAPA:36259",
+      "name": "Hindlimb: flexor digiti primi brevis of foot",
+      "color": [
+        0,
+        204,
+        127
+      ],
+      "hex": "#00cc7f",
+      "category": "muscular",
+      "file": "surfaces/hind_14_EMAPA36259_flexor_digiti_primi_brevis_of_foot.stl",
+      "filename": "hind_14_EMAPA36259_flexor_digiti_primi_brevis_of_foot.stl",
+      "sizeBytes": 357684,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_15",
+      "index": 2015,
+      "emapaId": "EMAPA:36262",
+      "name": "Hindlimb: interosseus muscle of foot",
+      "color": [
+        102,
+        76,
+        204
+      ],
+      "hex": "#664ccc",
+      "category": "muscular",
+      "file": "surfaces/hind_15_EMAPA36262_interosseus_muscle_of_foot.stl",
+      "filename": "hind_15_EMAPA36262_interosseus_muscle_of_foot.stl",
+      "sizeBytes": 370784,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_16",
+      "index": 2016,
+      "emapaId": "EMAPA:36263",
+      "name": "Hindlimb: lumbrical muscle of foot",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "category": "muscular",
+      "file": "surfaces/hind_16_EMAPA36263_lumbrical_muscle_of_foot.stl",
+      "filename": "hind_16_EMAPA36263_lumbrical_muscle_of_foot.stl",
+      "sizeBytes": 307884,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_17",
+      "index": 2017,
+      "emapaId": "EMAPA:36264",
+      "name": "Hindlimb: quadratus plantae",
+      "color": [
+        51,
+        178,
+        51
+      ],
+      "hex": "#33b233",
+      "category": "muscular",
+      "file": "surfaces/hind_17_EMAPA36264_quadratus_plantae.stl",
+      "filename": "hind_17_EMAPA36264_quadratus_plantae.stl",
+      "sizeBytes": 346684,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_18",
+      "index": 2018,
+      "emapaId": "EMAPA:36265",
+      "name": "Hindlimb: tensor aponeurosis plantaris",
+      "color": [
+        204,
+        76,
+        204
+      ],
+      "hex": "#cc4ccc",
+      "category": "muscular",
+      "file": "surfaces/hind_18_EMAPA36265_tensor_aponeurosis_plantaris.stl",
+      "filename": "hind_18_EMAPA36265_tensor_aponeurosis_plantaris.stl",
+      "sizeBytes": 85584,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_21",
+      "index": 2021,
+      "emapaId": "EMAPA:35330",
+      "name": "Hindlimb: extensor digitorum longus",
+      "color": [
+        76,
+        255,
+        76
+      ],
+      "hex": "#4cff4c",
+      "category": "muscular",
+      "file": "surfaces/hind_21_EMAPA35330_extensor_digitorum_longus.stl",
+      "filename": "hind_21_EMAPA35330_extensor_digitorum_longus.stl",
+      "sizeBytes": 29584,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_22",
+      "index": 2022,
+      "emapaId": "EMAPA:36246",
+      "name": "Hindlimb: extensor hallucis longus",
+      "color": [
+        76,
+        204,
+        204
+      ],
+      "hex": "#4ccccc",
+      "category": "muscular",
+      "file": "surfaces/hind_22_EMAPA36246_extensor_hallucis_longus.stl",
+      "filename": "hind_22_EMAPA36246_extensor_hallucis_longus.stl",
+      "sizeBytes": 47284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_23",
+      "index": 2023,
+      "emapaId": "EMAPA:36247",
+      "name": "Hindlimb: flexor digitorum brevis",
+      "color": [
+        76,
+        25,
+        204
+      ],
+      "hex": "#4c19cc",
+      "category": "muscular",
+      "file": "surfaces/hind_23_EMAPA36247_flexor_digitorum_brevis.stl",
+      "filename": "hind_23_EMAPA36247_flexor_digitorum_brevis.stl",
+      "sizeBytes": 91284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_24",
+      "index": 2024,
+      "emapaId": "EMAPA:36248",
+      "name": "Hindlimb: flexor digitorum longus",
+      "color": [
+        127,
+        204,
+        153
+      ],
+      "hex": "#7fcc99",
+      "category": "muscular",
+      "file": "surfaces/hind_24_EMAPA36248_flexor_digitorum_longus.stl",
+      "filename": "hind_24_EMAPA36248_flexor_digitorum_longus.stl",
+      "sizeBytes": 48784,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_25",
+      "index": 2025,
+      "emapaId": "EMAPA:36249",
+      "name": "Hindlimb: lateral head of gastrocnemius",
+      "color": [
+        255,
+        51,
+        178
+      ],
+      "hex": "#ff33b2",
+      "category": "muscular",
+      "file": "surfaces/hind_25_EMAPA36249_lateral_head_of_gastrocnemius.stl",
+      "filename": "hind_25_EMAPA36249_lateral_head_of_gastrocnemius.stl",
+      "sizeBytes": 88684,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_26",
+      "index": 2026,
+      "emapaId": "EMAPA:36250",
+      "name": "Hindlimb: medial head of gastrocnemius",
+      "color": [
+        255,
+        255,
+        178
+      ],
+      "hex": "#ffffb2",
+      "category": "muscular",
+      "file": "surfaces/hind_26_EMAPA36250_medial_head_of_gastrocnemius.stl",
+      "filename": "hind_26_EMAPA36250_medial_head_of_gastrocnemius.stl",
+      "sizeBytes": 89484,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_27",
+      "index": 2027,
+      "emapaId": "EMAPA:36252",
+      "name": "Hindlimb: peroneus brevis",
+      "color": [
+        51,
+        51,
+        76
+      ],
+      "hex": "#33334c",
+      "category": "muscular",
+      "file": "surfaces/hind_27_EMAPA36252_peroneus_brevis.stl",
+      "filename": "hind_27_EMAPA36252_peroneus_brevis.stl",
+      "sizeBytes": 74084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_28",
+      "index": 2028,
+      "emapaId": "EMAPA:36260",
+      "name": "Hindlimb: peroneus digiti quarti",
+      "color": [
+        204,
+        153,
+        76
+      ],
+      "hex": "#cc994c",
+      "category": "muscular",
+      "file": "surfaces/hind_28_EMAPA36260_peroneus_digiti_quarti.stl",
+      "filename": "hind_28_EMAPA36260_peroneus_digiti_quarti.stl",
+      "sizeBytes": 16384,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_29",
+      "index": 2029,
+      "emapaId": "EMAPA:36261",
+      "name": "Hindlimb: peroneus digiti quinti",
+      "color": [
+        76,
+        229,
+        76
+      ],
+      "hex": "#4ce54c",
+      "category": "muscular",
+      "file": "surfaces/hind_29_EMAPA36261_peroneus_digiti_quinti.stl",
+      "filename": "hind_29_EMAPA36261_peroneus_digiti_quinti.stl",
+      "sizeBytes": 26784,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_30",
+      "index": 2030,
+      "emapaId": "EMAPA:36253",
+      "name": "Hindlimb: peroneus longus",
+      "color": [
+        238,
+        130,
+        238
+      ],
+      "hex": "#ee82ee",
+      "category": "muscular",
+      "file": "surfaces/hind_30_EMAPA36253_peroneus_longus.stl",
+      "filename": "hind_30_EMAPA36253_peroneus_longus.stl",
+      "sizeBytes": 69784,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_31",
+      "index": 2031,
+      "emapaId": "EMAPA:36254",
+      "name": "Hindlimb: plantaris",
+      "color": [
+        51,
+        178,
+        178
+      ],
+      "hex": "#33b2b2",
+      "category": "muscular",
+      "file": "surfaces/hind_31_EMAPA36254_plantaris.stl",
+      "filename": "hind_31_EMAPA36254_plantaris.stl",
+      "sizeBytes": 125584,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_32",
+      "index": 2032,
+      "emapaId": "EMAPA:35786",
+      "name": "Hindlimb: soleus",
+      "color": [
+        25,
+        76,
+        76
+      ],
+      "hex": "#194c4c",
+      "category": "muscular",
+      "file": "surfaces/hind_32_EMAPA35786_soleus.stl",
+      "filename": "hind_32_EMAPA35786_soleus.stl",
+      "sizeBytes": 91984,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_33",
+      "index": 2033,
+      "emapaId": "EMAPA:35866",
+      "name": "Hindlimb: tibialis anterior",
+      "color": [
+        127,
+        255,
+        127
+      ],
+      "hex": "#7fff7f",
+      "category": "skeletal",
+      "file": "surfaces/hind_33_EMAPA35866_tibialis_anterior.stl",
+      "filename": "hind_33_EMAPA35866_tibialis_anterior.stl",
+      "sizeBytes": 60984,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_34",
+      "index": 2034,
+      "emapaId": "EMAPA:36255",
+      "name": "Hindlimb: tibialis posterior",
+      "color": [
+        25,
+        135,
+        25
+      ],
+      "hex": "#198719",
+      "category": "skeletal",
+      "file": "surfaces/hind_34_EMAPA36255_tibialis_posterior.stl",
+      "filename": "hind_34_EMAPA36255_tibialis_posterior.stl",
+      "sizeBytes": 65784,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_36",
+      "index": 2036,
+      "emapaId": "EMAPA:36219",
+      "name": "Hindlimb: adductor brevis",
+      "color": [
+        51,
+        127,
+        76
+      ],
+      "hex": "#337f4c",
+      "category": "muscular",
+      "file": "surfaces/hind_36_EMAPA36219_adductor_brevis.stl",
+      "filename": "hind_36_EMAPA36219_adductor_brevis.stl",
+      "sizeBytes": 234984,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_37",
+      "index": 2037,
+      "emapaId": "EMAPA:36220",
+      "name": "Hindlimb: adductor longus",
+      "color": [
+        178,
+        229,
+        102
+      ],
+      "hex": "#b2e566",
+      "category": "muscular",
+      "file": "surfaces/hind_37_EMAPA36220_adductor_longus.stl",
+      "filename": "hind_37_EMAPA36220_adductor_longus.stl",
+      "sizeBytes": 384684,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_38",
+      "index": 2038,
+      "emapaId": "EMAPA:36221",
+      "name": "Hindlimb: adductor magnus",
+      "color": [
+        127,
+        76,
+        0
+      ],
+      "hex": "#7f4c00",
+      "category": "muscular",
+      "file": "surfaces/hind_38_EMAPA36221_adductor_magnus.stl",
+      "filename": "hind_38_EMAPA36221_adductor_magnus.stl",
+      "sizeBytes": 111184,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_39",
+      "index": 2039,
+      "emapaId": "EMAPA:36223",
+      "name": "Hindlimb: accessory head of biceps femoris",
+      "color": [
+        255,
+        102,
+        76
+      ],
+      "hex": "#ff664c",
+      "category": "muscular",
+      "file": "surfaces/hind_39_EMAPA36223_accessory_head_of_biceps_femoris.stl",
+      "filename": "hind_39_EMAPA36223_accessory_head_of_biceps_femoris.stl",
+      "sizeBytes": 101684,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_40",
+      "index": 2040,
+      "emapaId": "EMAPA:36224",
+      "name": "Hindlimb: anterior head of biceps femoris",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "category": "muscular",
+      "file": "surfaces/hind_40_EMAPA36224_anterior_head_of_biceps_femoris.stl",
+      "filename": "hind_40_EMAPA36224_anterior_head_of_biceps_femoris.stl",
+      "sizeBytes": 65084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_41",
+      "index": 2041,
+      "emapaId": "EMAPA:36225",
+      "name": "Hindlimb: posterior head of biceps femoris",
+      "color": [
+        204,
+        0,
+        0
+      ],
+      "hex": "#cc0000",
+      "category": "muscular",
+      "file": "surfaces/hind_41_EMAPA36225_posterior_head_of_biceps_femoris.stl",
+      "filename": "hind_41_EMAPA36225_posterior_head_of_biceps_femoris.stl",
+      "sizeBytes": 149384,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_42",
+      "index": 2042,
+      "emapaId": "EMAPA:36226",
+      "name": "Hindlimb: caudofemoralis",
+      "color": [
+        178,
+        204,
+        229
+      ],
+      "hex": "#b2cce5",
+      "category": "muscular",
+      "file": "surfaces/hind_42_EMAPA36226_caudofemoralis.stl",
+      "filename": "hind_42_EMAPA36226_caudofemoralis.stl",
+      "sizeBytes": 63284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_43",
+      "index": 2043,
+      "emapaId": "EMAPA:36228",
+      "name": "Hindlimb: gemellus inferior",
+      "color": [
+        0,
+        178,
+        255
+      ],
+      "hex": "#00b2ff",
+      "category": "muscular",
+      "file": "surfaces/hind_43_EMAPA36228_gemellus_inferior.stl",
+      "filename": "hind_43_EMAPA36228_gemellus_inferior.stl",
+      "sizeBytes": 465284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_44",
+      "index": 2044,
+      "emapaId": "EMAPA:36229",
+      "name": "Hindlimb: gemellus superior",
+      "color": [
+        0,
+        127,
+        127
+      ],
+      "hex": "#007f7f",
+      "category": "muscular",
+      "file": "surfaces/hind_44_EMAPA36229_gemellus_superior.stl",
+      "filename": "hind_44_EMAPA36229_gemellus_superior.stl",
+      "sizeBytes": 419784,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_45",
+      "index": 2045,
+      "emapaId": "EMAPA:18527",
+      "name": "Hindlimb: gluteus maximus",
+      "color": [
+        0,
+        204,
+        127
+      ],
+      "hex": "#00cc7f",
+      "category": "muscular",
+      "file": "surfaces/hind_45_EMAPA18527_gluteus_maximus.stl",
+      "filename": "hind_45_EMAPA18527_gluteus_maximus.stl",
+      "sizeBytes": 251984,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_46",
+      "index": 2046,
+      "emapaId": "EMAPA:19163",
+      "name": "Hindlimb: gluteus medius",
+      "color": [
+        127,
+        0,
+        127
+      ],
+      "hex": "#7f007f",
+      "category": "muscular",
+      "file": "surfaces/hind_46_EMAPA19163_gluteus_medius.stl",
+      "filename": "hind_46_EMAPA19163_gluteus_medius.stl",
+      "sizeBytes": 168084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_47",
+      "index": 2047,
+      "emapaId": "EMAPA:36230",
+      "name": "Hindlimb: gluteus minimus",
+      "color": [
+        102,
+        76,
+        204
+      ],
+      "hex": "#664ccc",
+      "category": "muscular",
+      "file": "surfaces/hind_47_EMAPA36230_gluteus_minimus.stl",
+      "filename": "hind_47_EMAPA36230_gluteus_minimus.stl",
+      "sizeBytes": 362884,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_48",
+      "index": 2048,
+      "emapaId": "EMAPA:36232",
+      "name": "Hindlimb: gracilis anticus",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "category": "muscular",
+      "file": "surfaces/hind_48_EMAPA36232_gracilis_anticus.stl",
+      "filename": "hind_48_EMAPA36232_gracilis_anticus.stl",
+      "sizeBytes": 93684,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_49",
+      "index": 2049,
+      "emapaId": "EMAPA:36233",
+      "name": "Hindlimb: gracilis posticus",
+      "color": [
+        51,
+        178,
+        51
+      ],
+      "hex": "#33b233",
+      "category": "muscular",
+      "file": "surfaces/hind_49_EMAPA36233_gracilis_posticus.stl",
+      "filename": "hind_49_EMAPA36233_gracilis_posticus.stl",
+      "sizeBytes": 89184,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_50",
+      "index": 2050,
+      "emapaId": "EMAPA:19164",
+      "name": "Hindlimb: iliacus",
+      "color": [
+        204,
+        76,
+        204
+      ],
+      "hex": "#cc4ccc",
+      "category": "muscular",
+      "file": "surfaces/hind_50_EMAPA19164_iliacus.stl",
+      "filename": "hind_50_EMAPA19164_iliacus.stl",
+      "sizeBytes": 121484,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_51",
+      "index": 2051,
+      "emapaId": "EMAPA:18509",
+      "name": "Hindlimb: ligamentum patellae",
+      "color": [
+        178,
+        153,
+        25
+      ],
+      "hex": "#b29919",
+      "category": "skeletal",
+      "file": "surfaces/hind_51_EMAPA18509_ligamentum_patellae.stl",
+      "filename": "hind_51_EMAPA18509_ligamentum_patellae.stl",
+      "sizeBytes": 188984,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_52",
+      "index": 2052,
+      "emapaId": "EMAPA:36236",
+      "name": "Hindlimb: obturator externus",
+      "color": [
+        255,
+        25,
+        51
+      ],
+      "hex": "#ff1933",
+      "category": "muscular",
+      "file": "surfaces/hind_52_EMAPA36236_obturator_externus.stl",
+      "filename": "hind_52_EMAPA36236_obturator_externus.stl",
+      "sizeBytes": 621884,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_53",
+      "index": 2053,
+      "emapaId": "EMAPA:36237",
+      "name": "Hindlimb: obturator internus",
+      "color": [
+        76,
+        255,
+        76
+      ],
+      "hex": "#4cff4c",
+      "category": "muscular",
+      "file": "surfaces/hind_53_EMAPA36237_obturator_internus.stl",
+      "filename": "hind_53_EMAPA36237_obturator_internus.stl",
+      "sizeBytes": 426584,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_54",
+      "index": 2054,
+      "emapaId": "EMAPA:36238",
+      "name": "Hindlimb: pectineus",
+      "color": [
+        76,
+        204,
+        204
+      ],
+      "hex": "#4ccccc",
+      "category": "muscular",
+      "file": "surfaces/hind_54_EMAPA36238_pectineus.stl",
+      "filename": "hind_54_EMAPA36238_pectineus.stl",
+      "sizeBytes": 434884,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_55",
+      "index": 2055,
+      "emapaId": "EMAPA:36239",
+      "name": "Hindlimb: piriformis",
+      "color": [
+        76,
+        25,
+        204
+      ],
+      "hex": "#4c19cc",
+      "category": "muscular",
+      "file": "surfaces/hind_55_EMAPA36239_piriformis.stl",
+      "filename": "hind_55_EMAPA36239_piriformis.stl",
+      "sizeBytes": 290884,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_56",
+      "index": 2056,
+      "emapaId": "EMAPA:36240",
+      "name": "Hindlimb: popliteus",
+      "color": [
+        127,
+        204,
+        153
+      ],
+      "hex": "#7fcc99",
+      "category": "muscular",
+      "file": "surfaces/hind_56_EMAPA36240_popliteus.stl",
+      "filename": "hind_56_EMAPA36240_popliteus.stl",
+      "sizeBytes": 283084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_57",
+      "index": 2057,
+      "emapaId": "EMAPA:18169",
+      "name": "Hindlimb: psoas major",
+      "color": [
+        255,
+        51,
+        178
+      ],
+      "hex": "#ff33b2",
+      "category": "muscular",
+      "file": "surfaces/hind_57_EMAPA18169_psoas_major.stl",
+      "filename": "hind_57_EMAPA18169_psoas_major.stl",
+      "sizeBytes": 114284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_58",
+      "index": 2058,
+      "emapaId": "EMAPA:18170",
+      "name": "Hindlimb: psoas minor",
+      "color": [
+        255,
+        255,
+        178
+      ],
+      "hex": "#ffffb2",
+      "category": "muscular",
+      "file": "surfaces/hind_58_EMAPA18170_psoas_minor.stl",
+      "filename": "hind_58_EMAPA18170_psoas_minor.stl",
+      "sizeBytes": 121284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_59",
+      "index": 2059,
+      "emapaId": "EMAPA:36241",
+      "name": "Hindlimb: quadratus femoris",
+      "color": [
+        51,
+        51,
+        76
+      ],
+      "hex": "#33334c",
+      "category": "muscular",
+      "file": "surfaces/hind_59_EMAPA36241_quadratus_femoris.stl",
+      "filename": "hind_59_EMAPA36241_quadratus_femoris.stl",
+      "sizeBytes": 211384,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_60",
+      "index": 2060,
+      "emapaId": "EMAPA:36242",
+      "name": "Hindlimb: semimembranosus",
+      "color": [
+        204,
+        153,
+        76
+      ],
+      "hex": "#cc994c",
+      "category": "muscular",
+      "file": "surfaces/hind_60_EMAPA36242_semimembranosus.stl",
+      "filename": "hind_60_EMAPA36242_semimembranosus.stl",
+      "sizeBytes": 100484,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_61",
+      "index": 2061,
+      "emapaId": "EMAPA:35762",
+      "name": "Hindlimb: semitendinosus",
+      "color": [
+        76,
+        229,
+        76
+      ],
+      "hex": "#4ce54c",
+      "category": "muscular",
+      "file": "surfaces/hind_61_EMAPA35762_semitendinosus.stl",
+      "filename": "hind_61_EMAPA35762_semitendinosus.stl",
+      "sizeBytes": 43984,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_62",
+      "index": 2062,
+      "emapaId": "EMAPA:35855",
+      "name": "Hindlimb: tensor fasciae lata",
+      "color": [
+        76,
+        178,
+        153
+      ],
+      "hex": "#4cb299",
+      "category": "muscular",
+      "file": "surfaces/hind_62_EMAPA35855_tensor_fasciae_lata.stl",
+      "filename": "hind_62_EMAPA35855_tensor_fasciae_lata.stl",
+      "sizeBytes": 300384,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_63",
+      "index": 2063,
+      "emapaId": "EMAPA:36243",
+      "name": "Hindlimb: vastus intermedius",
+      "color": [
+        51,
+        178,
+        178
+      ],
+      "hex": "#33b2b2",
+      "category": "muscular",
+      "file": "surfaces/hind_63_EMAPA36243_vastus_intermedius.stl",
+      "filename": "hind_63_EMAPA36243_vastus_intermedius.stl",
+      "sizeBytes": 112584,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_64",
+      "index": 2064,
+      "emapaId": "EMAPA:36244",
+      "name": "Hindlimb: vastus lateralis",
+      "color": [
+        25,
+        76,
+        76
+      ],
+      "hex": "#194c4c",
+      "category": "muscular",
+      "file": "surfaces/hind_64_EMAPA36244_vastus_lateralis.stl",
+      "filename": "hind_64_EMAPA36244_vastus_lateralis.stl",
+      "sizeBytes": 168084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_65",
+      "index": 2065,
+      "emapaId": "EMAPA:36245",
+      "name": "Hindlimb: vastus medialis",
+      "color": [
+        76,
+        178,
+        178
+      ],
+      "hex": "#4cb2b2",
+      "category": "muscular",
+      "file": "surfaces/hind_65_EMAPA36245_vastus_medialis.stl",
+      "filename": "hind_65_EMAPA36245_vastus_medialis.stl",
+      "sizeBytes": 134684,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_66",
+      "index": 2066,
+      "emapaId": "EMAPA:35668",
+      "name": "Hindlimb: patella",
+      "color": [
+        251,
+        191,
+        36
+      ],
+      "hex": "#fbbf24",
+      "category": "skeletal",
+      "file": "surfaces/hind_66_EMAPA35668_patella.stl",
+      "filename": "hind_66_EMAPA35668_patella.stl",
+      "sizeBytes": 275084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_hind_67",
+      "index": 2067,
+      "emapaId": "EMAPA:35931",
+      "name": "Hindlimb: pelvis",
+      "color": [
+        129,
+        140,
+        248
+      ],
+      "hex": "#818cf8",
+      "category": "skeletal",
+      "file": "surfaces/hind_67_EMAPA35931_pelvis.stl",
+      "filename": "hind_67_EMAPA35931_pelvis.stl",
+      "sizeBytes": 119984,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_kidney_0",
+      "index": 3000,
+      "emapaId": "EMAPA:27973",
+      "name": "Kidney: Bowman's capsule of maturing renal corpuscle",
+      "color": [
+        229,
+        102,
+        229
+      ],
+      "hex": "#e566e5",
+      "category": "visceral",
+      "file": "surfaces/kidney_00_EMAPA27973_Bowmans_capsule_of_maturing_renal_corpuscle.stl",
+      "filename": "kidney_00_EMAPA27973_Bowmans_capsule_of_maturing_renal_corpuscle.stl",
+      "sizeBytes": 5884,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_kidney_1",
+      "index": 3001,
+      "emapaId": "EMAPA:27681",
+      "name": "Kidney: comma-shaped body",
+      "color": [
+        229,
+        229,
+        255
+      ],
+      "hex": "#e5e5ff",
+      "category": "visceral",
+      "file": "surfaces/kidney_01_EMAPA27681_comma-shaped_body.stl",
+      "filename": "kidney_01_EMAPA27681_comma-shaped_body.stl",
+      "sizeBytes": 6684,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_kidney_2",
+      "index": 3002,
+      "emapaId": "EMAPA:28011",
+      "name": "Kidney: renal connecting tubule",
+      "color": [
+        178,
+        178,
+        102
+      ],
+      "hex": "#b2b266",
+      "category": "visceral",
+      "file": "surfaces/kidney_02_EMAPA28011_renal_connecting_tubule.stl",
+      "filename": "kidney_02_EMAPA28011_renal_connecting_tubule.stl",
+      "sizeBytes": 4884,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_kidney_3",
+      "index": 3003,
+      "emapaId": "EMAPA:28393",
+      "name": "Kidney: distal convoluted tubule",
+      "color": [
+        255,
+        153,
+        0
+      ],
+      "hex": "#ff9900",
+      "category": "visceral",
+      "file": "surfaces/kidney_03_EMAPA28393_distal_convoluted_tubule.stl",
+      "filename": "kidney_03_EMAPA28393_distal_convoluted_tubule.stl",
+      "sizeBytes": 109684,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_kidney_4",
+      "index": 3004,
+      "emapaId": "EMAPA:28130",
+      "name": "Kidney: cortical collecting duct",
+      "color": [
+        127,
+        76,
+        0
+      ],
+      "hex": "#7f4c00",
+      "category": "visceral",
+      "file": "surfaces/kidney_04_EMAPA28130_cortical_collecting_duct.stl",
+      "filename": "kidney_04_EMAPA28130_cortical_collecting_duct.stl",
+      "sizeBytes": 14984,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_kidney_5",
+      "index": 3005,
+      "emapaId": "EMAPA:27605",
+      "name": "Kidney: ureteric tip",
+      "color": [
+        255,
+        102,
+        7
+      ],
+      "hex": "#ff6607",
+      "category": "visceral",
+      "file": "surfaces/kidney_05_EMAPA27605_ureteric_tip.stl",
+      "filename": "kidney_05_EMAPA27605_ureteric_tip.stl",
+      "sizeBytes": 16384,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_kidney_6",
+      "index": 3006,
+      "emapaId": "EMAPA:31045",
+      "name": "Kidney: ureteric tree terminal branch excluding tip itself",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "category": "visceral",
+      "file": "surfaces/kidney_06_EMAPA31045_ureteric_tree_terminal_branch_excluding_tip_itself.stl",
+      "filename": "kidney_06_EMAPA31045_ureteric_tree_terminal_branch_excluding_tip_itself.stl",
+      "sizeBytes": 11884,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_kidney_7",
+      "index": 3007,
+      "emapaId": "EMAPA:27949",
+      "name": "Kidney: maturing glomerular tuft",
+      "color": [
+        204,
+        0,
+        0
+      ],
+      "hex": "#cc0000",
+      "category": "visceral",
+      "file": "surfaces/kidney_07_EMAPA27949_maturing_glomerular_tuft.stl",
+      "filename": "kidney_07_EMAPA27949_maturing_glomerular_tuft.stl",
+      "sizeBytes": 7084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_kidney_8",
+      "index": 3008,
+      "emapaId": "EMAPA:31281",
+      "name": "Kidney: anlage of loop of Henle of cortical renal tubule",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "category": "visceral",
+      "file": "surfaces/kidney_08_EMAPA31281_anlage_of_loop_of_Henle_of_cortical_renal_tubule.stl",
+      "filename": "kidney_08_EMAPA31281_anlage_of_loop_of_Henle_of_cortical_renal_tubule.stl",
+      "sizeBytes": 4984,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_kidney_9",
+      "index": 3009,
+      "emapaId": "EMAPA:28399",
+      "name": "Kidney: macula densa",
+      "color": [
+        178,
+        153,
+        25
+      ],
+      "hex": "#b29919",
+      "category": "visceral",
+      "file": "surfaces/kidney_09_EMAPA28399_macula_densa.stl",
+      "filename": "kidney_09_EMAPA28399_macula_densa.stl",
+      "sizeBytes": 4584,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_kidney_10",
+      "index": 3010,
+      "emapaId": "EMAPA:28284",
+      "name": "Kidney: early proximal tubule",
+      "color": [
+        255,
+        25,
+        51
+      ],
+      "hex": "#ff1933",
+      "category": "visceral",
+      "file": "surfaces/kidney_10_EMAPA28284_early_proximal_tubule.stl",
+      "filename": "kidney_10_EMAPA28284_early_proximal_tubule.stl",
+      "sizeBytes": 4584,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_kidney_11",
+      "index": 3011,
+      "emapaId": "EMAPA:28328",
+      "name": "Kidney: thin ascending limb of outer medulla",
+      "color": [
+        76,
+        204,
+        204
+      ],
+      "hex": "#4ccccc",
+      "category": "visceral",
+      "file": "surfaces/kidney_11_EMAPA28328_thin_ascending_limb_of_outer_medulla.stl",
+      "filename": "kidney_11_EMAPA28328_thin_ascending_limb_of_outer_medulla.stl",
+      "sizeBytes": 178084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_kidney_12",
+      "index": 3012,
+      "emapaId": "EMAPA:28355",
+      "name": "Kidney: thin descending limb of inner medulla",
+      "color": [
+        25,
+        153,
+        25
+      ],
+      "hex": "#199919",
+      "category": "visceral",
+      "file": "surfaces/kidney_12_EMAPA28355_thin_descending_limb_of_inner_medulla.stl",
+      "filename": "kidney_12_EMAPA28355_thin_descending_limb_of_inner_medulla.stl",
+      "sizeBytes": 82284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_kidney_13",
+      "index": 3013,
+      "emapaId": "EMAPA:28358",
+      "name": "Kidney: bend of loop of Henle inner medullary portion",
+      "color": [
+        76,
+        102,
+        127
+      ],
+      "hex": "#4c667f",
+      "category": "visceral",
+      "file": "surfaces/kidney_13_EMAPA28358_bend_of_loop_of_Henle_inner_medullary_portion.stl",
+      "filename": "kidney_13_EMAPA28358_bend_of_loop_of_Henle_inner_medullary_portion.stl",
+      "sizeBytes": 273484,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_kidney_14",
+      "index": 3014,
+      "emapaId": "EMAPA:28361",
+      "name": "Kidney: thin ascending limb of inner medulla",
+      "color": [
+        178,
+        204,
+        229
+      ],
+      "hex": "#b2cce5",
+      "category": "visceral",
+      "file": "surfaces/kidney_14_EMAPA28361_thin_ascending_limb_of_inner_medulla.stl",
+      "filename": "kidney_14_EMAPA28361_thin_ascending_limb_of_inner_medulla.stl",
+      "sizeBytes": 48984,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_kidney_15",
+      "index": 3015,
+      "emapaId": "EMAPA:28281",
+      "name": "Kidney: renal proximal tubule",
+      "color": [
+        0,
+        127,
+        127
+      ],
+      "hex": "#007f7f",
+      "category": "visceral",
+      "file": "surfaces/kidney_15_EMAPA28281_renal_proximal_tubule.stl",
+      "filename": "kidney_15_EMAPA28281_renal_proximal_tubule.stl",
+      "sizeBytes": 171984,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_kidney_16",
+      "index": 3016,
+      "emapaId": "EMAPA:28278",
+      "name": "Kidney: extraglomerular mesangium",
+      "color": [
+        0,
+        204,
+        127
+      ],
+      "hex": "#00cc7f",
+      "category": "visceral",
+      "file": "surfaces/kidney_16_EMAPA28278_extraglomerular_mesangium.stl",
+      "filename": "kidney_16_EMAPA28278_extraglomerular_mesangium.stl",
+      "sizeBytes": 160884,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_kidney_17",
+      "index": 3017,
+      "emapaId": "EMAPA:28239",
+      "name": "Kidney: glomerular tuft",
+      "color": [
+        255,
+        102,
+        76
+      ],
+      "hex": "#ff664c",
+      "category": "visceral",
+      "file": "surfaces/kidney_17_EMAPA28239_glomerular_tuft.stl",
+      "filename": "kidney_17_EMAPA28239_glomerular_tuft.stl",
+      "sizeBytes": 421984,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_kidney_18",
+      "index": 3018,
+      "emapaId": "EMAPA:28257",
+      "name": "Kidney: Bowman's capsule of mature renal corpuscle",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "category": "visceral",
+      "file": "surfaces/kidney_18_EMAPA28257_Bowmans_capsule_of_mature_renal_corpuscle.stl",
+      "filename": "kidney_18_EMAPA28257_Bowmans_capsule_of_mature_renal_corpuscle.stl",
+      "sizeBytes": 251784,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_kidney_19",
+      "index": 3019,
+      "emapaId": "EMAPA:18676",
+      "name": "Kidney: kidney calyx",
+      "color": [
+        204,
+        0,
+        0
+      ],
+      "hex": "#cc0000",
+      "category": "visceral",
+      "file": "surfaces/kidney_19_EMAPA18676_kidney_calyx.stl",
+      "filename": "kidney_19_EMAPA18676_kidney_calyx.stl",
+      "sizeBytes": 134284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_kidney_20",
+      "index": 3020,
+      "emapaId": "EMAPA:27621",
+      "name": "Kidney: cap mesenchyme",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "category": "visceral",
+      "file": "surfaces/kidney_20_EMAPA27621_cap_mesenchyme.stl",
+      "filename": "kidney_20_EMAPA27621_cap_mesenchyme.stl",
+      "sizeBytes": 43984,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_kidney_21",
+      "index": 3021,
+      "emapaId": "EMAPA:27979",
+      "name": "Kidney: parietal epithelium of maturing renal corpuscle",
+      "color": [
+        76,
+        25,
+        204
+      ],
+      "hex": "#4c19cc",
+      "category": "visceral",
+      "file": "surfaces/kidney_21_EMAPA27979_parietal_epithelium_of_maturing_renal_corpuscle.stl",
+      "filename": "kidney_21_EMAPA27979_parietal_epithelium_of_maturing_renal_corpuscle.stl",
+      "sizeBytes": 353084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_kidney_22",
+      "index": 3022,
+      "emapaId": "EMAPA:27780",
+      "name": "Kidney: presumptive endothelium of capillary loop renal corpuscle",
+      "color": [
+        127,
+        204,
+        153
+      ],
+      "hex": "#7fcc99",
+      "category": "visceral",
+      "file": "surfaces/kidney_22_EMAPA27780_presumptive_endothelium_of_capillary_loop_renal_corpuscle.stl",
+      "filename": "kidney_22_EMAPA27780_presumptive_endothelium_of_capillary_loop_renal_corpuscle.stl",
+      "sizeBytes": 109984,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_kidney_23",
+      "index": 3023,
+      "emapaId": "EMAPA:27760",
+      "name": "Kidney: distal segment of s-shaped body",
+      "color": [
+        255,
+        51,
+        178
+      ],
+      "hex": "#ff33b2",
+      "category": "visceral",
+      "file": "surfaces/kidney_23_EMAPA27760_distal_segment_of_s-shaped_body.stl",
+      "filename": "kidney_23_EMAPA27760_distal_segment_of_s-shaped_body.stl",
+      "sizeBytes": 251384,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_kidney_24",
+      "index": 3024,
+      "emapaId": "EMAPA:27762",
+      "name": "Kidney: medial segment of s-shaped body",
+      "color": [
+        51,
+        51,
+        76
+      ],
+      "hex": "#33334c",
+      "category": "visceral",
+      "file": "surfaces/kidney_24_EMAPA27762_medial_segment_of_s-shaped_body.stl",
+      "filename": "kidney_24_EMAPA27762_medial_segment_of_s-shaped_body.stl",
+      "sizeBytes": 221484,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_kidney_25",
+      "index": 3025,
+      "emapaId": "EMAPA:27764",
+      "name": "Kidney: proximal segment of s-shaped body",
+      "color": [
+        255,
+        255,
+        178
+      ],
+      "hex": "#ffffb2",
+      "category": "visceral",
+      "file": "surfaces/kidney_25_EMAPA27764_proximal_segment_of_s-shaped_body.stl",
+      "filename": "kidney_25_EMAPA27764_proximal_segment_of_s-shaped_body.stl",
+      "sizeBytes": 392884,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_kidney_26",
+      "index": 3026,
+      "emapaId": "EMAPA:27756",
+      "name": "Kidney: s-shaped body",
+      "color": [
+        76,
+        229,
+        76
+      ],
+      "hex": "#4ce54c",
+      "category": "visceral",
+      "file": "surfaces/kidney_26_EMAPA27756_s-shaped_body.stl",
+      "filename": "kidney_26_EMAPA27756_s-shaped_body.stl",
+      "sizeBytes": 8384,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_kidney_27",
+      "index": 3027,
+      "emapaId": "EMAPA:17950",
+      "name": "Kidney: ureter",
+      "color": [
+        102,
+        76,
+        204
+      ],
+      "hex": "#664ccc",
+      "category": "visceral",
+      "file": "surfaces/kidney_27_EMAPA17950_ureter.stl",
+      "filename": "kidney_27_EMAPA17950_ureter.stl",
+      "sizeBytes": 21584,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_kidney_28",
+      "index": 3028,
+      "emapaId": "EMAPA:35970",
+      "name": "Kidney: metanephros visceral epithelium",
+      "color": [
+        51,
+        178,
+        178
+      ],
+      "hex": "#33b2b2",
+      "category": "visceral",
+      "file": "surfaces/kidney_28_EMAPA35970_metanephros_visceral_epithelium.stl",
+      "filename": "kidney_28_EMAPA35970_metanephros_visceral_epithelium.stl",
+      "sizeBytes": 365284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_heart_0",
+      "index": 4000,
+      "emapaId": "EMAPA:18627",
+      "name": "Heart: aortic valve leaflet",
+      "color": [
+        255,
+        215,
+        0
+      ],
+      "hex": "#ffd700",
+      "category": "cardiovascular",
+      "file": "surfaces/heart_00_EMAPA18627_aortic_valve_leaflet.stl",
+      "filename": "heart_00_EMAPA18627_aortic_valve_leaflet.stl",
+      "sizeBytes": 191234,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_heart_1",
+      "index": 4001,
+      "emapaId": "EMAPA:16688",
+      "name": "Heart: heart atrium",
+      "color": [
+        75,
+        0,
+        130
+      ],
+      "hex": "#4b0082",
+      "category": "cardiovascular",
+      "file": "surfaces/heart_01_EMAPA16688_heart_atrium.stl",
+      "filename": "heart_01_EMAPA16688_heart_atrium.stl",
+      "sizeBytes": 116284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_heart_2",
+      "index": 4002,
+      "emapaId": "EMAPA:19160",
+      "name": "Heart: coronary artery",
+      "color": [
+        255,
+        20,
+        147
+      ],
+      "hex": "#ff1493",
+      "category": "cardiovascular",
+      "file": "surfaces/heart_02_EMAPA19160_coronary_artery.stl",
+      "filename": "heart_02_EMAPA19160_coronary_artery.stl",
+      "sizeBytes": 104784,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_heart_3",
+      "index": 4003,
+      "emapaId": "EMAPA:26038",
+      "name": "Heart: left ventricle lumen",
+      "color": [
+        0,
+        255,
+        255
+      ],
+      "hex": "#00ffff",
+      "category": "cardiovascular",
+      "file": "surfaces/heart_03_EMAPA26038_left_ventricle_lumen.stl",
+      "filename": "heart_03_EMAPA26038_left_ventricle_lumen.stl",
+      "sizeBytes": 94834,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_heart_4",
+      "index": 4004,
+      "emapaId": "EMAPA:18628",
+      "name": "Heart: mitral valve leaflet",
+      "color": [
+        0,
+        206,
+        209
+      ],
+      "hex": "#00ced1",
+      "category": "cardiovascular",
+      "file": "surfaces/heart_04_EMAPA18628_mitral_valve_leaflet.stl",
+      "filename": "heart_04_EMAPA18628_mitral_valve_leaflet.stl",
+      "sizeBytes": 235284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_heart_5",
+      "index": 4005,
+      "emapaId": "EMAPA:18629",
+      "name": "Heart: pulmonary valve leaflet",
+      "color": [
+        124,
+        252,
+        0
+      ],
+      "hex": "#7cfc00",
+      "category": "cardiovascular",
+      "file": "surfaces/heart_05_EMAPA18629_pulmonary_valve_leaflet.stl",
+      "filename": "heart_05_EMAPA18629_pulmonary_valve_leaflet.stl",
+      "sizeBytes": 68884,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_heart_6",
+      "index": 4006,
+      "emapaId": "EMAPA:26047",
+      "name": "Heart: right ventricle lumen",
+      "color": [
+        72,
+        61,
+        139
+      ],
+      "hex": "#483d8b",
+      "category": "cardiovascular",
+      "file": "surfaces/heart_06_EMAPA26047_right_ventricle_lumen.stl",
+      "filename": "heart_06_EMAPA26047_right_ventricle_lumen.stl",
+      "sizeBytes": 152484,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_heart_7",
+      "index": 4007,
+      "emapaId": "EMAPA:18630",
+      "name": "Heart: tricuspid valve leaflet",
+      "color": [
+        255,
+        215,
+        0
+      ],
+      "hex": "#ffd700",
+      "category": "cardiovascular",
+      "file": "surfaces/heart_07_EMAPA18630_tricuspid_valve_leaflet.stl",
+      "filename": "heart_07_EMAPA18630_tricuspid_valve_leaflet.stl",
+      "sizeBytes": 260684,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_3",
+      "index": 5003,
+      "emapaId": "EMAPA:18239",
+      "name": "middle cerebral artery",
+      "color": [
+        76,
+        178,
+        153
+      ],
+      "hex": "#4cb299",
+      "category": "cardiovascular",
+      "file": "surfaces/vess_03_EMAPA18239_middle_cerebral_artery.stl",
+      "filename": "vess_03_EMAPA18239_middle_cerebral_artery.stl",
+      "sizeBytes": 42984,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_4",
+      "index": 5004,
+      "emapaId": "EMAPA:17015",
+      "name": "pulmonary trunk",
+      "color": [
+        51,
+        178,
+        178
+      ],
+      "hex": "#33b2b2",
+      "category": "other",
+      "file": "surfaces/vess_04_EMAPA17015_pulmonary_trunk.stl",
+      "filename": "vess_04_EMAPA17015_pulmonary_trunk.stl",
+      "sizeBytes": 22984,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_5",
+      "index": 5005,
+      "emapaId": "EMAPA:18251",
+      "name": "hemiazygos vein",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "category": "cardiovascular",
+      "file": "surfaces/vess_05_EMAPA18251_hemiazygos_vein.stl",
+      "filename": "vess_05_EMAPA18251_hemiazygos_vein.stl",
+      "sizeBytes": 36484,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_7",
+      "index": 5007,
+      "emapaId": "EMAPA:16774",
+      "name": "pleural cavity",
+      "color": [
+        255,
+        51,
+        178
+      ],
+      "hex": "#ff33b2",
+      "category": "other",
+      "file": "surfaces/vess_07_EMAPA16774_pleural_cavity.stl",
+      "filename": "vess_07_EMAPA16774_pleural_cavity.stl",
+      "sizeBytes": 223884,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_28",
+      "index": 5028,
+      "emapaId": "EMAPA:17523",
+      "name": "thymus primordium",
+      "color": [
+        51,
+        51,
+        76
+      ],
+      "hex": "#33334c",
+      "category": "visceral",
+      "file": "surfaces/vess_28_EMAPA17523_thymus_primordium.stl",
+      "filename": "vess_28_EMAPA17523_thymus_primordium.stl",
+      "sizeBytes": 42484,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_29",
+      "index": 5029,
+      "emapaId": "EMAPA:17068",
+      "name": "thyroid gland",
+      "color": [
+        204,
+        153,
+        76
+      ],
+      "hex": "#cc994c",
+      "category": "visceral",
+      "file": "surfaces/vess_29_EMAPA17068_thyroid_gland.stl",
+      "filename": "vess_29_EMAPA17068_thyroid_gland.stl",
+      "sizeBytes": 8284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_31",
+      "index": 5031,
+      "emapaId": "EMAPA:32741",
+      "name": "choroid plexus",
+      "color": [
+        188,
+        143,
+        143
+      ],
+      "hex": "#bc8f8f",
+      "category": "nervous",
+      "file": "surfaces/vess_31_EMAPA32742_4th_ventricle_choroid_plexus.stl",
+      "filename": "vess_31_EMAPA32742_4th_ventricle_choroid_plexus.stl",
+      "sizeBytes": 132334,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_38",
+      "index": 5038,
+      "emapaId": "EMAPA:16659",
+      "name": "cranial ganglion",
+      "color": [
+        204,
+        76,
+        204
+      ],
+      "hex": "#cc4ccc",
+      "category": "nervous",
+      "file": "surfaces/vess_38_EMAPA16659_cranial_ganglion.stl",
+      "filename": "vess_38_EMAPA16659_cranial_ganglion.stl",
+      "sizeBytes": 47084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_39",
+      "index": 5039,
+      "emapaId": "EMAPA:17153",
+      "name": "inferior glossopharyngeal IX ganglion",
+      "color": [
+        178,
+        153,
+        25
+      ],
+      "hex": "#b29919",
+      "category": "nervous",
+      "file": "surfaces/vess_39_EMAPA17153_inferior_glossopharyngeal_IX_ganglion.stl",
+      "filename": "vess_39_EMAPA17153_inferior_glossopharyngeal_IX_ganglion.stl",
+      "sizeBytes": 33084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_41",
+      "index": 5041,
+      "emapaId": "EMAPA:17155",
+      "name": "inferior vagus X ganglion",
+      "color": [
+        76,
+        255,
+        76
+      ],
+      "hex": "#4cff4c",
+      "category": "nervous",
+      "file": "surfaces/vess_41_EMAPA17155_inferior_vagus_X_ganglion.stl",
+      "filename": "vess_41_EMAPA17155_inferior_vagus_X_ganglion.stl",
+      "sizeBytes": 24684,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_42",
+      "index": 5042,
+      "emapaId": "EMAPA:17156",
+      "name": "superior vagus X ganglion",
+      "color": [
+        76,
+        204,
+        204
+      ],
+      "hex": "#4ccccc",
+      "category": "nervous",
+      "file": "surfaces/vess_42_EMAPA17156_superior_vagus_X_ganglion.stl",
+      "filename": "vess_42_EMAPA17156_superior_vagus_X_ganglion.stl",
+      "sizeBytes": 27634,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_43",
+      "index": 5043,
+      "emapaId": "EMAPA:17571",
+      "name": "vestibulocochlear VIII ganglion",
+      "color": [
+        76,
+        25,
+        204
+      ],
+      "hex": "#4c19cc",
+      "category": "nervous",
+      "file": "surfaces/vess_43_EMAPA17571_vestibulocochlear_VIII_ganglion.stl",
+      "filename": "vess_43_EMAPA17571_vestibulocochlear_VIII_ganglion.stl",
+      "sizeBytes": 76184,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_44",
+      "index": 5044,
+      "emapaId": "EMAPA:17268",
+      "name": "glossopharyngeal IX nerve",
+      "color": [
+        127,
+        204,
+        153
+      ],
+      "hex": "#7fcc99",
+      "category": "nervous",
+      "file": "surfaces/vess_44_EMAPA17268_glossopharyngeal_IX_nerve.stl",
+      "filename": "vess_44_EMAPA17268_glossopharyngeal_IX_nerve.stl",
+      "sizeBytes": 24484,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_46",
+      "index": 5046,
+      "emapaId": "EMAPA:17801",
+      "name": "vestibulocochlear VIII nerve",
+      "color": [
+        255,
+        255,
+        178
+      ],
+      "hex": "#ffffb2",
+      "category": "nervous",
+      "file": "surfaces/vess_46_EMAPA17801_vestibulocochlear_VIII_nerve.stl",
+      "filename": "vess_46_EMAPA17801_vestibulocochlear_VIII_nerve.stl",
+      "sizeBytes": 31884,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_49",
+      "index": 5049,
+      "emapaId": "EMAPA:16194",
+      "name": "inner ear",
+      "color": [
+        178,
+        153,
+        25
+      ],
+      "hex": "#b29919",
+      "category": "nervous",
+      "file": "surfaces/vess_49_EMAPA16194_inner_ear.stl",
+      "filename": "vess_49_EMAPA16194_inner_ear.stl",
+      "sizeBytes": 65384,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_53",
+      "index": 5053,
+      "emapaId": "EMAPA:17168",
+      "name": "retina",
+      "color": [
+        76,
+        25,
+        204
+      ],
+      "hex": "#4c19cc",
+      "category": "nervous",
+      "file": "surfaces/vess_53_EMAPA17168_retina.stl",
+      "filename": "vess_53_EMAPA17168_retina.stl",
+      "sizeBytes": 172384,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_54",
+      "index": 5054,
+      "emapaId": "EMAPA:17854",
+      "name": "anterior cerebral artery",
+      "color": [
+        25,
+        76,
+        76
+      ],
+      "hex": "#194c4c",
+      "category": "cardiovascular",
+      "file": "surfaces/vess_54_EMAPA17854_anterior_cerebral_artery.stl",
+      "filename": "vess_54_EMAPA17854_anterior_cerebral_artery.stl",
+      "sizeBytes": 58134,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_56",
+      "index": 5056,
+      "emapaId": "EMAPA:17855",
+      "name": "common carotid artery",
+      "color": [
+        127,
+        255,
+        127
+      ],
+      "hex": "#7fff7f",
+      "category": "cardiovascular",
+      "file": "surfaces/vess_56_EMAPA17855_common_carotid_artery.stl",
+      "filename": "vess_56_EMAPA17855_common_carotid_artery.stl",
+      "sizeBytes": 45184,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_57",
+      "index": 5057,
+      "emapaId": "EMAPA:16204",
+      "name": "dorsal aorta",
+      "color": [
+        25,
+        135,
+        25
+      ],
+      "hex": "#198719",
+      "category": "cardiovascular",
+      "file": "surfaces/vess_57_EMAPA16204_dorsal_aorta.stl",
+      "filename": "vess_57_EMAPA16204_dorsal_aorta.stl",
+      "sizeBytes": 123434,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_58",
+      "index": 5058,
+      "emapaId": "EMAPA:17858",
+      "name": "ductus arteriosus",
+      "color": [
+        229,
+        102,
+        229
+      ],
+      "hex": "#e566e5",
+      "category": "other",
+      "file": "surfaces/vess_58_EMAPA17858_ductus_arteriosus.stl",
+      "filename": "vess_58_EMAPA17858_ductus_arteriosus.stl",
+      "sizeBytes": 15784,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_59",
+      "index": 5059,
+      "emapaId": "EMAPA:17309",
+      "name": "iliac artery",
+      "color": [
+        229,
+        229,
+        225
+      ],
+      "hex": "#e5e5e1",
+      "category": "cardiovascular",
+      "file": "surfaces/vess_59_EMAPA17309_iliac_artery.stl",
+      "filename": "vess_59_EMAPA17309_iliac_artery.stl",
+      "sizeBytes": 19584,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_60",
+      "index": 5060,
+      "emapaId": "EMAPA:17615",
+      "name": "innominate artery",
+      "color": [
+        178,
+        178,
+        102
+      ],
+      "hex": "#b2b266",
+      "category": "cardiovascular",
+      "file": "surfaces/vess_60_EMAPA17615_innominate_artery.stl",
+      "filename": "vess_60_EMAPA17615_innominate_artery.stl",
+      "sizeBytes": 7084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_61",
+      "index": 5061,
+      "emapaId": "EMAPA:16328",
+      "name": "internal carotid artery",
+      "color": [
+        255,
+        153,
+        0
+      ],
+      "hex": "#ff9900",
+      "category": "cardiovascular",
+      "file": "surfaces/vess_61_EMAPA16328_internal_carotid_artery.stl",
+      "filename": "vess_61_EMAPA16328_internal_carotid_artery.stl",
+      "sizeBytes": 112084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_62",
+      "index": 5062,
+      "emapaId": "EMAPA:17008",
+      "name": "pulmonary artery",
+      "color": [
+        51,
+        127,
+        76
+      ],
+      "hex": "#337f4c",
+      "category": "cardiovascular",
+      "file": "surfaces/vess_62_EMAPA17008_pulmonary_artery.stl",
+      "filename": "vess_62_EMAPA17008_pulmonary_artery.stl",
+      "sizeBytes": 13584,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_63",
+      "index": 5063,
+      "emapaId": "EMAPA:17617",
+      "name": "subclavian artery",
+      "color": [
+        178,
+        229,
+        102
+      ],
+      "hex": "#b2e566",
+      "category": "cardiovascular",
+      "file": "surfaces/vess_63_EMAPA17617_subclavian_artery.stl",
+      "filename": "vess_63_EMAPA17617_subclavian_artery.stl",
+      "sizeBytes": 8484,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_65",
+      "index": 5065,
+      "emapaId": "EMAPA:17314",
+      "name": "vertebral artery",
+      "color": [
+        255,
+        102,
+        76
+      ],
+      "hex": "#ff664c",
+      "category": "cardiovascular",
+      "file": "surfaces/vess_65_EMAPA17314_vertebral_artery.stl",
+      "filename": "vess_65_EMAPA17314_vertebral_artery.stl",
+      "sizeBytes": 80284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_67",
+      "index": 5067,
+      "emapaId": "EMAPA:17874",
+      "name": "common iliac vein",
+      "color": [
+        204,
+        0,
+        0
+      ],
+      "hex": "#cc0000",
+      "category": "cardiovascular",
+      "file": "surfaces/vess_67_EMAPA17874_common_iliac_vein.stl",
+      "filename": "vess_67_EMAPA17874_common_iliac_vein.stl",
+      "sizeBytes": 53084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_68",
+      "index": 5068,
+      "emapaId": "EMAPA:17343",
+      "name": "ductus venosus",
+      "color": [
+        178,
+        204,
+        229
+      ],
+      "hex": "#b2cce5",
+      "category": "other",
+      "file": "surfaces/vess_68_EMAPA17343_ductus_venosus.stl",
+      "filename": "vess_68_EMAPA17343_ductus_venosus.stl",
+      "sizeBytes": 58784,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_69",
+      "index": 5069,
+      "emapaId": "EMAPA:17876",
+      "name": "femoral vein",
+      "color": [
+        0,
+        178,
+        255
+      ],
+      "hex": "#00b2ff",
+      "category": "cardiovascular",
+      "file": "surfaces/vess_69_EMAPA17876_femoral_vein.stl",
+      "filename": "vess_69_EMAPA17876_femoral_vein.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_70",
+      "index": 5070,
+      "emapaId": "EMAPA:17620",
+      "name": "internal jugular vein",
+      "color": [
+        0,
+        127,
+        127
+      ],
+      "hex": "#007f7f",
+      "category": "cardiovascular",
+      "file": "surfaces/vess_70_EMAPA17620_internal_jugular_vein.stl",
+      "filename": "vess_70_EMAPA17620_internal_jugular_vein.stl",
+      "sizeBytes": 72184,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_71",
+      "index": 5071,
+      "emapaId": "EMAPA:17349",
+      "name": "portal vein",
+      "color": [
+        0,
+        204,
+        127
+      ],
+      "hex": "#00cc7f",
+      "category": "cardiovascular",
+      "file": "surfaces/vess_71_EMAPA17349_portal_vein.stl",
+      "filename": "vess_71_EMAPA17349_portal_vein.stl",
+      "sizeBytes": 30984,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_72",
+      "index": 5072,
+      "emapaId": "EMAPA:17621",
+      "name": "subclavian vein",
+      "color": [
+        127,
+        0,
+        127
+      ],
+      "hex": "#7f007f",
+      "category": "cardiovascular",
+      "file": "surfaces/vess_72_EMAPA17621_subclavian_vein.stl",
+      "filename": "vess_72_EMAPA17621_subclavian_vein.stl",
+      "sizeBytes": 4784,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_74",
+      "index": 5074,
+      "emapaId": "EMAPA:18852",
+      "name": "duodenum",
+      "color": [
+        105,
+        105,
+        105
+      ],
+      "hex": "#696969",
+      "category": "visceral",
+      "file": "surfaces/vess_74_EMAPA17178_foregut_duodenum.stl",
+      "filename": "vess_74_EMAPA17178_foregut_duodenum.stl",
+      "sizeBytes": 98584,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_76",
+      "index": 5076,
+      "emapaId": "EMAPA:17351",
+      "name": "hyoid pre-cartilage condensation",
+      "color": [
+        139,
+        69,
+        19
+      ],
+      "hex": "#8b4513",
+      "category": "skeletal",
+      "file": "surfaces/vess_76_EMAPA17351_hyoid_pre_cartilage_condensation.stl",
+      "filename": "vess_76_EMAPA17351_hyoid_pre_cartilage_condensation.stl",
+      "sizeBytes": 36484,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_81",
+      "index": 5081,
+      "emapaId": "EMAPA:17379",
+      "name": "urogenital sinus",
+      "color": [
+        229,
+        229,
+        225
+      ],
+      "hex": "#e5e5e1",
+      "category": "other",
+      "file": "surfaces/vess_81_EMAPA17379_urogenital_sinus.stl",
+      "filename": "vess_81_EMAPA17379_urogenital_sinus.stl",
+      "sizeBytes": 63984,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_83",
+      "index": 5083,
+      "emapaId": "EMAPA:32696",
+      "name": "lobar bronchus",
+      "color": [
+        255,
+        153,
+        0
+      ],
+      "hex": "#ff9900",
+      "category": "visceral",
+      "file": "surfaces/vess_83_EMAPA32696_lobar_bronchus.stl",
+      "filename": "vess_83_EMAPA32696_lobar_bronchus.stl",
+      "sizeBytes": 35734,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_84",
+      "index": 5084,
+      "emapaId": "EMAPA:16853",
+      "name": "trachea",
+      "color": [
+        51,
+        127,
+        76
+      ],
+      "hex": "#337f4c",
+      "category": "visceral",
+      "file": "surfaces/vess_84_EMAPA16853_trachea.stl",
+      "filename": "vess_84_EMAPA16853_trachea.stl",
+      "sizeBytes": 32284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_91",
+      "index": 5091,
+      "emapaId": "EMAPA:18416",
+      "name": "inferior vena cava",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "category": "cardiovascular",
+      "file": "surfaces/vess_91_EMAPA18416_inferior_vena_cava.stl",
+      "filename": "vess_91_EMAPA18416_inferior_vena_cava.stl",
+      "sizeBytes": 118684,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_92",
+      "index": 5092,
+      "emapaId": "EMAPA:18417",
+      "name": "superior vena cava",
+      "color": [
+        51,
+        178,
+        51
+      ],
+      "hex": "#33b233",
+      "category": "cardiovascular",
+      "file": "surfaces/vess_92_EMAPA18417_superior_vena_cava.stl",
+      "filename": "vess_92_EMAPA18417_superior_vena_cava.stl",
+      "sizeBytes": 132134,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_93",
+      "index": 5093,
+      "emapaId": "EMAPA:18438",
+      "name": "cervical ganglion",
+      "color": [
+        76,
+        229,
+        76
+      ],
+      "hex": "#4ce54c",
+      "category": "nervous",
+      "file": "surfaces/vess_93_EMAPA18438_cervical_ganglion.stl",
+      "filename": "vess_93_EMAPA18438_cervical_ganglion.stl",
+      "sizeBytes": 38584,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_95",
+      "index": 5095,
+      "emapaId": "EMAPA:16900",
+      "name": "3rd ventricle",
+      "color": [
+        45,
+        212,
+        191
+      ],
+      "hex": "#2dd4bf",
+      "category": "nervous",
+      "file": "surfaces/vess_95_EMAPA16900_3rd_ventricle.stl",
+      "filename": "vess_95_EMAPA16900_3rd_ventricle.stl",
+      "sizeBytes": 237184,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_96",
+      "index": 5096,
+      "emapaId": "EMAPA:16914",
+      "name": "lateral ventricle",
+      "color": [
+        249,
+        115,
+        22
+      ],
+      "hex": "#f97316",
+      "category": "nervous",
+      "file": "surfaces/vess_96_EMAPA16914_lateral_ventricle.stl",
+      "filename": "vess_96_EMAPA16914_lateral_ventricle.stl",
+      "sizeBytes": 259884,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_146_97",
+      "index": 5097,
+      "emapaId": "EMAPA:16917",
+      "name": "4th ventricle",
+      "color": [
+        129,
+        140,
+        248
+      ],
+      "hex": "#818cf8",
+      "category": "nervous",
+      "file": "surfaces/vess_97_EMAPA16917_4th_ventricle.stl",
+      "filename": "vess_97_EMAPA16917_4th_ventricle.stl",
+      "sizeBytes": 181084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_n_cn1_l",
+      "index": 6000,
+      "emapaId": "EMAPA:17583",
+      "name": "Left Olfactory Nerve (CN I)",
+      "color": [
+        254,
+        240,
+        138
+      ],
+      "hex": "#fef08a",
+      "category": "nervous",
+      "file": "surfaces/super_n_cn1_l.stl",
+      "filename": "super_n_cn1_l.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_n_cn1_r",
+      "index": 6001,
+      "emapaId": "EMAPA:17583",
+      "name": "Right Olfactory Nerve (CN I)",
+      "color": [
+        254,
+        240,
+        138
+      ],
+      "hex": "#fef08a",
+      "category": "nervous",
+      "file": "surfaces/super_n_cn1_r.stl",
+      "filename": "super_n_cn1_r.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_n_cn2_l",
+      "index": 6002,
+      "emapaId": "EMAPA:17584",
+      "name": "Left Optic Nerve (CN II)",
+      "color": [
+        253,
+        224,
+        71
+      ],
+      "hex": "#fde047",
+      "category": "nervous",
+      "file": "surfaces/super_n_cn2_l.stl",
+      "filename": "super_n_cn2_l.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_n_cn2_r",
+      "index": 6003,
+      "emapaId": "EMAPA:17584",
+      "name": "Right Optic Nerve (CN II)",
+      "color": [
+        253,
+        224,
+        71
+      ],
+      "hex": "#fde047",
+      "category": "nervous",
+      "file": "surfaces/super_n_cn2_r.stl",
+      "filename": "super_n_cn2_r.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_n_chiasm",
+      "index": 6004,
+      "emapaId": "EMAPA:17584",
+      "name": "Optic Chiasm",
+      "color": [
+        250,
+        204,
+        21
+      ],
+      "hex": "#facc15",
+      "category": "nervous",
+      "file": "surfaces/super_n_chiasm.stl",
+      "filename": "super_n_chiasm.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_n_cn3_l",
+      "index": 6005,
+      "emapaId": "EMAPA:17585",
+      "name": "Left Oculomotor Nerve (CN III)",
+      "color": [
+        253,
+        230,
+        138
+      ],
+      "hex": "#fde68a",
+      "category": "nervous",
+      "file": "surfaces/super_n_cn3_l.stl",
+      "filename": "super_n_cn3_l.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_n_cn3_r",
+      "index": 6006,
+      "emapaId": "EMAPA:17585",
+      "name": "Right Oculomotor Nerve (CN III)",
+      "color": [
+        253,
+        230,
+        138
+      ],
+      "hex": "#fde68a",
+      "category": "nervous",
+      "file": "surfaces/super_n_cn3_r.stl",
+      "filename": "super_n_cn3_r.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_n_cn4_l",
+      "index": 6007,
+      "emapaId": "EMAPA:17586",
+      "name": "Left Trochlear Nerve (CN IV)",
+      "color": [
+        254,
+        240,
+        138
+      ],
+      "hex": "#fef08a",
+      "category": "nervous",
+      "file": "surfaces/super_n_cn4_l.stl",
+      "filename": "super_n_cn4_l.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_n_cn4_r",
+      "index": 6008,
+      "emapaId": "EMAPA:17586",
+      "name": "Right Trochlear Nerve (CN IV)",
+      "color": [
+        254,
+        240,
+        138
+      ],
+      "hex": "#fef08a",
+      "category": "nervous",
+      "file": "surfaces/super_n_cn4_r.stl",
+      "filename": "super_n_cn4_r.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_n_cn6_l",
+      "index": 6009,
+      "emapaId": "EMAPA:18640",
+      "name": "Left Abducens Nerve (CN VI)",
+      "color": [
+        253,
+        230,
+        138
+      ],
+      "hex": "#fde68a",
+      "category": "nervous",
+      "file": "surfaces/super_n_cn6_l.stl",
+      "filename": "super_n_cn6_l.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_n_cn6_r",
+      "index": 6010,
+      "emapaId": "EMAPA:18640",
+      "name": "Right Abducens Nerve (CN VI)",
+      "color": [
+        253,
+        230,
+        138
+      ],
+      "hex": "#fde68a",
+      "category": "nervous",
+      "file": "surfaces/super_n_cn6_r.stl",
+      "filename": "super_n_cn6_r.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_n_cn7_l",
+      "index": 6011,
+      "emapaId": "EMAPA:17588",
+      "name": "Left Facial Nerve (CN VII)",
+      "color": [
+        252,
+        211,
+        77
+      ],
+      "hex": "#fcd34d",
+      "category": "nervous",
+      "file": "surfaces/super_n_cn7_l.stl",
+      "filename": "super_n_cn7_l.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_n_cn7_r",
+      "index": 6012,
+      "emapaId": "EMAPA:17588",
+      "name": "Right Facial Nerve (CN VII)",
+      "color": [
+        252,
+        211,
+        77
+      ],
+      "hex": "#fcd34d",
+      "category": "nervous",
+      "file": "surfaces/super_n_cn7_r.stl",
+      "filename": "super_n_cn7_r.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_n_cn11_l",
+      "index": 6013,
+      "emapaId": "EMAPA:18642",
+      "name": "Left Spinal Accessory Nerve (CN XI)",
+      "color": [
+        252,
+        211,
+        77
+      ],
+      "hex": "#fcd34d",
+      "category": "nervous",
+      "file": "surfaces/super_n_cn11_l.stl",
+      "filename": "super_n_cn11_l.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_n_cn11_r",
+      "index": 6014,
+      "emapaId": "EMAPA:18642",
+      "name": "Right Spinal Accessory Nerve (CN XI)",
+      "color": [
+        252,
+        211,
+        77
+      ],
+      "hex": "#fcd34d",
+      "category": "nervous",
+      "file": "surfaces/super_n_cn11_r.stl",
+      "filename": "super_n_cn11_r.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_n_cn12_l",
+      "index": 6015,
+      "emapaId": "EMAPA:18643",
+      "name": "Left Hypoglossal Nerve (CN XII)",
+      "color": [
+        254,
+        240,
+        138
+      ],
+      "hex": "#fef08a",
+      "category": "nervous",
+      "file": "surfaces/super_n_cn12_l.stl",
+      "filename": "super_n_cn12_l.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_n_cn12_r",
+      "index": 6016,
+      "emapaId": "EMAPA:18643",
+      "name": "Right Hypoglossal Nerve (CN XII)",
+      "color": [
+        254,
+        240,
+        138
+      ],
+      "hex": "#fef08a",
+      "category": "nervous",
+      "file": "surfaces/super_n_cn12_r.stl",
+      "filename": "super_n_cn12_r.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_n_symp_l",
+      "index": 6017,
+      "emapaId": "EMAPA:17596",
+      "name": "Left Sympathetic Trunk (Autonomic Chain)",
+      "color": [
+        251,
+        146,
+        60
+      ],
+      "hex": "#fb923c",
+      "category": "nervous",
+      "file": "surfaces/super_n_symp_l.stl",
+      "filename": "super_n_symp_l.stl",
+      "sizeBytes": 45684,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_n_symp_r",
+      "index": 6018,
+      "emapaId": "EMAPA:17596",
+      "name": "Right Sympathetic Trunk (Autonomic Chain)",
+      "color": [
+        251,
+        146,
+        60
+      ],
+      "hex": "#fb923c",
+      "category": "nervous",
+      "file": "surfaces/super_n_symp_r.stl",
+      "filename": "super_n_symp_r.stl",
+      "sizeBytes": 45684,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_n_celiac",
+      "index": 6019,
+      "emapaId": "EMAPA:18646",
+      "name": "Celiac & Mesenteric Ganglion (Solar Plexus)",
+      "color": [
+        249,
+        115,
+        22
+      ],
+      "hex": "#f97316",
+      "category": "nervous",
+      "file": "surfaces/super_n_celiac.stl",
+      "filename": "super_n_celiac.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_n_phrenic_l",
+      "index": 6020,
+      "emapaId": "EMAPA:18645",
+      "name": "Left Phrenic Nerve",
+      "color": [
+        253,
+        224,
+        71
+      ],
+      "hex": "#fde047",
+      "category": "nervous",
+      "file": "surfaces/super_n_phrenic_l.stl",
+      "filename": "super_n_phrenic_l.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_n_phrenic_r",
+      "index": 6021,
+      "emapaId": "EMAPA:18645",
+      "name": "Right Phrenic Nerve",
+      "color": [
+        253,
+        224,
+        71
+      ],
+      "hex": "#fde047",
+      "category": "nervous",
+      "file": "surfaces/super_n_phrenic_r.stl",
+      "filename": "super_n_phrenic_r.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_n_brachial_l",
+      "index": 6022,
+      "emapaId": "EMAPA:18647",
+      "name": "Left Brachial Plexus",
+      "color": [
+        250,
+        204,
+        21
+      ],
+      "hex": "#facc15",
+      "category": "nervous",
+      "file": "surfaces/super_n_brachial_l.stl",
+      "filename": "super_n_brachial_l.stl",
+      "sizeBytes": 36084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_n_brachial_r",
+      "index": 6023,
+      "emapaId": "EMAPA:18647",
+      "name": "Right Brachial Plexus",
+      "color": [
+        250,
+        204,
+        21
+      ],
+      "hex": "#facc15",
+      "category": "nervous",
+      "file": "surfaces/super_n_brachial_r.stl",
+      "filename": "super_n_brachial_r.stl",
+      "sizeBytes": 36084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_n_radial_l",
+      "index": 6024,
+      "emapaId": "EMAPA:18648",
+      "name": "Left Radial Nerve (Forelimb)",
+      "color": [
+        253,
+        224,
+        71
+      ],
+      "hex": "#fde047",
+      "category": "nervous",
+      "file": "surfaces/super_n_radial_l.stl",
+      "filename": "super_n_radial_l.stl",
+      "sizeBytes": 17684,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_n_radial_r",
+      "index": 6025,
+      "emapaId": "EMAPA:18648",
+      "name": "Right Radial Nerve (Forelimb)",
+      "color": [
+        253,
+        224,
+        71
+      ],
+      "hex": "#fde047",
+      "category": "nervous",
+      "file": "surfaces/super_n_radial_r.stl",
+      "filename": "super_n_radial_r.stl",
+      "sizeBytes": 17684,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_n_median_l",
+      "index": 6026,
+      "emapaId": "EMAPA:18649",
+      "name": "Left Median & Ulnar Nerve (Forelimb)",
+      "color": [
+        254,
+        240,
+        138
+      ],
+      "hex": "#fef08a",
+      "category": "nervous",
+      "file": "surfaces/super_n_median_l.stl",
+      "filename": "super_n_median_l.stl",
+      "sizeBytes": 17684,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_n_median_r",
+      "index": 6027,
+      "emapaId": "EMAPA:18649",
+      "name": "Right Median & Ulnar Nerve (Forelimb)",
+      "color": [
+        254,
+        240,
+        138
+      ],
+      "hex": "#fef08a",
+      "category": "nervous",
+      "file": "surfaces/super_n_median_r.stl",
+      "filename": "super_n_median_r.stl",
+      "sizeBytes": 17684,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_n_intercost_l",
+      "index": 6028,
+      "emapaId": "EMAPA:18650",
+      "name": "Left Intercostal Nerves (Thoracic)",
+      "color": [
+        253,
+        230,
+        138
+      ],
+      "hex": "#fde68a",
+      "category": "nervous",
+      "file": "surfaces/super_n_intercost_l.stl",
+      "filename": "super_n_intercost_l.stl",
+      "sizeBytes": 48084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_n_intercost_r",
+      "index": 6029,
+      "emapaId": "EMAPA:18650",
+      "name": "Right Intercostal Nerves (Thoracic)",
+      "color": [
+        253,
+        230,
+        138
+      ],
+      "hex": "#fde68a",
+      "category": "nervous",
+      "file": "surfaces/super_n_intercost_r.stl",
+      "filename": "super_n_intercost_r.stl",
+      "sizeBytes": 48084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_n_lumbo_l",
+      "index": 6030,
+      "emapaId": "EMAPA:18651",
+      "name": "Left Lumbosacral Plexus",
+      "color": [
+        250,
+        204,
+        21
+      ],
+      "hex": "#facc15",
+      "category": "nervous",
+      "file": "surfaces/super_n_lumbo_l.stl",
+      "filename": "super_n_lumbo_l.stl",
+      "sizeBytes": 24084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_n_lumbo_r",
+      "index": 6031,
+      "emapaId": "EMAPA:18651",
+      "name": "Right Lumbosacral Plexus",
+      "color": [
+        250,
+        204,
+        21
+      ],
+      "hex": "#facc15",
+      "category": "nervous",
+      "file": "surfaces/super_n_lumbo_r.stl",
+      "filename": "super_n_lumbo_r.stl",
+      "sizeBytes": 24084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_n_femoral_l",
+      "index": 6032,
+      "emapaId": "EMAPA:18652",
+      "name": "Left Femoral Nerve (Hindlimb)",
+      "color": [
+        253,
+        224,
+        71
+      ],
+      "hex": "#fde047",
+      "category": "nervous",
+      "file": "surfaces/super_n_femoral_l.stl",
+      "filename": "super_n_femoral_l.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_n_femoral_r",
+      "index": 6033,
+      "emapaId": "EMAPA:18652",
+      "name": "Right Femoral Nerve (Hindlimb)",
+      "color": [
+        253,
+        224,
+        71
+      ],
+      "hex": "#fde047",
+      "category": "nervous",
+      "file": "surfaces/super_n_femoral_r.stl",
+      "filename": "super_n_femoral_r.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_n_sciatic_l",
+      "index": 6034,
+      "emapaId": "EMAPA:18644",
+      "name": "Left Sciatic & Tibial Nerve (Hindlimb)",
+      "color": [
+        250,
+        204,
+        21
+      ],
+      "hex": "#facc15",
+      "category": "nervous",
+      "file": "surfaces/super_n_sciatic_l.stl",
+      "filename": "super_n_sciatic_l.stl",
+      "sizeBytes": 17684,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_n_sciatic_r",
+      "index": 6035,
+      "emapaId": "EMAPA:18644",
+      "name": "Right Sciatic & Tibial Nerve (Hindlimb)",
+      "color": [
+        250,
+        204,
+        21
+      ],
+      "hex": "#facc15",
+      "category": "nervous",
+      "file": "surfaces/super_n_sciatic_r.stl",
+      "filename": "super_n_sciatic_r.stl",
+      "sizeBytes": 17684,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_n_cauda",
+      "index": 6036,
+      "emapaId": "EMAPA:18654",
+      "name": "Cauda Equina & Caudal Tail Nerves",
+      "color": [
+        216,
+        180,
+        254
+      ],
+      "hex": "#d8b4fe",
+      "category": "nervous",
+      "file": "surfaces/super_n_cauda.stl",
+      "filename": "super_n_cauda.stl",
+      "sizeBytes": 17684,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_lym_tduct",
+      "index": 6037,
+      "emapaId": "EMAPA:18665",
+      "name": "Thoracic Duct (Main Lymphatic Trunk)",
+      "color": [
+        16,
+        185,
+        129
+      ],
+      "hex": "#10b981",
+      "category": "lymphatic",
+      "file": "surfaces/super_lym_tduct.stl",
+      "filename": "super_lym_tduct.stl",
+      "sizeBytes": 29084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_lym_cisterna",
+      "index": 6038,
+      "emapaId": "EMAPA:18666",
+      "name": "Cisterna Chyli",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/super_lym_cisterna.stl",
+      "filename": "super_lym_cisterna.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_lym_rduct",
+      "index": 6039,
+      "emapaId": "EMAPA:18667",
+      "name": "Right Lymphatic Duct",
+      "color": [
+        16,
+        185,
+        129
+      ],
+      "hex": "#10b981",
+      "category": "lymphatic",
+      "file": "surfaces/super_lym_rduct.stl",
+      "filename": "super_lym_rduct.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_lym_peyers",
+      "index": 6040,
+      "emapaId": "EMAPA:18668",
+      "name": "Peyer's Patches (Gut Lymphoid Follicles)",
+      "color": [
+        110,
+        231,
+        183
+      ],
+      "hex": "#6ee7b7",
+      "category": "lymphatic",
+      "file": "surfaces/super_lym_peyers.stl",
+      "filename": "super_lym_peyers.stl",
+      "sizeBytes": 79284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_ln_mandib_l",
+      "index": 6041,
+      "emapaId": "EMAPA:35512",
+      "name": "Left Mandibular (Submandibular) Lymph Node",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/super_ln_mandib_l.stl",
+      "filename": "super_ln_mandib_l.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_ln_mandib_r",
+      "index": 6042,
+      "emapaId": "EMAPA:35512",
+      "name": "Right Mandibular (Submandibular) Lymph Node",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/super_ln_mandib_r.stl",
+      "filename": "super_ln_mandib_r.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_ln_parotid_l",
+      "index": 6043,
+      "emapaId": "EMAPA:35513",
+      "name": "Left Superficial Parotid Lymph Node",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/super_ln_parotid_l.stl",
+      "filename": "super_ln_parotid_l.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_ln_parotid_r",
+      "index": 6044,
+      "emapaId": "EMAPA:35513",
+      "name": "Right Superficial Parotid Lymph Node",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/super_ln_parotid_r.stl",
+      "filename": "super_ln_parotid_r.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_ln_cervical_l",
+      "index": 6045,
+      "emapaId": "EMAPA:35514",
+      "name": "Left Deep Cervical Lymph Node",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/super_ln_cervical_l.stl",
+      "filename": "super_ln_cervical_l.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_ln_cervical_r",
+      "index": 6046,
+      "emapaId": "EMAPA:35514",
+      "name": "Right Deep Cervical Lymph Node",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/super_ln_cervical_r.stl",
+      "filename": "super_ln_cervical_r.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_ln_axillary_l",
+      "index": 6047,
+      "emapaId": "EMAPA:35515",
+      "name": "Left Axillary Lymph Node",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/super_ln_axillary_l.stl",
+      "filename": "super_ln_axillary_l.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_ln_axillary_r",
+      "index": 6048,
+      "emapaId": "EMAPA:35515",
+      "name": "Right Axillary Lymph Node",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/super_ln_axillary_r.stl",
+      "filename": "super_ln_axillary_r.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_ln_brachial_l",
+      "index": 6049,
+      "emapaId": "EMAPA:35516",
+      "name": "Left Brachial (Proper Axillary) Lymph Node",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/super_ln_brachial_l.stl",
+      "filename": "super_ln_brachial_l.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_ln_brachial_r",
+      "index": 6050,
+      "emapaId": "EMAPA:35516",
+      "name": "Right Brachial (Proper Axillary) Lymph Node",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/super_ln_brachial_r.stl",
+      "filename": "super_ln_brachial_r.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_ln_mediastinal",
+      "index": 6051,
+      "emapaId": "EMAPA:35517",
+      "name": "Mediastinal (Tracheobronchial) Lymph Nodes",
+      "color": [
+        16,
+        185,
+        129
+      ],
+      "hex": "#10b981",
+      "category": "lymphatic",
+      "file": "surfaces/super_ln_mediastinal.stl",
+      "filename": "super_ln_mediastinal.stl",
+      "sizeBytes": 24684,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_ln_mesenteric",
+      "index": 6052,
+      "emapaId": "EMAPA:35518",
+      "name": "Mesenteric Lymph Node Chain",
+      "color": [
+        16,
+        185,
+        129
+      ],
+      "hex": "#10b981",
+      "category": "lymphatic",
+      "file": "surfaces/super_ln_mesenteric.stl",
+      "filename": "super_ln_mesenteric.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_ln_pancreatic",
+      "index": 6053,
+      "emapaId": "EMAPA:35520",
+      "name": "Pancreaticoduodenal (Celiac) Lymph Node",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/super_ln_pancreatic.stl",
+      "filename": "super_ln_pancreatic.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_ln_renal_l",
+      "index": 6054,
+      "emapaId": "EMAPA:35519",
+      "name": "Left Renal Lymph Node",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/super_ln_renal_l.stl",
+      "filename": "super_ln_renal_l.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_ln_renal_r",
+      "index": 6055,
+      "emapaId": "EMAPA:35519",
+      "name": "Right Renal Lymph Node",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/super_ln_renal_r.stl",
+      "filename": "super_ln_renal_r.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_ln_lumbar_l",
+      "index": 6056,
+      "emapaId": "EMAPA:35521",
+      "name": "Left Lumbar (Para-aortic) Lymph Node",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/super_ln_lumbar_l.stl",
+      "filename": "super_ln_lumbar_l.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_ln_lumbar_r",
+      "index": 6057,
+      "emapaId": "EMAPA:35521",
+      "name": "Right Lumbar (Para-aortic) Lymph Node",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/super_ln_lumbar_r.stl",
+      "filename": "super_ln_lumbar_r.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_ln_inguinal_l",
+      "index": 6058,
+      "emapaId": "EMAPA:35522",
+      "name": "Left Inguinal (Subiliac) Lymph Node",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/super_ln_inguinal_l.stl",
+      "filename": "super_ln_inguinal_l.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_ln_inguinal_r",
+      "index": 6059,
+      "emapaId": "EMAPA:35522",
+      "name": "Right Inguinal (Subiliac) Lymph Node",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/super_ln_inguinal_r.stl",
+      "filename": "super_ln_inguinal_r.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_ln_sciatic_l",
+      "index": 6060,
+      "emapaId": "EMAPA:35523",
+      "name": "Left Sciatic (Gluteal) Lymph Node",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/super_ln_sciatic_l.stl",
+      "filename": "super_ln_sciatic_l.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_ln_sciatic_r",
+      "index": 6061,
+      "emapaId": "EMAPA:35523",
+      "name": "Right Sciatic (Gluteal) Lymph Node",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/super_ln_sciatic_r.stl",
+      "filename": "super_ln_sciatic_r.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_ln_popliteal_l",
+      "index": 6062,
+      "emapaId": "EMAPA:35524",
+      "name": "Left Popliteal Lymph Node (Hindlimb Knee)",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/super_ln_popliteal_l.stl",
+      "filename": "super_ln_popliteal_l.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_ln_popliteal_r",
+      "index": 6063,
+      "emapaId": "EMAPA:35524",
+      "name": "Right Popliteal Lymph Node (Hindlimb Knee)",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/super_ln_popliteal_r.stl",
+      "filename": "super_ln_popliteal_r.stl",
+      "sizeBytes": 22284,
+      "isOuterShell": false
+    },
+    {
+      "id": "super_ln_caudal",
+      "index": 6064,
+      "emapaId": "EMAPA:35525",
+      "name": "Caudal (Sacral) Lymph Node",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/super_ln_caudal.stl",
+      "filename": "super_ln_caudal.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    }
+  ],
+  "meshCount": 340,
+  "nifti": {
+    "reference": null,
+    "anatomy": null,
+    "others": []
+  },
+  "availableNifti": [
+    {
+      "name": "TS23_EMA147_anatomy.nii",
+      "sizeBytes": 1497016,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/8f1f7f78-b89a-4318-a7ef-4c97c6395d03/content"
+    },
+    {
+      "name": "TS23_EMA147_reference.nii",
+      "sizeBytes": 1497016,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/96cb2d2e-b2bb-41fc-935d-68a8a48c18de/content"
+    }
+  ],
+  "texts": {
+    "modelInfo": "Unified Smooth Full-Body Mouse (EMA147+)\n\nTotal smooth solid 3D structures in ONE mouse body: 340\n- 77 Core EMA147 Whole-Body Organs, Brain, Eyes, Spine, Ribs & Skeleton\n- 54 EMA108 Forelimb Muscles & Carpal/Hand Bones aligned onto BOTH forelimbs\n- 64 EMA109 Hindlimb Muscles & Tarsal/Foot Bones aligned onto BOTH hindlimbs\n- 29 EMA103 Microscopic Kidney Structures fitted inside BOTH kidneys\n- 8 Smooth Heart Chambers & All 4 Heart Valves fitted inside the Heart",
+    "citation": "Combined open-access eMouseAtlas 3D reconstructions (CC BY 4.0): EMA147 Whole Mouse (TS23) + EMA108 Forelimb (TS23) + EMA109 Hindlimb (TS23) + EMA103 Kidney (TS25) + EMA102 Heart Chambers & Valves (TS26). University of Edinburgh.",
+    "readme": "All component models are 100% continuous smooth 3D reconstructions from Edinburgh DataShare eMouseAtlas (CC BY 4.0), aligned via shared anatomical bone landmarks.",
+    "url": "https://datashare.ed.ac.uk/handle/10283/821"
+  },
+  "thumbnail": "",
+  "images": [],
+  "pdfs": [],
+  "allBitstreams": [
+    {
+      "name": "citation.txt",
+      "sizeBytes": 970,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/81931ab7-585d-494e-8c65-8be000e61b00/content"
+    },
+    {
+      "name": "model_info.txt",
+      "sizeBytes": 448,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/cef837cc-e3e3-4b9f-8b3a-a3bf79efb42b/content"
+    },
+    {
+      "name": "README.txt",
+      "sizeBytes": 2203,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/548d338b-114c-4ba8-9a4c-9bd83e401aec/content"
+    },
+    {
+      "name": "Surfaces.zip",
+      "sizeBytes": 11393742,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/7829c9db-bf18-4d69-af2b-5d10be9afa18/content"
+    },
+    {
+      "name": "thumb.jpg",
+      "sizeBytes": 12031,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/b843666b-b7b1-46a7-b1ae-fa0539934951/content"
+    },
+    {
+      "name": "TS23_EMA147_anatomy.nii",
+      "sizeBytes": 1497016,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/8f1f7f78-b89a-4318-a7ef-4c97c6395d03/content"
+    },
+    {
+      "name": "TS23_EMA147_anatomy.txt",
+      "sizeBytes": 5324,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/33ed9f0b-65a6-40e1-8672-5ee90614d143/content"
+    },
+    {
+      "name": "TS23_EMA147_anatomy.wlz",
+      "sizeBytes": 1506690,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/dd86e88b-7089-4040-9f3a-cc73a5e64e11/content"
+    },
+    {
+      "name": "TS23_EMA147_reference.nii",
+      "sizeBytes": 1497016,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/96cb2d2e-b2bb-41fc-935d-68a8a48c18de/content"
+    },
+    {
+      "name": "TS23_EMA147_reference.wlz",
+      "sizeBytes": 1501342,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/b7e36078-4688-4452-968b-369f4b2e659d/content"
+    },
+    {
+      "name": "url.txt",
+      "sizeBytes": 79,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/53ebe59f-c62e-4ea0-89e6-fb606dcc25f0/content"
+    }
+  ],
+  "skippedFiles": []
+}

@@ -10,7 +10,7 @@ data/digimouse_raw/
 data/emage_assays.tsv
 data/models/*
 
-# Explicitly keep our 8 Flagship Smooth 3D Mouse Models (~146 MB total)
+# Keep all 8 Flagship Smooth 3D Mouse Models
 !data/models/00000000-0000-4000-8000-000000000001/
 !data/models/00000000-0000-4000-8000-000000000002/
 !data/models/00000000-0000-4000-8000-000000000003/
@@ -19,3 +19,17 @@ data/models/*
 !data/models/00000000-0000-4000-8000-000000000006/
 !data/models/00000000-0000-4000-8000-000000000007/
 !data/models/00000000-0000-4000-8000-000000000147/
+
+# Keep all 7 Curated Overview Developmental & Organ Close-Up Specimens (Lossless Binary STL)
+!data/models/9d5a89e3-9c9c-49e0-afb5-01a33612eaef/
+!data/models/3410fa14-568f-420a-a342-52898f401741/
+!data/models/e4e56480-8234-4005-9cff-5663ecd74f79/
+!data/models/431e48dd-d970-47e0-ac82-ea799dc90bf3/
+!data/models/541eb197-d10c-4ee3-bcde-d76eef765ca6/
+!data/models/5016a5d4-2017-4fdc-a934-964fc2b542ec/
+!data/models/1d5cd080-9c38-4c1b-bceb-d750b44de05d/
+
+# Never track raw downloaded .zip archives inside model folders
+data/models/*/*.zip
+data/models/*/*.tar
+data/models/*/*.tar.gz

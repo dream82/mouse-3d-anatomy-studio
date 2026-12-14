@@ -1,0 +1,16 @@
+Theiler Stage: TS25
+EMAP Code: EMA103
+Optical Projection Tomography: no
+Anatomical Delineation: 3D available soon
+Source: 
+Notes: EuReGene European Renal Genome Project an Integrated project funded by the European Community
+Histological Section: 2.00 μm
+3D Voxel Size X,Y,Z: 0.34,0.34,2.00 μm
+Embryo Preparation: 4% PFA perfusion fixed
+Strain: C57BL6 x C57BL6
+Histological Stain: Solochrome cyanin a & b
+Section Imaging: yes
+Embedding Media: Acrylic Resin
+Objective Lens: x10
+2D Pixel Size X,Y: 0.34,0.34 μm
+Model: kidney

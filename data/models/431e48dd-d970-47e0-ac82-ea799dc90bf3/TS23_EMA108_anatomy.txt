@@ -1,0 +1,73 @@
+################################################
+# ITK-SnAP Label Description File
+# File format: 
+# IDX   -R-  -G-  -B-  -A--  VIS MSH  LABEL
+# Fields: 
+#    IDX:   Zero-based index 
+#    -R-:   Red color component (0..255)
+#    -G-:   Green color component (0..255)
+#    -B-:   Blue color component (0..255)
+#    -A-:   Label transparency (0.00 .. 1.00)
+#    VIS:   Label visibility (0 or 1)
+#    IDX:   Label mesh visibility (0 or 1)
+#  LABEL:   Label description 
+################################################
+      0    0    0    0 0.0      0 0 "Clear Label"
+      1  255    0    0 1.0      1 1 "EMAPA:17412 forelimb"
+      2  229  102  229 1.0      1 1 "EMAPA:36169 capitate"
+      3  229  229  225 1.0      1 1 "EMAPA:36170 centrale"
+      4  178  178  102 1.0      1 1 "EMAPA:36171 falciform"
+      5  255  153    0 1.0      1 1 "EMAPA:36172 hamate"
+      6   51  127   76 1.0      1 1 "EMAPA:36158 metacarpal bone"
+      7  178  229  102 1.0      1 1 "EMAPA:35933 forelimb bone"
+      8  127   76    0 1.0      1 1 "EMAPA:36166 scapholunate"
+      9  255  102   76 1.0      1 1 "EMAPA:36173 trapezium"
+     10  229  102  102 1.0      1 1 "EMAPA:36174 trapezoid"
+     11  178  204  229 1.0      1 1 "EMAPA:36167 triquetrum"
+     12    0  178  255 1.0      1 1 "EMAPA:36212 abductor digiti quinti of hand"
+     13    0  127  127 1.0      1 1 "EMAPA:36209 abductor pollucis"
+     14    0  204  127 1.0      1 1 "EMAPA:36213 adductor pollicis"
+     15  127    0  127 1.0      1 1 "EMAPA:36214 flexor digiti primi brevis of hand"
+     16  102   76  204 1.0      1 1 "EMAPA:36215 flexor digiti quinti brevis"
+     17  255  102  102 1.0      1 1 "EMAPA:36216 interosseus muscle of hand"
+     18   51  178   51 1.0      1 1 "EMAPA:36217 lumbrical muscle of hand"
+     19  204   76  204 1.0      1 1 "EMAPA:36218 opponens digiti quinti"
+     20  178  153   25 1.0      1 1 "EMAPA:36202 flexor digitorum superficialis"
+     21  255   25   51 1.0      1 1 "EMAPA:19103 radius"
+     22   76  255   76 1.0      1 1 "EMAPA:19104 ulna"
+     23   76  204  204 1.0      1 1 "EMAPA:36188 extensor carpi radialis brevis"
+     24   76   25  204 1.0      1 1 "EMAPA:36190 extensor carpi ulnaris"
+     25  127  204  153 1.0      1 1 "EMAPA:36191 extensor digitorum communis"
+     26  255   51  178 1.0      1 1 "EMAPA:36192 extensor digitorum lateralis"
+     27  255  255  178 1.0      1 1 "EMAPA:36193 extensor indicis proprius"
+     28   51   51   76 1.0      1 1 "EMAPA:36194 extensor pollicis"
+     29  204  153   76 1.0      1 1 "EMAPA:36197 flexor carpi radialis"
+     30   76  229   76 1.0      1 1 "EMAPA:36198 flexor carpi ulnaris"
+     31   76  178  153 1.0      1 1 "EMAPA:36199 humeral head of flexor digitorum profundus"
+     32   51  178  178 1.0      1 1 "EMAPA:36200 radial head of flexor digitorum profundus"
+     33   25   76   76 1.0      1 1 "EMAPA:19319 flexor digitorum profundus"
+     34   76  178  178 1.0      1 1 "EMAPA:36201 ulnar head of flexor digitorum profundus"
+     35  127  255  127 1.0      1 1 "EMAPA:36203 flexor digitorum superficialis 1"
+     36   25  135   25 1.0      1 1 "EMAPA:36204 flexor digitorum superficialis 2"
+     37  178  178  102 1.0      1 1 "EMAPA:36205 palmaris longus"
+     38  255  153    0 1.0      1 1 "EMAPA:36206 pronator quadratus"
+     39   51  127   76 1.0      1 1 "EMAPA:36207 pronator teres"
+     40  178  229  102 1.0      1 1 "EMAPA:36208 supinator"
+     41  127   76    0 1.0      1 1 "EMAPA:18722 scapula"
+     42  229  102  102 1.0      1 1 "EMAPA:18526 infraspinatus"
+     43  204    0    0 1.0      1 1 "EMAPA:18178 latissimus dorsi"
+     44  178  204  229 1.0      1 1 "EMAPA:36163 pars scapularis of deltoid"
+     45    0  178  255 1.0      1 1 "EMAPA:18181 subscapularis"
+     46    0  127  127 1.0      1 1 "EMAPA:18182 supraspinatus"
+     47    0  204  127 1.0      1 1 "EMAPA:19110 teres major"
+     48  127    0  127 1.0      1 1 "EMAPA:36156 teres minor"
+     49  102   76  204 1.0      1 1 "EMAPA:19106 humerus"
+     50  255  102  102 1.0      1 1 "EMAPA:36181 anconeus"
+     51   51  178   51 1.0      1 1 "EMAPA:25054 long head of biceps brachii"
+     52  204   76  204 1.0      1 1 "EMAPA:25055 short head of biceps brachii"
+     53  178  153   25 1.0      1 1 "EMAPA:19109 brachialis"
+     54  255   25   51 1.0      1 1 "EMAPA:36182 coracobrachialis"
+     55   76  255   76 1.0      1 1 "EMAPA:36183 tensor fasciae antebrachii"
+     56   76  204  204 1.0      1 1 "EMAPA:36184 lateral head of triceps brachii"
+     57   76   25  204 1.0      1 1 "EMAPA:36185 long head of triceps brachii"
+     58  127  204  153 1.0      1 1 "EMAPA:36186 medial head of triceps brachii"

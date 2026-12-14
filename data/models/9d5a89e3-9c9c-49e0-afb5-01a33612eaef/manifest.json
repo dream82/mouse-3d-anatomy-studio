@@ -1,0 +1,475 @@
+{
+  "uuid": "9d5a89e3-9c9c-49e0-afb5-01a33612eaef",
+  "loadedAt": "2026-12-12T14:10:10Z",
+  "item": {
+    "uuid": "9d5a89e3-9c9c-49e0-afb5-01a33612eaef",
+    "title": "3D mouse embryo model: EMA7, Stage TS07, Age E5.0",
+    "emaId": "EMA7",
+    "theilerStage": "TS07",
+    "theilerNum": 7,
+    "age": "E5.0",
+    "specimenType": "Whole Embryo",
+    "collectionKey": "early",
+    "collectionLabel": "Early Gestation (E5.5\u2013E8.5)",
+    "category": "3D Models",
+    "handle": "10283/2837",
+    "handleUrl": "https://hdl.handle.net/10283/2837",
+    "doi": "https://doi.org/10.7488/ds/2150",
+    "datashareUrl": "https://datashare.ed.ac.uk/items/9d5a89e3-9c9c-49e0-afb5-01a33612eaef",
+    "citation": "Graham, Elizabeth; Moss, Julie; Richardson, Lorna; Brune, Renske; Armit, Chris; Burton, Nick; Hill, Bill; Davidson, Duncan; Baldock, Richard. (2017). 3D mouse embryo model: EMA7, Stage TS07, Age E5.0, [3D image data]. University of Edinburgh. College of Medicine and Veterinary Medicine. https://doi.org/10.7488/ds/2150.",
+    "abstract": "The eMouseAtlas team have generated a series of 3D images to capture mouse embryo development and to use as a spatial framework for gene-expression and other spatially organised data. The resource is published and available on the Web at http://www.emouseatlas.org/emap/ema/.",
+    "tableOfContents": "citation.txt - how to cite use of this image\n    embryo_notes.pdf - if present notes on the anatomy segmentation\n    model_info.txt - if present the embryo text description that appears at the top of the printed atlas page\n    thumb.jpg - thumbnail image for the embryo\n    README.txt - information on the 3D models\n    Surfaces.zip - if present a zip archive of stl surfaces of the painted anatomy\n    [filename]_anatomy.nii - if present a NIfTI format index image of anatomy domains\n    [filename]_anatomy.txt - if present a text file defining the index terms and colours\n    [filename]_anatomy.wlz - if present a woolz format file of the anatomy index image\n    [filename]_reference.nii - NIfTI format grey-level image of the model\n    [filename]_reference.wlz - woolz format grey-level image of the model\n    url.txt - text file providing the URL for the image on the emouseatlas.org web resource.",
+    "subjects": [
+      "Histology Sections",
+      "3D Anatomy",
+      "Early-Gestation",
+      "Mouse Atlas"
+    ],
+    "creators": [
+      "Graham, Elizabeth",
+      "Moss, Julie",
+      "Richardson, Lorna",
+      "Brune, Renske",
+      "Armit, Chris",
+      "Burton, Nick",
+      "Hill, Bill",
+      "Davidson, Duncan",
+      "Baldock, Richard"
+    ],
+    "rights": "Creative Commons Attribution 4.0 International Public License",
+    "thumbnailApiUrl": "https://datashare.ed.ac.uk/server/api/core/items/9d5a89e3-9c9c-49e0-afb5-01a33612eaef/thumbnail",
+    "featured": false
+  },
+  "domains": [
+    {
+      "index": 1,
+      "emapaId": "EMAPA:16050",
+      "name": "epiblast",
+      "rawLabel": "EMAPA:16050 epiblast",
+      "color": [
+        127,
+        0,
+        127
+      ],
+      "hex": "#7f007f",
+      "alpha": 1.0,
+      "category": "embryonic"
+    },
+    {
+      "index": 2,
+      "emapaId": "EMAPA:36068",
+      "name": "anterior visceral endoderm",
+      "rawLabel": "EMAPA:36068 anterior visceral endoderm",
+      "color": [
+        229,
+        102,
+        229
+      ],
+      "hex": "#e566e5",
+      "alpha": 1.0,
+      "category": "embryonic"
+    },
+    {
+      "index": 3,
+      "emapaId": "EMAPA:36069",
+      "name": "rest of primitive endoderm",
+      "rawLabel": "EMAPA:36069 rest of primitive endoderm",
+      "color": [
+        178,
+        229,
+        102
+      ],
+      "hex": "#b2e566",
+      "alpha": 1.0,
+      "category": "embryonic"
+    },
+    {
+      "index": 4,
+      "emapaId": "EMAPA:16053",
+      "name": "parietal endoderm",
+      "rawLabel": "EMAPA:16053 parietal endoderm",
+      "color": [
+        0,
+        178,
+        255
+      ],
+      "hex": "#00b2ff",
+      "alpha": 1.0,
+      "category": "embryonic"
+    },
+    {
+      "index": 5,
+      "emapaId": "EMAPA:16057",
+      "name": "Reichert's membrane",
+      "rawLabel": "EMAPA:16057 Reichert's membrane",
+      "color": [
+        51,
+        127,
+        76
+      ],
+      "hex": "#337f4c",
+      "alpha": 1.0,
+      "category": "embryonic"
+    },
+    {
+      "index": 6,
+      "emapaId": "EMAPA:16058",
+      "name": "visceral extraembryonic endoderm",
+      "rawLabel": "EMAPA:16058 visceral extraembryonic endoderm",
+      "color": [
+        229,
+        229,
+        255
+      ],
+      "hex": "#e5e5ff",
+      "alpha": 1.0,
+      "category": "embryonic"
+    },
+    {
+      "index": 7,
+      "emapaId": "EMAPA:16047",
+      "name": "mural trophectoderm",
+      "rawLabel": "EMAPA:16047 mural trophectoderm",
+      "color": [
+        178,
+        204,
+        229
+      ],
+      "hex": "#b2cce5",
+      "alpha": 1.0,
+      "category": "embryonic"
+    },
+    {
+      "index": 8,
+      "emapaId": "EMAPA:16048",
+      "name": "polar trophectoderm",
+      "rawLabel": "EMAPA:16048 polar trophectoderm",
+      "color": [
+        0,
+        127,
+        127
+      ],
+      "hex": "#007f7f",
+      "alpha": 1.0,
+      "category": "embryonic"
+    },
+    {
+      "index": 9,
+      "emapaId": "EMAPA:16065",
+      "name": "extraembryonic ectoderm",
+      "rawLabel": "EMAPA:16065 extraembryonic ectoderm",
+      "color": [
+        102,
+        76,
+        204
+      ],
+      "hex": "#664ccc",
+      "alpha": 1.0,
+      "category": "embryonic"
+    }
+  ],
+  "meshes": [
+    {
+      "id": "mesh_10",
+      "index": 0,
+      "emapaId": "",
+      "name": "Reference Surface (Outer Shell)",
+      "color": [
+        203,
+        213,
+        225
+      ],
+      "hex": "#cbd5e1",
+      "category": "outer_shell",
+      "file": "surfaces/reference.stl",
+      "filename": "reference.stl",
+      "sizeBytes": 3818170,
+      "isOuterShell": true
+    },
+    {
+      "id": "dom_1_2",
+      "index": 1,
+      "emapaId": "EMAPA:16050",
+      "name": "epiblast",
+      "color": [
+        127,
+        0,
+        127
+      ],
+      "hex": "#7f007f",
+      "category": "embryonic",
+      "file": "surfaces/EMAPA16050_epiblast.stl",
+      "filename": "EMAPA16050_epiblast.stl",
+      "sizeBytes": 2737796,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_2_8",
+      "index": 2,
+      "emapaId": "EMAPA:36068",
+      "name": "anterior visceral endoderm",
+      "color": [
+        229,
+        102,
+        229
+      ],
+      "hex": "#e566e5",
+      "category": "embryonic",
+      "file": "surfaces/EMAPA36068_anterior_visceral_endoderm.stl",
+      "filename": "EMAPA36068_anterior_visceral_endoderm.stl",
+      "sizeBytes": 1773651,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_3_9",
+      "index": 3,
+      "emapaId": "EMAPA:36069",
+      "name": "rest of primitive endoderm",
+      "color": [
+        178,
+        229,
+        102
+      ],
+      "hex": "#b2e566",
+      "category": "embryonic",
+      "file": "surfaces/EMAPA36069_rest_of_primitive_endoderm.stl",
+      "filename": "EMAPA36069_rest_of_primitive_endoderm.stl",
+      "sizeBytes": 3828431,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_4_3",
+      "index": 4,
+      "emapaId": "EMAPA:16053",
+      "name": "parietal endoderm",
+      "color": [
+        0,
+        178,
+        255
+      ],
+      "hex": "#00b2ff",
+      "category": "embryonic",
+      "file": "surfaces/EMAPA16053_parietal_endoderm.stl",
+      "filename": "EMAPA16053_parietal_endoderm.stl",
+      "sizeBytes": 3825296,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_5_4",
+      "index": 5,
+      "emapaId": "EMAPA:16057",
+      "name": "Reichert's membrane",
+      "color": [
+        51,
+        127,
+        76
+      ],
+      "hex": "#337f4c",
+      "category": "embryonic",
+      "file": "surfaces/EMAPA16057_Reichert_s_membrane.stl",
+      "filename": "EMAPA16057_Reichert_s_membrane.stl",
+      "sizeBytes": 3815814,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_6_5",
+      "index": 6,
+      "emapaId": "EMAPA:16058",
+      "name": "visceral extraembryonic endoderm",
+      "color": [
+        229,
+        229,
+        255
+      ],
+      "hex": "#e5e5ff",
+      "category": "embryonic",
+      "file": "surfaces/EMAPA16058_visceral_extraembryonic_endoderm.stl",
+      "filename": "EMAPA16058_visceral_extraembryonic_endoderm.stl",
+      "sizeBytes": 3830293,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_7_0",
+      "index": 7,
+      "emapaId": "EMAPA:16047",
+      "name": "mural trophectoderm",
+      "color": [
+        178,
+        204,
+        229
+      ],
+      "hex": "#b2cce5",
+      "category": "embryonic",
+      "file": "surfaces/EMAPA16047_mural_trophectoderm.stl",
+      "filename": "EMAPA16047_mural_trophectoderm.stl",
+      "sizeBytes": 1796819,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_8_1",
+      "index": 8,
+      "emapaId": "EMAPA:16048",
+      "name": "polar trophectoderm",
+      "color": [
+        0,
+        127,
+        127
+      ],
+      "hex": "#007f7f",
+      "category": "embryonic",
+      "file": "surfaces/EMAPA16048_polar_trophectoderm.stl",
+      "filename": "EMAPA16048_polar_trophectoderm.stl",
+      "sizeBytes": 3367525,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_9_6",
+      "index": 9,
+      "emapaId": "EMAPA:16065",
+      "name": "extraembryonic ectoderm",
+      "color": [
+        102,
+        76,
+        204
+      ],
+      "hex": "#664ccc",
+      "category": "embryonic",
+      "file": "surfaces/EMAPA16065_extraembryonic_ectoderm.stl",
+      "filename": "EMAPA16065_extraembryonic_ectoderm.stl",
+      "sizeBytes": 2949837,
+      "isOuterShell": false
+    },
+    {
+      "id": "mesh_7",
+      "index": 1007,
+      "emapaId": "EMAPA:36038",
+      "name": "proamniotic cavity",
+      "color": [
+        249,
+        115,
+        22
+      ],
+      "hex": "#f97316",
+      "category": "embryonic",
+      "file": "surfaces/EMAPA36038_proamniotic_cavity.stl",
+      "filename": "EMAPA36038_proamniotic_cavity.stl",
+      "sizeBytes": 484919,
+      "isOuterShell": false
+    }
+  ],
+  "meshCount": 11,
+  "nifti": {
+    "reference": null,
+    "anatomy": null,
+    "others": []
+  },
+  "availableNifti": [
+    {
+      "name": "TS07_EMA7_anatomy.nii",
+      "sizeBytes": 708202,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/b0c1b75d-4a04-4c0a-a161-8905b561e70c/content"
+    },
+    {
+      "name": "TS07_EMA7_reference.nii",
+      "sizeBytes": 708202,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/2c912159-ae9c-4b8b-9c0a-aecd5f1907c2/content"
+    }
+  ],
+  "texts": {
+    "modelInfo": "Theiler Stage: TS07\nEMAP Code: EMA7\nOptical Projection Tomography: no\nAnatomical Delineation: Full 3D\nSource: \nNotes: Ts7 E5\nHistological Section: 2.00 \u03bcm\n3D Voxel Size X,Y,Z: 2.00,2.00,2.00 \u03bcm\nEmbryo Preparation: glutaraldehyde\nStrain: C57BL6 x CBA, F2\nHistological Stain: 1% Toluidine Blue\nSection Imaging: yes\nEmbedding Media: Epoxy resin\nObjective Lens: x10\n2D Pixel Size X,Y: 0.68,0.68 \u03bcm\nModel: embryo",
+    "citation": "When citing the EMAP project, or the resources developed as part of EMAP, please use the following text:\n\n    EMAP eMouse Atlas Project (http://www.emouseatlas.org).\n\nand refer to this publication:\n\n    Richardson L, Venkataraman S, Stevenson P, Yang Y, Moss J, Graham L, Burton N, Hill B, Rao J, Baldock RA, Armit C. (2014) , EMAGE mouse embryo spatial gene expression database: (2014 update) Nucleic Acids Res. 42(1):D835-44. doi: 10.1093/nar/gkt1155\n\nWhen acknowledging the use of data located in the EMAP online resources, please refer to its ID where possible (e.g expressed as EMA:#, where # is the numerical identifier for the EMA anatomy model, and the date (month/year) when the data was retrieved.\n\nWhen citing the EMA27 (TS14) 3D model please refer to:\n\nR M Brune, J B L Bard, C Dubreuil, E Guest, W Hill, M Kaufman, M Stark, D Davidson, and R A Baldock, A Three-Dimensional Model of the Mouse at Embryonic Day 9, Developmental Biology 216(2) (1999) pp457-68.",
+    "readme": "Notes about the eMouseAtlas 3D models\n29/08/2017\n\nThe Edinburgh Mouse Atlas project has created a series of 3D reconstructions of the\nmouse embryo either from serial histological sections or from a 3D imaging technique\nsuch as Optical Projection Tomography (OPT), micro-MRI or micro-CT. Some of these\nimages have been segmented to delineate anatomy and have been used within the\ngene-expression database as target models for mapping expression data. Each model\nhas a unique EMA identifier and has been stage-matched to the Theiler embryo staging\nsystem. The detail of the reconstruction, voxel dimensions etc are in the model_info.txt\nfile.\n\nThe image data is provided in two formats. The original Woolz image format (.wlz) and its\nconversion ot NIfTI (.nii). The reference image is the original grey-level 3D model and\nthe anatomy images are the delineated anatomy configured as an index image. The mapping\nof image index value to anatomical component is provided in the *_anatomy.txt file.\n\nThe Woolz files can be viewed using the Woolz image processing libraries and \napplications that are found at the ma-tech GitHub repository.\nThe NIfTI images and the anatomy.txt file can be conveniently read into the ITK-Snap\nimage viewer and segmentation tool.\n\nThese models are all visible at the emouseatlas.org website using the model viewer. Where 3D surfaces for the 3D anatomical components are available we have provided these as .stl files in the Surfaces.zip archive.\n\nREADME.txt - this file\ncitation.txt - how to cite use of this image\nembryo_notes.pdf - if present notes on the anatomy delineation decisions\nthumb.jpg - a thumbnail image to display on the web-page\nmodel_info.txt - information about the specific model image\nSurfaces.zip - if present a set of .stl surfaces of the delineated anatomy\nTS_EMA_anatomy.nii - if present NIfTI format indexed image for the delineated anatomy\nTS_EMA_anatomy.txt - if present materials description file for the indexed image\nTS_EMA_anatomy.wlz - if present woolz indexed image for the delineated anatomy\nTS_EMA_reference.nii - NIfTI format image of the grey-level reference image\nTS_EMA_reference.wlz - woolz format image of the grey-level reference image",
+    "url": "http://www.emouseatlas.org/eAtlasViewer_ema/application/ema/anatomy/EMA7.php"
+  },
+  "thumbnail": "thumb.jpg",
+  "images": [
+    "thumb.jpg"
+  ],
+  "pdfs": [
+    "embryo_notes.pdf"
+  ],
+  "allBitstreams": [
+    {
+      "name": "citation.txt",
+      "sizeBytes": 970,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/10388c93-d835-4657-956c-d9b647783310/content"
+    },
+    {
+      "name": "embryo_notes.pdf",
+      "sizeBytes": 48879,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/6b29e95f-b4fa-4b26-8890-375fe0778ef9/content"
+    },
+    {
+      "name": "model_info.txt",
+      "sizeBytes": 411,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/9293fb94-af9b-45f4-916d-67f04221196c/content"
+    },
+    {
+      "name": "README.txt",
+      "sizeBytes": 2203,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/46a8d48e-4e42-4625-a789-64b316301cf8/content"
+    },
+    {
+      "name": "Surfaces.zip",
+      "sizeBytes": 5169532,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/63c5c340-e26d-4d5f-bc7d-4573bf3f73c7/content"
+    },
+    {
+      "name": "thumb.jpg",
+      "sizeBytes": 8660,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/233f37cb-e1f3-4909-9dd5-c450885336c1/content"
+    },
+    {
+      "name": "TS07_EMA7_anatomy.nii",
+      "sizeBytes": 708202,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/b0c1b75d-4a04-4c0a-a161-8905b561e70c/content"
+    },
+    {
+      "name": "TS07_EMA7_anatomy.txt",
+      "sizeBytes": 1215,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/a4701b4b-79f5-4a2f-969a-1953fb9e2f3b/content"
+    },
+    {
+      "name": "TS07_EMA7_anatomy.wlz",
+      "sizeBytes": 712469,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/7bc2cd1f-e7b2-4783-8c05-6b065fff795a/content"
+    },
+    {
+      "name": "TS07_EMA7_reference.nii",
+      "sizeBytes": 708202,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/2c912159-ae9c-4b8b-9c0a-aecd5f1907c2/content"
+    },
+    {
+      "name": "TS07_EMA7_reference.wlz",
+      "sizeBytes": 418442,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/e3c917f9-d903-4cc1-8933-9b92fe69ce22/content"
+    },
+    {
+      "name": "url.txt",
+      "sizeBytes": 77,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/bec4e39d-093c-46c2-a271-0eba9fae809b/content"
+    }
+  ],
+  "skippedFiles": [
+    {
+      "name": "TS07_EMA7_anatomy.nii",
+      "sizeBytes": 708202,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/b0c1b75d-4a04-4c0a-a161-8905b561e70c/content"
+    },
+    {
+      "name": "TS07_EMA7_anatomy.wlz",
+      "sizeBytes": 712469,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/7bc2cd1f-e7b2-4783-8c05-6b065fff795a/content"
+    },
+    {
+      "name": "TS07_EMA7_reference.nii",
+      "sizeBytes": 708202,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/2c912159-ae9c-4b8b-9c0a-aecd5f1907c2/content"
+    },
+    {
+      "name": "TS07_EMA7_reference.wlz",
+      "sizeBytes": 418442,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/e3c917f9-d903-4cc1-8933-9b92fe69ce22/content"
+    }
+  ]
+}

@@ -1,0 +1,1148 @@
+{
+  "uuid": "3410fa14-568f-420a-a342-52898f401741",
+  "loadedAt": "2026-12-12T14:08:32Z",
+  "item": {
+    "uuid": "3410fa14-568f-420a-a342-52898f401741",
+    "title": "3D mouse embryo model: EMA49, Stage TS17, Age E10.5 (est)",
+    "emaId": "EMA49",
+    "theilerStage": "TS17",
+    "theilerNum": 17,
+    "age": "E10.5",
+    "specimenType": "Whole Embryo",
+    "collectionKey": "mid",
+    "collectionLabel": "Mid Gestation (E8.5\u2013E13.0)",
+    "category": "3D Models",
+    "handle": "10283/2882",
+    "handleUrl": "https://hdl.handle.net/10283/2882",
+    "doi": "https://doi.org/10.7488/ds/2195",
+    "datashareUrl": "https://datashare.ed.ac.uk/items/3410fa14-568f-420a-a342-52898f401741",
+    "citation": "Graham, Elizabeth; Moss, Julie; Richardson, Lorna; Brune, Renske; Armit, Chris; Burton, Nick; Hill, Bill; Davidson, Duncan; Baldock, Richard. (2017). 3D mouse embryo model: EMA49, Stage TS17, Age E10.5 (est), [3D image data]. University of Edinburgh. College of Medicine and Veterinary Medicine. https://doi.org/10.7488/ds/2195.",
+    "abstract": "The eMouseAtlas team have generated a series of 3D images to capture mouse embryo development and to use as a spatial framework for gene-expression and other spatially organised data. The resource is published and available on the Web at http://www.emouseatlas.org/emap/ema/.",
+    "tableOfContents": "citation.txt - how to cite use of this image\n    embryo_notes.pdf - if present notes on the anatomy segmentation\n    model_info.txt - if present the embryo text description that appears at the top of the printed atlas page\n    thumb.jpg - thumbnail image for the embryo\n    README.txt - information on the 3D models\n    Surfaces.zip - if present a zip archive of stl surfaces of the painted anatomy\n    [filename]_anatomy.nii - if present a NIfTI format index image of anatomy domains\n    [filename]_anatomy.txt - if present a text file defining the index terms and colours\n    [filename]_anatomy.wlz - if present a woolz format file of the anatomy index image\n    [filename]_reference.nii - NIfTI format grey-level image of the model\n    [filename]_reference.wlz - woolz format grey-level image of the model\n    url.txt - text file providing the URL for the image on the emouseatlas.org web resource.",
+    "subjects": [
+      "Histology Sections",
+      "3D Anatomy",
+      "Mid-Gestation",
+      "Mouse Atlas"
+    ],
+    "creators": [
+      "Graham, Elizabeth",
+      "Moss, Julie",
+      "Richardson, Lorna",
+      "Brune, Renske",
+      "Armit, Chris",
+      "Burton, Nick",
+      "Hill, Bill",
+      "Davidson, Duncan",
+      "Baldock, Richard"
+    ],
+    "rights": "Creative Commons Attribution 4.0 International Public License",
+    "thumbnailApiUrl": "https://datashare.ed.ac.uk/server/api/core/items/3410fa14-568f-420a-a342-52898f401741/thumbnail",
+    "featured": false
+  },
+  "domains": [
+    {
+      "index": 1,
+      "emapaId": "EMAPA:16342",
+      "name": "common atrial chamber",
+      "rawLabel": "EMAPA:16342 common atrial chamber",
+      "color": [
+        255,
+        0,
+        0
+      ],
+      "hex": "#ff0000",
+      "alpha": 1.0,
+      "category": "other"
+    },
+    {
+      "index": 2,
+      "emapaId": "EMAPA:32743",
+      "name": "blood vessel",
+      "rawLabel": "EMAPA:32743 blood vessel",
+      "color": [
+        139,
+        69,
+        19
+      ],
+      "hex": "#8b4513",
+      "alpha": 1.0,
+      "category": "cardiovascular"
+    },
+    {
+      "index": 3,
+      "emapaId": "EMAPA:16204",
+      "name": "dorsal aorta",
+      "rawLabel": "EMAPA:16204 dorsal aorta",
+      "color": [
+        127,
+        0,
+        127
+      ],
+      "hex": "#7f007f",
+      "alpha": 1.0,
+      "category": "cardiovascular"
+    },
+    {
+      "index": 4,
+      "emapaId": "EMAPA:16096",
+      "name": "surface ectoderm",
+      "rawLabel": "EMAPA:16096 surface ectoderm",
+      "color": [
+        102,
+        76,
+        204
+      ],
+      "hex": "#664ccc",
+      "alpha": 1.0,
+      "category": "embryonic"
+    },
+    {
+      "index": 5,
+      "emapaId": "EMAPA:16039",
+      "name": "embryo",
+      "rawLabel": "EMAPA:16039 embryo",
+      "color": [
+        0,
+        0,
+        255
+      ],
+      "hex": "#0000ff",
+      "alpha": 1.0,
+      "category": "other"
+    },
+    {
+      "index": 6,
+      "emapaId": "EMAPA:32846",
+      "name": "ganglion",
+      "rawLabel": "EMAPA:32846 ganglion",
+      "color": [
+        178,
+        204,
+        229
+      ],
+      "hex": "#b2cce5",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 7,
+      "emapaId": "EMAPA:32928",
+      "name": "gut epithelium",
+      "rawLabel": "EMAPA:32928 gut epithelium",
+      "color": [
+        0,
+        178,
+        255
+      ],
+      "hex": "#00b2ff",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 8,
+      "emapaId": "EMAPA:32908",
+      "name": "gut lumen",
+      "rawLabel": "EMAPA:32908 gut lumen",
+      "color": [
+        0,
+        127,
+        127
+      ],
+      "hex": "#007f7f",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 9,
+      "emapaId": "EMAPA:16105",
+      "name": "heart",
+      "rawLabel": "EMAPA:16105 heart",
+      "color": [
+        0,
+        255,
+        255
+      ],
+      "hex": "#00ffff",
+      "alpha": 1.0,
+      "category": "cardiovascular"
+    },
+    {
+      "index": 10,
+      "emapaId": "EMAPA:16088",
+      "name": "intraembryonic coelom",
+      "rawLabel": "EMAPA:16088 intraembryonic coelom",
+      "color": [
+        255,
+        0,
+        255
+      ],
+      "hex": "#ff00ff",
+      "alpha": 1.0,
+      "category": "other"
+    },
+    {
+      "index": 11,
+      "emapaId": "EMAPA:16799",
+      "name": "lens pit",
+      "rawLabel": "EMAPA:16799 lens pit",
+      "color": [
+        128,
+        0,
+        0
+      ],
+      "hex": "#800000",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 12,
+      "emapaId": "EMAPA:16846",
+      "name": "liver",
+      "rawLabel": "EMAPA:16846 liver",
+      "color": [
+        204,
+        76,
+        204
+      ],
+      "hex": "#cc4ccc",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 13,
+      "emapaId": "EMAPA:16744",
+      "name": "mesonephros",
+      "rawLabel": "EMAPA:16744 mesonephros",
+      "color": [
+        0,
+        128,
+        0
+      ],
+      "hex": "#008000",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 14,
+      "emapaId": "EMAPA:17263",
+      "name": "central nervous system nerve",
+      "rawLabel": "EMAPA:17263 central nervous system nerve",
+      "color": [
+        128,
+        0,
+        128
+      ],
+      "hex": "#800080",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 15,
+      "emapaId": "EMAPA:16191",
+      "name": "notochord",
+      "rawLabel": "EMAPA:16191 notochord",
+      "color": [
+        255,
+        51,
+        178
+      ],
+      "hex": "#ff33b2",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 16,
+      "emapaId": "EMAPA:16801",
+      "name": "nasal epithelium",
+      "rawLabel": "EMAPA:16801 nasal epithelium",
+      "color": [
+        0,
+        0,
+        128
+      ],
+      "hex": "#000080",
+      "alpha": 1.0,
+      "category": "other"
+    },
+    {
+      "index": 17,
+      "emapaId": "EMAPA:16998",
+      "name": "rest of otocyst mesenchyme",
+      "rawLabel": "EMAPA:16998 rest of otocyst mesenchyme",
+      "color": [
+        165,
+        42,
+        42
+      ],
+      "hex": "#a52a2a",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 18,
+      "emapaId": "EMAPA:16669",
+      "name": "otocyst",
+      "rawLabel": "EMAPA:16669 otocyst",
+      "color": [
+        204,
+        153,
+        76
+      ],
+      "hex": "#cc994c",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 19,
+      "emapaId": "EMAPA:16131",
+      "name": "pericardial component",
+      "rawLabel": "EMAPA:16131 pericardial component",
+      "color": [
+        124,
+        252,
+        0
+      ],
+      "hex": "#7cfc00",
+      "alpha": 1.0,
+      "category": "cardiovascular"
+    },
+    {
+      "index": 20,
+      "emapaId": "EMAPA:16132",
+      "name": "pericardial cavity",
+      "rawLabel": "EMAPA:16132 pericardial cavity",
+      "color": [
+        51,
+        178,
+        178
+      ],
+      "hex": "#33b2b2",
+      "alpha": 1.0,
+      "category": "cardiovascular"
+    },
+    {
+      "index": 21,
+      "emapaId": "EMAPA:16706",
+      "name": "pharynx",
+      "rawLabel": "EMAPA:16706 pharynx",
+      "color": [
+        127,
+        255,
+        127
+      ],
+      "hex": "#7fff7f",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 22,
+      "emapaId": "EMAPA:25037",
+      "name": "Rathke's pouch lumen",
+      "rawLabel": "EMAPA:25037 Rathke's pouch lumen",
+      "color": [
+        75,
+        0,
+        130
+      ],
+      "hex": "#4b0082",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 23,
+      "emapaId": "EMAPA:25036",
+      "name": "Rathke's pouch wall",
+      "rawLabel": "EMAPA:25036 Rathke's pouch wall",
+      "color": [
+        221,
+        160,
+        221
+      ],
+      "hex": "#dda0dd",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 24,
+      "emapaId": "EMAPA:16184",
+      "name": "trunk somite",
+      "rawLabel": "EMAPA:16184 trunk somite",
+      "color": [
+        222,
+        184,
+        135
+      ],
+      "hex": "#deb887",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 25,
+      "emapaId": "EMAPA:16164",
+      "name": "neural tube",
+      "rawLabel": "EMAPA:16164 neural tube",
+      "color": [
+        220,
+        20,
+        60
+      ],
+      "hex": "#dc143c",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 26,
+      "emapaId": "EMAPA:16167",
+      "name": "neural lumen",
+      "rawLabel": "EMAPA:16167 neural lumen",
+      "color": [
+        76,
+        204,
+        204
+      ],
+      "hex": "#4ccccc",
+      "alpha": 1.0,
+      "category": "nervous"
+    }
+  ],
+  "meshes": [
+    {
+      "id": "mesh_36",
+      "index": 0,
+      "emapaId": "",
+      "name": "Reference Surface (Outer Shell)",
+      "color": [
+        203,
+        213,
+        225
+      ],
+      "hex": "#cbd5e1",
+      "category": "outer_shell",
+      "file": "surfaces/reference.stl",
+      "filename": "reference.stl",
+      "sizeBytes": 3827598,
+      "isOuterShell": true
+    },
+    {
+      "id": "dom_3_8",
+      "index": 3,
+      "emapaId": "EMAPA:16204",
+      "name": "dorsal aorta",
+      "color": [
+        127,
+        0,
+        127
+      ],
+      "hex": "#7f007f",
+      "category": "cardiovascular",
+      "file": "surfaces/EMAPA16204_dorsal_aorta.stl",
+      "filename": "EMAPA16204_dorsal_aorta.stl",
+      "sizeBytes": 3855598,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_4_0",
+      "index": 4,
+      "emapaId": "EMAPA:16096",
+      "name": "surface ectoderm",
+      "color": [
+        102,
+        76,
+        204
+      ],
+      "hex": "#664ccc",
+      "category": "embryonic",
+      "file": "surfaces/EMAPA16096_surface_ectoderm.stl",
+      "filename": "EMAPA16096_surface_ectoderm.stl",
+      "sizeBytes": 3693081,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_4_23",
+      "index": 4,
+      "emapaId": "EMAPA:16096",
+      "name": "surface ectoderm",
+      "color": [
+        102,
+        76,
+        204
+      ],
+      "hex": "#664ccc",
+      "category": "embryonic",
+      "file": "surfaces/EMAPA17003_eye_surface_ectoderm.stl",
+      "filename": "EMAPA17003_eye_surface_ectoderm.stl",
+      "sizeBytes": 276436,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_6_30",
+      "index": 6,
+      "emapaId": "EMAPA:32846",
+      "name": "ganglion",
+      "color": [
+        178,
+        204,
+        229
+      ],
+      "hex": "#b2cce5",
+      "category": "nervous",
+      "file": "surfaces/EMAPA32846_ganglion.stl",
+      "filename": "EMAPA32846_ganglion.stl",
+      "sizeBytes": 3840623,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_7_32",
+      "index": 7,
+      "emapaId": "EMAPA:32928",
+      "name": "gut epithelium",
+      "color": [
+        0,
+        178,
+        255
+      ],
+      "hex": "#00b2ff",
+      "category": "visceral",
+      "file": "surfaces/EMAPA32928_gut_epithelium.stl",
+      "filename": "EMAPA32928_gut_epithelium.stl",
+      "sizeBytes": 3852214,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_8_31",
+      "index": 8,
+      "emapaId": "EMAPA:32908",
+      "name": "gut lumen",
+      "color": [
+        0,
+        127,
+        127
+      ],
+      "hex": "#007f7f",
+      "category": "visceral",
+      "file": "surfaces/EMAPA32908_gut_lumen.stl",
+      "filename": "EMAPA32908_gut_lumen.stl",
+      "sizeBytes": 3858244,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_9_15",
+      "index": 9,
+      "emapaId": "EMAPA:16105",
+      "name": "heart",
+      "color": [
+        0,
+        255,
+        255
+      ],
+      "hex": "#00ffff",
+      "category": "cardiovascular",
+      "file": "surfaces/EMAPA16688_heart_atrium.stl",
+      "filename": "EMAPA16688_heart_atrium.stl",
+      "sizeBytes": 3784605,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_9_33",
+      "index": 9,
+      "emapaId": "EMAPA:16105",
+      "name": "heart",
+      "color": [
+        0,
+        255,
+        255
+      ],
+      "hex": "#00ffff",
+      "category": "cardiovascular",
+      "file": "surfaces/heart_cavity.stl",
+      "filename": "heart_cavity.stl",
+      "sizeBytes": 3814376,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_9_34",
+      "index": 9,
+      "emapaId": "EMAPA:16105",
+      "name": "heart",
+      "color": [
+        0,
+        255,
+        255
+      ],
+      "hex": "#00ffff",
+      "category": "cardiovascular",
+      "file": "surfaces/heart_chamber.stl",
+      "filename": "heart_chamber.stl",
+      "sizeBytes": 3833405,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_11_19",
+      "index": 11,
+      "emapaId": "EMAPA:16799",
+      "name": "lens pit",
+      "color": [
+        128,
+        0,
+        0
+      ],
+      "hex": "#800000",
+      "category": "nervous",
+      "file": "surfaces/EMAPA16799_lens_pit.stl",
+      "filename": "EMAPA16799_lens_pit.stl",
+      "sizeBytes": 262280,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_12_22",
+      "index": 12,
+      "emapaId": "EMAPA:16846",
+      "name": "liver",
+      "color": [
+        204,
+        76,
+        204
+      ],
+      "hex": "#cc4ccc",
+      "category": "visceral",
+      "file": "surfaces/EMAPA16846_liver.stl",
+      "filename": "EMAPA16846_liver.stl",
+      "sizeBytes": 3841982,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_13_18",
+      "index": 13,
+      "emapaId": "EMAPA:16744",
+      "name": "mesonephros",
+      "color": [
+        0,
+        128,
+        0
+      ],
+      "hex": "#008000",
+      "category": "visceral",
+      "file": "surfaces/EMAPA16744_mesonephros.stl",
+      "filename": "EMAPA16744_mesonephros.stl",
+      "sizeBytes": 3843702,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_13_35",
+      "index": 13,
+      "emapaId": "EMAPA:16744",
+      "name": "mesonephros",
+      "color": [
+        0,
+        128,
+        0
+      ],
+      "hex": "#008000",
+      "category": "visceral",
+      "file": "surfaces/mesonephros_lumen.stl",
+      "filename": "mesonephros_lumen.stl",
+      "sizeBytes": 1215661,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_15_7",
+      "index": 15,
+      "emapaId": "EMAPA:16191",
+      "name": "notochord",
+      "color": [
+        255,
+        51,
+        178
+      ],
+      "hex": "#ff33b2",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA16191_notochord.stl",
+      "filename": "EMAPA16191_notochord.stl",
+      "sizeBytes": 3852920,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_18_14",
+      "index": 18,
+      "emapaId": "EMAPA:16669",
+      "name": "otocyst",
+      "color": [
+        204,
+        153,
+        76
+      ],
+      "hex": "#cc994c",
+      "category": "nervous",
+      "file": "surfaces/EMAPA1667_otocyst_epithelium.stl",
+      "filename": "EMAPA1667_otocyst_epithelium.stl",
+      "sizeBytes": 3834186,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_18_29",
+      "index": 18,
+      "emapaId": "EMAPA:16669",
+      "name": "otocyst",
+      "color": [
+        204,
+        153,
+        76
+      ],
+      "hex": "#cc994c",
+      "category": "nervous",
+      "file": "surfaces/EMAPA25363_otocyst_lumen.stl",
+      "filename": "EMAPA25363_otocyst_lumen.stl",
+      "sizeBytes": 3830187,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_20_1",
+      "index": 20,
+      "emapaId": "EMAPA:16132",
+      "name": "pericardial cavity",
+      "color": [
+        51,
+        178,
+        178
+      ],
+      "hex": "#33b2b2",
+      "category": "cardiovascular",
+      "file": "surfaces/EMAPA16132_pericardial_cavity.stl",
+      "filename": "EMAPA16132_pericardial_cavity.stl",
+      "sizeBytes": 3829910,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_21_16",
+      "index": 21,
+      "emapaId": "EMAPA:16706",
+      "name": "pharynx",
+      "color": [
+        127,
+        255,
+        127
+      ],
+      "hex": "#7fff7f",
+      "category": "visceral",
+      "file": "surfaces/EMAPA16706_pharynx.stl",
+      "filename": "EMAPA16706_pharynx.stl",
+      "sizeBytes": 3833383,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_21_26",
+      "index": 21,
+      "emapaId": "EMAPA:16706",
+      "name": "pharynx",
+      "color": [
+        127,
+        255,
+        127
+      ],
+      "hex": "#7fff7f",
+      "category": "visceral",
+      "file": "surfaces/EMAPA18381_pharynx_lumen.stl",
+      "filename": "EMAPA18381_pharynx_lumen.stl",
+      "sizeBytes": 3840453,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_22_28",
+      "index": 22,
+      "emapaId": "EMAPA:25037",
+      "name": "Rathke's pouch lumen",
+      "color": [
+        75,
+        0,
+        130
+      ],
+      "hex": "#4b0082",
+      "category": "nervous",
+      "file": "surfaces/EMAPA25037_Rathkes_pouch_lumen.stl",
+      "filename": "EMAPA25037_Rathkes_pouch_lumen.stl",
+      "sizeBytes": 223646,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_24_6",
+      "index": 24,
+      "emapaId": "EMAPA:16184",
+      "name": "trunk somite",
+      "color": [
+        222,
+        184,
+        135
+      ],
+      "hex": "#deb887",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA16184_trunk_somite.stl",
+      "filename": "EMAPA16184_trunk_somite.stl",
+      "sizeBytes": 3852975,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_25_4",
+      "index": 25,
+      "emapaId": "EMAPA:16164",
+      "name": "neural tube",
+      "color": [
+        220,
+        20,
+        60
+      ],
+      "hex": "#dc143c",
+      "category": "nervous",
+      "file": "surfaces/EMAPA16164_neural_tube.stl",
+      "filename": "EMAPA16164_neural_tube.stl",
+      "sizeBytes": 3835147,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_26_5",
+      "index": 26,
+      "emapaId": "EMAPA:16167",
+      "name": "neural lumen",
+      "color": [
+        76,
+        204,
+        204
+      ],
+      "hex": "#4ccccc",
+      "category": "nervous",
+      "file": "surfaces/EMAPA16167_neural_lumen.stl",
+      "filename": "EMAPA16167_neural_lumen.stl",
+      "sizeBytes": 3831136,
+      "isOuterShell": false
+    },
+    {
+      "id": "mesh_2",
+      "index": 1002,
+      "emapaId": "EMAPA:16133",
+      "name": "pericardium",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "cardiovascular",
+      "file": "surfaces/EMAPA16133_pericardium.stl",
+      "filename": "EMAPA16133_pericardium.stl",
+      "sizeBytes": 3669786,
+      "isOuterShell": false
+    },
+    {
+      "id": "mesh_3",
+      "index": 1003,
+      "emapaId": "EMAPA:16139",
+      "name": "peritoneum",
+      "color": [
+        251,
+        191,
+        36
+      ],
+      "hex": "#fbbf24",
+      "category": "visceral",
+      "file": "surfaces/EMAPA16139_peritoneum.stl",
+      "filename": "EMAPA16139_peritoneum.stl",
+      "sizeBytes": 3787496,
+      "isOuterShell": false
+    },
+    {
+      "id": "mesh_9",
+      "index": 1009,
+      "emapaId": "EMAPA:16332",
+      "name": "blood",
+      "color": [
+        74,
+        222,
+        128
+      ],
+      "hex": "#4ade80",
+      "category": "cardiovascular",
+      "file": "surfaces/EMAPA16332_blood.stl",
+      "filename": "EMAPA16332_blood.stl",
+      "sizeBytes": 3802815,
+      "isOuterShell": false
+    },
+    {
+      "id": "mesh_10",
+      "index": 1010,
+      "emapaId": "EMAPA:16350",
+      "name": "primitive ventricle",
+      "color": [
+        96,
+        165,
+        250
+      ],
+      "hex": "#60a5fa",
+      "category": "nervous",
+      "file": "surfaces/EMAPA16350_primitive_ventricle.stl",
+      "filename": "EMAPA16350_primitive_ventricle.stl",
+      "sizeBytes": 3838736,
+      "isOuterShell": false
+    },
+    {
+      "id": "mesh_11",
+      "index": 1011,
+      "emapaId": "EMAPA:16665",
+      "name": "peripheral nervous system",
+      "color": [
+        244,
+        114,
+        182
+      ],
+      "hex": "#f472b6",
+      "category": "nervous",
+      "file": "surfaces/EMAPA16665_peripheral_nervous_system.stl",
+      "filename": "EMAPA16665_peripheral_nervous_system.stl",
+      "sizeBytes": 3829617,
+      "isOuterShell": false
+    },
+    {
+      "id": "mesh_12",
+      "index": 1012,
+      "emapaId": "EMAPA:16675",
+      "name": "optic cup inner layer",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "nervous",
+      "file": "surfaces/EMAPA16675_optic_cup_inner_layer.stl",
+      "filename": "EMAPA16675_optic_cup_inner_layer.stl",
+      "sizeBytes": 3869968,
+      "isOuterShell": false
+    },
+    {
+      "id": "mesh_13",
+      "index": 1013,
+      "emapaId": "EMAPA:16677",
+      "name": "optic cup outer layer",
+      "color": [
+        251,
+        191,
+        36
+      ],
+      "hex": "#fbbf24",
+      "category": "nervous",
+      "file": "surfaces/EMAPA16677_optic_cup_outer_layer.stl",
+      "filename": "EMAPA16677_optic_cup_outer_layer.stl",
+      "sizeBytes": 3851681,
+      "isOuterShell": false
+    },
+    {
+      "id": "mesh_17",
+      "index": 1017,
+      "emapaId": "EMAPA:16725",
+      "name": "Rathkes pouch",
+      "color": [
+        249,
+        115,
+        22
+      ],
+      "hex": "#f97316",
+      "category": "nervous",
+      "file": "surfaces/EMAPA16725_Rathkes_pouch_.stl",
+      "filename": "EMAPA16725_Rathkes_pouch_.stl",
+      "sizeBytes": 2650957,
+      "isOuterShell": false
+    },
+    {
+      "id": "mesh_20",
+      "index": 1020,
+      "emapaId": "EMAPA:16800",
+      "name": "olfactory pit",
+      "color": [
+        96,
+        165,
+        250
+      ],
+      "hex": "#60a5fa",
+      "category": "nervous",
+      "file": "surfaces/EMAPA16800_olfactory_pit.stl",
+      "filename": "EMAPA16800_olfactory_pit.stl",
+      "sizeBytes": 3845144,
+      "isOuterShell": false
+    },
+    {
+      "id": "mesh_21",
+      "index": 1021,
+      "emapaId": "EMAPA:16839",
+      "name": "oral region epithelium",
+      "color": [
+        244,
+        114,
+        182
+      ],
+      "hex": "#f472b6",
+      "category": "visceral",
+      "file": "surfaces/EMAPA16839_oral_region_epithelium.stl",
+      "filename": "EMAPA16839_oral_region_epithelium.stl",
+      "sizeBytes": 3854126,
+      "isOuterShell": false
+    },
+    {
+      "id": "mesh_24",
+      "index": 1024,
+      "emapaId": "EMAPA:17165",
+      "name": "lens vesicle epithelium",
+      "color": [
+        167,
+        139,
+        250
+      ],
+      "hex": "#a78bfa",
+      "category": "nervous",
+      "file": "surfaces/EMAPA17165_lens_vesicle_epithelium.stl",
+      "filename": "EMAPA17165_lens_vesicle_epithelium.stl",
+      "sizeBytes": 1954143,
+      "isOuterShell": false
+    },
+    {
+      "id": "mesh_25",
+      "index": 1025,
+      "emapaId": "EMAPA:17302",
+      "name": "hyaloid cavity",
+      "color": [
+        251,
+        113,
+        133
+      ],
+      "hex": "#fb7185",
+      "category": "nervous",
+      "file": "surfaces/EMAPA17302_hyaloid_cavity.stl",
+      "filename": "EMAPA17302_hyaloid_cavity.stl",
+      "sizeBytes": 936374,
+      "isOuterShell": false
+    },
+    {
+      "id": "mesh_27",
+      "index": 1027,
+      "emapaId": "EMAPA:18399",
+      "name": "oral region cavity",
+      "color": [
+        249,
+        115,
+        22
+      ],
+      "hex": "#f97316",
+      "category": "visceral",
+      "file": "surfaces/EMAPA18399_oral_region_cavity.stl",
+      "filename": "EMAPA18399_oral_region_cavity.stl",
+      "sizeBytes": 2118632,
+      "isOuterShell": false
+    }
+  ],
+  "meshCount": 37,
+  "nifti": {
+    "reference": null,
+    "anatomy": null,
+    "others": []
+  },
+  "availableNifti": [
+    {
+      "name": "TS17_EMA49_anatomy.nii",
+      "sizeBytes": 247337792,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/20dfae62-d96f-4430-94dd-d79745e6583a/content"
+    },
+    {
+      "name": "TS17_EMA49_reference.nii",
+      "sizeBytes": 247337792,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/ab157f5c-810b-4213-80cb-27a104138f1a/content"
+    }
+  ],
+  "texts": {
+    "modelInfo": "Theiler Stage: TS17\nEMAP Code: EMA49\nOptical Projection Tomography: yes\nAnatomical Delineation: Key sections, Full 3D\nSource: \nNotes: \nHistological Section: 7.00 \u03bcm\n3D Voxel Size X,Y,Z: 4.00,4.00,7.00 \u03bcm\nEmbryo Preparation: Bouins Fixative\nStrain: C57BL6 x CBA, F1\nHistological Stain: Haematoxylin and Eosin\nSection Imaging: yes\nEmbedding Media: wax\nObjective Lens: x10\n2D Pixel Size X,Y: 0.68,0.68 \u03bcm\nModel: embryo",
+    "citation": "When citing the EMAP project, or the resources developed as part of EMAP, please use the following text:\n\n    EMAP eMouse Atlas Project (http://www.emouseatlas.org).\n\nand refer to this publication:\n\n    Richardson L, Venkataraman S, Stevenson P, Yang Y, Moss J, Graham L, Burton N, Hill B, Rao J, Baldock RA, Armit C. (2014) , EMAGE mouse embryo spatial gene expression database: (2014 update) Nucleic Acids Res. 42(1):D835-44. doi: 10.1093/nar/gkt1155\n\nWhen acknowledging the use of data located in the EMAP online resources, please refer to its ID where possible (e.g expressed as EMA:#, where # is the numerical identifier for the EMA anatomy model, and the date (month/year) when the data was retrieved.\n\nWhen citing the EMA27 (TS14) 3D model please refer to:\n\nR M Brune, J B L Bard, C Dubreuil, E Guest, W Hill, M Kaufman, M Stark, D Davidson, and R A Baldock, A Three-Dimensional Model of the Mouse at Embryonic Day 9, Developmental Biology 216(2) (1999) pp457-68.",
+    "readme": "Notes about the eMouseAtlas 3D models\n29/08/2017\n\nThe Edinburgh Mouse Atlas project has created a series of 3D reconstructions of the\nmouse embryo either from serial histological sections or from a 3D imaging technique\nsuch as Optical Projection Tomography (OPT), micro-MRI or micro-CT. Some of these\nimages have been segmented to delineate anatomy and have been used within the\ngene-expression database as target models for mapping expression data. Each model\nhas a unique EMA identifier and has been stage-matched to the Theiler embryo staging\nsystem. The detail of the reconstruction, voxel dimensions etc are in the model_info.txt\nfile.\n\nThe image data is provided in two formats. The original Woolz image format (.wlz) and its\nconversion ot NIfTI (.nii). The reference image is the original grey-level 3D model and\nthe anatomy images are the delineated anatomy configured as an index image. The mapping\nof image index value to anatomical component is provided in the *_anatomy.txt file.\n\nThe Woolz files can be viewed using the Woolz image processing libraries and \napplications that are found at the ma-tech GitHub repository.\nThe NIfTI images and the anatomy.txt file can be conveniently read into the ITK-Snap\nimage viewer and segmentation tool.\n\nThese models are all visible at the emouseatlas.org website using the model viewer. Where 3D surfaces for the 3D anatomical components are available we have provided these as .stl files in the Surfaces.zip archive.\n\nREADME.txt - this file\ncitation.txt - how to cite use of this image\nembryo_notes.pdf - if present notes on the anatomy delineation decisions\nthumb.jpg - a thumbnail image to display on the web-page\nmodel_info.txt - information about the specific model image\nSurfaces.zip - if present a set of .stl surfaces of the delineated anatomy\nTS_EMA_anatomy.nii - if present NIfTI format indexed image for the delineated anatomy\nTS_EMA_anatomy.txt - if present materials description file for the indexed image\nTS_EMA_anatomy.wlz - if present woolz indexed image for the delineated anatomy\nTS_EMA_reference.nii - NIfTI format image of the grey-level reference image\nTS_EMA_reference.wlz - woolz format image of the grey-level reference image",
+    "url": "http://www.emouseatlas.org/eAtlasViewer_ema/application/ema/anatomy/EMA49_3D.php"
+  },
+  "thumbnail": "thumb.jpg",
+  "images": [
+    "thumb.jpg"
+  ],
+  "pdfs": [],
+  "allBitstreams": [
+    {
+      "name": "citation.txt",
+      "sizeBytes": 970,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/0c867534-5464-4635-9e1d-b5dd1ed1ac72/content"
+    },
+    {
+      "name": "model_info.txt",
+      "sizeBytes": 419,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/d51ce1c0-4b4e-4ef2-a093-6f5f58257814/content"
+    },
+    {
+      "name": "README.txt",
+      "sizeBytes": 2203,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/bd397109-8d80-49bf-8b90-4617a2b710a4/content"
+    },
+    {
+      "name": "Surfaces.zip",
+      "sizeBytes": 18445658,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/39eedc8f-831b-4002-be9e-8c33cb687afd/content"
+    },
+    {
+      "name": "thumb.jpg",
+      "sizeBytes": 12119,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/4f0dd203-bf50-4a82-82ef-c9b282e15e6f/content"
+    },
+    {
+      "name": "TS17_EMA49_anatomy.nii",
+      "sizeBytes": 247337792,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/20dfae62-d96f-4430-94dd-d79745e6583a/content"
+    },
+    {
+      "name": "TS17_EMA49_anatomy.txt",
+      "sizeBytes": 2247,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/37e15913-bd68-4ef8-853d-33fd45591da3/content"
+    },
+    {
+      "name": "TS17_EMA49_anatomy.wlz",
+      "sizeBytes": 247350085,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/ee4ddb24-1015-4906-af77-02f386e5f812/content"
+    },
+    {
+      "name": "TS17_EMA49_reference.nii",
+      "sizeBytes": 247337792,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/ab157f5c-810b-4213-80cb-27a104138f1a/content"
+    },
+    {
+      "name": "TS17_EMA49_reference.wlz",
+      "sizeBytes": 57838905,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/a5922e1b-5abc-4c62-9c1f-0bdadc5b3d85/content"
+    },
+    {
+      "name": "url.txt",
+      "sizeBytes": 81,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/d7385ef9-b43a-468d-941f-167380f8a79e/content"
+    }
+  ],
+  "skippedFiles": [
+    {
+      "name": "TS17_EMA49_anatomy.nii",
+      "sizeBytes": 247337792,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/20dfae62-d96f-4430-94dd-d79745e6583a/content"
+    },
+    {
+      "name": "TS17_EMA49_anatomy.wlz",
+      "sizeBytes": 247350085,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/ee4ddb24-1015-4906-af77-02f386e5f812/content"
+    },
+    {
+      "name": "TS17_EMA49_reference.nii",
+      "sizeBytes": 247337792,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/ab157f5c-810b-4213-80cb-27a104138f1a/content"
+    },
+    {
+      "name": "TS17_EMA49_reference.wlz",
+      "sizeBytes": 57838905,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/a5922e1b-5abc-4c62-9c1f-0bdadc5b3d85/content"
+    }
+  ]
+}

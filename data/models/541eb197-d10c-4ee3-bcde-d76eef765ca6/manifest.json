@@ -1,0 +1,2247 @@
+{
+  "uuid": "541eb197-d10c-4ee3-bcde-d76eef765ca6",
+  "loadedAt": "2026-12-13T16:54:29Z",
+  "item": {
+    "uuid": "541eb197-d10c-4ee3-bcde-d76eef765ca6",
+    "title": "3D mouse hindlimb model: EMA109, Stage TS23, Age E14.5",
+    "emaId": "EMA109",
+    "theilerStage": "TS23",
+    "theilerNum": 23,
+    "age": "E14.5",
+    "specimenType": "Limb",
+    "collectionKey": "late",
+    "collectionLabel": "Late Gestation (E13.5\u2013E18.5)",
+    "category": "3D Models",
+    "handle": "10283/2847",
+    "handleUrl": "https://hdl.handle.net/10283/2847",
+    "doi": "https://doi.org/10.7488/ds/2160",
+    "datashareUrl": "https://datashare.ed.ac.uk/items/541eb197-d10c-4ee3-bcde-d76eef765ca6",
+    "citation": "Delaurier, April; Mohun, Tim; Logan, Malcolm; Armit, Chris; Burton, Nick; Hill, Bill; Davidson, Duncan; Baldock, Richard. (2017). 3D mouse hindlimb model: EMA109, Stage TS23, Age E14.5, [3D image data]. University of Edinburgh. College of Medicine and Veterinary Medicine. https://doi.org/10.7488/ds/2160.",
+    "abstract": "The eMouseAtlas team have generated a series of 3D images to capture mouse embryo development and to use as a spatial framework for gene-expression and other spatially organised data. The resource is published and available on the Web at http://www.emouseatlas.org/emap/ema/.",
+    "tableOfContents": "citation.txt - how to cite use of this image\n    embryo_notes.pdf - if present notes on the anatomy segmentation\n    model_info.txt - if present the embryo text description that appears at the top of the printed atlas page\n    thumb.jpg - thumbnail image for the embryo\n    README.txt - information on the 3D models\n    Surfaces.zip - if present a zip archive of stl surfaces of the painted anatomy\n    [filename]_anatomy.nii - if present a NIfTI format index image of anatomy domains\n    [filename]_anatomy.txt - if present a text file defining the index terms and colours\n    [filename]_anatomy.wlz - if present a woolz format file of the anatomy index image\n    [filename]_reference.nii - NIfTI format grey-level image of the model\n    [filename]_reference.wlz - woolz format grey-level image of the model\n    url.txt - text file providing the URL for the image on the emouseatlas.org web resource.",
+    "subjects": [
+      "OPT",
+      "3D Anatomy",
+      "Late-Gestation",
+      "Mouse Atlas"
+    ],
+    "creators": [
+      "Delaurier, April",
+      "Mohun, Tim",
+      "Logan, Malcolm",
+      "Armit, Chris",
+      "Burton, Nick",
+      "Hill, Bill",
+      "Davidson, Duncan",
+      "Baldock, Richard"
+    ],
+    "rights": "Creative Commons Attribution 4.0 International Public License",
+    "thumbnailApiUrl": "https://datashare.ed.ac.uk/server/api/core/items/541eb197-d10c-4ee3-bcde-d76eef765ca6/thumbnail",
+    "featured": false
+  },
+  "domains": [
+    {
+      "index": 1,
+      "emapaId": "EMAPA:17458",
+      "name": "hindlimb",
+      "rawLabel": "EMAPA:17458 hindlimb",
+      "color": [
+        255,
+        0,
+        0
+      ],
+      "hex": "#ff0000",
+      "alpha": 1.0,
+      "category": "outer_shell"
+    },
+    {
+      "index": 2,
+      "emapaId": "EMAPA:19134",
+      "name": "calcaneus",
+      "rawLabel": "EMAPA:19134 calcaneus",
+      "color": [
+        229,
+        102,
+        229
+      ],
+      "hex": "#e566e5",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 3,
+      "emapaId": "EMAPA:36175",
+      "name": "cuboid",
+      "rawLabel": "EMAPA:36175 cuboid",
+      "color": [
+        229,
+        229,
+        225
+      ],
+      "hex": "#e5e5e1",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 4,
+      "emapaId": "EMAPA:36177",
+      "name": "intermediate cuneiform",
+      "rawLabel": "EMAPA:36177 intermediate cuneiform",
+      "color": [
+        178,
+        178,
+        102
+      ],
+      "hex": "#b2b266",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 5,
+      "emapaId": "EMAPA:36178",
+      "name": "lateral cuneiform",
+      "rawLabel": "EMAPA:36178 lateral cuneiform",
+      "color": [
+        255,
+        153,
+        0
+      ],
+      "hex": "#ff9900",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 6,
+      "emapaId": "EMAPA:36176",
+      "name": "medial cuneiform",
+      "rawLabel": "EMAPA:36176 medial cuneiform",
+      "color": [
+        51,
+        127,
+        76
+      ],
+      "hex": "#337f4c",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 7,
+      "emapaId": "EMAPA:36159",
+      "name": "metatarsal bone",
+      "rawLabel": "EMAPA:36159 metatarsal bone",
+      "color": [
+        178,
+        229,
+        102
+      ],
+      "hex": "#b2e566",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 8,
+      "emapaId": "EMAPA:36180",
+      "name": "navicular",
+      "rawLabel": "EMAPA:36180 navicular",
+      "color": [
+        127,
+        76,
+        0
+      ],
+      "hex": "#7f4c00",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 9,
+      "emapaId": "EMAPA:32941",
+      "name": "hindlimb phalanx",
+      "rawLabel": "EMAPA:32941 hindlimb phalanx",
+      "color": [
+        255,
+        102,
+        76
+      ],
+      "hex": "#ff664c",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 10,
+      "emapaId": "EMAPA:19135",
+      "name": "talus",
+      "rawLabel": "EMAPA:19135 talus",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 11,
+      "emapaId": "EMAPA:36179",
+      "name": "tibiale",
+      "rawLabel": "EMAPA:36179 tibiale",
+      "color": [
+        204,
+        0,
+        0
+      ],
+      "hex": "#cc0000",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 12,
+      "emapaId": "EMAPA:36256",
+      "name": "abductor digiti quinti of foot",
+      "rawLabel": "EMAPA:36256 abductor digiti quinti of foot",
+      "color": [
+        178,
+        204,
+        229
+      ],
+      "hex": "#b2cce5",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 13,
+      "emapaId": "EMAPA:36257",
+      "name": "adductor indicis",
+      "rawLabel": "EMAPA:36257 adductor indicis",
+      "color": [
+        0,
+        178,
+        255
+      ],
+      "hex": "#00b2ff",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 14,
+      "emapaId": "EMAPA:36258",
+      "name": "extensor digitorum brevis",
+      "rawLabel": "EMAPA:36258 extensor digitorum brevis",
+      "color": [
+        0,
+        127,
+        127
+      ],
+      "hex": "#007f7f",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 15,
+      "emapaId": "EMAPA:36259",
+      "name": "flexor digiti primi brevis of foot",
+      "rawLabel": "EMAPA:36259 flexor digiti primi brevis of foot",
+      "color": [
+        0,
+        204,
+        127
+      ],
+      "hex": "#00cc7f",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 16,
+      "emapaId": "EMAPA:36262",
+      "name": "interosseus muscle of foot",
+      "rawLabel": "EMAPA:36262 interosseus muscle of foot",
+      "color": [
+        102,
+        76,
+        204
+      ],
+      "hex": "#664ccc",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 17,
+      "emapaId": "EMAPA:36263",
+      "name": "lumbrical muscle of foot",
+      "rawLabel": "EMAPA:36263 lumbrical muscle of foot",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 18,
+      "emapaId": "EMAPA:36264",
+      "name": "quadratus plantae",
+      "rawLabel": "EMAPA:36264 quadratus plantae",
+      "color": [
+        51,
+        178,
+        51
+      ],
+      "hex": "#33b233",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 19,
+      "emapaId": "EMAPA:36265",
+      "name": "tensor aponeurosis plantaris",
+      "rawLabel": "EMAPA:36265 tensor aponeurosis plantaris",
+      "color": [
+        204,
+        76,
+        204
+      ],
+      "hex": "#cc4ccc",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 20,
+      "emapaId": "EMAPA:19141",
+      "name": "fibula",
+      "rawLabel": "EMAPA:19141 fibula",
+      "color": [
+        178,
+        153,
+        25
+      ],
+      "hex": "#b29919",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 21,
+      "emapaId": "EMAPA:19142",
+      "name": "tibia",
+      "rawLabel": "EMAPA:19142 tibia",
+      "color": [
+        255,
+        25,
+        51
+      ],
+      "hex": "#ff1933",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 22,
+      "emapaId": "EMAPA:35330",
+      "name": "extensor digitorum longus",
+      "rawLabel": "EMAPA:35330 extensor digitorum longus",
+      "color": [
+        76,
+        255,
+        76
+      ],
+      "hex": "#4cff4c",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 23,
+      "emapaId": "EMAPA:36246",
+      "name": "extensor hallucis longus",
+      "rawLabel": "EMAPA:36246 extensor hallucis longus",
+      "color": [
+        76,
+        204,
+        204
+      ],
+      "hex": "#4ccccc",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 24,
+      "emapaId": "EMAPA:36247",
+      "name": "flexor digitorum brevis",
+      "rawLabel": "EMAPA:36247 flexor digitorum brevis",
+      "color": [
+        76,
+        25,
+        204
+      ],
+      "hex": "#4c19cc",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 25,
+      "emapaId": "EMAPA:36248",
+      "name": "flexor digitorum longus",
+      "rawLabel": "EMAPA:36248 flexor digitorum longus",
+      "color": [
+        127,
+        204,
+        153
+      ],
+      "hex": "#7fcc99",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 26,
+      "emapaId": "EMAPA:36249",
+      "name": "lateral head of gastrocnemius",
+      "rawLabel": "EMAPA:36249 lateral head of gastrocnemius",
+      "color": [
+        255,
+        51,
+        178
+      ],
+      "hex": "#ff33b2",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 27,
+      "emapaId": "EMAPA:36250",
+      "name": "medial head of gastrocnemius",
+      "rawLabel": "EMAPA:36250 medial head of gastrocnemius",
+      "color": [
+        255,
+        255,
+        178
+      ],
+      "hex": "#ffffb2",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 28,
+      "emapaId": "EMAPA:36252",
+      "name": "peroneus brevis",
+      "rawLabel": "EMAPA:36252 peroneus brevis",
+      "color": [
+        51,
+        51,
+        76
+      ],
+      "hex": "#33334c",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 29,
+      "emapaId": "EMAPA:36260",
+      "name": "peroneus digiti quarti",
+      "rawLabel": "EMAPA:36260 peroneus digiti quarti",
+      "color": [
+        204,
+        153,
+        76
+      ],
+      "hex": "#cc994c",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 30,
+      "emapaId": "EMAPA:36261",
+      "name": "peroneus digiti quinti",
+      "rawLabel": "EMAPA:36261 peroneus digiti quinti",
+      "color": [
+        76,
+        229,
+        76
+      ],
+      "hex": "#4ce54c",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 31,
+      "emapaId": "EMAPA:36253",
+      "name": "peroneus longus",
+      "rawLabel": "EMAPA:36253 peroneus longus",
+      "color": [
+        238,
+        130,
+        238
+      ],
+      "hex": "#ee82ee",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 32,
+      "emapaId": "EMAPA:36254",
+      "name": "plantaris",
+      "rawLabel": "EMAPA:36254 plantaris",
+      "color": [
+        51,
+        178,
+        178
+      ],
+      "hex": "#33b2b2",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 33,
+      "emapaId": "EMAPA:35786",
+      "name": "soleus",
+      "rawLabel": "EMAPA:35786 soleus",
+      "color": [
+        25,
+        76,
+        76
+      ],
+      "hex": "#194c4c",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 34,
+      "emapaId": "EMAPA:35866",
+      "name": "tibialis anterior",
+      "rawLabel": "EMAPA:35866 tibialis anterior",
+      "color": [
+        127,
+        255,
+        127
+      ],
+      "hex": "#7fff7f",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 35,
+      "emapaId": "EMAPA:36255",
+      "name": "tibialis posterior",
+      "rawLabel": "EMAPA:36255 tibialis posterior",
+      "color": [
+        25,
+        135,
+        25
+      ],
+      "hex": "#198719",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 36,
+      "emapaId": "EMAPA:19143",
+      "name": "femur",
+      "rawLabel": "EMAPA:19143 femur",
+      "color": [
+        229,
+        229,
+        225
+      ],
+      "hex": "#e5e5e1",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 37,
+      "emapaId": "EMAPA:36219",
+      "name": "adductor brevis",
+      "rawLabel": "EMAPA:36219 adductor brevis",
+      "color": [
+        51,
+        127,
+        76
+      ],
+      "hex": "#337f4c",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 38,
+      "emapaId": "EMAPA:36220",
+      "name": "adductor longus",
+      "rawLabel": "EMAPA:36220 adductor longus",
+      "color": [
+        178,
+        229,
+        102
+      ],
+      "hex": "#b2e566",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 39,
+      "emapaId": "EMAPA:36221",
+      "name": "adductor magnus",
+      "rawLabel": "EMAPA:36221 adductor magnus",
+      "color": [
+        127,
+        76,
+        0
+      ],
+      "hex": "#7f4c00",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 40,
+      "emapaId": "EMAPA:36223",
+      "name": "accessory head of biceps femoris",
+      "rawLabel": "EMAPA:36223 accessory head of biceps femoris",
+      "color": [
+        255,
+        102,
+        76
+      ],
+      "hex": "#ff664c",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 41,
+      "emapaId": "EMAPA:36224",
+      "name": "anterior head of biceps femoris",
+      "rawLabel": "EMAPA:36224 anterior head of biceps femoris",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 42,
+      "emapaId": "EMAPA:36225",
+      "name": "posterior head of biceps femoris",
+      "rawLabel": "EMAPA:36225 posterior head of biceps femoris",
+      "color": [
+        204,
+        0,
+        0
+      ],
+      "hex": "#cc0000",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 43,
+      "emapaId": "EMAPA:36226",
+      "name": "caudofemoralis",
+      "rawLabel": "EMAPA:36226 caudofemoralis",
+      "color": [
+        178,
+        204,
+        229
+      ],
+      "hex": "#b2cce5",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 44,
+      "emapaId": "EMAPA:36228",
+      "name": "gemellus inferior",
+      "rawLabel": "EMAPA:36228 gemellus inferior",
+      "color": [
+        0,
+        178,
+        255
+      ],
+      "hex": "#00b2ff",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 45,
+      "emapaId": "EMAPA:36229",
+      "name": "gemellus superior",
+      "rawLabel": "EMAPA:36229 gemellus superior",
+      "color": [
+        0,
+        127,
+        127
+      ],
+      "hex": "#007f7f",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 46,
+      "emapaId": "EMAPA:18527",
+      "name": "gluteus maximus",
+      "rawLabel": "EMAPA:18527 gluteus maximus",
+      "color": [
+        0,
+        204,
+        127
+      ],
+      "hex": "#00cc7f",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 47,
+      "emapaId": "EMAPA:19163",
+      "name": "gluteus medius",
+      "rawLabel": "EMAPA:19163 gluteus medius",
+      "color": [
+        127,
+        0,
+        127
+      ],
+      "hex": "#7f007f",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 48,
+      "emapaId": "EMAPA:36230",
+      "name": "gluteus minimus",
+      "rawLabel": "EMAPA:36230 gluteus minimus",
+      "color": [
+        102,
+        76,
+        204
+      ],
+      "hex": "#664ccc",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 49,
+      "emapaId": "EMAPA:36232",
+      "name": "gracilis anticus",
+      "rawLabel": "EMAPA:36232 gracilis anticus",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 50,
+      "emapaId": "EMAPA:36233",
+      "name": "gracilis posticus",
+      "rawLabel": "EMAPA:36233 gracilis posticus",
+      "color": [
+        51,
+        178,
+        51
+      ],
+      "hex": "#33b233",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 51,
+      "emapaId": "EMAPA:19164",
+      "name": "iliacus",
+      "rawLabel": "EMAPA:19164 iliacus",
+      "color": [
+        204,
+        76,
+        204
+      ],
+      "hex": "#cc4ccc",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 52,
+      "emapaId": "EMAPA:18509",
+      "name": "ligamentum patellae",
+      "rawLabel": "EMAPA:18509 ligamentum patellae",
+      "color": [
+        178,
+        153,
+        25
+      ],
+      "hex": "#b29919",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 53,
+      "emapaId": "EMAPA:36236",
+      "name": "obturator externus",
+      "rawLabel": "EMAPA:36236 obturator externus",
+      "color": [
+        255,
+        25,
+        51
+      ],
+      "hex": "#ff1933",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 54,
+      "emapaId": "EMAPA:36237",
+      "name": "obturator internus",
+      "rawLabel": "EMAPA:36237 obturator internus",
+      "color": [
+        76,
+        255,
+        76
+      ],
+      "hex": "#4cff4c",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 55,
+      "emapaId": "EMAPA:36238",
+      "name": "pectineus",
+      "rawLabel": "EMAPA:36238 pectineus",
+      "color": [
+        76,
+        204,
+        204
+      ],
+      "hex": "#4ccccc",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 56,
+      "emapaId": "EMAPA:36239",
+      "name": "piriformis",
+      "rawLabel": "EMAPA:36239 piriformis",
+      "color": [
+        76,
+        25,
+        204
+      ],
+      "hex": "#4c19cc",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 57,
+      "emapaId": "EMAPA:36240",
+      "name": "popliteus",
+      "rawLabel": "EMAPA:36240 popliteus",
+      "color": [
+        127,
+        204,
+        153
+      ],
+      "hex": "#7fcc99",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 58,
+      "emapaId": "EMAPA:18169",
+      "name": "psoas major",
+      "rawLabel": "EMAPA:18169 psoas major",
+      "color": [
+        255,
+        51,
+        178
+      ],
+      "hex": "#ff33b2",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 59,
+      "emapaId": "EMAPA:18170",
+      "name": "psoas minor",
+      "rawLabel": "EMAPA:18170 psoas minor",
+      "color": [
+        255,
+        255,
+        178
+      ],
+      "hex": "#ffffb2",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 60,
+      "emapaId": "EMAPA:36241",
+      "name": "quadratus femoris",
+      "rawLabel": "EMAPA:36241 quadratus femoris",
+      "color": [
+        51,
+        51,
+        76
+      ],
+      "hex": "#33334c",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 61,
+      "emapaId": "EMAPA:36242",
+      "name": "semimembranosus",
+      "rawLabel": "EMAPA:36242 semimembranosus",
+      "color": [
+        204,
+        153,
+        76
+      ],
+      "hex": "#cc994c",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 62,
+      "emapaId": "EMAPA:35762",
+      "name": "semitendinosus",
+      "rawLabel": "EMAPA:35762 semitendinosus",
+      "color": [
+        76,
+        229,
+        76
+      ],
+      "hex": "#4ce54c",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 63,
+      "emapaId": "EMAPA:35855",
+      "name": "tensor fasciae lata",
+      "rawLabel": "EMAPA:35855 tensor fasciae lata",
+      "color": [
+        76,
+        178,
+        153
+      ],
+      "hex": "#4cb299",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 64,
+      "emapaId": "EMAPA:36243",
+      "name": "vastus intermedius",
+      "rawLabel": "EMAPA:36243 vastus intermedius",
+      "color": [
+        51,
+        178,
+        178
+      ],
+      "hex": "#33b2b2",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 65,
+      "emapaId": "EMAPA:36244",
+      "name": "vastus lateralis",
+      "rawLabel": "EMAPA:36244 vastus lateralis",
+      "color": [
+        25,
+        76,
+        76
+      ],
+      "hex": "#194c4c",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 66,
+      "emapaId": "EMAPA:36245",
+      "name": "vastus medialis",
+      "rawLabel": "EMAPA:36245 vastus medialis",
+      "color": [
+        76,
+        178,
+        178
+      ],
+      "hex": "#4cb2b2",
+      "alpha": 1.0,
+      "category": "muscular"
+    }
+  ],
+  "meshes": [
+    {
+      "id": "mesh_67",
+      "index": 0,
+      "emapaId": "",
+      "name": "Reference Surface (Outer Shell)",
+      "color": [
+        203,
+        213,
+        225
+      ],
+      "hex": "#cbd5e1",
+      "category": "outer_shell",
+      "file": "surfaces/reference.stl",
+      "filename": "reference.stl",
+      "sizeBytes": 3822139,
+      "isOuterShell": true
+    },
+    {
+      "id": "dom_2_4",
+      "index": 2,
+      "emapaId": "EMAPA:19134",
+      "name": "calcaneus",
+      "color": [
+        229,
+        102,
+        229
+      ],
+      "hex": "#e566e5",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA19134_calcaneus.stl",
+      "filename": "EMAPA19134_calcaneus.stl",
+      "sizeBytes": 2107155,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_3_20",
+      "index": 3,
+      "emapaId": "EMAPA:36175",
+      "name": "cuboid",
+      "color": [
+        229,
+        229,
+        225
+      ],
+      "hex": "#e5e5e1",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA36175_cuboid.stl",
+      "filename": "EMAPA36175_cuboid.stl",
+      "sizeBytes": 773420,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_4_22",
+      "index": 4,
+      "emapaId": "EMAPA:36177",
+      "name": "intermediate cuneiform",
+      "color": [
+        178,
+        178,
+        102
+      ],
+      "hex": "#b2b266",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA36177_intermediate_cuneiform.stl",
+      "filename": "EMAPA36177_intermediate_cuneiform.stl",
+      "sizeBytes": 394616,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_5_23",
+      "index": 5,
+      "emapaId": "EMAPA:36178",
+      "name": "lateral cuneiform",
+      "color": [
+        255,
+        153,
+        0
+      ],
+      "hex": "#ff9900",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA36178_lateral_cuneiform.stl",
+      "filename": "EMAPA36178_lateral_cuneiform.stl",
+      "sizeBytes": 626172,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_6_21",
+      "index": 6,
+      "emapaId": "EMAPA:36176",
+      "name": "medial cuneiform",
+      "color": [
+        51,
+        127,
+        76
+      ],
+      "hex": "#337f4c",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA36176_medial_cuneiform.stl",
+      "filename": "EMAPA36176_medial_cuneiform.stl",
+      "sizeBytes": 623923,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_7_19",
+      "index": 7,
+      "emapaId": "EMAPA:36159",
+      "name": "metatarsal bone",
+      "color": [
+        178,
+        229,
+        102
+      ],
+      "hex": "#b2e566",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA36159_metatarsal_bone.stl",
+      "filename": "EMAPA36159_metatarsal_bone.stl",
+      "sizeBytes": 3820631,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_8_25",
+      "index": 8,
+      "emapaId": "EMAPA:36180",
+      "name": "navicular",
+      "color": [
+        127,
+        76,
+        0
+      ],
+      "hex": "#7f4c00",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA36180_navicular.stl",
+      "filename": "EMAPA36180_navicular.stl",
+      "sizeBytes": 669945,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_9_11",
+      "index": 9,
+      "emapaId": "EMAPA:32941",
+      "name": "hindlimb phalanx",
+      "color": [
+        255,
+        102,
+        76
+      ],
+      "hex": "#ff664c",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA32941_hindlimb_phalanx.stl",
+      "filename": "EMAPA32941_hindlimb_phalanx.stl",
+      "sizeBytes": 3829769,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_10_5",
+      "index": 10,
+      "emapaId": "EMAPA:19135",
+      "name": "talus",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA19135_talus.stl",
+      "filename": "EMAPA19135_talus.stl",
+      "sizeBytes": 2208592,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_11_24",
+      "index": 11,
+      "emapaId": "EMAPA:36179",
+      "name": "tibiale",
+      "color": [
+        204,
+        0,
+        0
+      ],
+      "hex": "#cc0000",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA36179_tibiale.stl",
+      "filename": "EMAPA36179_tibiale.stl",
+      "sizeBytes": 184456,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_12_57",
+      "index": 12,
+      "emapaId": "EMAPA:36256",
+      "name": "abductor digiti quinti of foot",
+      "color": [
+        178,
+        204,
+        229
+      ],
+      "hex": "#b2cce5",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36256_abductor_digiti_quinti_of_foot.stl",
+      "filename": "EMAPA36256_abductor_digiti_quinti_of_foot.stl",
+      "sizeBytes": 729060,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_13_58",
+      "index": 13,
+      "emapaId": "EMAPA:36257",
+      "name": "adductor indicis",
+      "color": [
+        0,
+        178,
+        255
+      ],
+      "hex": "#00b2ff",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36257_adductor_indicis.stl",
+      "filename": "EMAPA36257_adductor_indicis.stl",
+      "sizeBytes": 221654,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_14_59",
+      "index": 14,
+      "emapaId": "EMAPA:36258",
+      "name": "extensor digitorum brevis",
+      "color": [
+        0,
+        127,
+        127
+      ],
+      "hex": "#007f7f",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36258_extensor_digitorum_brevis.stl",
+      "filename": "EMAPA36258_extensor_digitorum_brevis.stl",
+      "sizeBytes": 3348093,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_15_60",
+      "index": 15,
+      "emapaId": "EMAPA:36259",
+      "name": "flexor digiti primi brevis of foot",
+      "color": [
+        0,
+        204,
+        127
+      ],
+      "hex": "#00cc7f",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36259_flexor_digiti_primi_brevis_of_foot.stl",
+      "filename": "EMAPA36259_flexor_digiti_primi_brevis_of_foot.stl",
+      "sizeBytes": 685315,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_16_63",
+      "index": 16,
+      "emapaId": "EMAPA:36262",
+      "name": "interosseus muscle of foot",
+      "color": [
+        102,
+        76,
+        204
+      ],
+      "hex": "#664ccc",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36262_interosseus_muscle_of_foot.stl",
+      "filename": "EMAPA36262_interosseus_muscle_of_foot.stl",
+      "sizeBytes": 2421174,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_17_64",
+      "index": 17,
+      "emapaId": "EMAPA:36263",
+      "name": "lumbrical muscle of foot",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36263_lumbrical_muscle_of_foot.stl",
+      "filename": "EMAPA36263_lumbrical_muscle_of_foot.stl",
+      "sizeBytes": 1937681,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_18_65",
+      "index": 18,
+      "emapaId": "EMAPA:36264",
+      "name": "quadratus plantae",
+      "color": [
+        51,
+        178,
+        51
+      ],
+      "hex": "#33b233",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36264_quadratus_plantae.stl",
+      "filename": "EMAPA36264_quadratus_plantae.stl",
+      "sizeBytes": 1254665,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_19_66",
+      "index": 19,
+      "emapaId": "EMAPA:36265",
+      "name": "tensor aponeurosis plantaris",
+      "color": [
+        204,
+        76,
+        204
+      ],
+      "hex": "#cc4ccc",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36265_tensor_aponeurosis_plantaris.stl",
+      "filename": "EMAPA36265_tensor_aponeurosis_plantaris.stl",
+      "sizeBytes": 1418990,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_20_6",
+      "index": 20,
+      "emapaId": "EMAPA:19141",
+      "name": "fibula",
+      "color": [
+        178,
+        153,
+        25
+      ],
+      "hex": "#b29919",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA19141_fibula.stl",
+      "filename": "EMAPA19141_fibula.stl",
+      "sizeBytes": 3828855,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_21_7",
+      "index": 21,
+      "emapaId": "EMAPA:19142",
+      "name": "tibia",
+      "color": [
+        255,
+        25,
+        51
+      ],
+      "hex": "#ff1933",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA19142_tibia.stl",
+      "filename": "EMAPA19142_tibia.stl",
+      "sizeBytes": 3824423,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_22_12",
+      "index": 22,
+      "emapaId": "EMAPA:35330",
+      "name": "extensor digitorum longus",
+      "color": [
+        76,
+        255,
+        76
+      ],
+      "hex": "#4cff4c",
+      "category": "muscular",
+      "file": "surfaces/EMAPA35330_extensor_digitorum_longus.stl",
+      "filename": "EMAPA35330_extensor_digitorum_longus.stl",
+      "sizeBytes": 3828453,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_23_48",
+      "index": 23,
+      "emapaId": "EMAPA:36246",
+      "name": "extensor hallucis longus",
+      "color": [
+        76,
+        204,
+        204
+      ],
+      "hex": "#4ccccc",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36246_extensor_hallucis_longus.stl",
+      "filename": "EMAPA36246_extensor_hallucis_longus.stl",
+      "sizeBytes": 1719862,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_24_49",
+      "index": 24,
+      "emapaId": "EMAPA:36247",
+      "name": "flexor digitorum brevis",
+      "color": [
+        76,
+        25,
+        204
+      ],
+      "hex": "#4c19cc",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36247_flexor_digitorum_brevis.stl",
+      "filename": "EMAPA36247_flexor_digitorum_brevis.stl",
+      "sizeBytes": 3831058,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_25_50",
+      "index": 25,
+      "emapaId": "EMAPA:36248",
+      "name": "flexor digitorum longus",
+      "color": [
+        127,
+        204,
+        153
+      ],
+      "hex": "#7fcc99",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36248_flexor_digitorum_longus.stl",
+      "filename": "EMAPA36248_flexor_digitorum_longus.stl",
+      "sizeBytes": 3827604,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_26_51",
+      "index": 26,
+      "emapaId": "EMAPA:36249",
+      "name": "lateral head of gastrocnemius",
+      "color": [
+        255,
+        51,
+        178
+      ],
+      "hex": "#ff33b2",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36249_lateral_head_of_gastrocnemius.stl",
+      "filename": "EMAPA36249_lateral_head_of_gastrocnemius.stl",
+      "sizeBytes": 3826227,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_27_52",
+      "index": 27,
+      "emapaId": "EMAPA:36250",
+      "name": "medial head of gastrocnemius",
+      "color": [
+        255,
+        255,
+        178
+      ],
+      "hex": "#ffffb2",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36250_medial_head_of_gastrocnemius.stl",
+      "filename": "EMAPA36250_medial_head_of_gastrocnemius.stl",
+      "sizeBytes": 3694605,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_28_53",
+      "index": 28,
+      "emapaId": "EMAPA:36252",
+      "name": "peroneus brevis",
+      "color": [
+        51,
+        51,
+        76
+      ],
+      "hex": "#33334c",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36252_peroneus_brevis.stl",
+      "filename": "EMAPA36252_peroneus_brevis.stl",
+      "sizeBytes": 1622706,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_29_61",
+      "index": 29,
+      "emapaId": "EMAPA:36260",
+      "name": "peroneus digiti quarti",
+      "color": [
+        204,
+        153,
+        76
+      ],
+      "hex": "#cc994c",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36260_peroneus_digiti_quarti.stl",
+      "filename": "EMAPA36260_peroneus_digiti_quarti.stl",
+      "sizeBytes": 3830564,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_30_62",
+      "index": 30,
+      "emapaId": "EMAPA:36261",
+      "name": "peroneus digiti quinti",
+      "color": [
+        76,
+        229,
+        76
+      ],
+      "hex": "#4ce54c",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36261_peroneus_digiti_quinti.stl",
+      "filename": "EMAPA36261_peroneus_digiti_quinti.stl",
+      "sizeBytes": 2174717,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_31_54",
+      "index": 31,
+      "emapaId": "EMAPA:36253",
+      "name": "peroneus longus",
+      "color": [
+        238,
+        130,
+        238
+      ],
+      "hex": "#ee82ee",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36253_peroneus_longus.stl",
+      "filename": "EMAPA36253_peroneus_longus.stl",
+      "sizeBytes": 3331298,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_32_55",
+      "index": 32,
+      "emapaId": "EMAPA:36254",
+      "name": "plantaris",
+      "color": [
+        51,
+        178,
+        178
+      ],
+      "hex": "#33b2b2",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36254_plantaris.stl",
+      "filename": "EMAPA36254_plantaris.stl",
+      "sizeBytes": 2344064,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_33_15",
+      "index": 33,
+      "emapaId": "EMAPA:35786",
+      "name": "soleus",
+      "color": [
+        25,
+        76,
+        76
+      ],
+      "hex": "#194c4c",
+      "category": "muscular",
+      "file": "surfaces/EMAPA35786_soleus.stl",
+      "filename": "EMAPA35786_soleus.stl",
+      "sizeBytes": 2032285,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_34_17",
+      "index": 34,
+      "emapaId": "EMAPA:35866",
+      "name": "tibialis anterior",
+      "color": [
+        127,
+        255,
+        127
+      ],
+      "hex": "#7fff7f",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA35866_tibialis_anterior.stl",
+      "filename": "EMAPA35866_tibialis_anterior.stl",
+      "sizeBytes": 3818173,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_35_56",
+      "index": 35,
+      "emapaId": "EMAPA:36255",
+      "name": "tibialis posterior",
+      "color": [
+        25,
+        135,
+        25
+      ],
+      "hex": "#198719",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA36255_tibialis_posterior.stl",
+      "filename": "EMAPA36255_tibialis_posterior.stl",
+      "sizeBytes": 2217219,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_36_8",
+      "index": 36,
+      "emapaId": "EMAPA:19143",
+      "name": "femur",
+      "color": [
+        229,
+        229,
+        225
+      ],
+      "hex": "#e5e5e1",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA19143_femur.stl",
+      "filename": "EMAPA19143_femur.stl",
+      "sizeBytes": 3829566,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_37_26",
+      "index": 37,
+      "emapaId": "EMAPA:36219",
+      "name": "adductor brevis",
+      "color": [
+        51,
+        127,
+        76
+      ],
+      "hex": "#337f4c",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36219_adductor_brevis.stl",
+      "filename": "EMAPA36219_adductor_brevis.stl",
+      "sizeBytes": 3289821,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_38_27",
+      "index": 38,
+      "emapaId": "EMAPA:36220",
+      "name": "adductor longus",
+      "color": [
+        178,
+        229,
+        102
+      ],
+      "hex": "#b2e566",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36220_adductor_longus.stl",
+      "filename": "EMAPA36220_adductor_longus.stl",
+      "sizeBytes": 1406151,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_39_28",
+      "index": 39,
+      "emapaId": "EMAPA:36221",
+      "name": "adductor magnus",
+      "color": [
+        127,
+        76,
+        0
+      ],
+      "hex": "#7f4c00",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36221_adductor_magnus.stl",
+      "filename": "EMAPA36221_adductor_magnus.stl",
+      "sizeBytes": 3594554,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_40_29",
+      "index": 40,
+      "emapaId": "EMAPA:36223",
+      "name": "accessory head of biceps femoris",
+      "color": [
+        255,
+        102,
+        76
+      ],
+      "hex": "#ff664c",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36223_accessory_head_of_biceps_femoris.stl",
+      "filename": "EMAPA36223_accessory_head_of_biceps_femoris.stl",
+      "sizeBytes": 3829411,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_41_30",
+      "index": 41,
+      "emapaId": "EMAPA:36224",
+      "name": "anterior head of biceps femoris",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36224_anterior_head_of_biceps_femoris.stl",
+      "filename": "EMAPA36224_anterior_head_of_biceps_femoris.stl",
+      "sizeBytes": 2506861,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_42_31",
+      "index": 42,
+      "emapaId": "EMAPA:36225",
+      "name": "posterior head of biceps femoris",
+      "color": [
+        204,
+        0,
+        0
+      ],
+      "hex": "#cc0000",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36225_posterior_head_of_biceps_femoris.stl",
+      "filename": "EMAPA36225_posterior_head_of_biceps_femoris.stl",
+      "sizeBytes": 3823383,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_43_32",
+      "index": 43,
+      "emapaId": "EMAPA:36226",
+      "name": "caudofemoralis",
+      "color": [
+        178,
+        204,
+        229
+      ],
+      "hex": "#b2cce5",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36226_caudofemoralis.stl",
+      "filename": "EMAPA36226_caudofemoralis.stl",
+      "sizeBytes": 2615527,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_44_33",
+      "index": 44,
+      "emapaId": "EMAPA:36228",
+      "name": "gemellus inferior",
+      "color": [
+        0,
+        178,
+        255
+      ],
+      "hex": "#00b2ff",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36228_gemellus_inferior.stl",
+      "filename": "EMAPA36228_gemellus_inferior.stl",
+      "sizeBytes": 1881012,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_45_34",
+      "index": 45,
+      "emapaId": "EMAPA:36229",
+      "name": "gemellus superior",
+      "color": [
+        0,
+        127,
+        127
+      ],
+      "hex": "#007f7f",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36229_gemellus_superior.stl",
+      "filename": "EMAPA36229_gemellus_superior.stl",
+      "sizeBytes": 805784,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_46_3",
+      "index": 46,
+      "emapaId": "EMAPA:18527",
+      "name": "gluteus maximus",
+      "color": [
+        0,
+        204,
+        127
+      ],
+      "hex": "#00cc7f",
+      "category": "muscular",
+      "file": "surfaces/EMAPA18527_gluteus_maximus.stl",
+      "filename": "EMAPA18527_gluteus_maximus.stl",
+      "sizeBytes": 3831766,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_47_9",
+      "index": 47,
+      "emapaId": "EMAPA:19163",
+      "name": "gluteus medius",
+      "color": [
+        127,
+        0,
+        127
+      ],
+      "hex": "#7f007f",
+      "category": "muscular",
+      "file": "surfaces/EMAPA19163_gluteus_medius.stl",
+      "filename": "EMAPA19163_gluteus_medius.stl",
+      "sizeBytes": 3827808,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_48_35",
+      "index": 48,
+      "emapaId": "EMAPA:36230",
+      "name": "gluteus minimus",
+      "color": [
+        102,
+        76,
+        204
+      ],
+      "hex": "#664ccc",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36230_gluteus_minimus.stl",
+      "filename": "EMAPA36230_gluteus_minimus.stl",
+      "sizeBytes": 3827568,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_49_36",
+      "index": 49,
+      "emapaId": "EMAPA:36232",
+      "name": "gracilis anticus",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36232_gracilis_anticus.stl",
+      "filename": "EMAPA36232_gracilis_anticus.stl",
+      "sizeBytes": 3086504,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_50_37",
+      "index": 50,
+      "emapaId": "EMAPA:36233",
+      "name": "gracilis posticus",
+      "color": [
+        51,
+        178,
+        51
+      ],
+      "hex": "#33b233",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36233_gracilis_posticus.stl",
+      "filename": "EMAPA36233_gracilis_posticus.stl",
+      "sizeBytes": 2349463,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_51_10",
+      "index": 51,
+      "emapaId": "EMAPA:19164",
+      "name": "iliacus",
+      "color": [
+        204,
+        76,
+        204
+      ],
+      "hex": "#cc4ccc",
+      "category": "muscular",
+      "file": "surfaces/EMAPA19164_iliacus.stl",
+      "filename": "EMAPA19164_iliacus.stl",
+      "sizeBytes": 3830384,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_52_2",
+      "index": 52,
+      "emapaId": "EMAPA:18509",
+      "name": "ligamentum patellae",
+      "color": [
+        178,
+        153,
+        25
+      ],
+      "hex": "#b29919",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA18509_ligamentum_patellae.stl",
+      "filename": "EMAPA18509_ligamentum_patellae.stl",
+      "sizeBytes": 2813435,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_53_38",
+      "index": 53,
+      "emapaId": "EMAPA:36236",
+      "name": "obturator externus",
+      "color": [
+        255,
+        25,
+        51
+      ],
+      "hex": "#ff1933",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36236_obturator_externus.stl",
+      "filename": "EMAPA36236_obturator_externus.stl",
+      "sizeBytes": 1256215,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_54_39",
+      "index": 54,
+      "emapaId": "EMAPA:36237",
+      "name": "obturator internus",
+      "color": [
+        76,
+        255,
+        76
+      ],
+      "hex": "#4cff4c",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36237_obturator_internus.stl",
+      "filename": "EMAPA36237_obturator_internus.stl",
+      "sizeBytes": 2312590,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_55_40",
+      "index": 55,
+      "emapaId": "EMAPA:36238",
+      "name": "pectineus",
+      "color": [
+        76,
+        204,
+        204
+      ],
+      "hex": "#4ccccc",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36238_pectineus.stl",
+      "filename": "EMAPA36238_pectineus.stl",
+      "sizeBytes": 1788754,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_56_41",
+      "index": 56,
+      "emapaId": "EMAPA:36239",
+      "name": "piriformis",
+      "color": [
+        76,
+        25,
+        204
+      ],
+      "hex": "#4c19cc",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36239_piriformis.stl",
+      "filename": "EMAPA36239_piriformis.stl",
+      "sizeBytes": 2184318,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_57_42",
+      "index": 57,
+      "emapaId": "EMAPA:36240",
+      "name": "popliteus",
+      "color": [
+        127,
+        204,
+        153
+      ],
+      "hex": "#7fcc99",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36240_popliteus.stl",
+      "filename": "EMAPA36240_popliteus.stl",
+      "sizeBytes": 1480217,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_58_0",
+      "index": 58,
+      "emapaId": "EMAPA:18169",
+      "name": "psoas major",
+      "color": [
+        255,
+        51,
+        178
+      ],
+      "hex": "#ff33b2",
+      "category": "muscular",
+      "file": "surfaces/EMAPA18169_psoas_major.stl",
+      "filename": "EMAPA18169_psoas_major.stl",
+      "sizeBytes": 3828465,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_59_1",
+      "index": 59,
+      "emapaId": "EMAPA:18170",
+      "name": "psoas minor",
+      "color": [
+        255,
+        255,
+        178
+      ],
+      "hex": "#ffffb2",
+      "category": "muscular",
+      "file": "surfaces/EMAPA18170_psoas_minor.stl",
+      "filename": "EMAPA18170_psoas_minor.stl",
+      "sizeBytes": 2756445,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_60_43",
+      "index": 60,
+      "emapaId": "EMAPA:36241",
+      "name": "quadratus femoris",
+      "color": [
+        51,
+        51,
+        76
+      ],
+      "hex": "#33334c",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36241_quadratus_femoris.stl",
+      "filename": "EMAPA36241_quadratus_femoris.stl",
+      "sizeBytes": 3771867,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_61_44",
+      "index": 61,
+      "emapaId": "EMAPA:36242",
+      "name": "semimembranosus",
+      "color": [
+        204,
+        153,
+        76
+      ],
+      "hex": "#cc994c",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36242_semimembranosus.stl",
+      "filename": "EMAPA36242_semimembranosus.stl",
+      "sizeBytes": 3835028,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_62_14",
+      "index": 62,
+      "emapaId": "EMAPA:35762",
+      "name": "semitendinosus",
+      "color": [
+        76,
+        229,
+        76
+      ],
+      "hex": "#4ce54c",
+      "category": "muscular",
+      "file": "surfaces/EMAPA35762_semitendinosus.stl",
+      "filename": "EMAPA35762_semitendinosus.stl",
+      "sizeBytes": 3829001,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_63_16",
+      "index": 63,
+      "emapaId": "EMAPA:35855",
+      "name": "tensor fasciae lata",
+      "color": [
+        76,
+        178,
+        153
+      ],
+      "hex": "#4cb299",
+      "category": "muscular",
+      "file": "surfaces/EMAPA35855_tensor_fasciae_lata.stl",
+      "filename": "EMAPA35855_tensor_fasciae_lata.stl",
+      "sizeBytes": 2162789,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_64_45",
+      "index": 64,
+      "emapaId": "EMAPA:36243",
+      "name": "vastus intermedius",
+      "color": [
+        51,
+        178,
+        178
+      ],
+      "hex": "#33b2b2",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36243_vastus_intermedius.stl",
+      "filename": "EMAPA36243_vastus_intermedius.stl",
+      "sizeBytes": 3832489,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_65_46",
+      "index": 65,
+      "emapaId": "EMAPA:36244",
+      "name": "vastus lateralis",
+      "color": [
+        25,
+        76,
+        76
+      ],
+      "hex": "#194c4c",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36244_vastus_lateralis.stl",
+      "filename": "EMAPA36244_vastus_lateralis.stl",
+      "sizeBytes": 3818792,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_66_47",
+      "index": 66,
+      "emapaId": "EMAPA:36245",
+      "name": "vastus medialis",
+      "color": [
+        76,
+        178,
+        178
+      ],
+      "hex": "#4cb2b2",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36245_vastus_medialis.stl",
+      "filename": "EMAPA36245_vastus_medialis.stl",
+      "sizeBytes": 3802914,
+      "isOuterShell": false
+    },
+    {
+      "id": "mesh_13",
+      "index": 1013,
+      "emapaId": "EMAPA:35668",
+      "name": "patella",
+      "color": [
+        251,
+        191,
+        36
+      ],
+      "hex": "#fbbf24",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA35668_patella.stl",
+      "filename": "EMAPA35668_patella.stl",
+      "sizeBytes": 526520,
+      "isOuterShell": false
+    },
+    {
+      "id": "mesh_18",
+      "index": 1018,
+      "emapaId": "EMAPA:35931",
+      "name": "pelvis",
+      "color": [
+        129,
+        140,
+        248
+      ],
+      "hex": "#818cf8",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA35931_pelvis.stl",
+      "filename": "EMAPA35931_pelvis.stl",
+      "sizeBytes": 3829110,
+      "isOuterShell": false
+    },
+    {
+      "id": "mesh_68",
+      "index": 1068,
+      "emapaId": "",
+      "name": "unknown",
+      "color": [
+        129,
+        140,
+        248
+      ],
+      "hex": "#818cf8",
+      "category": "other",
+      "file": "surfaces/unknown.stl",
+      "filename": "unknown.stl",
+      "sizeBytes": 880505,
+      "isOuterShell": false
+    }
+  ],
+  "meshCount": 69,
+  "nifti": {
+    "reference": {
+      "file": "TS23_EMA109_reference.nii.gz",
+      "sizeBytes": 10759267
+    },
+    "anatomy": {
+      "file": "TS23_EMA109_anatomy.nii.gz",
+      "sizeBytes": 518969
+    },
+    "others": []
+  },
+  "availableNifti": [
+    {
+      "name": "TS23_EMA109_anatomy.nii",
+      "sizeBytes": 56589808,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/cf1f5894-02d0-4de5-9ce5-b77230a743c2/content"
+    },
+    {
+      "name": "TS23_EMA109_reference.nii",
+      "sizeBytes": 56589808,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/6ad3214f-6c0c-4d7e-8dee-40e4feb7a5c8/content"
+    }
+  ],
+  "texts": {
+    "modelInfo": "Theiler Stage: TS23\nEMAP Code: EMA109\nOptical Projection Tomography: yes\nAnatomical Delineation: Full 3D\nSource: \nNotes: Data provided by Dr A. DeLaurier and <a href='mailto:mlogan@nimr.mrc.ac.uk'>Dr M. Logan</a>\nHistological Section: n/a\n3D Voxel Size X,Y,Z: n/a\nEmbryo Preparation: \nStrain: C57BL6\nHistological Stain: n/a\nSection Imaging: no\nEmbedding Media: opt\nObjective Lens: \n2D Pixel Size X,Y: n/a\nModel: hindlimb",
+    "citation": "When citing the EMAP project, or the resources developed as part of EMAP, please use the following text:\n\n    EMAP eMouse Atlas Project (http://www.emouseatlas.org).\n\nand refer to this publication:\n\n    Richardson L, Venkataraman S, Stevenson P, Yang Y, Moss J, Graham L, Burton N, Hill B, Rao J, Baldock RA, Armit C. (2014) , EMAGE mouse embryo spatial gene expression database: (2014 update) Nucleic Acids Res. 42(1):D835-44. doi: 10.1093/nar/gkt1155\n\nWhen acknowledging the use of data located in the EMAP online resources, please refer to its ID where possible (e.g expressed as EMA:#, where # is the numerical identifier for the EMA anatomy model, and the date (month/year) when the data was retrieved.\n\nWhen citing the EMA27 (TS14) 3D model please refer to:\n\nR M Brune, J B L Bard, C Dubreuil, E Guest, W Hill, M Kaufman, M Stark, D Davidson, and R A Baldock, A Three-Dimensional Model of the Mouse at Embryonic Day 9, Developmental Biology 216(2) (1999) pp457-68.",
+    "readme": "Notes about the eMouseAtlas 3D models\n29/08/2017\n\nThe Edinburgh Mouse Atlas project has created a series of 3D reconstructions of the\nmouse embryo either from serial histological sections or from a 3D imaging technique\nsuch as Optical Projection Tomography (OPT), micro-MRI or micro-CT. Some of these\nimages have been segmented to delineate anatomy and have been used within the\ngene-expression database as target models for mapping expression data. Each model\nhas a unique EMA identifier and has been stage-matched to the Theiler embryo staging\nsystem. The detail of the reconstruction, voxel dimensions etc are in the model_info.txt\nfile.\n\nThe image data is provided in two formats. The original Woolz image format (.wlz) and its\nconversion ot NIfTI (.nii). The reference image is the original grey-level 3D model and\nthe anatomy images are the delineated anatomy configured as an index image. The mapping\nof image index value to anatomical component is provided in the *_anatomy.txt file.\n\nThe Woolz files can be viewed using the Woolz image processing libraries and \napplications that are found at the ma-tech GitHub repository.\nThe NIfTI images and the anatomy.txt file can be conveniently read into the ITK-Snap\nimage viewer and segmentation tool.\n\nThese models are all visible at the emouseatlas.org website using the model viewer. Where 3D surfaces for the 3D anatomical components are available we have provided these as .stl files in the Surfaces.zip archive.\n\nREADME.txt - this file\ncitation.txt - how to cite use of this image\nembryo_notes.pdf - if present notes on the anatomy delineation decisions\nthumb.jpg - a thumbnail image to display on the web-page\nmodel_info.txt - information about the specific model image\nSurfaces.zip - if present a set of .stl surfaces of the delineated anatomy\nTS_EMA_anatomy.nii - if present NIfTI format indexed image for the delineated anatomy\nTS_EMA_anatomy.txt - if present materials description file for the indexed image\nTS_EMA_anatomy.wlz - if present woolz indexed image for the delineated anatomy\nTS_EMA_reference.nii - NIfTI format image of the grey-level reference image\nTS_EMA_reference.wlz - woolz format image of the grey-level reference image",
+    "url": "http://www.emouseatlas.org/eAtlasViewer_ema/application/ema/anatomy/EMA109.php"
+  },
+  "thumbnail": "thumb.jpg",
+  "images": [
+    "thumb.jpg"
+  ],
+  "pdfs": [],
+  "allBitstreams": [
+    {
+      "name": "citation.txt",
+      "sizeBytes": 970,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/fbbf8c9d-b765-4503-8a40-0fe7cd9fbddc/content"
+    },
+    {
+      "name": "model_info.txt",
+      "sizeBytes": 421,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/8c644c94-1fd9-4352-80df-9437fcaa4117/content"
+    },
+    {
+      "name": "README.txt",
+      "sizeBytes": 2203,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/3afa6f64-0bff-49c2-b6ab-7e9f1b79216f/content"
+    },
+    {
+      "name": "Surfaces.zip",
+      "sizeBytes": 27133407,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/eeca637a-53dc-4f74-9874-9757bcdadfd8/content"
+    },
+    {
+      "name": "thumb.jpg",
+      "sizeBytes": 9018,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/38ae0479-5108-47e3-8c18-267bc9e5c690/content"
+    },
+    {
+      "name": "TS23_EMA109_anatomy.nii",
+      "sizeBytes": 56589808,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/cf1f5894-02d0-4de5-9ce5-b77230a743c2/content"
+    },
+    {
+      "name": "TS23_EMA109_anatomy.txt",
+      "sizeBytes": 5046,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/c4a55320-5420-4d7b-a41b-ff6e1161d341/content"
+    },
+    {
+      "name": "TS23_EMA109_anatomy.wlz",
+      "sizeBytes": 56612758,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/1dd6b9fb-d387-408c-998f-2759dd75ef74/content"
+    },
+    {
+      "name": "TS23_EMA109_reference.nii",
+      "sizeBytes": 56589808,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/6ad3214f-6c0c-4d7e-8dee-40e4feb7a5c8/content"
+    },
+    {
+      "name": "TS23_EMA109_reference.wlz",
+      "sizeBytes": 56607688,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/eed5e969-4d53-42c5-b7e2-e7f9cbaaebad/content"
+    },
+    {
+      "name": "url.txt",
+      "sizeBytes": 79,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/5b5fec0a-693d-4e15-9cb0-622468bbf7de/content"
+    }
+  ],
+  "skippedFiles": [
+    {
+      "name": "TS23_EMA109_anatomy.wlz",
+      "sizeBytes": 56612758,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/1dd6b9fb-d387-408c-998f-2759dd75ef74/content"
+    },
+    {
+      "name": "TS23_EMA109_reference.wlz",
+      "sizeBytes": 56607688,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/eed5e969-4d53-42c5-b7e2-e7f9cbaaebad/content"
+    }
+  ]
+}

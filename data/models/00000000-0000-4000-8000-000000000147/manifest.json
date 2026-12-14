@@ -6885,8 +6885,14 @@
   ],
   "meshCount": 340,
   "nifti": {
-    "reference": null,
-    "anatomy": null,
+    "reference": {
+      "file": "TS23_EMA147_reference.nii",
+      "sizeBytes": 1497016
+    },
+    "anatomy": {
+      "file": "TS23_EMA147_anatomy.nii",
+      "sizeBytes": 1497016
+    },
     "others": []
   },
   "availableNifti": [

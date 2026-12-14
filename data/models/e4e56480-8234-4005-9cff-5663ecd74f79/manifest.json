@@ -1,0 +1,3186 @@
+{
+  "uuid": "e4e56480-8234-4005-9cff-5663ecd74f79",
+  "loadedAt": "2026-12-13T15:46:35Z",
+  "item": {
+    "uuid": "e4e56480-8234-4005-9cff-5663ecd74f79",
+    "title": "3D mouse embryo model: EMA146, Stage TS21, Age E13.0 (est)",
+    "emaId": "EMA146",
+    "theilerStage": "TS21",
+    "theilerNum": 21,
+    "age": "E13.0",
+    "specimenType": "Whole Embryo",
+    "collectionKey": "mid",
+    "collectionLabel": "Mid Gestation (E8.5\u2013E13.0)",
+    "category": "3D Models",
+    "handle": "10283/2868",
+    "handleUrl": "https://hdl.handle.net/10283/2868",
+    "doi": "https://doi.org/10.7488/ds/2181",
+    "datashareUrl": "https://datashare.ed.ac.uk/items/e4e56480-8234-4005-9cff-5663ecd74f79",
+    "citation": "Ruffins, Seth; Jacobs, Russell; Armit, Chris; Burton, Nick; Hill, Bill; Baldock, Richard. (2017). 3D mouse embryo model: EMA146, Stage TS21, Age E13.0 (est), [3D image data]. University of Edinburgh. College of Medicine and Veterinary Medicine. https://doi.org/10.7488/ds/2181.",
+    "abstract": "The eMouseAtlas team have generated a series of 3D images to capture mouse embryo development and to use as a spatial framework for gene-expression and other spatially organised data. The resource is published and available on the Web at http://www.emouseatlas.org/emap/ema/.",
+    "tableOfContents": "citation.txt - how to cite use of this image\n    embryo_notes.pdf - if present notes on the anatomy segmentation\n    model_info.txt - if present the embryo text description that appears at the top of the printed atlas page\n    thumb.jpg - thumbnail image for the embryo\n    README.txt - information on the 3D models\n    Surfaces.zip - if present a zip archive of stl surfaces of the painted anatomy\n    [filename]_anatomy.nii - if present a NIfTI format index image of anatomy domains\n    [filename]_anatomy.txt - if present a text file defining the index terms and colours\n    [filename]_anatomy.wlz - if present a woolz format file of the anatomy index image\n    [filename]_reference.nii - NIfTI format grey-level image of the model\n    [filename]_reference.wlz - woolz format grey-level image of the model\n    url.txt - text file providing the URL for the image on the emouseatlas.org web resource.",
+    "subjects": [
+      "MRI",
+      "3D Anatomy",
+      "Mid-Gestation",
+      "Caltech Atlas"
+    ],
+    "creators": [
+      "Ruffins, Seth",
+      "Jacobs, Russell",
+      "Armit, Chris",
+      "Burton, Nick",
+      "Hill, Bill",
+      "Baldock, Richard"
+    ],
+    "rights": "Creative Commons Attribution 4.0 International Public License",
+    "thumbnailApiUrl": "https://datashare.ed.ac.uk/server/api/core/items/e4e56480-8234-4005-9cff-5663ecd74f79/thumbnail",
+    "featured": false
+  },
+  "domains": [
+    {
+      "index": 1,
+      "emapaId": "EMAPA:19337",
+      "name": "C3 vertebral cartilage condensation",
+      "rawLabel": "EMAPA:19337 C3 vertebral cartilage condensation",
+      "color": [
+        229,
+        102,
+        229
+      ],
+      "hex": "#e566e5",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 2,
+      "emapaId": "EMAPA:17678",
+      "name": "rib cartilage condensation",
+      "rawLabel": "EMAPA:17678 rib cartilage condensation",
+      "color": [
+        255,
+        153,
+        0
+      ],
+      "hex": "#ff9900",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 3,
+      "emapaId": "EMAPA:16039",
+      "name": "embryo",
+      "rawLabel": "EMAPA:16039 embryo",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "hex": "#00ff00",
+      "alpha": 1.0,
+      "category": "other"
+    },
+    {
+      "index": 4,
+      "emapaId": "EMAPA:18239",
+      "name": "middle cerebral artery",
+      "rawLabel": "EMAPA:18239 middle cerebral artery",
+      "color": [
+        76,
+        178,
+        153
+      ],
+      "hex": "#4cb299",
+      "alpha": 1.0,
+      "category": "cardiovascular"
+    },
+    {
+      "index": 5,
+      "emapaId": "EMAPA:17015",
+      "name": "pulmonary trunk",
+      "rawLabel": "EMAPA:17015 pulmonary trunk",
+      "color": [
+        51,
+        178,
+        178
+      ],
+      "hex": "#33b2b2",
+      "alpha": 1.0,
+      "category": "other"
+    },
+    {
+      "index": 6,
+      "emapaId": "EMAPA:18251",
+      "name": "hemiazygos vein",
+      "rawLabel": "EMAPA:18251 hemiazygos vein",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "alpha": 1.0,
+      "category": "cardiovascular"
+    },
+    {
+      "index": 7,
+      "emapaId": "EMAPA:17701",
+      "name": "diaphragm",
+      "rawLabel": "EMAPA:17701 diaphragm",
+      "color": [
+        127,
+        204,
+        153
+      ],
+      "hex": "#7fcc99",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 8,
+      "emapaId": "EMAPA:16774",
+      "name": "pleural cavity",
+      "rawLabel": "EMAPA:16774 pleural cavity",
+      "color": [
+        255,
+        51,
+        178
+      ],
+      "hex": "#ff33b2",
+      "alpha": 1.0,
+      "category": "other"
+    },
+    {
+      "index": 9,
+      "emapaId": "EMAPA:17711",
+      "name": "radius-ulna cartilage condensation",
+      "rawLabel": "EMAPA:17711 radius-ulna cartilage condensation",
+      "color": [
+        102,
+        76,
+        204
+      ],
+      "hex": "#664ccc",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 10,
+      "emapaId": "EMAPA:17713",
+      "name": "humerus cartilage condensation",
+      "rawLabel": "EMAPA:17713 humerus cartilage condensation",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 11,
+      "emapaId": "EMAPA:17428",
+      "name": "hand",
+      "rawLabel": "EMAPA:17428 hand",
+      "color": [
+        204,
+        0,
+        0
+      ],
+      "hex": "#cc0000",
+      "alpha": 1.0,
+      "category": "other"
+    },
+    {
+      "index": 12,
+      "emapaId": "EMAPA:17429",
+      "name": "forelimb digit 1",
+      "rawLabel": "EMAPA:17429 forelimb digit 1",
+      "color": [
+        178,
+        204,
+        229
+      ],
+      "hex": "#b2cce5",
+      "alpha": 1.0,
+      "category": "other"
+    },
+    {
+      "index": 13,
+      "emapaId": "EMAPA:17432",
+      "name": "forelimb digit 2",
+      "rawLabel": "EMAPA:17432 forelimb digit 2",
+      "color": [
+        0,
+        178,
+        255
+      ],
+      "hex": "#00b2ff",
+      "alpha": 1.0,
+      "category": "other"
+    },
+    {
+      "index": 14,
+      "emapaId": "EMAPA:17435",
+      "name": "forelimb digit 3",
+      "rawLabel": "EMAPA:17435 forelimb digit 3",
+      "color": [
+        0,
+        127,
+        127
+      ],
+      "hex": "#007f7f",
+      "alpha": 1.0,
+      "category": "other"
+    },
+    {
+      "index": 15,
+      "emapaId": "EMAPA:17438",
+      "name": "forelimb digit 4",
+      "rawLabel": "EMAPA:17438 forelimb digit 4",
+      "color": [
+        0,
+        204,
+        127
+      ],
+      "hex": "#00cc7f",
+      "alpha": 1.0,
+      "category": "other"
+    },
+    {
+      "index": 16,
+      "emapaId": "EMAPA:17441",
+      "name": "forelimb digit 5",
+      "rawLabel": "EMAPA:17441 forelimb digit 5",
+      "color": [
+        127,
+        0,
+        127
+      ],
+      "hex": "#7f007f",
+      "alpha": 1.0,
+      "category": "other"
+    },
+    {
+      "index": 17,
+      "emapaId": "EMAPA:17459",
+      "name": "foot",
+      "rawLabel": "EMAPA:17459 foot",
+      "color": [
+        51,
+        178,
+        51
+      ],
+      "hex": "#33b233",
+      "alpha": 1.0,
+      "category": "other"
+    },
+    {
+      "index": 18,
+      "emapaId": "EMAPA:17460",
+      "name": "hindlimb digit 1",
+      "rawLabel": "EMAPA:17460 hindlimb digit 1",
+      "color": [
+        204,
+        76,
+        204
+      ],
+      "hex": "#cc4ccc",
+      "alpha": 1.0,
+      "category": "other"
+    },
+    {
+      "index": 19,
+      "emapaId": "EMAPA:17463",
+      "name": "hindlimb digit 2",
+      "rawLabel": "EMAPA:17463 hindlimb digit 2",
+      "color": [
+        178,
+        153,
+        25
+      ],
+      "hex": "#b29919",
+      "alpha": 1.0,
+      "category": "other"
+    },
+    {
+      "index": 20,
+      "emapaId": "EMAPA:17466",
+      "name": "hindlimb digit 3",
+      "rawLabel": "EMAPA:17466 hindlimb digit 3",
+      "color": [
+        255,
+        25,
+        51
+      ],
+      "hex": "#ff1933",
+      "alpha": 1.0,
+      "category": "other"
+    },
+    {
+      "index": 21,
+      "emapaId": "EMAPA:17469",
+      "name": "hindlimb digit 4",
+      "rawLabel": "EMAPA:17469 hindlimb digit 4",
+      "color": [
+        76,
+        255,
+        76
+      ],
+      "hex": "#4cff4c",
+      "alpha": 1.0,
+      "category": "other"
+    },
+    {
+      "index": 22,
+      "emapaId": "EMAPA:17472",
+      "name": "hindlimb digit 5",
+      "rawLabel": "EMAPA:17472 hindlimb digit 5",
+      "color": [
+        76,
+        204,
+        204
+      ],
+      "hex": "#4ccccc",
+      "alpha": 1.0,
+      "category": "other"
+    },
+    {
+      "index": 23,
+      "emapaId": "EMAPA:17742",
+      "name": "femur cartilage condensation",
+      "rawLabel": "EMAPA:17742 femur cartilage condensation",
+      "color": [
+        127,
+        204,
+        153
+      ],
+      "hex": "#7fcc99",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 24,
+      "emapaId": "EMAPA:16247",
+      "name": "gut",
+      "rawLabel": "EMAPA:16247 gut",
+      "color": [
+        255,
+        51,
+        178
+      ],
+      "hex": "#ff33b2",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 25,
+      "emapaId": "EMAPA:17503",
+      "name": "pancreas",
+      "rawLabel": "EMAPA:17503 pancreas",
+      "color": [
+        255,
+        255,
+        178
+      ],
+      "hex": "#ffffb2",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 26,
+      "emapaId": "EMAPA:17741",
+      "name": "tibia-fibula pre-cartilage condensation",
+      "rawLabel": "EMAPA:17741 tibia-fibula pre-cartilage condensation",
+      "color": [
+        76,
+        25,
+        204
+      ],
+      "hex": "#4c19cc",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 27,
+      "emapaId": "EMAPA:16896",
+      "name": "diencephalon",
+      "rawLabel": "EMAPA:16896 diencephalon",
+      "color": [
+        178,
+        229,
+        102
+      ],
+      "hex": "#b2e566",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 28,
+      "emapaId": "EMAPA:35998",
+      "name": "pituitary gland",
+      "rawLabel": "EMAPA:35998 pituitary gland",
+      "color": [
+        127,
+        76,
+        0
+      ],
+      "hex": "#7f4c00",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 29,
+      "emapaId": "EMAPA:17523",
+      "name": "thymus primordium",
+      "rawLabel": "EMAPA:17523 thymus primordium",
+      "color": [
+        51,
+        51,
+        76
+      ],
+      "hex": "#33334c",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 30,
+      "emapaId": "EMAPA:17068",
+      "name": "thyroid gland",
+      "rawLabel": "EMAPA:17068 thyroid gland",
+      "color": [
+        204,
+        153,
+        76
+      ],
+      "hex": "#cc994c",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 31,
+      "emapaId": "EMAPA:17544",
+      "name": "cerebral cortex",
+      "rawLabel": "EMAPA:17544 cerebral cortex",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 32,
+      "emapaId": "EMAPA:32741",
+      "name": "choroid plexus",
+      "rawLabel": "EMAPA:32741 choroid plexus",
+      "color": [
+        188,
+        143,
+        143
+      ],
+      "hex": "#bc8f8f",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 33,
+      "emapaId": "EMAPA:16910",
+      "name": "telencephalon",
+      "rawLabel": "EMAPA:16910 telencephalon",
+      "color": [
+        255,
+        99,
+        71
+      ],
+      "hex": "#ff6347",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 34,
+      "emapaId": "EMAPA:17392",
+      "name": "cervical vertebral cartilage condensation",
+      "rawLabel": "EMAPA:17392 cervical vertebral cartilage condensation",
+      "color": [
+        218,
+        165,
+        32
+      ],
+      "hex": "#daa520",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 35,
+      "emapaId": "EMAPA:16916",
+      "name": "hindbrain",
+      "rawLabel": "EMAPA:16916 hindbrain",
+      "color": [
+        50,
+        205,
+        50
+      ],
+      "hex": "#32cd32",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 36,
+      "emapaId": "EMAPA:17550",
+      "name": "medulla oblongata",
+      "rawLabel": "EMAPA:17550 medulla oblongata",
+      "color": [
+        0,
+        127,
+        127
+      ],
+      "hex": "#007f7f",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 37,
+      "emapaId": "EMAPA:17555",
+      "name": "medulla oblongata alar plate marginal layer",
+      "rawLabel": "EMAPA:17555 medulla oblongata alar plate marginal layer",
+      "color": [
+        0,
+        204,
+        127
+      ],
+      "hex": "#00cc7f",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 38,
+      "emapaId": "EMAPA:17562",
+      "name": "medulla oblongata roof",
+      "rawLabel": "EMAPA:17562 medulla oblongata roof",
+      "color": [
+        127,
+        0,
+        127
+      ],
+      "hex": "#7f007f",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 39,
+      "emapaId": "EMAPA:17787",
+      "name": "cerebellum",
+      "rawLabel": "EMAPA:17787 cerebellum",
+      "color": [
+        102,
+        76,
+        204
+      ],
+      "hex": "#664ccc",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 40,
+      "emapaId": "EMAPA:17563",
+      "name": "pons",
+      "rawLabel": "EMAPA:17563 pons",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 41,
+      "emapaId": "EMAPA:16974",
+      "name": "midbrain",
+      "rawLabel": "EMAPA:16974 midbrain",
+      "color": [
+        51,
+        178,
+        51
+      ],
+      "hex": "#33b233",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 42,
+      "emapaId": "EMAPA:16659",
+      "name": "cranial ganglion",
+      "rawLabel": "EMAPA:16659 cranial ganglion",
+      "color": [
+        204,
+        76,
+        204
+      ],
+      "hex": "#cc4ccc",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 43,
+      "emapaId": "EMAPA:17153",
+      "name": "inferior glossopharyngeal IX ganglion",
+      "rawLabel": "EMAPA:17153 inferior glossopharyngeal IX ganglion",
+      "color": [
+        178,
+        153,
+        25
+      ],
+      "hex": "#b29919",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 44,
+      "emapaId": "EMAPA:16797",
+      "name": "trigeminal V ganglion",
+      "rawLabel": "EMAPA:16797 trigeminal V ganglion",
+      "color": [
+        255,
+        25,
+        51
+      ],
+      "hex": "#ff1933",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 45,
+      "emapaId": "EMAPA:17155",
+      "name": "inferior vagus X ganglion",
+      "rawLabel": "EMAPA:17155 inferior vagus X ganglion",
+      "color": [
+        76,
+        255,
+        76
+      ],
+      "hex": "#4cff4c",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 46,
+      "emapaId": "EMAPA:17156",
+      "name": "superior vagus X ganglion",
+      "rawLabel": "EMAPA:17156 superior vagus X ganglion",
+      "color": [
+        76,
+        204,
+        204
+      ],
+      "hex": "#4ccccc",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 47,
+      "emapaId": "EMAPA:17571",
+      "name": "vestibulocochlear VIII ganglion",
+      "rawLabel": "EMAPA:17571 vestibulocochlear VIII ganglion",
+      "color": [
+        76,
+        25,
+        204
+      ],
+      "hex": "#4c19cc",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 48,
+      "emapaId": "EMAPA:17268",
+      "name": "glossopharyngeal IX nerve",
+      "rawLabel": "EMAPA:17268 glossopharyngeal IX nerve",
+      "color": [
+        127,
+        204,
+        153
+      ],
+      "hex": "#7fcc99",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 49,
+      "emapaId": "EMAPA:17576",
+      "name": "trigeminal V nerve",
+      "rawLabel": "EMAPA:17576 trigeminal V nerve",
+      "color": [
+        255,
+        51,
+        178
+      ],
+      "hex": "#ff33b2",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 50,
+      "emapaId": "EMAPA:17801",
+      "name": "vestibulocochlear VIII nerve",
+      "rawLabel": "EMAPA:17801 vestibulocochlear VIII nerve",
+      "color": [
+        255,
+        255,
+        178
+      ],
+      "hex": "#ffffb2",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 51,
+      "emapaId": "EMAPA:17577",
+      "name": "spinal cord",
+      "rawLabel": "EMAPA:17577 spinal cord",
+      "color": [
+        51,
+        51,
+        76
+      ],
+      "hex": "#33334c",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 52,
+      "emapaId": "EMAPA:16668",
+      "name": "dorsal root ganglion",
+      "rawLabel": "EMAPA:16668 dorsal root ganglion",
+      "color": [
+        204,
+        153,
+        76
+      ],
+      "hex": "#cc994c",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 53,
+      "emapaId": "EMAPA:16194",
+      "name": "inner ear",
+      "rawLabel": "EMAPA:16194 inner ear",
+      "color": [
+        178,
+        153,
+        25
+      ],
+      "hex": "#b29919",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 54,
+      "emapaId": "EMAPA:17161",
+      "name": "cornea",
+      "rawLabel": "EMAPA:17161 cornea",
+      "color": [
+        255,
+        25,
+        51
+      ],
+      "hex": "#ff1933",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 55,
+      "emapaId": "EMAPA:17302",
+      "name": "hyaloid cavity",
+      "rawLabel": "EMAPA:17302 hyaloid cavity",
+      "color": [
+        76,
+        255,
+        76
+      ],
+      "hex": "#4cff4c",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 56,
+      "emapaId": "EMAPA:17838",
+      "name": "lens",
+      "rawLabel": "EMAPA:17838 lens",
+      "color": [
+        76,
+        204,
+        204
+      ],
+      "hex": "#4ccccc",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 57,
+      "emapaId": "EMAPA:17168",
+      "name": "retina",
+      "rawLabel": "EMAPA:17168 retina",
+      "color": [
+        76,
+        25,
+        204
+      ],
+      "hex": "#4c19cc",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 58,
+      "emapaId": "EMAPA:17854",
+      "name": "anterior cerebral artery",
+      "rawLabel": "EMAPA:17854 anterior cerebral artery",
+      "color": [
+        25,
+        76,
+        76
+      ],
+      "hex": "#194c4c",
+      "alpha": 1.0,
+      "category": "cardiovascular"
+    },
+    {
+      "index": 59,
+      "emapaId": "EMAPA:17307",
+      "name": "basilar artery",
+      "rawLabel": "EMAPA:17307 basilar artery",
+      "color": [
+        76,
+        178,
+        178
+      ],
+      "hex": "#4cb2b2",
+      "alpha": 1.0,
+      "category": "cardiovascular"
+    },
+    {
+      "index": 60,
+      "emapaId": "EMAPA:17855",
+      "name": "common carotid artery",
+      "rawLabel": "EMAPA:17855 common carotid artery",
+      "color": [
+        127,
+        255,
+        127
+      ],
+      "hex": "#7fff7f",
+      "alpha": 1.0,
+      "category": "cardiovascular"
+    },
+    {
+      "index": 61,
+      "emapaId": "EMAPA:16204",
+      "name": "dorsal aorta",
+      "rawLabel": "EMAPA:16204 dorsal aorta",
+      "color": [
+        25,
+        135,
+        25
+      ],
+      "hex": "#198719",
+      "alpha": 1.0,
+      "category": "cardiovascular"
+    },
+    {
+      "index": 62,
+      "emapaId": "EMAPA:17858",
+      "name": "ductus arteriosus",
+      "rawLabel": "EMAPA:17858 ductus arteriosus",
+      "color": [
+        229,
+        102,
+        229
+      ],
+      "hex": "#e566e5",
+      "alpha": 1.0,
+      "category": "other"
+    },
+    {
+      "index": 63,
+      "emapaId": "EMAPA:17309",
+      "name": "iliac artery",
+      "rawLabel": "EMAPA:17309 iliac artery",
+      "color": [
+        229,
+        229,
+        225
+      ],
+      "hex": "#e5e5e1",
+      "alpha": 1.0,
+      "category": "cardiovascular"
+    },
+    {
+      "index": 64,
+      "emapaId": "EMAPA:17615",
+      "name": "innominate artery",
+      "rawLabel": "EMAPA:17615 innominate artery",
+      "color": [
+        178,
+        178,
+        102
+      ],
+      "hex": "#b2b266",
+      "alpha": 1.0,
+      "category": "cardiovascular"
+    },
+    {
+      "index": 65,
+      "emapaId": "EMAPA:16328",
+      "name": "internal carotid artery",
+      "rawLabel": "EMAPA:16328 internal carotid artery",
+      "color": [
+        255,
+        153,
+        0
+      ],
+      "hex": "#ff9900",
+      "alpha": 1.0,
+      "category": "cardiovascular"
+    },
+    {
+      "index": 66,
+      "emapaId": "EMAPA:17008",
+      "name": "pulmonary artery",
+      "rawLabel": "EMAPA:17008 pulmonary artery",
+      "color": [
+        51,
+        127,
+        76
+      ],
+      "hex": "#337f4c",
+      "alpha": 1.0,
+      "category": "cardiovascular"
+    },
+    {
+      "index": 67,
+      "emapaId": "EMAPA:17617",
+      "name": "subclavian artery",
+      "rawLabel": "EMAPA:17617 subclavian artery",
+      "color": [
+        178,
+        229,
+        102
+      ],
+      "hex": "#b2e566",
+      "alpha": 1.0,
+      "category": "cardiovascular"
+    },
+    {
+      "index": 68,
+      "emapaId": "EMAPA:16331",
+      "name": "umbilical artery embryonic part",
+      "rawLabel": "EMAPA:16331 umbilical artery embryonic part",
+      "color": [
+        127,
+        76,
+        0
+      ],
+      "hex": "#7f4c00",
+      "alpha": 1.0,
+      "category": "cardiovascular"
+    },
+    {
+      "index": 69,
+      "emapaId": "EMAPA:17314",
+      "name": "vertebral artery",
+      "rawLabel": "EMAPA:17314 vertebral artery",
+      "color": [
+        255,
+        102,
+        76
+      ],
+      "hex": "#ff664c",
+      "alpha": 1.0,
+      "category": "cardiovascular"
+    },
+    {
+      "index": 70,
+      "emapaId": "EMAPA:16105",
+      "name": "heart",
+      "rawLabel": "EMAPA:16105 heart",
+      "color": [
+        204,
+        76,
+        204
+      ],
+      "hex": "#cc4ccc",
+      "alpha": 1.0,
+      "category": "cardiovascular"
+    },
+    {
+      "index": 71,
+      "emapaId": "EMAPA:17874",
+      "name": "common iliac vein",
+      "rawLabel": "EMAPA:17874 common iliac vein",
+      "color": [
+        204,
+        0,
+        0
+      ],
+      "hex": "#cc0000",
+      "alpha": 1.0,
+      "category": "cardiovascular"
+    },
+    {
+      "index": 72,
+      "emapaId": "EMAPA:17343",
+      "name": "ductus venosus",
+      "rawLabel": "EMAPA:17343 ductus venosus",
+      "color": [
+        178,
+        204,
+        229
+      ],
+      "hex": "#b2cce5",
+      "alpha": 1.0,
+      "category": "other"
+    },
+    {
+      "index": 73,
+      "emapaId": "EMAPA:17876",
+      "name": "femoral vein",
+      "rawLabel": "EMAPA:17876 femoral vein",
+      "color": [
+        0,
+        178,
+        255
+      ],
+      "hex": "#00b2ff",
+      "alpha": 1.0,
+      "category": "cardiovascular"
+    },
+    {
+      "index": 74,
+      "emapaId": "EMAPA:17620",
+      "name": "internal jugular vein",
+      "rawLabel": "EMAPA:17620 internal jugular vein",
+      "color": [
+        0,
+        127,
+        127
+      ],
+      "hex": "#007f7f",
+      "alpha": 1.0,
+      "category": "cardiovascular"
+    },
+    {
+      "index": 75,
+      "emapaId": "EMAPA:17349",
+      "name": "portal vein",
+      "rawLabel": "EMAPA:17349 portal vein",
+      "color": [
+        0,
+        204,
+        127
+      ],
+      "hex": "#00cc7f",
+      "alpha": 1.0,
+      "category": "cardiovascular"
+    },
+    {
+      "index": 76,
+      "emapaId": "EMAPA:17621",
+      "name": "subclavian vein",
+      "rawLabel": "EMAPA:17621 subclavian vein",
+      "color": [
+        127,
+        0,
+        127
+      ],
+      "hex": "#7f007f",
+      "alpha": 1.0,
+      "category": "cardiovascular"
+    },
+    {
+      "index": 77,
+      "emapaId": "EMAPA:16243",
+      "name": "umbilical vein embryonic part",
+      "rawLabel": "EMAPA:16243 umbilical vein embryonic part",
+      "color": [
+        102,
+        76,
+        204
+      ],
+      "hex": "#664ccc",
+      "alpha": 1.0,
+      "category": "cardiovascular"
+    },
+    {
+      "index": 78,
+      "emapaId": "EMAPA:18852",
+      "name": "duodenum",
+      "rawLabel": "EMAPA:18852 duodenum",
+      "color": [
+        105,
+        105,
+        105
+      ],
+      "hex": "#696969",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 79,
+      "emapaId": "EMAPA:16833",
+      "name": "esophagus",
+      "rawLabel": "EMAPA:16833 esophagus",
+      "color": [
+        76,
+        178,
+        153
+      ],
+      "hex": "#4cb299",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 80,
+      "emapaId": "EMAPA:17351",
+      "name": "hyoid pre-cartilage condensation",
+      "rawLabel": "EMAPA:17351 hyoid pre-cartilage condensation",
+      "color": [
+        139,
+        69,
+        19
+      ],
+      "hex": "#8b4513",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 81,
+      "emapaId": "EMAPA:17021",
+      "name": "stomach",
+      "rawLabel": "EMAPA:17021 stomach",
+      "color": [
+        76,
+        178,
+        178
+      ],
+      "hex": "#4cb2b2",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 82,
+      "emapaId": "EMAPA:17635",
+      "name": "Meckel's cartilage",
+      "rawLabel": "EMAPA:17635 Meckel's cartilage",
+      "color": [
+        127,
+        255,
+        127
+      ],
+      "hex": "#7fff7f",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 83,
+      "emapaId": "EMAPA:16846",
+      "name": "liver",
+      "rawLabel": "EMAPA:16846 liver",
+      "color": [
+        25,
+        135,
+        25
+      ],
+      "hex": "#198719",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 84,
+      "emapaId": "EMAPA:17373",
+      "name": "metanephros",
+      "rawLabel": "EMAPA:17373 metanephros",
+      "color": [
+        229,
+        102,
+        229
+      ],
+      "hex": "#e566e5",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 85,
+      "emapaId": "EMAPA:17379",
+      "name": "urogenital sinus",
+      "rawLabel": "EMAPA:17379 urogenital sinus",
+      "color": [
+        229,
+        229,
+        225
+      ],
+      "hex": "#e5e5e1",
+      "alpha": 1.0,
+      "category": "other"
+    },
+    {
+      "index": 86,
+      "emapaId": "EMAPA:16728",
+      "name": "lung",
+      "rawLabel": "EMAPA:16728 lung",
+      "color": [
+        178,
+        178,
+        102
+      ],
+      "hex": "#b2b266",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 87,
+      "emapaId": "EMAPA:32696",
+      "name": "lobar bronchus",
+      "rawLabel": "EMAPA:32696 lobar bronchus",
+      "color": [
+        255,
+        153,
+        0
+      ],
+      "hex": "#ff9900",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 88,
+      "emapaId": "EMAPA:16853",
+      "name": "trachea",
+      "rawLabel": "EMAPA:16853 trachea",
+      "color": [
+        51,
+        127,
+        76
+      ],
+      "hex": "#337f4c",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 89,
+      "emapaId": "EMAPA:19335",
+      "name": "C1 vertebral cartilage condensation",
+      "rawLabel": "EMAPA:19335 C1 vertebral cartilage condensation",
+      "color": [
+        229,
+        229,
+        225
+      ],
+      "hex": "#e5e5e1",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 90,
+      "emapaId": "EMAPA:19336",
+      "name": "C2 vertebral cartilage condensation",
+      "rawLabel": "EMAPA:19336 C2 vertebral cartilage condensation",
+      "color": [
+        178,
+        178,
+        102
+      ],
+      "hex": "#b2b266",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 91,
+      "emapaId": "EMAPA:17682",
+      "name": "temporal bone",
+      "rawLabel": "EMAPA:17682 temporal bone",
+      "color": [
+        178,
+        229,
+        102
+      ],
+      "hex": "#b2e566",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 92,
+      "emapaId": "EMAPA:18026",
+      "name": "clavicle pre-cartilage condensation",
+      "rawLabel": "EMAPA:18026 clavicle pre-cartilage condensation",
+      "color": [
+        127,
+        76,
+        0
+      ],
+      "hex": "#7f4c00",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 93,
+      "emapaId": "EMAPA:18027",
+      "name": "scapula pre-cartilage condensation",
+      "rawLabel": "EMAPA:18027 scapula pre-cartilage condensation",
+      "color": [
+        255,
+        102,
+        76
+      ],
+      "hex": "#ff664c",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 94,
+      "emapaId": "EMAPA:18028",
+      "name": "pelvic girdle skeleton",
+      "rawLabel": "EMAPA:18028 pelvic girdle skeleton",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 95,
+      "emapaId": "EMAPA:18416",
+      "name": "inferior vena cava",
+      "rawLabel": "EMAPA:18416 inferior vena cava",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "alpha": 1.0,
+      "category": "cardiovascular"
+    },
+    {
+      "index": 96,
+      "emapaId": "EMAPA:18417",
+      "name": "superior vena cava",
+      "rawLabel": "EMAPA:18417 superior vena cava",
+      "color": [
+        51,
+        178,
+        51
+      ],
+      "hex": "#33b233",
+      "alpha": 1.0,
+      "category": "cardiovascular"
+    },
+    {
+      "index": 97,
+      "emapaId": "EMAPA:18438",
+      "name": "cervical ganglion",
+      "rawLabel": "EMAPA:18438 cervical ganglion",
+      "color": [
+        76,
+        229,
+        76
+      ],
+      "hex": "#4ce54c",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 98,
+      "emapaId": "EMAPA:17185",
+      "name": "tongue",
+      "rawLabel": "EMAPA:17185 tongue",
+      "color": [
+        51,
+        178,
+        178
+      ],
+      "hex": "#33b2b2",
+      "alpha": 1.0,
+      "category": "muscular"
+    }
+  ],
+  "meshes": [
+    {
+      "id": "mesh_97",
+      "index": 0,
+      "emapaId": "",
+      "name": "Reference Surface (Outer Shell)",
+      "color": [
+        203,
+        213,
+        225
+      ],
+      "hex": "#cbd5e1",
+      "category": "outer_shell",
+      "file": "surfaces/reference.stl",
+      "filename": "reference.stl",
+      "sizeBytes": 3829779,
+      "isOuterShell": true
+    },
+    {
+      "id": "dom_1_93",
+      "index": 1,
+      "emapaId": "EMAPA:19337",
+      "name": "C3 vertebral cartilage condensation",
+      "color": [
+        229,
+        102,
+        229
+      ],
+      "hex": "#e566e5",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA19337_C3_vertebral_cartilage_condensation.stl",
+      "filename": "EMAPA19337_C3_vertebral_cartilage_condensation.stl",
+      "sizeBytes": 3830654,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_2_68",
+      "index": 2,
+      "emapaId": "EMAPA:17678",
+      "name": "rib cartilage condensation",
+      "color": [
+        255,
+        153,
+        0
+      ],
+      "hex": "#ff9900",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA17678_rib_cartilage_condensation.stl",
+      "filename": "EMAPA17678_rib_cartilage_condensation.stl",
+      "sizeBytes": 3830620,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_4_86",
+      "index": 4,
+      "emapaId": "EMAPA:18239",
+      "name": "middle cerebral artery",
+      "color": [
+        76,
+        178,
+        153
+      ],
+      "hex": "#4cb299",
+      "category": "cardiovascular",
+      "file": "surfaces/EMAPA18239_middle_cerebral_artery.stl",
+      "filename": "EMAPA18239_middle_cerebral_artery.stl",
+      "sizeBytes": 164343,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_5_21",
+      "index": 5,
+      "emapaId": "EMAPA:17015",
+      "name": "pulmonary trunk",
+      "color": [
+        51,
+        178,
+        178
+      ],
+      "hex": "#33b2b2",
+      "category": "other",
+      "file": "surfaces/EMAPA17015_pulmonary_trunk.stl",
+      "filename": "EMAPA17015_pulmonary_trunk.stl",
+      "sizeBytes": 87746,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_6_87",
+      "index": 6,
+      "emapaId": "EMAPA:18251",
+      "name": "hemiazygos vein",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "category": "cardiovascular",
+      "file": "surfaces/EMAPA18251_hemiazygos_vein.stl",
+      "filename": "EMAPA18251_hemiazygos_vein.stl",
+      "sizeBytes": 139629,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_7_70",
+      "index": 7,
+      "emapaId": "EMAPA:17701",
+      "name": "diaphragm",
+      "color": [
+        127,
+        204,
+        153
+      ],
+      "hex": "#7fcc99",
+      "category": "muscular",
+      "file": "surfaces/EMAPA17701_diaphragm.stl",
+      "filename": "EMAPA17701_diaphragm.stl",
+      "sizeBytes": 3830303,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_8_10",
+      "index": 8,
+      "emapaId": "EMAPA:16774",
+      "name": "pleural cavity",
+      "color": [
+        255,
+        51,
+        178
+      ],
+      "hex": "#ff33b2",
+      "category": "other",
+      "file": "surfaces/EMAPA16774_pleural_cavity.stl",
+      "filename": "EMAPA16774_pleural_cavity.stl",
+      "sizeBytes": 3006264,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_9_71",
+      "index": 9,
+      "emapaId": "EMAPA:17711",
+      "name": "radius-ulna cartilage condensation",
+      "color": [
+        102,
+        76,
+        204
+      ],
+      "hex": "#664ccc",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA17711_radius_ulna_cartilage_condensation.stl",
+      "filename": "EMAPA17711_radius_ulna_cartilage_condensation.stl",
+      "sizeBytes": 439361,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_10_72",
+      "index": 10,
+      "emapaId": "EMAPA:17713",
+      "name": "humerus cartilage condensation",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA17713_humerus_cartilage_condensation.stl",
+      "filename": "EMAPA17713_humerus_cartilage_condensation.stl",
+      "sizeBytes": 552386,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_11_41",
+      "index": 11,
+      "emapaId": "EMAPA:17428",
+      "name": "hand",
+      "color": [
+        204,
+        0,
+        0
+      ],
+      "hex": "#cc0000",
+      "category": "other",
+      "file": "surfaces/EMAPA17428_hand.stl",
+      "filename": "EMAPA17428_hand.stl",
+      "sizeBytes": 722525,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_12_42",
+      "index": 12,
+      "emapaId": "EMAPA:17429",
+      "name": "forelimb digit 1",
+      "color": [
+        178,
+        204,
+        229
+      ],
+      "hex": "#b2cce5",
+      "category": "other",
+      "file": "surfaces/EMAPA17429_forelimb_digit_1.stl",
+      "filename": "EMAPA17429_forelimb_digit_1.stl",
+      "sizeBytes": 43655,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_13_43",
+      "index": 13,
+      "emapaId": "EMAPA:17432",
+      "name": "forelimb digit 2",
+      "color": [
+        0,
+        178,
+        255
+      ],
+      "hex": "#00b2ff",
+      "category": "other",
+      "file": "surfaces/EMAPA17432_forelimb_digit_2.stl",
+      "filename": "EMAPA17432_forelimb_digit_2.stl",
+      "sizeBytes": 204940,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_14_44",
+      "index": 14,
+      "emapaId": "EMAPA:17435",
+      "name": "forelimb digit 3",
+      "color": [
+        0,
+        127,
+        127
+      ],
+      "hex": "#007f7f",
+      "category": "other",
+      "file": "surfaces/EMAPA17435_forelimb_digit_3.stl",
+      "filename": "EMAPA17435_forelimb_digit_3.stl",
+      "sizeBytes": 219890,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_15_45",
+      "index": 15,
+      "emapaId": "EMAPA:17438",
+      "name": "forelimb digit 4",
+      "color": [
+        0,
+        204,
+        127
+      ],
+      "hex": "#00cc7f",
+      "category": "other",
+      "file": "surfaces/EMAPA17438_forelimb_digit_4.stl",
+      "filename": "EMAPA17438_forelimb_digit_4.stl",
+      "sizeBytes": 191989,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_16_46",
+      "index": 16,
+      "emapaId": "EMAPA:17441",
+      "name": "forelimb digit 5",
+      "color": [
+        127,
+        0,
+        127
+      ],
+      "hex": "#7f007f",
+      "category": "other",
+      "file": "surfaces/EMAPA17441_forelimb_digit_5.stl",
+      "filename": "EMAPA17441_forelimb_digit_5.stl",
+      "sizeBytes": 82982,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_17_47",
+      "index": 17,
+      "emapaId": "EMAPA:17459",
+      "name": "foot",
+      "color": [
+        51,
+        178,
+        51
+      ],
+      "hex": "#33b233",
+      "category": "other",
+      "file": "surfaces/EMAPA17459_foot.stl",
+      "filename": "EMAPA17459_foot.stl",
+      "sizeBytes": 803156,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_18_48",
+      "index": 18,
+      "emapaId": "EMAPA:17460",
+      "name": "hindlimb digit 1",
+      "color": [
+        204,
+        76,
+        204
+      ],
+      "hex": "#cc4ccc",
+      "category": "other",
+      "file": "surfaces/EMAPA17460_hindlimb_digit_1.stl",
+      "filename": "EMAPA17460_hindlimb_digit_1.stl",
+      "sizeBytes": 84689,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_19_49",
+      "index": 19,
+      "emapaId": "EMAPA:17463",
+      "name": "hindlimb digit 2",
+      "color": [
+        178,
+        153,
+        25
+      ],
+      "hex": "#b29919",
+      "category": "other",
+      "file": "surfaces/EMAPA17463_hindlimb_digit_2.stl",
+      "filename": "EMAPA17463_hindlimb_digit_2.stl",
+      "sizeBytes": 148521,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_20_50",
+      "index": 20,
+      "emapaId": "EMAPA:17466",
+      "name": "hindlimb digit 3",
+      "color": [
+        255,
+        25,
+        51
+      ],
+      "hex": "#ff1933",
+      "category": "other",
+      "file": "surfaces/EMAPA17466_hindlimb_digit_3.stl",
+      "filename": "EMAPA17466_hindlimb_digit_3.stl",
+      "sizeBytes": 199709,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_21_51",
+      "index": 21,
+      "emapaId": "EMAPA:17469",
+      "name": "hindlimb digit 4",
+      "color": [
+        76,
+        255,
+        76
+      ],
+      "hex": "#4cff4c",
+      "category": "other",
+      "file": "surfaces/EMAPA17469_hindlimb_digit_4.stl",
+      "filename": "EMAPA17469_hindlimb_digit_4.stl",
+      "sizeBytes": 293257,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_22_52",
+      "index": 22,
+      "emapaId": "EMAPA:17472",
+      "name": "hindlimb digit 5",
+      "color": [
+        76,
+        204,
+        204
+      ],
+      "hex": "#4ccccc",
+      "category": "other",
+      "file": "surfaces/EMAPA17472_hindlimb_digit_5.stl",
+      "filename": "EMAPA17472_hindlimb_digit_5.stl",
+      "sizeBytes": 89711,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_23_74",
+      "index": 23,
+      "emapaId": "EMAPA:17742",
+      "name": "femur cartilage condensation",
+      "color": [
+        127,
+        204,
+        153
+      ],
+      "hex": "#7fcc99",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA17742_femur_cartilage_condensation.stl",
+      "filename": "EMAPA17742_femur_cartilage_condensation.stl",
+      "sizeBytes": 499196,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_24_4",
+      "index": 24,
+      "emapaId": "EMAPA:16247",
+      "name": "gut",
+      "color": [
+        255,
+        51,
+        178
+      ],
+      "hex": "#ff33b2",
+      "category": "visceral",
+      "file": "surfaces/EMAPA16247_gut.stl",
+      "filename": "EMAPA16247_gut.stl",
+      "sizeBytes": 2931843,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_25_53",
+      "index": 25,
+      "emapaId": "EMAPA:17503",
+      "name": "pancreas",
+      "color": [
+        255,
+        255,
+        178
+      ],
+      "hex": "#ffffb2",
+      "category": "visceral",
+      "file": "surfaces/EMAPA17503_pancreas.stl",
+      "filename": "EMAPA17503_pancreas.stl",
+      "sizeBytes": 408359,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_26_73",
+      "index": 26,
+      "emapaId": "EMAPA:17741",
+      "name": "tibia-fibula pre-cartilage condensation",
+      "color": [
+        76,
+        25,
+        204
+      ],
+      "hex": "#4c19cc",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA17741_tibia_fibula_pre_cartilage_condensation.stl",
+      "filename": "EMAPA17741_tibia_fibula_pre_cartilage_condensation.stl",
+      "sizeBytes": 602679,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_27_15",
+      "index": 27,
+      "emapaId": "EMAPA:16896",
+      "name": "diencephalon",
+      "color": [
+        178,
+        229,
+        102
+      ],
+      "hex": "#b2e566",
+      "category": "nervous",
+      "file": "surfaces/EMAPA16896_diencephalon.stl",
+      "filename": "EMAPA16896_diencephalon.stl",
+      "sizeBytes": 3833193,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_28_96",
+      "index": 28,
+      "emapaId": "EMAPA:35998",
+      "name": "pituitary gland",
+      "color": [
+        127,
+        76,
+        0
+      ],
+      "hex": "#7f4c00",
+      "category": "nervous",
+      "file": "surfaces/EMAPA35998_pituitary_gland.stl",
+      "filename": "EMAPA35998_pituitary_gland.stl",
+      "sizeBytes": 332488,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_29_54",
+      "index": 29,
+      "emapaId": "EMAPA:17523",
+      "name": "thymus primordium",
+      "color": [
+        51,
+        51,
+        76
+      ],
+      "hex": "#33334c",
+      "category": "visceral",
+      "file": "surfaces/EMAPA17523_thymus_primordium.stl",
+      "filename": "EMAPA17523_thymus_primordium.stl",
+      "sizeBytes": 162471,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_30_23",
+      "index": 30,
+      "emapaId": "EMAPA:17068",
+      "name": "thyroid gland",
+      "color": [
+        204,
+        153,
+        76
+      ],
+      "hex": "#cc994c",
+      "category": "visceral",
+      "file": "surfaces/EMAPA17068_thyroid_gland.stl",
+      "filename": "EMAPA17068_thyroid_gland.stl",
+      "sizeBytes": 31489,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_31_55",
+      "index": 31,
+      "emapaId": "EMAPA:17544",
+      "name": "cerebral cortex",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "category": "nervous",
+      "file": "surfaces/EMAPA17544_cerebral_cortex.stl",
+      "filename": "EMAPA17544_cerebral_cortex.stl",
+      "sizeBytes": 3827463,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_32_95",
+      "index": 32,
+      "emapaId": "EMAPA:32741",
+      "name": "choroid plexus",
+      "color": [
+        188,
+        143,
+        143
+      ],
+      "hex": "#bc8f8f",
+      "category": "nervous",
+      "file": "surfaces/EMAPA32742_4th_ventricle_choroid_plexus.stl",
+      "filename": "EMAPA32742_4th_ventricle_choroid_plexus.stl",
+      "sizeBytes": 507609,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_36_56",
+      "index": 36,
+      "emapaId": "EMAPA:17550",
+      "name": "medulla oblongata",
+      "color": [
+        0,
+        127,
+        127
+      ],
+      "hex": "#007f7f",
+      "category": "nervous",
+      "file": "surfaces/EMAPA17550_medulla_oblongata.stl",
+      "filename": "EMAPA17550_medulla_oblongata.stl",
+      "sizeBytes": 3832172,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_37_57",
+      "index": 37,
+      "emapaId": "EMAPA:17555",
+      "name": "medulla oblongata alar plate marginal layer",
+      "color": [
+        0,
+        204,
+        127
+      ],
+      "hex": "#00cc7f",
+      "category": "nervous",
+      "file": "surfaces/EMAPA17555_medulla_oblongata_alar_plate_marginal_layer.stl",
+      "filename": "EMAPA17555_medulla_oblongata_alar_plate_marginal_layer.stl",
+      "sizeBytes": 3832870,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_38_58",
+      "index": 38,
+      "emapaId": "EMAPA:17562",
+      "name": "medulla oblongata roof",
+      "color": [
+        127,
+        0,
+        127
+      ],
+      "hex": "#7f007f",
+      "category": "nervous",
+      "file": "surfaces/EMAPA17562_medulla_oblongata_roof.stl",
+      "filename": "EMAPA17562_medulla_oblongata_roof.stl",
+      "sizeBytes": 1633333,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_39_75",
+      "index": 39,
+      "emapaId": "EMAPA:17787",
+      "name": "cerebellum",
+      "color": [
+        102,
+        76,
+        204
+      ],
+      "hex": "#664ccc",
+      "category": "nervous",
+      "file": "surfaces/EMAPA17787_cerebellum.stl",
+      "filename": "EMAPA17787_cerebellum.stl",
+      "sizeBytes": 1315043,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_40_59",
+      "index": 40,
+      "emapaId": "EMAPA:17563",
+      "name": "pons",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "category": "nervous",
+      "file": "surfaces/EMAPA17563_pons.stl",
+      "filename": "EMAPA17563_pons.stl",
+      "sizeBytes": 3486214,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_41_19",
+      "index": 41,
+      "emapaId": "EMAPA:16974",
+      "name": "midbrain",
+      "color": [
+        51,
+        178,
+        51
+      ],
+      "hex": "#33b233",
+      "category": "nervous",
+      "file": "surfaces/EMAPA16974_midbrain.stl",
+      "filename": "EMAPA16974_midbrain.stl",
+      "sizeBytes": 3789859,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_42_7",
+      "index": 42,
+      "emapaId": "EMAPA:16659",
+      "name": "cranial ganglion",
+      "color": [
+        204,
+        76,
+        204
+      ],
+      "hex": "#cc4ccc",
+      "category": "nervous",
+      "file": "surfaces/EMAPA16659_cranial_ganglion.stl",
+      "filename": "EMAPA16659_cranial_ganglion.stl",
+      "sizeBytes": 180129,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_43_24",
+      "index": 43,
+      "emapaId": "EMAPA:17153",
+      "name": "inferior glossopharyngeal IX ganglion",
+      "color": [
+        178,
+        153,
+        25
+      ],
+      "hex": "#b29919",
+      "category": "nervous",
+      "file": "surfaces/EMAPA17153_inferior_glossopharyngeal_IX_ganglion.stl",
+      "filename": "EMAPA17153_inferior_glossopharyngeal_IX_ganglion.stl",
+      "sizeBytes": 126647,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_44_11",
+      "index": 44,
+      "emapaId": "EMAPA:16797",
+      "name": "trigeminal V ganglion",
+      "color": [
+        255,
+        25,
+        51
+      ],
+      "hex": "#ff1933",
+      "category": "nervous",
+      "file": "surfaces/EMAPA16797_trigeminal_V_ganglion.stl",
+      "filename": "EMAPA16797_trigeminal_V_ganglion.stl",
+      "sizeBytes": 1126149,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_45_25",
+      "index": 45,
+      "emapaId": "EMAPA:17155",
+      "name": "inferior vagus X ganglion",
+      "color": [
+        76,
+        255,
+        76
+      ],
+      "hex": "#4cff4c",
+      "category": "nervous",
+      "file": "surfaces/EMAPA17155_inferior_vagus_X_ganglion.stl",
+      "filename": "EMAPA17155_inferior_vagus_X_ganglion.stl",
+      "sizeBytes": 94317,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_46_26",
+      "index": 46,
+      "emapaId": "EMAPA:17156",
+      "name": "superior vagus X ganglion",
+      "color": [
+        76,
+        204,
+        204
+      ],
+      "hex": "#4ccccc",
+      "category": "nervous",
+      "file": "surfaces/EMAPA17156_superior_vagus_X_ganglion.stl",
+      "filename": "EMAPA17156_superior_vagus_X_ganglion.stl",
+      "sizeBytes": 105535,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_47_60",
+      "index": 47,
+      "emapaId": "EMAPA:17571",
+      "name": "vestibulocochlear VIII ganglion",
+      "color": [
+        76,
+        25,
+        204
+      ],
+      "hex": "#4c19cc",
+      "category": "nervous",
+      "file": "surfaces/EMAPA17571_vestibulocochlear_VIII_ganglion.stl",
+      "filename": "EMAPA17571_vestibulocochlear_VIII_ganglion.stl",
+      "sizeBytes": 291835,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_48_31",
+      "index": 48,
+      "emapaId": "EMAPA:17268",
+      "name": "glossopharyngeal IX nerve",
+      "color": [
+        127,
+        204,
+        153
+      ],
+      "hex": "#7fcc99",
+      "category": "nervous",
+      "file": "surfaces/EMAPA17268_glossopharyngeal_IX_nerve.stl",
+      "filename": "EMAPA17268_glossopharyngeal_IX_nerve.stl",
+      "sizeBytes": 93459,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_49_61",
+      "index": 49,
+      "emapaId": "EMAPA:17576",
+      "name": "trigeminal V nerve",
+      "color": [
+        255,
+        51,
+        178
+      ],
+      "hex": "#ff33b2",
+      "category": "nervous",
+      "file": "surfaces/EMAPA17576_trigeminal_V_nerve.stl",
+      "filename": "EMAPA17576_trigeminal_V_nerve.stl",
+      "sizeBytes": 308224,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_50_76",
+      "index": 50,
+      "emapaId": "EMAPA:17801",
+      "name": "vestibulocochlear VIII nerve",
+      "color": [
+        255,
+        255,
+        178
+      ],
+      "hex": "#ffffb2",
+      "category": "nervous",
+      "file": "surfaces/EMAPA17801_vestibulocochlear_VIII_nerve.stl",
+      "filename": "EMAPA17801_vestibulocochlear_VIII_nerve.stl",
+      "sizeBytes": 121785,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_51_62",
+      "index": 51,
+      "emapaId": "EMAPA:17577",
+      "name": "spinal cord",
+      "color": [
+        51,
+        51,
+        76
+      ],
+      "hex": "#33334c",
+      "category": "nervous",
+      "file": "surfaces/EMAPA17577_spinal_cord.stl",
+      "filename": "EMAPA17577_spinal_cord.stl",
+      "sizeBytes": 3811703,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_52_8",
+      "index": 52,
+      "emapaId": "EMAPA:16668",
+      "name": "dorsal root ganglion",
+      "color": [
+        204,
+        153,
+        76
+      ],
+      "hex": "#cc994c",
+      "category": "nervous",
+      "file": "surfaces/EMAPA16668_dorsal_root_ganglion.stl",
+      "filename": "EMAPA16668_dorsal_root_ganglion.stl",
+      "sizeBytes": 2024300,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_53_1",
+      "index": 53,
+      "emapaId": "EMAPA:16194",
+      "name": "inner ear",
+      "color": [
+        178,
+        153,
+        25
+      ],
+      "hex": "#b29919",
+      "category": "nervous",
+      "file": "surfaces/EMAPA16194_inner_ear.stl",
+      "filename": "EMAPA16194_inner_ear.stl",
+      "sizeBytes": 249647,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_54_27",
+      "index": 54,
+      "emapaId": "EMAPA:17161",
+      "name": "cornea",
+      "color": [
+        255,
+        25,
+        51
+      ],
+      "hex": "#ff1933",
+      "category": "nervous",
+      "file": "surfaces/EMAPA17161_cornea.stl",
+      "filename": "EMAPA17161_cornea.stl",
+      "sizeBytes": 218367,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_55_32",
+      "index": 55,
+      "emapaId": "EMAPA:17302",
+      "name": "hyaloid cavity",
+      "color": [
+        76,
+        255,
+        76
+      ],
+      "hex": "#4cff4c",
+      "category": "nervous",
+      "file": "surfaces/EMAPA17302_hyaloid_cavity.stl",
+      "filename": "EMAPA17302_hyaloid_cavity.stl",
+      "sizeBytes": 263699,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_56_77",
+      "index": 56,
+      "emapaId": "EMAPA:17838",
+      "name": "lens",
+      "color": [
+        76,
+        204,
+        204
+      ],
+      "hex": "#4ccccc",
+      "category": "nervous",
+      "file": "surfaces/EMAPA17838_lens.stl",
+      "filename": "EMAPA17838_lens.stl",
+      "sizeBytes": 215659,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_57_28",
+      "index": 57,
+      "emapaId": "EMAPA:17168",
+      "name": "retina",
+      "color": [
+        76,
+        25,
+        204
+      ],
+      "hex": "#4c19cc",
+      "category": "nervous",
+      "file": "surfaces/EMAPA17168_retina.stl",
+      "filename": "EMAPA17168_retina.stl",
+      "sizeBytes": 660233,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_58_78",
+      "index": 58,
+      "emapaId": "EMAPA:17854",
+      "name": "anterior cerebral artery",
+      "color": [
+        25,
+        76,
+        76
+      ],
+      "hex": "#194c4c",
+      "category": "cardiovascular",
+      "file": "surfaces/EMAPA17854_anterior_cerebral_artery.stl",
+      "filename": "EMAPA17854_anterior_cerebral_artery.stl",
+      "sizeBytes": 222465,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_59_33",
+      "index": 59,
+      "emapaId": "EMAPA:17307",
+      "name": "basilar artery",
+      "color": [
+        76,
+        178,
+        178
+      ],
+      "hex": "#4cb2b2",
+      "category": "cardiovascular",
+      "file": "surfaces/EMAPA17307_basilar_artery.stl",
+      "filename": "EMAPA17307_basilar_artery.stl",
+      "sizeBytes": 163752,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_60_79",
+      "index": 60,
+      "emapaId": "EMAPA:17855",
+      "name": "common carotid artery",
+      "color": [
+        127,
+        255,
+        127
+      ],
+      "hex": "#7fff7f",
+      "category": "cardiovascular",
+      "file": "surfaces/EMAPA17855_common_carotid_artery.stl",
+      "filename": "EMAPA17855_common_carotid_artery.stl",
+      "sizeBytes": 172582,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_61_2",
+      "index": 61,
+      "emapaId": "EMAPA:16204",
+      "name": "dorsal aorta",
+      "color": [
+        25,
+        135,
+        25
+      ],
+      "hex": "#198719",
+      "category": "cardiovascular",
+      "file": "surfaces/EMAPA16204_dorsal_aorta.stl",
+      "filename": "EMAPA16204_dorsal_aorta.stl",
+      "sizeBytes": 883122,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_62_80",
+      "index": 62,
+      "emapaId": "EMAPA:17858",
+      "name": "ductus arteriosus",
+      "color": [
+        229,
+        102,
+        229
+      ],
+      "hex": "#e566e5",
+      "category": "other",
+      "file": "surfaces/EMAPA17858_ductus_arteriosus.stl",
+      "filename": "EMAPA17858_ductus_arteriosus.stl",
+      "sizeBytes": 60197,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_63_34",
+      "index": 63,
+      "emapaId": "EMAPA:17309",
+      "name": "iliac artery",
+      "color": [
+        229,
+        229,
+        225
+      ],
+      "hex": "#e5e5e1",
+      "category": "cardiovascular",
+      "file": "surfaces/EMAPA17309_iliac_artery.stl",
+      "filename": "EMAPA17309_iliac_artery.stl",
+      "sizeBytes": 74681,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_64_63",
+      "index": 64,
+      "emapaId": "EMAPA:17615",
+      "name": "innominate artery",
+      "color": [
+        178,
+        178,
+        102
+      ],
+      "hex": "#b2b266",
+      "category": "cardiovascular",
+      "file": "surfaces/EMAPA17615_innominate_artery.stl",
+      "filename": "EMAPA17615_innominate_artery.stl",
+      "sizeBytes": 26845,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_65_5",
+      "index": 65,
+      "emapaId": "EMAPA:16328",
+      "name": "internal carotid artery",
+      "color": [
+        255,
+        153,
+        0
+      ],
+      "hex": "#ff9900",
+      "category": "cardiovascular",
+      "file": "surfaces/EMAPA16328_internal_carotid_artery.stl",
+      "filename": "EMAPA16328_internal_carotid_artery.stl",
+      "sizeBytes": 429192,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_66_20",
+      "index": 66,
+      "emapaId": "EMAPA:17008",
+      "name": "pulmonary artery",
+      "color": [
+        51,
+        127,
+        76
+      ],
+      "hex": "#337f4c",
+      "category": "cardiovascular",
+      "file": "surfaces/EMAPA17008_pulmonary_artery.stl",
+      "filename": "EMAPA17008_pulmonary_artery.stl",
+      "sizeBytes": 51792,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_67_64",
+      "index": 67,
+      "emapaId": "EMAPA:17617",
+      "name": "subclavian artery",
+      "color": [
+        178,
+        229,
+        102
+      ],
+      "hex": "#b2e566",
+      "category": "cardiovascular",
+      "file": "surfaces/EMAPA17617_subclavian_artery.stl",
+      "filename": "EMAPA17617_subclavian_artery.stl",
+      "sizeBytes": 32173,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_68_6",
+      "index": 68,
+      "emapaId": "EMAPA:16331",
+      "name": "umbilical artery embryonic part",
+      "color": [
+        127,
+        76,
+        0
+      ],
+      "hex": "#7f4c00",
+      "category": "cardiovascular",
+      "file": "surfaces/EMAPA16331_umbilical_artery_embryonic_part.stl",
+      "filename": "EMAPA16331_umbilical_artery_embryonic_part.stl",
+      "sizeBytes": 169307,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_69_35",
+      "index": 69,
+      "emapaId": "EMAPA:17314",
+      "name": "vertebral artery",
+      "color": [
+        255,
+        102,
+        76
+      ],
+      "hex": "#ff664c",
+      "category": "cardiovascular",
+      "file": "surfaces/EMAPA17314_vertebral_artery.stl",
+      "filename": "EMAPA17314_vertebral_artery.stl",
+      "sizeBytes": 307302,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_70_0",
+      "index": 70,
+      "emapaId": "EMAPA:16105",
+      "name": "heart",
+      "color": [
+        204,
+        76,
+        204
+      ],
+      "hex": "#cc4ccc",
+      "category": "cardiovascular",
+      "file": "surfaces/EMAPA16105_heart.stl",
+      "filename": "EMAPA16105_heart.stl",
+      "sizeBytes": 2828779,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_71_81",
+      "index": 71,
+      "emapaId": "EMAPA:17874",
+      "name": "common iliac vein",
+      "color": [
+        204,
+        0,
+        0
+      ],
+      "hex": "#cc0000",
+      "category": "cardiovascular",
+      "file": "surfaces/EMAPA17874_common_iliac_vein.stl",
+      "filename": "EMAPA17874_common_iliac_vein.stl",
+      "sizeBytes": 203072,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_72_36",
+      "index": 72,
+      "emapaId": "EMAPA:17343",
+      "name": "ductus venosus",
+      "color": [
+        178,
+        204,
+        229
+      ],
+      "hex": "#b2cce5",
+      "category": "other",
+      "file": "surfaces/EMAPA17343_ductus_venosus.stl",
+      "filename": "EMAPA17343_ductus_venosus.stl",
+      "sizeBytes": 225194,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_73_82",
+      "index": 73,
+      "emapaId": "EMAPA:17876",
+      "name": "femoral vein",
+      "color": [
+        0,
+        178,
+        255
+      ],
+      "hex": "#00b2ff",
+      "category": "cardiovascular",
+      "file": "surfaces/EMAPA17876_femoral_vein.stl",
+      "filename": "EMAPA17876_femoral_vein.stl",
+      "sizeBytes": 85081,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_74_65",
+      "index": 74,
+      "emapaId": "EMAPA:17620",
+      "name": "internal jugular vein",
+      "color": [
+        0,
+        127,
+        127
+      ],
+      "hex": "#007f7f",
+      "category": "cardiovascular",
+      "file": "surfaces/EMAPA17620_internal_jugular_vein.stl",
+      "filename": "EMAPA17620_internal_jugular_vein.stl",
+      "sizeBytes": 276071,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_75_37",
+      "index": 75,
+      "emapaId": "EMAPA:17349",
+      "name": "portal vein",
+      "color": [
+        0,
+        204,
+        127
+      ],
+      "hex": "#00cc7f",
+      "category": "cardiovascular",
+      "file": "surfaces/EMAPA17349_portal_vein.stl",
+      "filename": "EMAPA17349_portal_vein.stl",
+      "sizeBytes": 118258,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_76_66",
+      "index": 76,
+      "emapaId": "EMAPA:17621",
+      "name": "subclavian vein",
+      "color": [
+        127,
+        0,
+        127
+      ],
+      "hex": "#7f007f",
+      "category": "cardiovascular",
+      "file": "surfaces/EMAPA17621_subclavian_vein.stl",
+      "filename": "EMAPA17621_subclavian_vein.stl",
+      "sizeBytes": 18014,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_77_3",
+      "index": 77,
+      "emapaId": "EMAPA:16243",
+      "name": "umbilical vein embryonic part",
+      "color": [
+        102,
+        76,
+        204
+      ],
+      "hex": "#664ccc",
+      "category": "cardiovascular",
+      "file": "surfaces/EMAPA16243_umbilical_vein_embryonic_part.stl",
+      "filename": "EMAPA16243_umbilical_vein_embryonic_part.stl",
+      "sizeBytes": 87971,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_78_29",
+      "index": 78,
+      "emapaId": "EMAPA:18852",
+      "name": "duodenum",
+      "color": [
+        105,
+        105,
+        105
+      ],
+      "hex": "#696969",
+      "category": "visceral",
+      "file": "surfaces/EMAPA17178_foregut_duodenum.stl",
+      "filename": "EMAPA17178_foregut_duodenum.stl",
+      "sizeBytes": 377995,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_79_12",
+      "index": 79,
+      "emapaId": "EMAPA:16833",
+      "name": "esophagus",
+      "color": [
+        76,
+        178,
+        153
+      ],
+      "hex": "#4cb299",
+      "category": "visceral",
+      "file": "surfaces/EMAPA16833_esophagus.stl",
+      "filename": "EMAPA16833_esophagus.stl",
+      "sizeBytes": 341022,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_80_38",
+      "index": 80,
+      "emapaId": "EMAPA:17351",
+      "name": "hyoid pre-cartilage condensation",
+      "color": [
+        139,
+        69,
+        19
+      ],
+      "hex": "#8b4513",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA17351_hyoid_pre_cartilage_condensation.stl",
+      "filename": "EMAPA17351_hyoid_pre_cartilage_condensation.stl",
+      "sizeBytes": 139708,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_81_22",
+      "index": 81,
+      "emapaId": "EMAPA:17021",
+      "name": "stomach",
+      "color": [
+        76,
+        178,
+        178
+      ],
+      "hex": "#4cb2b2",
+      "category": "visceral",
+      "file": "surfaces/EMAPA17021_stomach.stl",
+      "filename": "EMAPA17021_stomach.stl",
+      "sizeBytes": 1766958,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_82_67",
+      "index": 82,
+      "emapaId": "EMAPA:17635",
+      "name": "Meckel's cartilage",
+      "color": [
+        127,
+        255,
+        127
+      ],
+      "hex": "#7fff7f",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA17635_Meckel_s_cartilage.stl",
+      "filename": "EMAPA17635_Meckel_s_cartilage.stl",
+      "sizeBytes": 356862,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_83_13",
+      "index": 83,
+      "emapaId": "EMAPA:16846",
+      "name": "liver",
+      "color": [
+        25,
+        135,
+        25
+      ],
+      "hex": "#198719",
+      "category": "visceral",
+      "file": "surfaces/EMAPA16846_liver.stl",
+      "filename": "EMAPA16846_liver.stl",
+      "sizeBytes": 3821381,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_84_39",
+      "index": 84,
+      "emapaId": "EMAPA:17373",
+      "name": "metanephros",
+      "color": [
+        229,
+        102,
+        229
+      ],
+      "hex": "#e566e5",
+      "category": "visceral",
+      "file": "surfaces/EMAPA17373_metanephros.stl",
+      "filename": "EMAPA17373_metanephros.stl",
+      "sizeBytes": 748029,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_85_40",
+      "index": 85,
+      "emapaId": "EMAPA:17379",
+      "name": "urogenital sinus",
+      "color": [
+        229,
+        229,
+        225
+      ],
+      "hex": "#e5e5e1",
+      "category": "other",
+      "file": "surfaces/EMAPA17379_urogenital_sinus.stl",
+      "filename": "EMAPA17379_urogenital_sinus.stl",
+      "sizeBytes": 245006,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_86_9",
+      "index": 86,
+      "emapaId": "EMAPA:16728",
+      "name": "lung",
+      "color": [
+        178,
+        178,
+        102
+      ],
+      "hex": "#b2b266",
+      "category": "visceral",
+      "file": "surfaces/EMAPA16728_lung.stl",
+      "filename": "EMAPA16728_lung.stl",
+      "sizeBytes": 2133584,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_87_94",
+      "index": 87,
+      "emapaId": "EMAPA:32696",
+      "name": "lobar bronchus",
+      "color": [
+        255,
+        153,
+        0
+      ],
+      "hex": "#ff9900",
+      "category": "visceral",
+      "file": "surfaces/EMAPA32696_lobar_bronchus.stl",
+      "filename": "EMAPA32696_lobar_bronchus.stl",
+      "sizeBytes": 136570,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_88_14",
+      "index": 88,
+      "emapaId": "EMAPA:16853",
+      "name": "trachea",
+      "color": [
+        51,
+        127,
+        76
+      ],
+      "hex": "#337f4c",
+      "category": "visceral",
+      "file": "surfaces/EMAPA16853_trachea.stl",
+      "filename": "EMAPA16853_trachea.stl",
+      "sizeBytes": 123543,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_89_91",
+      "index": 89,
+      "emapaId": "EMAPA:19335",
+      "name": "C1 vertebral cartilage condensation",
+      "color": [
+        229,
+        229,
+        225
+      ],
+      "hex": "#e5e5e1",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA19335_C1_vertebral_cartilage_condensation.stl",
+      "filename": "EMAPA19335_C1_vertebral_cartilage_condensation.stl",
+      "sizeBytes": 303939,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_90_92",
+      "index": 90,
+      "emapaId": "EMAPA:19336",
+      "name": "C2 vertebral cartilage condensation",
+      "color": [
+        178,
+        178,
+        102
+      ],
+      "hex": "#b2b266",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA19336_C2_vertebral_cartilage_condensation.stl",
+      "filename": "EMAPA19336_C2_vertebral_cartilage_condensation.stl",
+      "sizeBytes": 242720,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_91_69",
+      "index": 91,
+      "emapaId": "EMAPA:17682",
+      "name": "temporal bone",
+      "color": [
+        178,
+        229,
+        102
+      ],
+      "hex": "#b2e566",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA17682_temporal_bone.stl",
+      "filename": "EMAPA17682_temporal_bone.stl",
+      "sizeBytes": 2298265,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_92_83",
+      "index": 92,
+      "emapaId": "EMAPA:18026",
+      "name": "clavicle pre-cartilage condensation",
+      "color": [
+        127,
+        76,
+        0
+      ],
+      "hex": "#7f4c00",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA18026_clavicle_pre_cartilage_condensation.stl",
+      "filename": "EMAPA18026_clavicle_pre_cartilage_condensation.stl",
+      "sizeBytes": 259489,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_93_84",
+      "index": 93,
+      "emapaId": "EMAPA:18027",
+      "name": "scapula pre-cartilage condensation",
+      "color": [
+        255,
+        102,
+        76
+      ],
+      "hex": "#ff664c",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA18027_scapula_pre_cartilage_condensation.stl",
+      "filename": "EMAPA18027_scapula_pre_cartilage_condensation.stl",
+      "sizeBytes": 1024090,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_94_85",
+      "index": 94,
+      "emapaId": "EMAPA:18028",
+      "name": "pelvic girdle skeleton",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA18028_pelvic_girdle_skeleton.stl",
+      "filename": "EMAPA18028_pelvic_girdle_skeleton.stl",
+      "sizeBytes": 357410,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_95_88",
+      "index": 95,
+      "emapaId": "EMAPA:18416",
+      "name": "inferior vena cava",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "category": "cardiovascular",
+      "file": "surfaces/EMAPA18416_inferior_vena_cava.stl",
+      "filename": "EMAPA18416_inferior_vena_cava.stl",
+      "sizeBytes": 454782,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_96_89",
+      "index": 96,
+      "emapaId": "EMAPA:18417",
+      "name": "superior vena cava",
+      "color": [
+        51,
+        178,
+        51
+      ],
+      "hex": "#33b233",
+      "category": "cardiovascular",
+      "file": "surfaces/EMAPA18417_superior_vena_cava.stl",
+      "filename": "EMAPA18417_superior_vena_cava.stl",
+      "sizeBytes": 505994,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_97_90",
+      "index": 97,
+      "emapaId": "EMAPA:18438",
+      "name": "cervical ganglion",
+      "color": [
+        76,
+        229,
+        76
+      ],
+      "hex": "#4ce54c",
+      "category": "nervous",
+      "file": "surfaces/EMAPA18438_cervical_ganglion.stl",
+      "filename": "EMAPA18438_cervical_ganglion.stl",
+      "sizeBytes": 147441,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_98_30",
+      "index": 98,
+      "emapaId": "EMAPA:17185",
+      "name": "tongue",
+      "color": [
+        51,
+        178,
+        178
+      ],
+      "hex": "#33b2b2",
+      "category": "muscular",
+      "file": "surfaces/EMAPA17185_tongue.stl",
+      "filename": "EMAPA17185_tongue.stl",
+      "sizeBytes": 1600366,
+      "isOuterShell": false
+    },
+    {
+      "id": "mesh_16",
+      "index": 1016,
+      "emapaId": "EMAPA:16900",
+      "name": "3rd ventricle",
+      "color": [
+        45,
+        212,
+        191
+      ],
+      "hex": "#2dd4bf",
+      "category": "nervous",
+      "file": "surfaces/EMAPA16900_3rd_ventricle.stl",
+      "filename": "EMAPA16900_3rd_ventricle.stl",
+      "sizeBytes": 1121965,
+      "isOuterShell": false
+    },
+    {
+      "id": "mesh_17",
+      "index": 1017,
+      "emapaId": "EMAPA:16914",
+      "name": "lateral ventricle",
+      "color": [
+        249,
+        115,
+        22
+      ],
+      "hex": "#f97316",
+      "category": "nervous",
+      "file": "surfaces/EMAPA16914_lateral_ventricle.stl",
+      "filename": "EMAPA16914_lateral_ventricle.stl",
+      "sizeBytes": 2630032,
+      "isOuterShell": false
+    },
+    {
+      "id": "mesh_18",
+      "index": 1018,
+      "emapaId": "EMAPA:16917",
+      "name": "4th ventricle",
+      "color": [
+        129,
+        140,
+        248
+      ],
+      "hex": "#818cf8",
+      "category": "nervous",
+      "file": "surfaces/EMAPA16917_4th_ventricle.stl",
+      "filename": "EMAPA16917_4th_ventricle.stl",
+      "sizeBytes": 2335596,
+      "isOuterShell": false
+    }
+  ],
+  "meshCount": 98,
+  "nifti": {
+    "reference": {
+      "file": "TS21_EMA146_reference.nii",
+      "sizeBytes": 5405752
+    },
+    "anatomy": {
+      "file": "TS21_EMA146_anatomy.nii",
+      "sizeBytes": 5405752
+    },
+    "others": []
+  },
+  "availableNifti": [
+    {
+      "name": "TS21_EMA146_anatomy.nii",
+      "sizeBytes": 5405752,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/c32c76cd-2a92-424a-81de-6769ebadb4c8/content"
+    },
+    {
+      "name": "TS21_EMA146_reference.nii",
+      "sizeBytes": 5405752,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/38a9b0a8-da36-40d4-804d-25a7d99f32aa/content"
+    }
+  ],
+  "texts": {
+    "modelInfo": "Theiler Stage: TS21\nEMAP Code: EMA146\nOptical Projection Tomography: no\nAnatomical Delineation: Full 3D\nSource: Data provided by <a href='mailto:ruffins@usc.edu'>S.Ruffins</a> (Caltech)\nNotes: MRI (11.7 Tesla, 4 micron) was used to generate these models\nHistological Section: n/a\n3D Voxel Size X,Y,Z: 40.00,40.00,40.00 \u03bcm\nEmbryo Preparation: 4% PFA\nStrain: C57BL6\nHistological Stain: n/a\nSection Imaging: no\nEmbedding Media: Fomblin\nObjective Lens: n/a\n2D Pixel Size X,Y: n/a\nModel: embryo",
+    "citation": "When citing the EMAP project, or the resources developed as part of EMAP, please use the following text:\n\n    EMAP eMouse Atlas Project (http://www.emouseatlas.org).\n\nand refer to this publication:\n\n    Richardson L, Venkataraman S, Stevenson P, Yang Y, Moss J, Graham L, Burton N, Hill B, Rao J, Baldock RA, Armit C. (2014) , EMAGE mouse embryo spatial gene expression database: (2014 update) Nucleic Acids Res. 42(1):D835-44. doi: 10.1093/nar/gkt1155\n\nWhen acknowledging the use of data located in the EMAP online resources, please refer to its ID where possible (e.g expressed as EMA:#, where # is the numerical identifier for the EMA anatomy model, and the date (month/year) when the data was retrieved.\n\nWhen citing the EMA27 (TS14) 3D model please refer to:\n\nR M Brune, J B L Bard, C Dubreuil, E Guest, W Hill, M Kaufman, M Stark, D Davidson, and R A Baldock, A Three-Dimensional Model of the Mouse at Embryonic Day 9, Developmental Biology 216(2) (1999) pp457-68.",
+    "readme": "Notes about the eMouseAtlas 3D models\n29/08/2017\n\nThe Edinburgh Mouse Atlas project has created a series of 3D reconstructions of the\nmouse embryo either from serial histological sections or from a 3D imaging technique\nsuch as Optical Projection Tomography (OPT), micro-MRI or micro-CT. Some of these\nimages have been segmented to delineate anatomy and have been used within the\ngene-expression database as target models for mapping expression data. Each model\nhas a unique EMA identifier and has been stage-matched to the Theiler embryo staging\nsystem. The detail of the reconstruction, voxel dimensions etc are in the model_info.txt\nfile.\n\nThe image data is provided in two formats. The original Woolz image format (.wlz) and its\nconversion ot NIfTI (.nii). The reference image is the original grey-level 3D model and\nthe anatomy images are the delineated anatomy configured as an index image. The mapping\nof image index value to anatomical component is provided in the *_anatomy.txt file.\n\nThe Woolz files can be viewed using the Woolz image processing libraries and \napplications that are found at the ma-tech GitHub repository.\nThe NIfTI images and the anatomy.txt file can be conveniently read into the ITK-Snap\nimage viewer and segmentation tool.\n\nThese models are all visible at the emouseatlas.org website using the model viewer. Where 3D surfaces for the 3D anatomical components are available we have provided these as .stl files in the Surfaces.zip archive.\n\nREADME.txt - this file\ncitation.txt - how to cite use of this image\nembryo_notes.pdf - if present notes on the anatomy delineation decisions\nthumb.jpg - a thumbnail image to display on the web-page\nmodel_info.txt - information about the specific model image\nSurfaces.zip - if present a set of .stl surfaces of the delineated anatomy\nTS_EMA_anatomy.nii - if present NIfTI format indexed image for the delineated anatomy\nTS_EMA_anatomy.txt - if present materials description file for the indexed image\nTS_EMA_anatomy.wlz - if present woolz indexed image for the delineated anatomy\nTS_EMA_reference.nii - NIfTI format image of the grey-level reference image\nTS_EMA_reference.wlz - woolz format image of the grey-level reference image",
+    "url": "http://www.emouseatlas.org/eAtlasViewer_ema/application/ema/anatomy/EMA146.php"
+  },
+  "thumbnail": "thumb.jpg",
+  "images": [
+    "thumb.jpg"
+  ],
+  "pdfs": [],
+  "allBitstreams": [
+    {
+      "name": "citation.txt",
+      "sizeBytes": 970,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/00cf2de6-3d6d-4106-a61f-d0405e064721/content"
+    },
+    {
+      "name": "model_info.txt",
+      "sizeBytes": 491,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/e774a271-e382-4b39-9daf-4faeddd689a0/content"
+    },
+    {
+      "name": "README.txt",
+      "sizeBytes": 2203,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/16888946-c48a-4890-b908-fd0839cb5fc8/content"
+    },
+    {
+      "name": "Surfaces.zip",
+      "sizeBytes": 14493403,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/50169f49-626b-4ff2-827f-2eac9274e070/content"
+    },
+    {
+      "name": "thumb.jpg",
+      "sizeBytes": 11786,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/27107eed-2d4b-4f88-85b6-a9ded63a07d8/content"
+    },
+    {
+      "name": "TS21_EMA146_anatomy.nii",
+      "sizeBytes": 5405752,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/c32c76cd-2a92-424a-81de-6769ebadb4c8/content"
+    },
+    {
+      "name": "TS21_EMA146_anatomy.txt",
+      "sizeBytes": 7274,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/28b6103b-a247-4f60-a182-41bf8bb1fdf4/content"
+    },
+    {
+      "name": "TS21_EMA146_anatomy.wlz",
+      "sizeBytes": 5416971,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/e275f205-830e-4fb5-b399-d277d24fd462/content"
+    },
+    {
+      "name": "TS21_EMA146_reference.nii",
+      "sizeBytes": 5405752,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/38a9b0a8-da36-40d4-804d-25a7d99f32aa/content"
+    },
+    {
+      "name": "TS21_EMA146_reference.wlz",
+      "sizeBytes": 5409673,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/75e7b0e9-d6b3-46c0-b7d5-732e5b39a0a8/content"
+    },
+    {
+      "name": "url.txt",
+      "sizeBytes": 79,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/3f0d9062-d6cc-491d-846e-bf71f51a77b8/content"
+    }
+  ],
+  "skippedFiles": [
+    {
+      "name": "TS21_EMA146_anatomy.wlz",
+      "sizeBytes": 5416971,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/e275f205-830e-4fb5-b399-d277d24fd462/content"
+    },
+    {
+      "name": "TS21_EMA146_reference.wlz",
+      "sizeBytes": 5409673,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/75e7b0e9-d6b3-46c0-b7d5-732e5b39a0a8/content"
+    }
+  ]
+}

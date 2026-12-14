@@ -1,0 +1,41 @@
+################################################
+# ITK-SnAP Label Description File
+# File format: 
+# IDX   -R-  -G-  -B-  -A--  VIS MSH  LABEL
+# Fields: 
+#    IDX:   Zero-based index 
+#    -R-:   Red color component (0..255)
+#    -G-:   Green color component (0..255)
+#    -B-:   Blue color component (0..255)
+#    -A-:   Label transparency (0.00 .. 1.00)
+#    VIS:   Label visibility (0 or 1)
+#    IDX:   Label mesh visibility (0 or 1)
+#  LABEL:   Label description 
+################################################
+      0    0    0    0 0.0      0 0 "Clear Label"
+      1  255    0    0 1.0      1 1 "EMAPA:16342 common atrial chamber"
+      2  139   69   19 1.0      1 1 "EMAPA:32743 blood vessel"
+      3  127    0  127 1.0      1 1 "EMAPA:16204 dorsal aorta"
+      4  102   76  204 1.0      1 1 "EMAPA:16096 surface ectoderm"
+      5    0    0  255 1.0      1 1 "EMAPA:16039 embryo"
+      6  178  204  229 1.0      1 1 "EMAPA:32846 ganglion"
+      7    0  178  255 1.0      1 1 "EMAPA:32928 gut epithelium"
+      8    0  127  127 1.0      1 1 "EMAPA:32908 gut lumen"
+      9    0  255  255 1.0      1 1 "EMAPA:16105 heart"
+     10  255    0  255 1.0      1 1 "EMAPA:16088 intraembryonic coelom"
+     11  128    0    0 1.0      1 1 "EMAPA:16799 lens pit"
+     12  204   76  204 1.0      1 1 "EMAPA:16846 liver"
+     13    0  128    0 1.0      1 1 "EMAPA:16744 mesonephros"
+     14  128    0  128 1.0      1 1 "EMAPA:17263 central nervous system nerve"
+     15  255   51  178 1.0      1 1 "EMAPA:16191 notochord"
+     16    0    0  128 1.0      1 1 "EMAPA:16801 nasal epithelium"
+     17  165   42   42 1.0      1 1 "EMAPA:16998 rest of otocyst mesenchyme"
+     18  204  153   76 1.0      1 1 "EMAPA:16669 otocyst"
+     19  124  252    0 1.0      1 1 "EMAPA:16131 pericardial component"
+     20   51  178  178 1.0      1 1 "EMAPA:16132 pericardial cavity"
+     21  127  255  127 1.0      1 1 "EMAPA:16706 pharynx"
+     22   75    0  130 1.0      1 1 "EMAPA:25037 Rathke's pouch lumen"
+     23  221  160  221 1.0      1 1 "EMAPA:25036 Rathke's pouch wall"
+     24  222  184  135 1.0      1 1 "EMAPA:16184 trunk somite"
+     25  220   20   60 1.0      1 1 "EMAPA:16164 neural tube"
+     26   76  204  204 1.0      1 1 "EMAPA:16167 neural lumen"

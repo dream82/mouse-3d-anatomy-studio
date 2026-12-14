@@ -1,0 +1,1965 @@
+{
+  "uuid": "431e48dd-d970-47e0-ac82-ea799dc90bf3",
+  "loadedAt": "2026-12-12T14:06:02Z",
+  "item": {
+    "uuid": "431e48dd-d970-47e0-ac82-ea799dc90bf3",
+    "title": "3D mouse forelimb model: EMA108, Stage TS23, Age E14.5",
+    "emaId": "EMA108",
+    "theilerStage": "TS23",
+    "theilerNum": 23,
+    "age": "E14.5",
+    "specimenType": "Limb",
+    "collectionKey": "late",
+    "collectionLabel": "Late Gestation (E13.5\u2013E18.5)",
+    "category": "3D Models",
+    "handle": "10283/2846",
+    "handleUrl": "https://hdl.handle.net/10283/2846",
+    "doi": "https://doi.org/10.7488/ds/2159",
+    "datashareUrl": "https://datashare.ed.ac.uk/items/431e48dd-d970-47e0-ac82-ea799dc90bf3",
+    "citation": "Delaurier, April; Mohun, Tim; Logan, Malcolm; Armit, Chris; Burton, Nick; Hill, Bill; Davidson, Duncan; Baldock, Richard. (2017). 3D mouse forelimb model: EMA108, Stage TS23, Age E14.5, [3D image data]. University of Edinburgh. College of Medicine and Veterinary Medicine. https://doi.org/10.7488/ds/2159.",
+    "abstract": "The eMouseAtlas team have generated a series of 3D images to capture mouse embryo development and to use as a spatial framework for gene-expression and other spatially organised data. The resource is published and available on the Web at http://www.emouseatlas.org/emap/ema/.",
+    "tableOfContents": "citation.txt - how to cite use of this image\n    embryo_notes.pdf - if present notes on the anatomy segmentation\n    model_info.txt - if present the embryo text description that appears at the top of the printed atlas page\n    thumb.jpg - thumbnail image for the embryo\n    README.txt - information on the 3D models\n    Surfaces.zip - if present a zip archive of stl surfaces of the painted anatomy\n    [filename]_anatomy.nii - if present a NIfTI format index image of anatomy domains\n    [filename]_anatomy.txt - if present a text file defining the index terms and colours\n    [filename]_anatomy.wlz - if present a woolz format file of the anatomy index image\n    [filename]_reference.nii - NIfTI format grey-level image of the model\n    [filename]_reference.wlz - woolz format grey-level image of the model\n    url.txt - text file providing the URL for the image on the emouseatlas.org web resource.",
+    "subjects": [
+      "OPT",
+      "3D Anatomy",
+      "Late-Gestation",
+      "Mouse Atlas"
+    ],
+    "creators": [
+      "Delaurier, April",
+      "Mohun, Tim",
+      "Logan, Malcolm",
+      "Armit, Chris",
+      "Burton, Nick",
+      "Hill, Bill",
+      "Davidson, Duncan",
+      "Baldock, Richard"
+    ],
+    "rights": "Creative Commons Attribution 4.0 International Public License",
+    "thumbnailApiUrl": "https://datashare.ed.ac.uk/server/api/core/items/431e48dd-d970-47e0-ac82-ea799dc90bf3/thumbnail",
+    "featured": true
+  },
+  "domains": [
+    {
+      "index": 1,
+      "emapaId": "EMAPA:17412",
+      "name": "forelimb",
+      "rawLabel": "EMAPA:17412 forelimb",
+      "color": [
+        255,
+        0,
+        0
+      ],
+      "hex": "#ff0000",
+      "alpha": 1.0,
+      "category": "outer_shell"
+    },
+    {
+      "index": 2,
+      "emapaId": "EMAPA:36169",
+      "name": "capitate",
+      "rawLabel": "EMAPA:36169 capitate",
+      "color": [
+        229,
+        102,
+        229
+      ],
+      "hex": "#e566e5",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 3,
+      "emapaId": "EMAPA:36170",
+      "name": "centrale",
+      "rawLabel": "EMAPA:36170 centrale",
+      "color": [
+        229,
+        229,
+        225
+      ],
+      "hex": "#e5e5e1",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 4,
+      "emapaId": "EMAPA:36171",
+      "name": "falciform",
+      "rawLabel": "EMAPA:36171 falciform",
+      "color": [
+        178,
+        178,
+        102
+      ],
+      "hex": "#b2b266",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 5,
+      "emapaId": "EMAPA:36172",
+      "name": "hamate",
+      "rawLabel": "EMAPA:36172 hamate",
+      "color": [
+        255,
+        153,
+        0
+      ],
+      "hex": "#ff9900",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 6,
+      "emapaId": "EMAPA:36158",
+      "name": "metacarpal bone",
+      "rawLabel": "EMAPA:36158 metacarpal bone",
+      "color": [
+        51,
+        127,
+        76
+      ],
+      "hex": "#337f4c",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 7,
+      "emapaId": "EMAPA:35933",
+      "name": "forelimb bone",
+      "rawLabel": "EMAPA:35933 forelimb bone",
+      "color": [
+        178,
+        229,
+        102
+      ],
+      "hex": "#b2e566",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 8,
+      "emapaId": "EMAPA:36166",
+      "name": "scapholunate",
+      "rawLabel": "EMAPA:36166 scapholunate",
+      "color": [
+        127,
+        76,
+        0
+      ],
+      "hex": "#7f4c00",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 9,
+      "emapaId": "EMAPA:36173",
+      "name": "trapezium",
+      "rawLabel": "EMAPA:36173 trapezium",
+      "color": [
+        255,
+        102,
+        76
+      ],
+      "hex": "#ff664c",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 10,
+      "emapaId": "EMAPA:36174",
+      "name": "trapezoid",
+      "rawLabel": "EMAPA:36174 trapezoid",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 11,
+      "emapaId": "EMAPA:36167",
+      "name": "triquetrum",
+      "rawLabel": "EMAPA:36167 triquetrum",
+      "color": [
+        178,
+        204,
+        229
+      ],
+      "hex": "#b2cce5",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 12,
+      "emapaId": "EMAPA:36212",
+      "name": "abductor digiti quinti of hand",
+      "rawLabel": "EMAPA:36212 abductor digiti quinti of hand",
+      "color": [
+        0,
+        178,
+        255
+      ],
+      "hex": "#00b2ff",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 13,
+      "emapaId": "EMAPA:36209",
+      "name": "abductor pollucis",
+      "rawLabel": "EMAPA:36209 abductor pollucis",
+      "color": [
+        0,
+        127,
+        127
+      ],
+      "hex": "#007f7f",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 14,
+      "emapaId": "EMAPA:36213",
+      "name": "adductor pollicis",
+      "rawLabel": "EMAPA:36213 adductor pollicis",
+      "color": [
+        0,
+        204,
+        127
+      ],
+      "hex": "#00cc7f",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 15,
+      "emapaId": "EMAPA:36214",
+      "name": "flexor digiti primi brevis of hand",
+      "rawLabel": "EMAPA:36214 flexor digiti primi brevis of hand",
+      "color": [
+        127,
+        0,
+        127
+      ],
+      "hex": "#7f007f",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 16,
+      "emapaId": "EMAPA:36215",
+      "name": "flexor digiti quinti brevis",
+      "rawLabel": "EMAPA:36215 flexor digiti quinti brevis",
+      "color": [
+        102,
+        76,
+        204
+      ],
+      "hex": "#664ccc",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 17,
+      "emapaId": "EMAPA:36216",
+      "name": "interosseus muscle of hand",
+      "rawLabel": "EMAPA:36216 interosseus muscle of hand",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 18,
+      "emapaId": "EMAPA:36217",
+      "name": "lumbrical muscle of hand",
+      "rawLabel": "EMAPA:36217 lumbrical muscle of hand",
+      "color": [
+        51,
+        178,
+        51
+      ],
+      "hex": "#33b233",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 19,
+      "emapaId": "EMAPA:36218",
+      "name": "opponens digiti quinti",
+      "rawLabel": "EMAPA:36218 opponens digiti quinti",
+      "color": [
+        204,
+        76,
+        204
+      ],
+      "hex": "#cc4ccc",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 20,
+      "emapaId": "EMAPA:36202",
+      "name": "flexor digitorum superficialis",
+      "rawLabel": "EMAPA:36202 flexor digitorum superficialis",
+      "color": [
+        178,
+        153,
+        25
+      ],
+      "hex": "#b29919",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 21,
+      "emapaId": "EMAPA:19103",
+      "name": "radius",
+      "rawLabel": "EMAPA:19103 radius",
+      "color": [
+        255,
+        25,
+        51
+      ],
+      "hex": "#ff1933",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 22,
+      "emapaId": "EMAPA:19104",
+      "name": "ulna",
+      "rawLabel": "EMAPA:19104 ulna",
+      "color": [
+        76,
+        255,
+        76
+      ],
+      "hex": "#4cff4c",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 23,
+      "emapaId": "EMAPA:36188",
+      "name": "extensor carpi radialis brevis",
+      "rawLabel": "EMAPA:36188 extensor carpi radialis brevis",
+      "color": [
+        76,
+        204,
+        204
+      ],
+      "hex": "#4ccccc",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 24,
+      "emapaId": "EMAPA:36190",
+      "name": "extensor carpi ulnaris",
+      "rawLabel": "EMAPA:36190 extensor carpi ulnaris",
+      "color": [
+        76,
+        25,
+        204
+      ],
+      "hex": "#4c19cc",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 25,
+      "emapaId": "EMAPA:36191",
+      "name": "extensor digitorum communis",
+      "rawLabel": "EMAPA:36191 extensor digitorum communis",
+      "color": [
+        127,
+        204,
+        153
+      ],
+      "hex": "#7fcc99",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 26,
+      "emapaId": "EMAPA:36192",
+      "name": "extensor digitorum lateralis",
+      "rawLabel": "EMAPA:36192 extensor digitorum lateralis",
+      "color": [
+        255,
+        51,
+        178
+      ],
+      "hex": "#ff33b2",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 27,
+      "emapaId": "EMAPA:36193",
+      "name": "extensor indicis proprius",
+      "rawLabel": "EMAPA:36193 extensor indicis proprius",
+      "color": [
+        255,
+        255,
+        178
+      ],
+      "hex": "#ffffb2",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 28,
+      "emapaId": "EMAPA:36194",
+      "name": "extensor pollicis",
+      "rawLabel": "EMAPA:36194 extensor pollicis",
+      "color": [
+        51,
+        51,
+        76
+      ],
+      "hex": "#33334c",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 29,
+      "emapaId": "EMAPA:36197",
+      "name": "flexor carpi radialis",
+      "rawLabel": "EMAPA:36197 flexor carpi radialis",
+      "color": [
+        204,
+        153,
+        76
+      ],
+      "hex": "#cc994c",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 30,
+      "emapaId": "EMAPA:36198",
+      "name": "flexor carpi ulnaris",
+      "rawLabel": "EMAPA:36198 flexor carpi ulnaris",
+      "color": [
+        76,
+        229,
+        76
+      ],
+      "hex": "#4ce54c",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 31,
+      "emapaId": "EMAPA:36199",
+      "name": "humeral head of flexor digitorum profundus",
+      "rawLabel": "EMAPA:36199 humeral head of flexor digitorum profundus",
+      "color": [
+        76,
+        178,
+        153
+      ],
+      "hex": "#4cb299",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 32,
+      "emapaId": "EMAPA:36200",
+      "name": "radial head of flexor digitorum profundus",
+      "rawLabel": "EMAPA:36200 radial head of flexor digitorum profundus",
+      "color": [
+        51,
+        178,
+        178
+      ],
+      "hex": "#33b2b2",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 33,
+      "emapaId": "EMAPA:19319",
+      "name": "flexor digitorum profundus",
+      "rawLabel": "EMAPA:19319 flexor digitorum profundus",
+      "color": [
+        25,
+        76,
+        76
+      ],
+      "hex": "#194c4c",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 34,
+      "emapaId": "EMAPA:36201",
+      "name": "ulnar head of flexor digitorum profundus",
+      "rawLabel": "EMAPA:36201 ulnar head of flexor digitorum profundus",
+      "color": [
+        76,
+        178,
+        178
+      ],
+      "hex": "#4cb2b2",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 35,
+      "emapaId": "EMAPA:36203",
+      "name": "flexor digitorum superficialis 1",
+      "rawLabel": "EMAPA:36203 flexor digitorum superficialis 1",
+      "color": [
+        127,
+        255,
+        127
+      ],
+      "hex": "#7fff7f",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 36,
+      "emapaId": "EMAPA:36204",
+      "name": "flexor digitorum superficialis 2",
+      "rawLabel": "EMAPA:36204 flexor digitorum superficialis 2",
+      "color": [
+        25,
+        135,
+        25
+      ],
+      "hex": "#198719",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 37,
+      "emapaId": "EMAPA:36205",
+      "name": "palmaris longus",
+      "rawLabel": "EMAPA:36205 palmaris longus",
+      "color": [
+        178,
+        178,
+        102
+      ],
+      "hex": "#b2b266",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 38,
+      "emapaId": "EMAPA:36206",
+      "name": "pronator quadratus",
+      "rawLabel": "EMAPA:36206 pronator quadratus",
+      "color": [
+        255,
+        153,
+        0
+      ],
+      "hex": "#ff9900",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 39,
+      "emapaId": "EMAPA:36207",
+      "name": "pronator teres",
+      "rawLabel": "EMAPA:36207 pronator teres",
+      "color": [
+        51,
+        127,
+        76
+      ],
+      "hex": "#337f4c",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 40,
+      "emapaId": "EMAPA:36208",
+      "name": "supinator",
+      "rawLabel": "EMAPA:36208 supinator",
+      "color": [
+        178,
+        229,
+        102
+      ],
+      "hex": "#b2e566",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 41,
+      "emapaId": "EMAPA:18722",
+      "name": "scapula",
+      "rawLabel": "EMAPA:18722 scapula",
+      "color": [
+        127,
+        76,
+        0
+      ],
+      "hex": "#7f4c00",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 42,
+      "emapaId": "EMAPA:18526",
+      "name": "infraspinatus",
+      "rawLabel": "EMAPA:18526 infraspinatus",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 43,
+      "emapaId": "EMAPA:18178",
+      "name": "latissimus dorsi",
+      "rawLabel": "EMAPA:18178 latissimus dorsi",
+      "color": [
+        204,
+        0,
+        0
+      ],
+      "hex": "#cc0000",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 44,
+      "emapaId": "EMAPA:36163",
+      "name": "pars scapularis of deltoid",
+      "rawLabel": "EMAPA:36163 pars scapularis of deltoid",
+      "color": [
+        178,
+        204,
+        229
+      ],
+      "hex": "#b2cce5",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 45,
+      "emapaId": "EMAPA:18181",
+      "name": "subscapularis",
+      "rawLabel": "EMAPA:18181 subscapularis",
+      "color": [
+        0,
+        178,
+        255
+      ],
+      "hex": "#00b2ff",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 46,
+      "emapaId": "EMAPA:18182",
+      "name": "supraspinatus",
+      "rawLabel": "EMAPA:18182 supraspinatus",
+      "color": [
+        0,
+        127,
+        127
+      ],
+      "hex": "#007f7f",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 47,
+      "emapaId": "EMAPA:19110",
+      "name": "teres major",
+      "rawLabel": "EMAPA:19110 teres major",
+      "color": [
+        0,
+        204,
+        127
+      ],
+      "hex": "#00cc7f",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 48,
+      "emapaId": "EMAPA:36156",
+      "name": "teres minor",
+      "rawLabel": "EMAPA:36156 teres minor",
+      "color": [
+        127,
+        0,
+        127
+      ],
+      "hex": "#7f007f",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 49,
+      "emapaId": "EMAPA:19106",
+      "name": "humerus",
+      "rawLabel": "EMAPA:19106 humerus",
+      "color": [
+        102,
+        76,
+        204
+      ],
+      "hex": "#664ccc",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 50,
+      "emapaId": "EMAPA:36181",
+      "name": "anconeus",
+      "rawLabel": "EMAPA:36181 anconeus",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 51,
+      "emapaId": "EMAPA:25054",
+      "name": "long head of biceps brachii",
+      "rawLabel": "EMAPA:25054 long head of biceps brachii",
+      "color": [
+        51,
+        178,
+        51
+      ],
+      "hex": "#33b233",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 52,
+      "emapaId": "EMAPA:25055",
+      "name": "short head of biceps brachii",
+      "rawLabel": "EMAPA:25055 short head of biceps brachii",
+      "color": [
+        204,
+        76,
+        204
+      ],
+      "hex": "#cc4ccc",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 53,
+      "emapaId": "EMAPA:19109",
+      "name": "brachialis",
+      "rawLabel": "EMAPA:19109 brachialis",
+      "color": [
+        178,
+        153,
+        25
+      ],
+      "hex": "#b29919",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 54,
+      "emapaId": "EMAPA:36182",
+      "name": "coracobrachialis",
+      "rawLabel": "EMAPA:36182 coracobrachialis",
+      "color": [
+        255,
+        25,
+        51
+      ],
+      "hex": "#ff1933",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 55,
+      "emapaId": "EMAPA:36183",
+      "name": "tensor fasciae antebrachii",
+      "rawLabel": "EMAPA:36183 tensor fasciae antebrachii",
+      "color": [
+        76,
+        255,
+        76
+      ],
+      "hex": "#4cff4c",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 56,
+      "emapaId": "EMAPA:36184",
+      "name": "lateral head of triceps brachii",
+      "rawLabel": "EMAPA:36184 lateral head of triceps brachii",
+      "color": [
+        76,
+        204,
+        204
+      ],
+      "hex": "#4ccccc",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 57,
+      "emapaId": "EMAPA:36185",
+      "name": "long head of triceps brachii",
+      "rawLabel": "EMAPA:36185 long head of triceps brachii",
+      "color": [
+        76,
+        25,
+        204
+      ],
+      "hex": "#4c19cc",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 58,
+      "emapaId": "EMAPA:36186",
+      "name": "medial head of triceps brachii",
+      "rawLabel": "EMAPA:36186 medial head of triceps brachii",
+      "color": [
+        127,
+        204,
+        153
+      ],
+      "hex": "#7fcc99",
+      "alpha": 1.0,
+      "category": "muscular"
+    }
+  ],
+  "meshes": [
+    {
+      "id": "mesh_58",
+      "index": 0,
+      "emapaId": "",
+      "name": "Reference Surface (Outer Shell)",
+      "color": [
+        203,
+        213,
+        225
+      ],
+      "hex": "#cbd5e1",
+      "category": "outer_shell",
+      "file": "surfaces/reference.stl",
+      "filename": "reference.stl",
+      "sizeBytes": 3819037,
+      "isOuterShell": true
+    },
+    {
+      "id": "dom_2_20",
+      "index": 2,
+      "emapaId": "EMAPA:36169",
+      "name": "capitate",
+      "color": [
+        229,
+        102,
+        229
+      ],
+      "hex": "#e566e5",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA36169_capitate.stl",
+      "filename": "EMAPA36169_capitate.stl",
+      "sizeBytes": 208305,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_3_21",
+      "index": 3,
+      "emapaId": "EMAPA:36170",
+      "name": "centrale",
+      "color": [
+        229,
+        229,
+        225
+      ],
+      "hex": "#e5e5e1",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA36170_centrale.stl",
+      "filename": "EMAPA36170_centrale.stl",
+      "sizeBytes": 251754,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_4_22",
+      "index": 4,
+      "emapaId": "EMAPA:36171",
+      "name": "falciform",
+      "color": [
+        178,
+        178,
+        102
+      ],
+      "hex": "#b2b266",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA36171_falciform.stl",
+      "filename": "EMAPA36171_falciform.stl",
+      "sizeBytes": 366175,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_5_23",
+      "index": 5,
+      "emapaId": "EMAPA:36172",
+      "name": "hamate",
+      "color": [
+        255,
+        153,
+        0
+      ],
+      "hex": "#ff9900",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA36172_hamate.stl",
+      "filename": "EMAPA36172_hamate.stl",
+      "sizeBytes": 507081,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_6_15",
+      "index": 6,
+      "emapaId": "EMAPA:36158",
+      "name": "metacarpal bone",
+      "color": [
+        51,
+        127,
+        76
+      ],
+      "hex": "#337f4c",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA36158_metacarpal_bone.stl",
+      "filename": "EMAPA36158_metacarpal_bone.stl",
+      "sizeBytes": 3821318,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_7_13",
+      "index": 7,
+      "emapaId": "EMAPA:35933",
+      "name": "forelimb bone",
+      "color": [
+        178,
+        229,
+        102
+      ],
+      "hex": "#b2e566",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA35933_forelimb_bone.stl",
+      "filename": "EMAPA35933_forelimb_bone.stl",
+      "sizeBytes": 2876570,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_8_18",
+      "index": 8,
+      "emapaId": "EMAPA:36166",
+      "name": "scapholunate",
+      "color": [
+        127,
+        76,
+        0
+      ],
+      "hex": "#7f4c00",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA36166_scapholunate.stl",
+      "filename": "EMAPA36166_scapholunate.stl",
+      "sizeBytes": 565988,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_9_24",
+      "index": 9,
+      "emapaId": "EMAPA:36173",
+      "name": "trapezium",
+      "color": [
+        255,
+        102,
+        76
+      ],
+      "hex": "#ff664c",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA36173_trapezium.stl",
+      "filename": "EMAPA36173_trapezium.stl",
+      "sizeBytes": 203133,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_10_25",
+      "index": 10,
+      "emapaId": "EMAPA:36174",
+      "name": "trapezoid",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA36174_trapezoid.stl",
+      "filename": "EMAPA36174_trapezoid.stl",
+      "sizeBytes": 376886,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_11_19",
+      "index": 11,
+      "emapaId": "EMAPA:36167",
+      "name": "triquetrum",
+      "color": [
+        178,
+        204,
+        229
+      ],
+      "hex": "#b2cce5",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA36167_triquetrum.stl",
+      "filename": "EMAPA36167_triquetrum.stl",
+      "sizeBytes": 911530,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_12_51",
+      "index": 12,
+      "emapaId": "EMAPA:36212",
+      "name": "abductor digiti quinti of hand",
+      "color": [
+        0,
+        178,
+        255
+      ],
+      "hex": "#00b2ff",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36212_abductor_digiti_quinti_of_hand.stl",
+      "filename": "EMAPA36212_abductor_digiti_quinti_of_hand.stl",
+      "sizeBytes": 402251,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_13_50",
+      "index": 13,
+      "emapaId": "EMAPA:36209",
+      "name": "abductor pollucis",
+      "color": [
+        0,
+        127,
+        127
+      ],
+      "hex": "#007f7f",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36209_abductor_pollucis.stl",
+      "filename": "EMAPA36209_abductor_pollucis.stl",
+      "sizeBytes": 729538,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_14_52",
+      "index": 14,
+      "emapaId": "EMAPA:36213",
+      "name": "adductor pollicis",
+      "color": [
+        0,
+        204,
+        127
+      ],
+      "hex": "#00cc7f",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36213_adductor_pollicis.stl",
+      "filename": "EMAPA36213_adductor_pollicis.stl",
+      "sizeBytes": 279334,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_15_53",
+      "index": 15,
+      "emapaId": "EMAPA:36214",
+      "name": "flexor digiti primi brevis of hand",
+      "color": [
+        127,
+        0,
+        127
+      ],
+      "hex": "#7f007f",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36214_flexor_digiti_primi_brevis_of_hand.stl",
+      "filename": "EMAPA36214_flexor_digiti_primi_brevis_of_hand.stl",
+      "sizeBytes": 264352,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_16_54",
+      "index": 16,
+      "emapaId": "EMAPA:36215",
+      "name": "flexor digiti quinti brevis",
+      "color": [
+        102,
+        76,
+        204
+      ],
+      "hex": "#664ccc",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36215_flexor_digiti_quinti_brevis.stl",
+      "filename": "EMAPA36215_flexor_digiti_quinti_brevis.stl",
+      "sizeBytes": 372000,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_17_55",
+      "index": 17,
+      "emapaId": "EMAPA:36216",
+      "name": "interosseus muscle of hand",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36216_interosseus_muscle_of_hand.stl",
+      "filename": "EMAPA36216_interosseus_muscle_of_hand.stl",
+      "sizeBytes": 800003,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_18_56",
+      "index": 18,
+      "emapaId": "EMAPA:36217",
+      "name": "lumbrical muscle of hand",
+      "color": [
+        51,
+        178,
+        51
+      ],
+      "hex": "#33b233",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36217_lumbrical_muscle_of_hand.stl",
+      "filename": "EMAPA36217_lumbrical_muscle_of_hand.stl",
+      "sizeBytes": 1053091,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_19_57",
+      "index": 19,
+      "emapaId": "EMAPA:36218",
+      "name": "opponens digiti quinti",
+      "color": [
+        204,
+        76,
+        204
+      ],
+      "hex": "#cc4ccc",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36218_opponens_digiti_quinti.stl",
+      "filename": "EMAPA36218_opponens_digiti_quinti.stl",
+      "sizeBytes": 317512,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_20_43",
+      "index": 20,
+      "emapaId": "EMAPA:36202",
+      "name": "flexor digitorum superficialis",
+      "color": [
+        178,
+        153,
+        25
+      ],
+      "hex": "#b29919",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36202_flexor_digitorum_superficialis.stl",
+      "filename": "EMAPA36202_flexor_digitorum_superficialis.stl",
+      "sizeBytes": 1614654,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_21_5",
+      "index": 21,
+      "emapaId": "EMAPA:19103",
+      "name": "radius",
+      "color": [
+        255,
+        25,
+        51
+      ],
+      "hex": "#ff1933",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA19103_radius.stl",
+      "filename": "EMAPA19103_radius.stl",
+      "sizeBytes": 3827317,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_22_6",
+      "index": 22,
+      "emapaId": "EMAPA:19104",
+      "name": "ulna",
+      "color": [
+        76,
+        255,
+        76
+      ],
+      "hex": "#4cff4c",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA19104_ulna.stl",
+      "filename": "EMAPA19104_ulna.stl",
+      "sizeBytes": 3825029,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_23_32",
+      "index": 23,
+      "emapaId": "EMAPA:36188",
+      "name": "extensor carpi radialis brevis",
+      "color": [
+        76,
+        204,
+        204
+      ],
+      "hex": "#4ccccc",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36188_extensor_carpi_radialis_brevis.stl",
+      "filename": "EMAPA36188_extensor_carpi_radialis_brevis.stl",
+      "sizeBytes": 3824510,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_24_33",
+      "index": 24,
+      "emapaId": "EMAPA:36190",
+      "name": "extensor carpi ulnaris",
+      "color": [
+        76,
+        25,
+        204
+      ],
+      "hex": "#4c19cc",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA36190_extensor_carpi_ulnaris.stl",
+      "filename": "EMAPA36190_extensor_carpi_ulnaris.stl",
+      "sizeBytes": 2721277,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_25_34",
+      "index": 25,
+      "emapaId": "EMAPA:36191",
+      "name": "extensor digitorum communis",
+      "color": [
+        127,
+        204,
+        153
+      ],
+      "hex": "#7fcc99",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36191_extensor_digitorum_communis.stl",
+      "filename": "EMAPA36191_extensor_digitorum_communis.stl",
+      "sizeBytes": 3820084,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_26_35",
+      "index": 26,
+      "emapaId": "EMAPA:36192",
+      "name": "extensor digitorum lateralis",
+      "color": [
+        255,
+        51,
+        178
+      ],
+      "hex": "#ff33b2",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36192_extensor_digitorum_lateralis.stl",
+      "filename": "EMAPA36192_extensor_digitorum_lateralis.stl",
+      "sizeBytes": 3010613,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_27_36",
+      "index": 27,
+      "emapaId": "EMAPA:36193",
+      "name": "extensor indicis proprius",
+      "color": [
+        255,
+        255,
+        178
+      ],
+      "hex": "#ffffb2",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36193_extensor_indicis_proprius.stl",
+      "filename": "EMAPA36193_extensor_indicis_proprius.stl",
+      "sizeBytes": 1752741,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_28_37",
+      "index": 28,
+      "emapaId": "EMAPA:36194",
+      "name": "extensor pollicis",
+      "color": [
+        51,
+        51,
+        76
+      ],
+      "hex": "#33334c",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36194_extensor_pollicis.stl",
+      "filename": "EMAPA36194_extensor_pollicis.stl",
+      "sizeBytes": 3150928,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_29_38",
+      "index": 29,
+      "emapaId": "EMAPA:36197",
+      "name": "flexor carpi radialis",
+      "color": [
+        204,
+        153,
+        76
+      ],
+      "hex": "#cc994c",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36197_flexor_carpi_radialis.stl",
+      "filename": "EMAPA36197_flexor_carpi_radialis.stl",
+      "sizeBytes": 1553936,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_30_39",
+      "index": 30,
+      "emapaId": "EMAPA:36198",
+      "name": "flexor carpi ulnaris",
+      "color": [
+        76,
+        229,
+        76
+      ],
+      "hex": "#4ce54c",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA36198_flexor_carpi_ulnaris.stl",
+      "filename": "EMAPA36198_flexor_carpi_ulnaris.stl",
+      "sizeBytes": 2669168,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_31_40",
+      "index": 31,
+      "emapaId": "EMAPA:36199",
+      "name": "humeral head of flexor digitorum profundus",
+      "color": [
+        76,
+        178,
+        153
+      ],
+      "hex": "#4cb299",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36199_humeral_head_of_flexor_digitorum_profundus.stl",
+      "filename": "EMAPA36199_humeral_head_of_flexor_digitorum_profundus.stl",
+      "sizeBytes": 799337,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_32_41",
+      "index": 32,
+      "emapaId": "EMAPA:36200",
+      "name": "radial head of flexor digitorum profundus",
+      "color": [
+        51,
+        178,
+        178
+      ],
+      "hex": "#33b2b2",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36200_radial_head_of_flexor_digitorum_profundus.stl",
+      "filename": "EMAPA36200_radial_head_of_flexor_digitorum_profundus.stl",
+      "sizeBytes": 1597754,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_33_10",
+      "index": 33,
+      "emapaId": "EMAPA:19319",
+      "name": "flexor digitorum profundus",
+      "color": [
+        25,
+        76,
+        76
+      ],
+      "hex": "#194c4c",
+      "category": "muscular",
+      "file": "surfaces/EMAPA19319_flexor_digitorum_profundus.stl",
+      "filename": "EMAPA19319_flexor_digitorum_profundus.stl",
+      "sizeBytes": 1655816,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_34_42",
+      "index": 34,
+      "emapaId": "EMAPA:36201",
+      "name": "ulnar head of flexor digitorum profundus",
+      "color": [
+        76,
+        178,
+        178
+      ],
+      "hex": "#4cb2b2",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA36201_ulnar_head_of_flexor_digitorum_profundus.stl",
+      "filename": "EMAPA36201_ulnar_head_of_flexor_digitorum_profundus.stl",
+      "sizeBytes": 2038502,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_35_44",
+      "index": 35,
+      "emapaId": "EMAPA:36203",
+      "name": "flexor digitorum superficialis 1",
+      "color": [
+        127,
+        255,
+        127
+      ],
+      "hex": "#7fff7f",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36203_flexor_digitorum_superficialis_1.stl",
+      "filename": "EMAPA36203_flexor_digitorum_superficialis_1.stl",
+      "sizeBytes": 1703341,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_36_45",
+      "index": 36,
+      "emapaId": "EMAPA:36204",
+      "name": "flexor digitorum superficialis 2",
+      "color": [
+        25,
+        135,
+        25
+      ],
+      "hex": "#198719",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36204_flexor_digitorum_superficialis_2.stl",
+      "filename": "EMAPA36204_flexor_digitorum_superficialis_2.stl",
+      "sizeBytes": 1662874,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_37_46",
+      "index": 37,
+      "emapaId": "EMAPA:36205",
+      "name": "palmaris longus",
+      "color": [
+        178,
+        178,
+        102
+      ],
+      "hex": "#b2b266",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36205_palmaris_longus.stl",
+      "filename": "EMAPA36205_palmaris_longus.stl",
+      "sizeBytes": 1466672,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_38_47",
+      "index": 38,
+      "emapaId": "EMAPA:36206",
+      "name": "pronator quadratus",
+      "color": [
+        255,
+        153,
+        0
+      ],
+      "hex": "#ff9900",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36206_pronator_quadratus.stl",
+      "filename": "EMAPA36206_pronator_quadratus.stl",
+      "sizeBytes": 785809,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_39_48",
+      "index": 39,
+      "emapaId": "EMAPA:36207",
+      "name": "pronator teres",
+      "color": [
+        51,
+        127,
+        76
+      ],
+      "hex": "#337f4c",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36207_pronator_teres.stl",
+      "filename": "EMAPA36207_pronator_teres.stl",
+      "sizeBytes": 1994886,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_40_49",
+      "index": 40,
+      "emapaId": "EMAPA:36208",
+      "name": "supinator",
+      "color": [
+        178,
+        229,
+        102
+      ],
+      "hex": "#b2e566",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36208_supinator.stl",
+      "filename": "EMAPA36208_supinator.stl",
+      "sizeBytes": 1063019,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_41_4",
+      "index": 41,
+      "emapaId": "EMAPA:18722",
+      "name": "scapula",
+      "color": [
+        127,
+        76,
+        0
+      ],
+      "hex": "#7f4c00",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA18722_scapula.stl",
+      "filename": "EMAPA18722_scapula.stl",
+      "sizeBytes": 3828405,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_42_3",
+      "index": 42,
+      "emapaId": "EMAPA:18526",
+      "name": "infraspinatus",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "category": "muscular",
+      "file": "surfaces/EMAPA18526_infraspinatus.stl",
+      "filename": "EMAPA18526_infraspinatus.stl",
+      "sizeBytes": 3825582,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_43_0",
+      "index": 43,
+      "emapaId": "EMAPA:18178",
+      "name": "latissimus dorsi",
+      "color": [
+        204,
+        0,
+        0
+      ],
+      "hex": "#cc0000",
+      "category": "muscular",
+      "file": "surfaces/EMAPA18178_latissimus_dorsi.stl",
+      "filename": "EMAPA18178_latissimus_dorsi.stl",
+      "sizeBytes": 3830034,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_44_17",
+      "index": 44,
+      "emapaId": "EMAPA:36163",
+      "name": "pars scapularis of deltoid",
+      "color": [
+        178,
+        204,
+        229
+      ],
+      "hex": "#b2cce5",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA36163_pars_scapularis_of_deltoid.stl",
+      "filename": "EMAPA36163_pars_scapularis_of_deltoid.stl",
+      "sizeBytes": 3831174,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_45_1",
+      "index": 45,
+      "emapaId": "EMAPA:18181",
+      "name": "subscapularis",
+      "color": [
+        0,
+        178,
+        255
+      ],
+      "hex": "#00b2ff",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA18181_subscapularis.stl",
+      "filename": "EMAPA18181_subscapularis.stl",
+      "sizeBytes": 3826663,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_46_2",
+      "index": 46,
+      "emapaId": "EMAPA:18182",
+      "name": "supraspinatus",
+      "color": [
+        0,
+        127,
+        127
+      ],
+      "hex": "#007f7f",
+      "category": "muscular",
+      "file": "surfaces/EMAPA18182_supraspinatus.stl",
+      "filename": "EMAPA18182_supraspinatus.stl",
+      "sizeBytes": 3817718,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_47_9",
+      "index": 47,
+      "emapaId": "EMAPA:19110",
+      "name": "teres major",
+      "color": [
+        0,
+        204,
+        127
+      ],
+      "hex": "#00cc7f",
+      "category": "muscular",
+      "file": "surfaces/EMAPA19110_teres_major.stl",
+      "filename": "EMAPA19110_teres_major.stl",
+      "sizeBytes": 3827429,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_48_14",
+      "index": 48,
+      "emapaId": "EMAPA:36156",
+      "name": "teres minor",
+      "color": [
+        127,
+        0,
+        127
+      ],
+      "hex": "#7f007f",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36156_teres_minor.stl",
+      "filename": "EMAPA36156_teres_minor.stl",
+      "sizeBytes": 1276454,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_49_7",
+      "index": 49,
+      "emapaId": "EMAPA:19106",
+      "name": "humerus",
+      "color": [
+        102,
+        76,
+        204
+      ],
+      "hex": "#664ccc",
+      "category": "skeletal",
+      "file": "surfaces/EMAPA19106_humerus.stl",
+      "filename": "EMAPA19106_humerus.stl",
+      "sizeBytes": 3828638,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_50_26",
+      "index": 50,
+      "emapaId": "EMAPA:36181",
+      "name": "anconeus",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36181_anconeus.stl",
+      "filename": "EMAPA36181_anconeus.stl",
+      "sizeBytes": 758873,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_51_11",
+      "index": 51,
+      "emapaId": "EMAPA:25054",
+      "name": "long head of biceps brachii",
+      "color": [
+        51,
+        178,
+        51
+      ],
+      "hex": "#33b233",
+      "category": "muscular",
+      "file": "surfaces/EMAPA25054_long_head_of_biceps_brachii.stl",
+      "filename": "EMAPA25054_long_head_of_biceps_brachii.stl",
+      "sizeBytes": 2866472,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_52_12",
+      "index": 52,
+      "emapaId": "EMAPA:25055",
+      "name": "short head of biceps brachii",
+      "color": [
+        204,
+        76,
+        204
+      ],
+      "hex": "#cc4ccc",
+      "category": "muscular",
+      "file": "surfaces/EMAPA25055_short_head_of_biceps_brachii.stl",
+      "filename": "EMAPA25055_short_head_of_biceps_brachii.stl",
+      "sizeBytes": 1770133,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_53_8",
+      "index": 53,
+      "emapaId": "EMAPA:19109",
+      "name": "brachialis",
+      "color": [
+        178,
+        153,
+        25
+      ],
+      "hex": "#b29919",
+      "category": "muscular",
+      "file": "surfaces/EMAPA19109_brachialis.stl",
+      "filename": "EMAPA19109_brachialis.stl",
+      "sizeBytes": 3827218,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_54_27",
+      "index": 54,
+      "emapaId": "EMAPA:36182",
+      "name": "coracobrachialis",
+      "color": [
+        255,
+        25,
+        51
+      ],
+      "hex": "#ff1933",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36182_coracobrachialis.stl",
+      "filename": "EMAPA36182_coracobrachialis.stl",
+      "sizeBytes": 1070266,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_55_28",
+      "index": 55,
+      "emapaId": "EMAPA:36183",
+      "name": "tensor fasciae antebrachii",
+      "color": [
+        76,
+        255,
+        76
+      ],
+      "hex": "#4cff4c",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36183_tensor_fasciae_antebrachii.stl",
+      "filename": "EMAPA36183_tensor_fasciae_antebrachii.stl",
+      "sizeBytes": 1812261,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_56_29",
+      "index": 56,
+      "emapaId": "EMAPA:36184",
+      "name": "lateral head of triceps brachii",
+      "color": [
+        76,
+        204,
+        204
+      ],
+      "hex": "#4ccccc",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36184_lateral_head_of_triceps_brachii.stl",
+      "filename": "EMAPA36184_lateral_head_of_triceps_brachii.stl",
+      "sizeBytes": 3829558,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_57_30",
+      "index": 57,
+      "emapaId": "EMAPA:36185",
+      "name": "long head of triceps brachii",
+      "color": [
+        76,
+        25,
+        204
+      ],
+      "hex": "#4c19cc",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36185_long_head_of_triceps_brachii.stl",
+      "filename": "EMAPA36185_long_head_of_triceps_brachii.stl",
+      "sizeBytes": 3823159,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_58_31",
+      "index": 58,
+      "emapaId": "EMAPA:36186",
+      "name": "medial head of triceps brachii",
+      "color": [
+        127,
+        204,
+        153
+      ],
+      "hex": "#7fcc99",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36186_medial_head_of_triceps_brachii.stl",
+      "filename": "EMAPA36186_medial_head_of_triceps_brachii.stl",
+      "sizeBytes": 3817161,
+      "isOuterShell": false
+    },
+    {
+      "id": "mesh_16",
+      "index": 1016,
+      "emapaId": "EMAPA:36161",
+      "name": "pars acromialis of deltoid",
+      "color": [
+        45,
+        212,
+        191
+      ],
+      "hex": "#2dd4bf",
+      "category": "muscular",
+      "file": "surfaces/EMAPA36161_pars_acromialis_of_deltoid.stl",
+      "filename": "EMAPA36161_pars_acromialis_of_deltoid.stl",
+      "sizeBytes": 1434081,
+      "isOuterShell": false
+    }
+  ],
+  "meshCount": 59,
+  "nifti": {
+    "reference": {
+      "file": "TS23_EMA108_reference.nii.gz",
+      "sizeBytes": 8039227
+    },
+    "anatomy": {
+      "file": "TS23_EMA108_anatomy.nii.gz",
+      "sizeBytes": 404320
+    },
+    "others": []
+  },
+  "availableNifti": [
+    {
+      "name": "TS23_EMA108_anatomy.nii",
+      "sizeBytes": 40518016,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/9f0baddd-3f45-483d-aba9-0df50776828a/content"
+    },
+    {
+      "name": "TS23_EMA108_reference.nii",
+      "sizeBytes": 40518016,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/a4e59750-d61b-4f20-9315-15cb380046a7/content"
+    }
+  ],
+  "texts": {
+    "modelInfo": "Theiler Stage: TS23\nEMAP Code: EMA108\nOptical Projection Tomography: yes\nAnatomical Delineation: Full 3D\nSource: \nNotes: Data provided by Dr A. DeLaurier and <a href='mailto:mlogan@nimr.mrc.ac.uk'>Dr M. Logan</a>\nHistological Section: n/a\n3D Voxel Size X,Y,Z: n/a\nEmbryo Preparation: \nStrain: C57BL6\nHistological Stain: n/a\nSection Imaging: no\nEmbedding Media: opt\nObjective Lens: \n2D Pixel Size X,Y: n/a\nModel: forelimb",
+    "citation": "When citing the EMAP project, or the resources developed as part of EMAP, please use the following text:\n\n    EMAP eMouse Atlas Project (http://www.emouseatlas.org).\n\nand refer to this publication:\n\n    Richardson L, Venkataraman S, Stevenson P, Yang Y, Moss J, Graham L, Burton N, Hill B, Rao J, Baldock RA, Armit C. (2014) , EMAGE mouse embryo spatial gene expression database: (2014 update) Nucleic Acids Res. 42(1):D835-44. doi: 10.1093/nar/gkt1155\n\nWhen acknowledging the use of data located in the EMAP online resources, please refer to its ID where possible (e.g expressed as EMA:#, where # is the numerical identifier for the EMA anatomy model, and the date (month/year) when the data was retrieved.\n\nWhen citing the EMA27 (TS14) 3D model please refer to:\n\nR M Brune, J B L Bard, C Dubreuil, E Guest, W Hill, M Kaufman, M Stark, D Davidson, and R A Baldock, A Three-Dimensional Model of the Mouse at Embryonic Day 9, Developmental Biology 216(2) (1999) pp457-68.",
+    "readme": "Notes about the eMouseAtlas 3D models\n29/08/2017\n\nThe Edinburgh Mouse Atlas project has created a series of 3D reconstructions of the\nmouse embryo either from serial histological sections or from a 3D imaging technique\nsuch as Optical Projection Tomography (OPT), micro-MRI or micro-CT. Some of these\nimages have been segmented to delineate anatomy and have been used within the\ngene-expression database as target models for mapping expression data. Each model\nhas a unique EMA identifier and has been stage-matched to the Theiler embryo staging\nsystem. The detail of the reconstruction, voxel dimensions etc are in the model_info.txt\nfile.\n\nThe image data is provided in two formats. The original Woolz image format (.wlz) and its\nconversion ot NIfTI (.nii). The reference image is the original grey-level 3D model and\nthe anatomy images are the delineated anatomy configured as an index image. The mapping\nof image index value to anatomical component is provided in the *_anatomy.txt file.\n\nThe Woolz files can be viewed using the Woolz image processing libraries and \napplications that are found at the ma-tech GitHub repository.\nThe NIfTI images and the anatomy.txt file can be conveniently read into the ITK-Snap\nimage viewer and segmentation tool.\n\nThese models are all visible at the emouseatlas.org website using the model viewer. Where 3D surfaces for the 3D anatomical components are available we have provided these as .stl files in the Surfaces.zip archive.\n\nREADME.txt - this file\ncitation.txt - how to cite use of this image\nembryo_notes.pdf - if present notes on the anatomy delineation decisions\nthumb.jpg - a thumbnail image to display on the web-page\nmodel_info.txt - information about the specific model image\nSurfaces.zip - if present a set of .stl surfaces of the delineated anatomy\nTS_EMA_anatomy.nii - if present NIfTI format indexed image for the delineated anatomy\nTS_EMA_anatomy.txt - if present materials description file for the indexed image\nTS_EMA_anatomy.wlz - if present woolz indexed image for the delineated anatomy\nTS_EMA_reference.nii - NIfTI format image of the grey-level reference image\nTS_EMA_reference.wlz - woolz format image of the grey-level reference image",
+    "url": "http://www.emouseatlas.org/eAtlasViewer_ema/application/ema/anatomy/EMA108.php"
+  },
+  "thumbnail": "thumb.jpg",
+  "images": [
+    "thumb.jpg"
+  ],
+  "pdfs": [],
+  "allBitstreams": [
+    {
+      "name": "citation.txt",
+      "sizeBytes": 970,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/0257e5f6-ec0f-48c2-90fb-66b2ae909ab5/content"
+    },
+    {
+      "name": "model_info.txt",
+      "sizeBytes": 421,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/8b478b71-73d2-4389-8122-248f75ea11c4/content"
+    },
+    {
+      "name": "README.txt",
+      "sizeBytes": 2203,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/56c338d1-67f1-42cf-8514-07e8ca8299ab/content"
+    },
+    {
+      "name": "Surfaces.zip",
+      "sizeBytes": 18178340,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/15769447-89b9-40d1-b6b0-bf0d2a21aa7e/content"
+    },
+    {
+      "name": "thumb.jpg",
+      "sizeBytes": 6101,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/8327fb0a-ccd9-4fd7-a4ac-cb2be6d66214/content"
+    },
+    {
+      "name": "TS23_EMA108_anatomy.nii",
+      "sizeBytes": 40518016,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/9f0baddd-3f45-483d-aba9-0df50776828a/content"
+    },
+    {
+      "name": "TS23_EMA108_anatomy.txt",
+      "sizeBytes": 4649,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/54786977-e365-4d14-9239-421fb6b6087e/content"
+    },
+    {
+      "name": "TS23_EMA108_anatomy.wlz",
+      "sizeBytes": 40540569,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/4f1c186c-6f4b-4f38-a66c-577d30774d62/content"
+    },
+    {
+      "name": "TS23_EMA108_reference.nii",
+      "sizeBytes": 40518016,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/a4e59750-d61b-4f20-9315-15cb380046a7/content"
+    },
+    {
+      "name": "TS23_EMA108_reference.wlz",
+      "sizeBytes": 40535896,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/93c76b7c-9509-4ae7-b82a-b6be7a7b3bbd/content"
+    },
+    {
+      "name": "url.txt",
+      "sizeBytes": 79,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/93655a51-3a08-4c4a-ab88-bad6a1880c7e/content"
+    }
+  ],
+  "skippedFiles": [
+    {
+      "name": "TS23_EMA108_anatomy.wlz",
+      "sizeBytes": 40540569,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/4f1c186c-6f4b-4f38-a66c-577d30774d62/content"
+    },
+    {
+      "name": "TS23_EMA108_reference.wlz",
+      "sizeBytes": 40535896,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/93c76b7c-9509-4ae7-b82a-b6be7a7b3bbd/content"
+    }
+  ]
+}

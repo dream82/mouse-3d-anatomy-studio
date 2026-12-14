@@ -1,0 +1,24 @@
+################################################
+# ITK-SnAP Label Description File
+# File format: 
+# IDX   -R-  -G-  -B-  -A--  VIS MSH  LABEL
+# Fields: 
+#    IDX:   Zero-based index 
+#    -R-:   Red color component (0..255)
+#    -G-:   Green color component (0..255)
+#    -B-:   Blue color component (0..255)
+#    -A-:   Label transparency (0.00 .. 1.00)
+#    VIS:   Label visibility (0 or 1)
+#    IDX:   Label mesh visibility (0 or 1)
+#  LABEL:   Label description 
+################################################
+      0    0    0    0 0.0      0 0 "Clear Label"
+      1  127    0  127 1.0      1 1 "EMAPA:16050 epiblast"
+      2  229  102  229 1.0      1 1 "EMAPA:36068 anterior visceral endoderm"
+      3  178  229  102 1.0      1 1 "EMAPA:36069 rest of primitive endoderm"
+      4    0  178  255 1.0      1 1 "EMAPA:16053 parietal endoderm"
+      5   51  127   76 1.0      1 1 "EMAPA:16057 Reichert's membrane"
+      6  229  229  255 1.0      1 1 "EMAPA:16058 visceral extraembryonic endoderm"
+      7  178  204  229 1.0      1 1 "EMAPA:16047 mural trophectoderm"
+      8    0  127  127 1.0      1 1 "EMAPA:16048 polar trophectoderm"
+      9  102   76  204 1.0      1 1 "EMAPA:16065 extraembryonic ectoderm"

@@ -1,0 +1,16 @@
+Theiler Stage: TS07
+EMAP Code: EMA7
+Optical Projection Tomography: no
+Anatomical Delineation: Full 3D
+Source: 
+Notes: Ts7 E5
+Histological Section: 2.00 μm
+3D Voxel Size X,Y,Z: 2.00,2.00,2.00 μm
+Embryo Preparation: glutaraldehyde
+Strain: C57BL6 x CBA, F2
+Histological Stain: 1% Toluidine Blue
+Section Imaging: yes
+Embedding Media: Epoxy resin
+Objective Lens: x10
+2D Pixel Size X,Y: 0.68,0.68 μm
+Model: embryo

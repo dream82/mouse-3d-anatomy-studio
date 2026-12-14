@@ -34,7 +34,302 @@
     "rights": "Open Access Scientific Research Data",
     "featured": true
   },
-  "domains": [],
+  "domains": [
+    {
+      "index": 1,
+      "emapaId": "EMAPA:17525",
+      "name": "Skin / Whole Body",
+      "rawLabel": "EMAPA:17525 Skin / Whole Body",
+      "color": [
+        203,
+        213,
+        225
+      ],
+      "hex": "#cbd5e1",
+      "alpha": 1.0,
+      "category": "outer_shell"
+    },
+    {
+      "index": 2,
+      "emapaId": "EMAPA:35931",
+      "name": "Skeleton",
+      "rawLabel": "EMAPA:35931 Skeleton",
+      "color": [
+        248,
+        250,
+        252
+      ],
+      "hex": "#f8fafc",
+      "alpha": 1.0,
+      "category": "skeletal"
+    },
+    {
+      "index": 3,
+      "emapaId": "EMAPA:16193",
+      "name": "Eyes",
+      "rawLabel": "EMAPA:16193 Eyes",
+      "color": [
+        34,
+        211,
+        238
+      ],
+      "hex": "#22d3ee",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 4,
+      "emapaId": "EMAPA:17565",
+      "name": "Medulla",
+      "rawLabel": "EMAPA:17565 Medulla",
+      "color": [
+        232,
+        121,
+        249
+      ],
+      "hex": "#e879f9",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 5,
+      "emapaId": "EMAPA:17787",
+      "name": "Cerebellum",
+      "rawLabel": "EMAPA:17787 Cerebellum",
+      "color": [
+        192,
+        132,
+        252
+      ],
+      "hex": "#c084fc",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 6,
+      "emapaId": "EMAPA:18669",
+      "name": "Olfactory Bulbs",
+      "rawLabel": "EMAPA:18669 Olfactory Bulbs",
+      "color": [
+        244,
+        114,
+        182
+      ],
+      "hex": "#f472b6",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 7,
+      "emapaId": "EMAPA:16894",
+      "name": "External Cerebrum",
+      "rawLabel": "EMAPA:16894 External Cerebrum",
+      "color": [
+        236,
+        72,
+        153
+      ],
+      "hex": "#ec4899",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 8,
+      "emapaId": "EMAPA:17761",
+      "name": "Striatum",
+      "rawLabel": "EMAPA:17761 Striatum",
+      "color": [
+        167,
+        139,
+        250
+      ],
+      "hex": "#a78bfa",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 9,
+      "emapaId": "EMAPA:16105",
+      "name": "Heart",
+      "rawLabel": "EMAPA:16105 Heart",
+      "color": [
+        239,
+        68,
+        68
+      ],
+      "hex": "#ef4444",
+      "alpha": 1.0,
+      "category": "cardiovascular"
+    },
+    {
+      "index": 10,
+      "emapaId": "EMAPA:16894",
+      "name": "Rest of Brain",
+      "rawLabel": "EMAPA:16894 Rest of Brain",
+      "color": [
+        219,
+        39,
+        119
+      ],
+      "hex": "#db2777",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 11,
+      "emapaId": "EMAPA:25135",
+      "name": "Masseter Muscles",
+      "rawLabel": "EMAPA:25135 Masseter Muscles",
+      "color": [
+        249,
+        115,
+        22
+      ],
+      "hex": "#f97316",
+      "alpha": 1.0,
+      "category": "muscular"
+    },
+    {
+      "index": 12,
+      "emapaId": "EMAPA:18275",
+      "name": "Lachrymal Glands",
+      "rawLabel": "EMAPA:18275 Lachrymal Glands",
+      "color": [
+        103,
+        232,
+        249
+      ],
+      "hex": "#67e8f9",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 13,
+      "emapaId": "EMAPA:18321",
+      "name": "Urinary Bladder",
+      "rawLabel": "EMAPA:18321 Urinary Bladder",
+      "color": [
+        250,
+        204,
+        21
+      ],
+      "hex": "#facc15",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 14,
+      "emapaId": "EMAPA:17976",
+      "name": "Testes",
+      "rawLabel": "EMAPA:17976 Testes",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 15,
+      "emapaId": "EMAPA:17021",
+      "name": "Stomach",
+      "rawLabel": "EMAPA:17021 Stomach",
+      "color": [
+        251,
+        146,
+        60
+      ],
+      "hex": "#fb923c",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 16,
+      "emapaId": "EMAPA:18765",
+      "name": "Spleen",
+      "rawLabel": "EMAPA:18765 Spleen",
+      "color": [
+        168,
+        85,
+        247
+      ],
+      "hex": "#a855f7",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 17,
+      "emapaId": "EMAPA:17368",
+      "name": "Pancreas",
+      "rawLabel": "EMAPA:17368 Pancreas",
+      "color": [
+        234,
+        179,
+        8
+      ],
+      "hex": "#eab308",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 18,
+      "emapaId": "EMAPA:16846",
+      "name": "Liver",
+      "rawLabel": "EMAPA:16846 Liver",
+      "color": [
+        220,
+        38,
+        38
+      ],
+      "hex": "#dc2626",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 19,
+      "emapaId": "EMAPA:17373",
+      "name": "Kidneys (Left & Right)",
+      "rawLabel": "EMAPA:17373 Kidneys (Left & Right)",
+      "color": [
+        217,
+        119,
+        6
+      ],
+      "hex": "#d97706",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 20,
+      "emapaId": "EMAPA:18426",
+      "name": "Adrenal Glands",
+      "rawLabel": "EMAPA:18426 Adrenal Glands",
+      "color": [
+        251,
+        191,
+        36
+      ],
+      "hex": "#fbbf24",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 21,
+      "emapaId": "EMAPA:16728",
+      "name": "Lungs (Left & Right)",
+      "rawLabel": "EMAPA:16728 Lungs (Left & Right)",
+      "color": [
+        56,
+        189,
+        248
+      ],
+      "hex": "#38bdf8",
+      "alpha": 1.0,
+      "category": "visceral"
+    }
+  ],
   "meshes": [
     {
       "id": "digi_1",
@@ -583,8 +878,14 @@
   ],
   "meshCount": 32,
   "nifti": {
-    "reference": null,
-    "anatomy": null,
+    "reference": {
+      "file": "digimouse_ct_reference.nii",
+      "sizeBytes": 9801312
+    },
+    "anatomy": {
+      "file": "digimouse_atlas_anatomy.nii",
+      "sizeBytes": 9801312
+    },
     "others": []
   },
   "availableNifti": [],
@@ -598,5 +899,6 @@
   "images": [],
   "pdfs": [],
   "allBitstreams": [],
-  "skippedFiles": []
+  "skippedFiles": [],
+  "niftiSourceUuid": "00000000-0000-4000-8000-000000000001"
 }

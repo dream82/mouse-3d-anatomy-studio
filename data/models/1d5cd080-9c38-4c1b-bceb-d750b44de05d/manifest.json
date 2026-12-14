@@ -1,0 +1,1051 @@
+{
+  "uuid": "1d5cd080-9c38-4c1b-bceb-d750b44de05d",
+  "loadedAt": "2026-12-12T14:44:02Z",
+  "item": {
+    "uuid": "1d5cd080-9c38-4c1b-bceb-d750b44de05d",
+    "title": "3D mouse kidney model: EMA103, Stage TS25, Age E17.0 (est)",
+    "emaId": "EMA103",
+    "theilerStage": "TS25",
+    "theilerNum": 25,
+    "age": "E17.0",
+    "specimenType": "Kidney / Organ",
+    "collectionKey": "late",
+    "collectionLabel": "Late Gestation Embryo Models (E13.5 \u2013 E18.5)",
+    "category": "3D Models",
+    "handle": "10283/2842",
+    "handleUrl": "https://hdl.handle.net/10283/2842",
+    "doi": "https://doi.org/10.7488/ds/2155",
+    "datashareUrl": "https://datashare.ed.ac.uk/items/1d5cd080-9c38-4c1b-bceb-d750b44de05d",
+    "citation": "Graham, Elizabeth; Moss, Julie; Richardson, Lorna; Brune, Renske; Armit, Chris; Burton, Nick; Hill, Bill; Davidson, Duncan; Baldock, Richard. (2017). 3D mouse kidney model: EMA103, Stage TS25, Age E17.0 (est), [3D image data]. University of Edinburgh. College of Medicine and Veterinary Medicine. https://doi.org/10.7488/ds/2155.",
+    "abstract": "The eMouseAtlas team have generated a series of 3D images to capture mouse embryo development and to use as a spatial framework for gene-expression and other spatially organised data. The resource is published and available on the Web at http://www.emouseatlas.org/emap/ema/.",
+    "tableOfContents": "citation.txt - how to cite use of this image\n    embryo_notes.pdf - if present notes on the anatomy segmentation\n    model_info.txt - if present the embryo text description that appears at the top of the printed atlas page\n    thumb.jpg - thumbnail image for the embryo\n    README.txt - information on the 3D models\n    Surfaces.zip - if present a zip archive of stl surfaces of the painted anatomy\n    [filename]_anatomy.nii - if present a NIfTI format index image of anatomy domains\n    [filename]_anatomy.txt - if present a text file defining the index terms and colours\n    [filename]_anatomy.wlz - if present a woolz format file of the anatomy index image\n    [filename]_reference.nii - NIfTI format grey-level image of the model\n    [filename]_reference.wlz - woolz format grey-level image of the model\n    url.txt - text file providing the URL for the image on the emouseatlas.org web resource.",
+    "subjects": [
+      "Histology Sections",
+      "3D Anatomy",
+      "Late-Gestation",
+      "Mouse Atlas"
+    ],
+    "creators": [
+      "Graham, Elizabeth",
+      "Moss, Julie",
+      "Richardson, Lorna",
+      "Brune, Renske",
+      "Armit, Chris",
+      "Burton, Nick",
+      "Hill, Bill",
+      "Davidson, Duncan",
+      "Baldock, Richard"
+    ],
+    "rights": "Creative Commons Attribution 4.0 International Public License",
+    "thumbnailApiUrl": "https://datashare.ed.ac.uk/server/api/core/items/1d5cd080-9c38-4c1b-bceb-d750b44de05d/thumbnail",
+    "featured": false
+  },
+  "domains": [
+    {
+      "index": 1,
+      "emapaId": "EMAPA:27973",
+      "name": "Bowman's capsule of maturing renal corpuscle",
+      "rawLabel": "EMAPA:27973 Bowman's capsule of maturing renal corpuscle",
+      "color": [
+        229,
+        102,
+        229
+      ],
+      "hex": "#e566e5",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 2,
+      "emapaId": "EMAPA:27681",
+      "name": "comma-shaped body",
+      "rawLabel": "EMAPA:27681 comma-shaped body",
+      "color": [
+        229,
+        229,
+        255
+      ],
+      "hex": "#e5e5ff",
+      "alpha": 1.0,
+      "category": "other"
+    },
+    {
+      "index": 3,
+      "emapaId": "EMAPA:28011",
+      "name": "renal connecting tubule",
+      "rawLabel": "EMAPA:28011 renal connecting tubule",
+      "color": [
+        178,
+        178,
+        102
+      ],
+      "hex": "#b2b266",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 4,
+      "emapaId": "EMAPA:28393",
+      "name": "distal convoluted tubule",
+      "rawLabel": "EMAPA:28393 distal convoluted tubule",
+      "color": [
+        255,
+        153,
+        0
+      ],
+      "hex": "#ff9900",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 5,
+      "emapaId": "EMAPA:28130",
+      "name": "cortical collecting duct",
+      "rawLabel": "EMAPA:28130 cortical collecting duct",
+      "color": [
+        127,
+        76,
+        0
+      ],
+      "hex": "#7f4c00",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 6,
+      "emapaId": "EMAPA:27605",
+      "name": "ureteric tip",
+      "rawLabel": "EMAPA:27605 ureteric tip",
+      "color": [
+        255,
+        102,
+        7
+      ],
+      "hex": "#ff6607",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 7,
+      "emapaId": "EMAPA:31045",
+      "name": "ureteric tree terminal branch excluding tip itself",
+      "rawLabel": "EMAPA:31045 ureteric tree terminal branch excluding tip itself",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 8,
+      "emapaId": "EMAPA:27949",
+      "name": "maturing glomerular tuft",
+      "rawLabel": "EMAPA:27949 maturing glomerular tuft",
+      "color": [
+        204,
+        0,
+        0
+      ],
+      "hex": "#cc0000",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 9,
+      "emapaId": "EMAPA:31281",
+      "name": "anlage of loop of Henle of cortical renal tubule",
+      "rawLabel": "EMAPA:31281 anlage of loop of Henle of cortical renal tubule",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 10,
+      "emapaId": "EMAPA:28399",
+      "name": "macula densa",
+      "rawLabel": "EMAPA:28399 macula densa",
+      "color": [
+        178,
+        153,
+        25
+      ],
+      "hex": "#b29919",
+      "alpha": 1.0,
+      "category": "other"
+    },
+    {
+      "index": 11,
+      "emapaId": "EMAPA:28284",
+      "name": "early proximal tubule",
+      "rawLabel": "EMAPA:28284 early proximal tubule",
+      "color": [
+        255,
+        25,
+        51
+      ],
+      "hex": "#ff1933",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 12,
+      "emapaId": "EMAPA:28328",
+      "name": "thin ascending limb of outer medulla",
+      "rawLabel": "EMAPA:28328 thin ascending limb of outer medulla",
+      "color": [
+        76,
+        204,
+        204
+      ],
+      "hex": "#4ccccc",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 13,
+      "emapaId": "EMAPA:28325",
+      "name": "thin descending limb of outer medulla",
+      "rawLabel": "EMAPA:28325 thin descending limb of outer medulla",
+      "color": [
+        127,
+        204,
+        153
+      ],
+      "hex": "#7fcc99",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 15,
+      "emapaId": "EMAPA:28355",
+      "name": "thin descending limb of inner medulla",
+      "rawLabel": "EMAPA:28355 thin descending limb of inner medulla",
+      "color": [
+        25,
+        153,
+        25
+      ],
+      "hex": "#199919",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 16,
+      "emapaId": "EMAPA:28358",
+      "name": "bend of loop of Henle inner medullary portion",
+      "rawLabel": "EMAPA:28358 bend of loop of Henle inner medullary portion",
+      "color": [
+        76,
+        102,
+        127
+      ],
+      "hex": "#4c667f",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 17,
+      "emapaId": "EMAPA:28361",
+      "name": "thin ascending limb of inner medulla",
+      "rawLabel": "EMAPA:28361 thin ascending limb of inner medulla",
+      "color": [
+        178,
+        204,
+        229
+      ],
+      "hex": "#b2cce5",
+      "alpha": 1.0,
+      "category": "nervous"
+    },
+    {
+      "index": 18,
+      "emapaId": "EMAPA:28387",
+      "name": "renal distal tubule",
+      "rawLabel": "EMAPA:28387 renal distal tubule",
+      "color": [
+        153,
+        25,
+        25
+      ],
+      "hex": "#991919",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 20,
+      "emapaId": "EMAPA:28281",
+      "name": "renal proximal tubule",
+      "rawLabel": "EMAPA:28281 renal proximal tubule",
+      "color": [
+        0,
+        127,
+        127
+      ],
+      "hex": "#007f7f",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 21,
+      "emapaId": "EMAPA:28278",
+      "name": "extraglomerular mesangium",
+      "rawLabel": "EMAPA:28278 extraglomerular mesangium",
+      "color": [
+        0,
+        204,
+        127
+      ],
+      "hex": "#00cc7f",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 22,
+      "emapaId": "EMAPA:28239",
+      "name": "glomerular tuft",
+      "rawLabel": "EMAPA:28239 glomerular tuft",
+      "color": [
+        255,
+        102,
+        76
+      ],
+      "hex": "#ff664c",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 23,
+      "emapaId": "EMAPA:28257",
+      "name": "Bowman's capsule of mature renal corpuscle",
+      "rawLabel": "EMAPA:28257 Bowman's capsule of mature renal corpuscle",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 24,
+      "emapaId": "EMAPA:18676",
+      "name": "kidney calyx",
+      "rawLabel": "EMAPA:18676 kidney calyx",
+      "color": [
+        204,
+        0,
+        0
+      ],
+      "hex": "#cc0000",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 25,
+      "emapaId": "EMAPA:27621",
+      "name": "cap mesenchyme",
+      "rawLabel": "EMAPA:27621 cap mesenchyme",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "alpha": 1.0,
+      "category": "embryonic"
+    },
+    {
+      "index": 26,
+      "emapaId": "EMAPA:27979",
+      "name": "parietal epithelium of maturing renal corpuscle",
+      "rawLabel": "EMAPA:27979 parietal epithelium of maturing renal corpuscle",
+      "color": [
+        76,
+        25,
+        204
+      ],
+      "hex": "#4c19cc",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 27,
+      "emapaId": "EMAPA:27780",
+      "name": "presumptive endothelium of capillary loop renal corpuscle",
+      "rawLabel": "EMAPA:27780 presumptive endothelium of capillary loop renal corpuscle",
+      "color": [
+        127,
+        204,
+        153
+      ],
+      "hex": "#7fcc99",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 28,
+      "emapaId": "EMAPA:27760",
+      "name": "distal segment of s-shaped body",
+      "rawLabel": "EMAPA:27760 distal segment of s-shaped body",
+      "color": [
+        255,
+        51,
+        178
+      ],
+      "hex": "#ff33b2",
+      "alpha": 1.0,
+      "category": "other"
+    },
+    {
+      "index": 29,
+      "emapaId": "EMAPA:27762",
+      "name": "medial segment of s-shaped body",
+      "rawLabel": "EMAPA:27762 medial segment of s-shaped body",
+      "color": [
+        51,
+        51,
+        76
+      ],
+      "hex": "#33334c",
+      "alpha": 1.0,
+      "category": "other"
+    },
+    {
+      "index": 30,
+      "emapaId": "EMAPA:27764",
+      "name": "proximal segment of s-shaped body",
+      "rawLabel": "EMAPA:27764 proximal segment of s-shaped body",
+      "color": [
+        255,
+        255,
+        178
+      ],
+      "hex": "#ffffb2",
+      "alpha": 1.0,
+      "category": "other"
+    },
+    {
+      "index": 31,
+      "emapaId": "EMAPA:27756",
+      "name": "s-shaped body",
+      "rawLabel": "EMAPA:27756 s-shaped body",
+      "color": [
+        76,
+        229,
+        76
+      ],
+      "hex": "#4ce54c",
+      "alpha": 1.0,
+      "category": "other"
+    },
+    {
+      "index": 32,
+      "emapaId": "EMAPA:17950",
+      "name": "ureter",
+      "rawLabel": "EMAPA:17950 ureter",
+      "color": [
+        102,
+        76,
+        204
+      ],
+      "hex": "#664ccc",
+      "alpha": 1.0,
+      "category": "visceral"
+    },
+    {
+      "index": 33,
+      "emapaId": "EMAPA:35970",
+      "name": "metanephros visceral epithelium",
+      "rawLabel": "EMAPA:35970 metanephros visceral epithelium",
+      "color": [
+        51,
+        178,
+        178
+      ],
+      "hex": "#33b2b2",
+      "alpha": 1.0,
+      "category": "visceral"
+    }
+  ],
+  "meshes": [
+    {
+      "id": "dom_1_11",
+      "index": 1,
+      "emapaId": "EMAPA:27973",
+      "name": "Bowman's capsule of maturing renal corpuscle",
+      "color": [
+        229,
+        102,
+        229
+      ],
+      "hex": "#e566e5",
+      "category": "visceral",
+      "file": "surfaces/EMAPA27973_Bowmans_capsule_of_maturing_renal_corpuscle.stl",
+      "filename": "EMAPA27973_Bowmans_capsule_of_maturing_renal_corpuscle.stl",
+      "sizeBytes": 3252155,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_2_4",
+      "index": 2,
+      "emapaId": "EMAPA:27681",
+      "name": "comma-shaped body",
+      "color": [
+        229,
+        229,
+        255
+      ],
+      "hex": "#e5e5ff",
+      "category": "other",
+      "file": "surfaces/EMAPA27681_comma-shaped_body.stl",
+      "filename": "EMAPA27681_comma-shaped_body.stl",
+      "sizeBytes": 2078188,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_3_13",
+      "index": 3,
+      "emapaId": "EMAPA:28011",
+      "name": "renal connecting tubule",
+      "color": [
+        178,
+        178,
+        102
+      ],
+      "hex": "#b2b266",
+      "category": "visceral",
+      "file": "surfaces/EMAPA28011_renal_connecting_tubule.stl",
+      "filename": "EMAPA28011_renal_connecting_tubule.stl",
+      "sizeBytes": 2350212,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_4_24",
+      "index": 4,
+      "emapaId": "EMAPA:28393",
+      "name": "distal convoluted tubule",
+      "color": [
+        255,
+        153,
+        0
+      ],
+      "hex": "#ff9900",
+      "category": "visceral",
+      "file": "surfaces/EMAPA28393_distal_convoluted_tubule.stl",
+      "filename": "EMAPA28393_distal_convoluted_tubule.stl",
+      "sizeBytes": 1302046,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_5_14",
+      "index": 5,
+      "emapaId": "EMAPA:28130",
+      "name": "cortical collecting duct",
+      "color": [
+        127,
+        76,
+        0
+      ],
+      "hex": "#7f4c00",
+      "category": "visceral",
+      "file": "surfaces/EMAPA28130_cortical_collecting_duct.stl",
+      "filename": "EMAPA28130_cortical_collecting_duct.stl",
+      "sizeBytes": 9596852,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_6_2",
+      "index": 6,
+      "emapaId": "EMAPA:27605",
+      "name": "ureteric tip",
+      "color": [
+        255,
+        102,
+        7
+      ],
+      "hex": "#ff6607",
+      "category": "visceral",
+      "file": "surfaces/EMAPA27605_ureteric_tip.stl",
+      "filename": "EMAPA27605_ureteric_tip.stl",
+      "sizeBytes": 9601322,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_7_26",
+      "index": 7,
+      "emapaId": "EMAPA:31045",
+      "name": "ureteric tree terminal branch excluding tip itself",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "category": "visceral",
+      "file": "surfaces/EMAPA31045_ureteric_tree_terminal_branch_excluding_tip_itself.stl",
+      "filename": "EMAPA31045_ureteric_tree_terminal_branch_excluding_tip_itself.stl",
+      "sizeBytes": 9639872,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_8_10",
+      "index": 8,
+      "emapaId": "EMAPA:27949",
+      "name": "maturing glomerular tuft",
+      "color": [
+        204,
+        0,
+        0
+      ],
+      "hex": "#cc0000",
+      "category": "visceral",
+      "file": "surfaces/EMAPA27949_maturing_glomerular_tuft.stl",
+      "filename": "EMAPA27949_maturing_glomerular_tuft.stl",
+      "sizeBytes": 1940994,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_9_27",
+      "index": 9,
+      "emapaId": "EMAPA:31281",
+      "name": "anlage of loop of Henle of cortical renal tubule",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "category": "visceral",
+      "file": "surfaces/EMAPA31281_anlage_of_loop_of_Henle_of_cortical_renal_tubule.stl",
+      "filename": "EMAPA31281_anlage_of_loop_of_Henle_of_cortical_renal_tubule.stl",
+      "sizeBytes": 2117634,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_10_25",
+      "index": 10,
+      "emapaId": "EMAPA:28399",
+      "name": "macula densa",
+      "color": [
+        178,
+        153,
+        25
+      ],
+      "hex": "#b29919",
+      "category": "other",
+      "file": "surfaces/EMAPA28399_macula_densa.stl",
+      "filename": "EMAPA28399_macula_densa.stl",
+      "sizeBytes": 1030003,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_11_19",
+      "index": 11,
+      "emapaId": "EMAPA:28284",
+      "name": "early proximal tubule",
+      "color": [
+        255,
+        25,
+        51
+      ],
+      "hex": "#ff1933",
+      "category": "visceral",
+      "file": "surfaces/EMAPA28284_early_proximal_tubule.stl",
+      "filename": "EMAPA28284_early_proximal_tubule.stl",
+      "sizeBytes": 6687704,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_12_20",
+      "index": 12,
+      "emapaId": "EMAPA:28328",
+      "name": "thin ascending limb of outer medulla",
+      "color": [
+        76,
+        204,
+        204
+      ],
+      "hex": "#4ccccc",
+      "category": "nervous",
+      "file": "surfaces/EMAPA28328_thin_ascending_limb_of_outer_medulla.stl",
+      "filename": "EMAPA28328_thin_ascending_limb_of_outer_medulla.stl",
+      "sizeBytes": 1233082,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_15_21",
+      "index": 15,
+      "emapaId": "EMAPA:28355",
+      "name": "thin descending limb of inner medulla",
+      "color": [
+        25,
+        153,
+        25
+      ],
+      "hex": "#199919",
+      "category": "nervous",
+      "file": "surfaces/EMAPA28355_thin_descending_limb_of_inner_medulla.stl",
+      "filename": "EMAPA28355_thin_descending_limb_of_inner_medulla.stl",
+      "sizeBytes": 2153495,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_16_22",
+      "index": 16,
+      "emapaId": "EMAPA:28358",
+      "name": "bend of loop of Henle inner medullary portion",
+      "color": [
+        76,
+        102,
+        127
+      ],
+      "hex": "#4c667f",
+      "category": "nervous",
+      "file": "surfaces/EMAPA28358_bend_of_loop_of_Henle_inner_medullary_portion.stl",
+      "filename": "EMAPA28358_bend_of_loop_of_Henle_inner_medullary_portion.stl",
+      "sizeBytes": 515510,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_17_23",
+      "index": 17,
+      "emapaId": "EMAPA:28361",
+      "name": "thin ascending limb of inner medulla",
+      "color": [
+        178,
+        204,
+        229
+      ],
+      "hex": "#b2cce5",
+      "category": "nervous",
+      "file": "surfaces/EMAPA28361_thin_ascending_limb_of_inner_medulla.stl",
+      "filename": "EMAPA28361_thin_ascending_limb_of_inner_medulla.stl",
+      "sizeBytes": 2915433,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_20_18",
+      "index": 20,
+      "emapaId": "EMAPA:28281",
+      "name": "renal proximal tubule",
+      "color": [
+        0,
+        127,
+        127
+      ],
+      "hex": "#007f7f",
+      "category": "visceral",
+      "file": "surfaces/EMAPA28281_renal_proximal_tubule.stl",
+      "filename": "EMAPA28281_renal_proximal_tubule.stl",
+      "sizeBytes": 9577552,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_21_17",
+      "index": 21,
+      "emapaId": "EMAPA:28278",
+      "name": "extraglomerular mesangium",
+      "color": [
+        0,
+        204,
+        127
+      ],
+      "hex": "#00cc7f",
+      "category": "visceral",
+      "file": "surfaces/EMAPA28278_extraglomerular_mesangium.stl",
+      "filename": "EMAPA28278_extraglomerular_mesangium.stl",
+      "sizeBytes": 308654,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_22_15",
+      "index": 22,
+      "emapaId": "EMAPA:28239",
+      "name": "glomerular tuft",
+      "color": [
+        255,
+        102,
+        76
+      ],
+      "hex": "#ff664c",
+      "category": "visceral",
+      "file": "surfaces/EMAPA28239_glomerular_tuft.stl",
+      "filename": "EMAPA28239_glomerular_tuft.stl",
+      "sizeBytes": 2212859,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_23_16",
+      "index": 23,
+      "emapaId": "EMAPA:28257",
+      "name": "Bowman's capsule of mature renal corpuscle",
+      "color": [
+        229,
+        102,
+        102
+      ],
+      "hex": "#e56666",
+      "category": "visceral",
+      "file": "surfaces/EMAPA28257_Bowmans_capsule_of_mature_renal_corpuscle.stl",
+      "filename": "EMAPA28257_Bowmans_capsule_of_mature_renal_corpuscle.stl",
+      "sizeBytes": 5783998,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_24_1",
+      "index": 24,
+      "emapaId": "EMAPA:18676",
+      "name": "kidney calyx",
+      "color": [
+        204,
+        0,
+        0
+      ],
+      "hex": "#cc0000",
+      "category": "visceral",
+      "file": "surfaces/EMAPA18676_kidney_calyx.stl",
+      "filename": "EMAPA18676_kidney_calyx.stl",
+      "sizeBytes": 9596995,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_25_3",
+      "index": 25,
+      "emapaId": "EMAPA:27621",
+      "name": "cap mesenchyme",
+      "color": [
+        255,
+        102,
+        102
+      ],
+      "hex": "#ff6666",
+      "category": "embryonic",
+      "file": "surfaces/EMAPA27621_cap_mesenchyme.stl",
+      "filename": "EMAPA27621_cap_mesenchyme.stl",
+      "sizeBytes": 9546792,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_26_12",
+      "index": 26,
+      "emapaId": "EMAPA:27979",
+      "name": "parietal epithelium of maturing renal corpuscle",
+      "color": [
+        76,
+        25,
+        204
+      ],
+      "hex": "#4c19cc",
+      "category": "visceral",
+      "file": "surfaces/EMAPA27979_parietal_epithelium_of_maturing_renal_corpuscle.stl",
+      "filename": "EMAPA27979_parietal_epithelium_of_maturing_renal_corpuscle.stl",
+      "sizeBytes": 815414,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_27_9",
+      "index": 27,
+      "emapaId": "EMAPA:27780",
+      "name": "presumptive endothelium of capillary loop renal corpuscle",
+      "color": [
+        127,
+        204,
+        153
+      ],
+      "hex": "#7fcc99",
+      "category": "visceral",
+      "file": "surfaces/EMAPA27780_presumptive_endothelium_of_capillary_loop_renal_corpuscle.stl",
+      "filename": "EMAPA27780_presumptive_endothelium_of_capillary_loop_renal_corpuscle.stl",
+      "sizeBytes": 210758,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_28_6",
+      "index": 28,
+      "emapaId": "EMAPA:27760",
+      "name": "distal segment of s-shaped body",
+      "color": [
+        255,
+        51,
+        178
+      ],
+      "hex": "#ff33b2",
+      "category": "other",
+      "file": "surfaces/EMAPA27760_distal_segment_of_s-shaped_body.stl",
+      "filename": "EMAPA27760_distal_segment_of_s-shaped_body.stl",
+      "sizeBytes": 480050,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_29_7",
+      "index": 29,
+      "emapaId": "EMAPA:27762",
+      "name": "medial segment of s-shaped body",
+      "color": [
+        51,
+        51,
+        76
+      ],
+      "hex": "#33334c",
+      "category": "other",
+      "file": "surfaces/EMAPA27762_medial_segment_of_s-shaped_body.stl",
+      "filename": "EMAPA27762_medial_segment_of_s-shaped_body.stl",
+      "sizeBytes": 423856,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_30_8",
+      "index": 30,
+      "emapaId": "EMAPA:27764",
+      "name": "proximal segment of s-shaped body",
+      "color": [
+        255,
+        255,
+        178
+      ],
+      "hex": "#ffffb2",
+      "category": "other",
+      "file": "surfaces/EMAPA27764_proximal_segment_of_s-shaped_body.stl",
+      "filename": "EMAPA27764_proximal_segment_of_s-shaped_body.stl",
+      "sizeBytes": 787812,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_31_5",
+      "index": 31,
+      "emapaId": "EMAPA:27756",
+      "name": "s-shaped body",
+      "color": [
+        76,
+        229,
+        76
+      ],
+      "hex": "#4ce54c",
+      "category": "other",
+      "file": "surfaces/EMAPA27756_s-shaped_body.stl",
+      "filename": "EMAPA27756_s-shaped_body.stl",
+      "sizeBytes": 2855112,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_32_0",
+      "index": 32,
+      "emapaId": "EMAPA:17950",
+      "name": "ureter",
+      "color": [
+        102,
+        76,
+        204
+      ],
+      "hex": "#664ccc",
+      "category": "visceral",
+      "file": "surfaces/EMAPA17950_ureter.stl",
+      "filename": "EMAPA17950_ureter.stl",
+      "sizeBytes": 9564781,
+      "isOuterShell": false
+    },
+    {
+      "id": "dom_33_28",
+      "index": 33,
+      "emapaId": "EMAPA:35970",
+      "name": "metanephros visceral epithelium",
+      "color": [
+        51,
+        178,
+        178
+      ],
+      "hex": "#33b2b2",
+      "category": "visceral",
+      "file": "surfaces/EMAPA35970_metanephros_visceral_epithelium.stl",
+      "filename": "EMAPA35970_metanephros_visceral_epithelium.stl",
+      "sizeBytes": 935930,
+      "isOuterShell": false
+    }
+  ],
+  "meshCount": 29,
+  "nifti": {
+    "reference": null,
+    "anatomy": null,
+    "others": []
+  },
+  "availableNifti": [],
+  "texts": {
+    "modelInfo": "Theiler Stage: TS25\nEMAP Code: EMA103\nOptical Projection Tomography: no\nAnatomical Delineation: 3D available soon\nSource: \nNotes: EuReGene European Renal Genome Project an Integrated project funded by the European Community\nHistological Section: 2.00 \u03bcm\n3D Voxel Size X,Y,Z: 0.34,0.34,2.00 \u03bcm\nEmbryo Preparation: 4% PFA perfusion fixed\nStrain: C57BL6 x C57BL6\nHistological Stain: Solochrome cyanin a & b\nSection Imaging: yes\nEmbedding Media: Acrylic Resin\nObjective Lens: x10\n2D Pixel Size X,Y: 0.34,0.34 \u03bcm\nModel: kidney",
+    "citation": "When citing the EMAP project, or the resources developed as part of EMAP, please use the following text:\n\n    EMAP eMouse Atlas Project (http://www.emouseatlas.org).\n\nand refer to this publication:\n\n    Richardson L, Venkataraman S, Stevenson P, Yang Y, Moss J, Graham L, Burton N, Hill B, Rao J, Baldock RA, Armit C. (2014) , EMAGE mouse embryo spatial gene expression database: (2014 update) Nucleic Acids Res. 42(1):D835-44. doi: 10.1093/nar/gkt1155\n\nWhen acknowledging the use of data located in the EMAP online resources, please refer to its ID where possible (e.g expressed as EMA:#, where # is the numerical identifier for the EMA anatomy model, and the date (month/year) when the data was retrieved.\n\nWhen citing the EMA27 (TS14) 3D model please refer to:\n\nR M Brune, J B L Bard, C Dubreuil, E Guest, W Hill, M Kaufman, M Stark, D Davidson, and R A Baldock, A Three-Dimensional Model of the Mouse at Embryonic Day 9, Developmental Biology 216(2) (1999) pp457-68.",
+    "readme": "Notes about the eMouseAtlas 3D models\n29/08/2017\n\nThe Edinburgh Mouse Atlas project has created a series of 3D reconstructions of the\nmouse embryo either from serial histological sections or from a 3D imaging technique\nsuch as Optical Projection Tomography (OPT), micro-MRI or micro-CT. Some of these\nimages have been segmented to delineate anatomy and have been used within the\ngene-expression database as target models for mapping expression data. Each model\nhas a unique EMA identifier and has been stage-matched to the Theiler embryo staging\nsystem. The detail of the reconstruction, voxel dimensions etc are in the model_info.txt\nfile.\n\nThe image data is provided in two formats. The original Woolz image format (.wlz) and its\nconversion ot NIfTI (.nii). The reference image is the original grey-level 3D model and\nthe anatomy images are the delineated anatomy configured as an index image. The mapping\nof image index value to anatomical component is provided in the *_anatomy.txt file.\n\nThe Woolz files can be viewed using the Woolz image processing libraries and \napplications that are found at the ma-tech GitHub repository.\nThe NIfTI images and the anatomy.txt file can be conveniently read into the ITK-Snap\nimage viewer and segmentation tool.\n\nThese models are all visible at the emouseatlas.org website using the model viewer. Where 3D surfaces for the 3D anatomical components are available we have provided these as .stl files in the Surfaces.zip archive.\n\nREADME.txt - this file\ncitation.txt - how to cite use of this image\nembryo_notes.pdf - if present notes on the anatomy delineation decisions\nthumb.jpg - a thumbnail image to display on the web-page\nmodel_info.txt - information about the specific model image\nSurfaces.zip - if present a set of .stl surfaces of the delineated anatomy\nTS_EMA_anatomy.nii - if present NIfTI format indexed image for the delineated anatomy\nTS_EMA_anatomy.txt - if present materials description file for the indexed image\nTS_EMA_anatomy.wlz - if present woolz indexed image for the delineated anatomy\nTS_EMA_reference.nii - NIfTI format image of the grey-level reference image\nTS_EMA_reference.wlz - woolz format image of the grey-level reference image",
+    "url": "http://www.emouseatlas.org/eAtlasViewer_ema/application/ema/anatomy/EMA103.php"
+  },
+  "thumbnail": "thumb.jpg",
+  "images": [
+    "thumb.jpg"
+  ],
+  "pdfs": [],
+  "allBitstreams": [
+    {
+      "name": "citation.txt",
+      "sizeBytes": 970,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/f8be32d2-91dd-405d-a507-dd5890dd4714/content"
+    },
+    {
+      "name": "model_info.txt",
+      "sizeBytes": 525,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/c72baffb-c6ce-4983-b7b6-78cce4c5c569/content"
+    },
+    {
+      "name": "README.txt",
+      "sizeBytes": 2203,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/bf3067a7-704a-45d4-964a-c2b86082c328/content"
+    },
+    {
+      "name": "Surfaces.zip",
+      "sizeBytes": 16617611,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/80610299-4b71-4393-a18f-ff0b0412bd93/content"
+    },
+    {
+      "name": "thumb.jpg",
+      "sizeBytes": 9671,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/fe5b9f94-2625-422b-a535-12e33b7eec58/content"
+    },
+    {
+      "name": "TS25_EMA103_anatomy.txt",
+      "sizeBytes": 3035,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/5e5c345b-83f0-4cf4-81ff-e44af3f4a8cd/content"
+    },
+    {
+      "name": "TS25_EMA103_anatomy.wlz",
+      "sizeBytes": 19331572182,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/ec93b0ce-5c69-4f4f-900e-eac47ed0fa0e/content"
+    },
+    {
+      "name": "TS25_EMA103_reference.wlz",
+      "sizeBytes": 5859825659,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/cbc1205d-a31f-462d-9918-5361db122fd5/content"
+    },
+    {
+      "name": "url.txt",
+      "sizeBytes": 79,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/d3a4dfca-f0a5-4da3-ba1f-2363ae764406/content"
+    }
+  ],
+  "skippedFiles": [
+    {
+      "name": "TS25_EMA103_anatomy.wlz",
+      "sizeBytes": 19331572182,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/ec93b0ce-5c69-4f4f-900e-eac47ed0fa0e/content"
+    },
+    {
+      "name": "TS25_EMA103_reference.wlz",
+      "sizeBytes": 5859825659,
+      "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/cbc1205d-a31f-462d-9918-5361db122fd5/content"
+    }
+  ]
+}

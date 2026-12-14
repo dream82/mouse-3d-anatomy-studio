@@ -150,7 +150,7 @@
       return jsonResp({
         uuid: mLoad[1],
         state: 'error',
-        error: 'This archive item is not bundled in the static web preview. All 8 flagship 3D atlases (Adult 573-part + CT, Fetal E15 340-part, Allen Brain, Nervous, Lymphatic, Cardio, Musculo, Visceral) are ready immediately; run locally via server.py to download additional Edinburgh DataShare specimens on demand.',
+        error: 'This external Edinburgh DataShare archive item is not pre-bundled in the static web edition. All 15 curated 3D specimens on Overview (Adult 573-part + CT, Fetal E15 340-part + CT, Allen Brain, Nervous, Lymphatic, Cardio, Musculo, Visceral, Early/Mid/Mid-Late Embryos, Forelimb, Hindlimb & Kidney) are ready immediately; run locally via server.py to download any of the remaining 1,100+ DataShare items on demand.',
       }, 200);
     }
 

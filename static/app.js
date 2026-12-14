@@ -922,9 +922,10 @@ function updateNiftiEmptyOverlay(manifest) {
   const hasRemoteNifti = (manifest?.availableNifti || []).length > 0;
   if (!hasCachedRef && !hasRemoteNifti) {
     el.niftiEmptyOverlay.classList.remove('hidden');
-    el.niftiOverlayTitle.textContent = 'No NIfTI Volume Available';
-    el.niftiOverlayMsg.textContent = 'This DataShare item does not contain a .nii volumetric scan.';
-    el.btnOverlayLoadNifti.classList.add('hidden');
+    el.niftiOverlayTitle.textContent = '3D Surface-Only Specimen';
+    el.niftiOverlayMsg.textContent = 'This specimen is a 3D surface reconstruction without a volumetric CT scan. Click below to switch to the Adult Mouse Micro-CT (573 structures) for live 3-plane slicing.';
+    el.btnOverlayLoadNifti.textContent = 'Open Adult Mouse Micro-CT (573)';
+    el.btnOverlayLoadNifti.classList.remove('hidden');
     el.btnLoadNiftiNow.classList.add('hidden');
   } else if (state.niftiLoadedForUuid === manifest.uuid) {
     el.niftiEmptyOverlay.classList.add('hidden');
@@ -937,6 +938,13 @@ function updateNiftiEmptyOverlay(manifest) {
     el.btnOverlayLoadNifti.textContent = 'Open NIfTI Slices Now';
     el.btnOverlayLoadNifti.classList.remove('hidden');
     el.btnLoadNiftiNow.classList.remove('hidden');
+  } else if (window.__STATIC_HOST__) {
+    el.niftiEmptyOverlay.classList.remove('hidden');
+    el.niftiOverlayTitle.textContent = '3D Surface-Only Specimen';
+    el.niftiOverlayMsg.textContent = 'This specimen is bundled as a 3D surface mesh without an embedded CT volume. Open Adult Mouse (573) or Fetal Mouse (EMA147+) for live 3-plane CT/OPT slicing.';
+    el.btnOverlayLoadNifti.textContent = 'Open Adult Mouse Micro-CT (573)';
+    el.btnOverlayLoadNifti.classList.remove('hidden');
+    el.btnLoadNiftiNow.classList.add('hidden');
   } else {
     const totalNiftiBytes = (manifest.availableNifti || []).reduce((s, f) => s + (f.sizeBytes || 0), 0);
     el.niftiEmptyOverlay.classList.remove('hidden');
@@ -954,7 +962,10 @@ async function loadNiftiForCurrentModel(buildPointCloudFallback = false) {
 
   const hasCachedRef = Boolean(manifest?.nifti?.reference);
   const hasRemoteNifti = (manifest?.availableNifti || []).length > 0;
-  if (!hasCachedRef && !hasRemoteNifti) return;
+  if (!hasCachedRef && (window.__STATIC_HOST__ || !hasRemoteNifti)) {
+    openModel(DIGIMOUSE_UUID, { openSplit: true });
+    return;
+  }
 
   state.niftiLoading = true;
   el.btnOverlayLoadNifti.disabled = true;
@@ -984,8 +995,9 @@ async function loadNiftiForCurrentModel(buildPointCloudFallback = false) {
 
     if (!manifest?.nifti?.reference) throw new Error('NIfTI volume not found after download.');
 
+    const niftiUuid = manifest.niftiSourceUuid || manifest.uuid;
     showLoading('Parsing 3D NIfTI Volume', `Loading ${manifest.nifti.reference.file}...`, 25);
-    const refUrl = `/api/models/${manifest.uuid}/files/${encodeURI(manifest.nifti.reference.file)}`;
+    const refUrl = `/api/models/${niftiUuid}/files/${encodeURI(manifest.nifti.reference.file)}`;
     const refBuf = await (await fetch(refUrl)).arrayBuffer();
     showLoading('Parsing 3D NIfTI Volume', 'Decoding volumetric voxels...', 55);
     const refVol = await parseNiftiBuffer(refBuf);
@@ -993,7 +1005,7 @@ async function loadNiftiForCurrentModel(buildPointCloudFallback = false) {
     let anatVol = null;
     if (manifest.nifti.anatomy) {
       showLoading('Parsing 3D NIfTI Volume', `Loading ${manifest.nifti.anatomy.file}...`, 78);
-      const anatUrl = `/api/models/${manifest.uuid}/files/${encodeURI(manifest.nifti.anatomy.file)}`;
+      const anatUrl = `/api/models/${niftiUuid}/files/${encodeURI(manifest.nifti.anatomy.file)}`;
       const anatBuf = await (await fetch(anatUrl)).arrayBuffer();
       anatVol = await parseNiftiBuffer(anatBuf);
     }
@@ -2033,7 +2045,7 @@ async function boot() {
         (i) => i.uuid === urlModel || (i.emaId || '').toLowerCase() === urlModel.toLowerCase()
       );
       if (matched) {
-        setMode(urlThumb === '1' ? '3d' : (matched.uuid === DIGIMOUSE_UUID || matched.uuid === ALLEN_BRAIN_UUID ? 'split' : '3d'));
+        setMode(urlThumb === '1' ? '3d' : (urlMode || (matched.uuid === DIGIMOUSE_UUID || matched.uuid === ALLEN_BRAIN_UUID ? 'split' : '3d')));
         await openModel(matched.uuid);
         if (urlSex === 'female' && viewer3d.hasSexParts()) {
           viewer3d.setSexMode('female');

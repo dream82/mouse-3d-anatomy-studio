@@ -1,0 +1,16 @@
+Theiler Stage: TS17
+EMAP Code: EMA49
+Optical Projection Tomography: yes
+Anatomical Delineation: Key sections, Full 3D
+Source: 
+Notes: 
+Histological Section: 7.00 μm
+3D Voxel Size X,Y,Z: 4.00,4.00,7.00 μm
+Embryo Preparation: Bouins Fixative
+Strain: C57BL6 x CBA, F1
+Histological Stain: Haematoxylin and Eosin
+Section Imaging: yes
+Embedding Media: wax
+Objective Lens: x10
+2D Pixel Size X,Y: 0.68,0.68 μm
+Model: embryo

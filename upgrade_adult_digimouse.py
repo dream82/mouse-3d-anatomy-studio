@@ -1130,38 +1130,73 @@ def main():
     add_mesh("digi_patella_l", "Left Patella (Kneecap)", "EMAPA:19145", "#f8fafc", "skeletal", pat_l, "digi_patella_l.stl")
     add_mesh("digi_patella_r", "Right Patella (Kneecap)", "EMAPA:19145", "#f8fafc", "skeletal", mirror_tris_x(pat_l, x_mid), "digi_patella_r.stl")
 
+    # =========================================================================
+    # 15) MORPHOPHEN HIGH-RESOLUTION ANATOMY & 35 CT SKULL/MANDIBLE LANDMARKS
+    # =========================================================================
+    from morphophen_adult_upgrade import apply_morphophen_upgrades
+    landmarks = apply_morphophen_upgrades(
+        kept=kept,
+        add_mesh=add_mesh,
+        skel_tris=skel_tris,
+        spine_xz=spine_xz,
+        x_mid=x_mid,
+        make_tube=make_tube,
+        make_ellipsoid=make_ellipsoid,
+        make_muscle_band=make_muscle_band,
+    )
+
+    # Remove replaced coarse placeholder STLs if still on disk (keep digimouse_13 raw source)
+    kept_filenames = {x["filename"] for x in kept}
+    for stale_name in [
+        "digi_skel_skull.stl", "digi_skel_thoracic.stl", "digi_skel_lumbar.stl",
+        "digi_skel_pelvis.stl", "digi_sternum.stl", "digi_eye_l.stl", "digi_eye_r.stl",
+        "digi_ear_l.stl", "digi_ear_r.stl", "digi_nasal.stl", "digi_pharynx.stl",
+        "digi_saliv_l.stl", "digi_saliv_r.stl",
+    ]:
+        if stale_name not in kept_filenames:
+            sp = SURF_DIR / stale_name
+            if sp.exists():
+                sp.unlink()
+
     # Save Updated Complete Standing Adult Lab Mouse Manifest!
     manifest["meshes"] = kept
     manifest["meshCount"] = len(kept)
+    manifest["landmarks"] = landmarks
     manifest["displayRotation"] = [-1.57079632679, 0.0, 0.0]
     manifest["loadedAt"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
-    manifest["item"]["title"] = f"Complete Standing Adult Lab Mouse (8–12 wk, 28 g • {len(kept)} Smooth 3D Parts + Live CT)"
+    manifest["item"]["title"] = f"Complete Standing Adult Lab Mouse (8–12 wk, 28 g • {len(kept)} Smooth 3D Parts + 35 CT Landmarks + Live CT)"
     manifest["item"]["age"] = "Adult (P56–P84, 8–12 wk, 28 g)"
+    manifest["item"]["citation"] = (
+        "USC Digimouse Whole-Body CT Atlas; Allen Institute Adult Mouse Brain CCFv3 (P56); "
+        "Edinburgh eMouseAtlas (CC BY 4.0); Van den Broeck et al. (2006) Mouse Lymph Nodes; "
+        "Anatomical subdivisions & 35 Cranial/Mandibular CT Landmarks modeled after EU MORPHOPHEN "
+        "(Prof. J. Ruberte & Dr. M. Navarro, UAB) and Kraiger / Spassov et al. (2017) J. Anat. 231:736-748."
+    )
     manifest["item"]["abstract"] = (
         f"Complete Standing Adult Experimental Laboratory Mouse (8–12 weeks old, 28 g) with {len(kept)} individually clickable smooth 3D "
-        "anatomical structures and live 3-plane whole-body CT scan: Split Adult Skeleton (Skull, Spine, Pelvis), 13 Rib Pairs & Sternum, "
-        "Smooth Adult Tail, ALL 25 Allen CCFv3 P56 Adult Brain regions, Heart + 8 Chambers & all 4 Valves, Lungs, Trachea & Bronchi, "
-        "Full Vascular Tree (Aorta, Vena Cava, Carotid, Subclavian, Renal, Iliac, Portal Vessels), Liver, Gallbladder, Stomach, Duodenum, "
-        "Small/Large Intestine, Spleen, Pancreas, Bladder, Adrenals, Ureters, Left & Right Kidneys (58 individual tubules/glomeruli), "
-        "Spinal Cord, Eyes, Inner Ears, Vagus/Sciatic Nerves, plus individual Left & Right Forelimb (116) & Hindlimb (132) bones & muscles!"
+        "anatomical structures, 35 interactive Cranial/Mandibular CT Landmarks (LM1–LM24 & M-LM1–M-LM11), and synchronized 3-plane micro-CT: "
+        "Color-coded individual Neurocranium, Splanchnocranium & Mandibles, Segmented Axial Skeleton (C1 Atlas, C2 Axis w/ Dens, C3–C7, T1–T13, "
+        "L1–L6, S1–S4 Sacrum, 13 Rib Pairs, 6-Sternebra Sternum & Tail), Spiral Cochlea + 3 Orthogonal Semicircular Canals + Auditory Ossicles, "
+        "Multi-Layered Eye (Cornea, Iris, Lens, 9-Layer OCT Retina, Sclera, Extraocular Muscles & Bilobed Harderian), Nasal Conchae & Ethmoidal "
+        "Labyrinth, 3-Part Pharynx, Head Muscles, 3 Salivary Glands, Cranial Angiography Vessels, Accessory Mandibular + all 14 Lymph Node Groups, "
+        "25 Allen CCFv3 Brain Regions + CSF Cisterns, Heart + 4 Valves, 58 Kidney structures, Forelimbs (116) & Hindlimbs (132), and Male/Female toggle."
     )
     manifest["texts"]["modelInfo"] = (
         f"Complete Standing Adult Experimental Lab Mouse (8–12 Weeks / P56–P84 / 28 g)\n"
-        f"Total Individually Clickable Smooth 3D Structures: {len(kept)} + Live 3-Plane Whole-Body CT\n\n"
-        "- Core Adult Micro-CT Organs (USC Digimouse): Heart, Lungs, Liver, Stomach, Spleen, Pancreas, Kidneys, Bladder, Testes, Masseter\n"
-        "- Complete Adult Skeleton: Skull, Cervical/Thoracic Spine, Lumbar Spine, Pelvis, 13 Rib Pairs (26), Sternum, Smooth Adult Tail\n"
-        f"- Official Adult Brain (Allen CCFv3 P56): ALL {brain_added} regions embedded inside the Adult Brain\n"
-        "- Heart Internal Anatomy: 8 smooth Chambers & all 4 Valves inside the translucent Adult Heart\n"
-        "- Individual Left & Right Kidneys: 29 Left + 29 Right (58) microscopic tubules, glomeruli & ducts\n"
-        "- Individual Left & Right Forelimbs (116) & Hindlimbs (132): Every bone & muscle separately selectable\n"
-        "- Connected Adult Systems: Aorta, Vena Cava, Pulmonary/Carotid/Subclavian/Renal/Iliac/Portal Vessels, Trachea, Bronchi, "
-        "Diaphragm, Esophagus, Intestines, Cecum, Colon, Gallbladder, Adrenals, Ureters, Eyes, Inner Ears & Tongue\n"
-        "- Full Central, Peripheral & Autonomic Nervous System (76 parts): 25 Allen Brain regions, Spinal Cord, DRGs, All Cranial Nerves (I, II, III, V, VII, VIII, IX, X, XII), Sympathetic Trunks, Celiac Plexus, Phrenic, Brachial/Lumbosacral Plexuses, Intercostal, Radial, Median/Ulnar, Femoral, Sciatic, Tibial/Peroneal & Tail Nerves\n"
-        "- Complete Mouse Lymphatic System & Lymph Nodes (28 parts): Thoracic Duct, Cisterna Chyli, Right Lymphatic Duct, Peyer's Patches, plus Mandibular, Parotid, Deep Cervical, Axillary, Brachial, Mediastinal, Mesenteric, Pancreaticoduodenal, Renal, Lumbar, Inguinal, Sciatic, Popliteal & Caudal Lymph Nodes"
+        f"Total Individually Clickable Smooth 3D Structures: {len(kept)} + 35 CT Landmarks + Live 3-Plane Whole-Body CT\n\n"
+        "- Skull & Mandible Osteology (MORPHOPHEN): Individually color-coded Frontal, Parietal, Interparietal, Occipital, Temporal (Squamous & Tympanic Bulla/Petrous), Basisphenoid, Presphenoid, Ethmoid, Nasal, Incisive, Maxilla, Zygomatic, Lacrimal, Palatine, Pterygoid, Vomer & Mandibles\n"
+        "- 35 Interactive CT Landmarks (Kraiger / Ruberte): 24 Cranial (LM1–LM24) & 11 Mandibular (M-LM1–M-LM11) clickable 3D pins\n"
+        "- Segmented Axial Skeleton (C7 · T13 · L6 · S4 · Cd20–30): C1 Atlas, C2 Axis (Dens), C3–C7, T1–T13, L1–L6, S1–S4 Sacrum, Split L/R Pelvis, 13 Rib Pairs, Costal Cartilages, 6-Sternebra Sternum (Manubrium, Body, Xiphoid) & Tail\n"
+        "- Inner & Middle Ear Labyrinth: 2.5-turn Spiral Cochlea, Vestibule (Utricle/Saccule), 3 Orthogonal Semicircular Canals (ASC/PSC/LSC) & Malleus/Incus/Stapes\n"
+        "- Layered Rodent Eye & Orbit: Cornea, Iris, Spherical Lens, 9-Layer OCT Retina/Choroid, Sclera, Extraocular Muscles, Bilobed Harderian & Intra/Exorbital Lacrimal Glands\n"
+        "- Nasal Cavity & Pharynx: Nasal Septum, Dorsal/Ventral Conchae, Ethmoidal Labyrinth (Endoturbinates I–IV), Maxillary Sinuses, Nasolacrimal Ducts, VNO, Naso/Oro/Laryngopharynx\n"
+        "- Head Muscles, Salivary Glands, Cranial Angiography & LNs: Buccinator, Digastricus, Pterygoids, Mylohyoid, Cervicoauricularis, Cleidocephalicus, Sternohyoid, Longus Capitis, Rhomboideus/Splenius/Semispinalis; Mandibular/Sublingual/Parotid Glands; Vertebral/ICA/ECA/Superficial Temporal/Lingual Arteries & Ext. Jugular/Maxillary/Facial/Lingual Veins; Accessory Mandibular LN\n"
+        f"- Official Adult Brain (Allen CCFv3 P56): ALL {brain_added} regions + Aqueduct of Sylvius, Cisterna Magna & Fornix + 12/12 Cranial Nerves\n"
+        "- Full Visceral, Cardiac (8 Chambers + 4 Valves), 58 Kidney Parts, 116 Forelimb & 132 Hindlimb Parts, and Male/Female Reproductive Toggle"
     )
     manifest_p.write_text(json.dumps(manifest, indent=2), encoding="utf-8")
     total_mb = sum(x.get("sizeBytes", 0) for x in kept) / 1e6
-    print(f"\nSUCCESS! Built Complete Standing Adult Lab Mouse with {len(kept)} smooth 3D parts ({total_mb:.1f} MB total)!")
+    print(f"\nSUCCESS! Built Complete Standing Adult Lab Mouse with {len(kept)} smooth 3D parts + {len(landmarks)} CT landmarks ({total_mb:.1f} MB total)!")
 
 
 if __name__ == "__main__":

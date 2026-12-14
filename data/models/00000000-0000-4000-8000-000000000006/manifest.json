@@ -1,6 +1,6 @@
 {
   "uuid": "00000000-0000-4000-8000-000000000006",
-  "loadedAt": "2026-12-13T22:33:05Z",
+  "loadedAt": "2026-12-14T08:36:28Z",
   "displayRotation": [
     -1.57079632679,
     0.0,
@@ -21,8 +21,8 @@
     "handleUrl": "https://atlas.brain-map.org/",
     "doi": "",
     "datashareUrl": "https://neuroimage.usc.edu/neuro/Digimouse",
-    "citation": "Built from open-access USC Digimouse Adult Whole-Body CT, Allen Institute Adult Mouse Brain CCFv3 (P56), Edinburgh eMouseAtlas (CC BY 4.0), and standard mouse anatomical references.",
-    "abstract": "Dedicated Adult Mouse Musculoskeletal Atlas (312 smooth structures): Split Skull, Spine, Pelvis, 13 Rib Pairs, Sternum, Clavicles, Patellae, Rodent Incisors & Molars, Smooth Tail, Major Trunk Muscles (Pectoralis, Trapezius, Latissimus Dorsi, Erector Spinae, Rectus Abdominis, Obliques, Intercostals, Diaphragm, Sternocleidomastoid, Temporalis, Masseter) plus individual Left & Right Forelimb and Hindlimb bones & muscles.",
+    "citation": "USC Digimouse Whole-Body CT Atlas; Allen Institute Adult Mouse Brain CCFv3 (P56); Edinburgh eMouseAtlas (CC BY 4.0); Van den Broeck et al. (2006) Mouse Lymph Nodes; Anatomical subdivisions & 35 Cranial/Mandibular CT Landmarks modeled after EU MORPHOPHEN (Prof. J. Ruberte & Dr. M. Navarro, UAB) and Kraiger / Spassov et al. (2017) J. Anat. 231:736-748.",
+    "abstract": "Dedicated Adult Mouse Musculoskeletal Atlas (375 smooth structures): Split Skull, Spine, Pelvis, 13 Rib Pairs, Sternum, Clavicles, Patellae, Rodent Incisors & Molars, Smooth Tail, Major Trunk Muscles (Pectoralis, Trapezius, Latissimus Dorsi, Erector Spinae, Rectus Abdominis, Obliques, Intercostals, Diaphragm, Sternocleidomastoid, Temporalis, Masseter) plus individual Left & Right Forelimb and Hindlimb bones & muscles.",
     "subjects": [
       "Adult Mouse",
       "Musculoskeletal 3D Atlas",
@@ -383,74 +383,6 @@
       "isOuterShell": false
     },
     {
-      "id": "digi_skel_skull",
-      "index": 200,
-      "emapaId": "EMAPA:17440",
-      "name": "Adult Skull & Cranium",
-      "color": [
-        248,
-        250,
-        252
-      ],
-      "hex": "#f8fafc",
-      "category": "skeletal",
-      "file": "surfaces/digi_skel_skull.stl",
-      "filename": "digi_skel_skull.stl",
-      "sizeBytes": 305134,
-      "isOuterShell": false
-    },
-    {
-      "id": "digi_skel_thoracic",
-      "index": 201,
-      "emapaId": "EMAPA:17704",
-      "name": "Adult Cervical & Thoracic Spine",
-      "color": [
-        226,
-        232,
-        240
-      ],
-      "hex": "#e2e8f0",
-      "category": "skeletal",
-      "file": "surfaces/digi_skel_thoracic.stl",
-      "filename": "digi_skel_thoracic.stl",
-      "sizeBytes": 70784,
-      "isOuterShell": false
-    },
-    {
-      "id": "digi_skel_lumbar",
-      "index": 202,
-      "emapaId": "EMAPA:17713",
-      "name": "Adult Lumbar Spine",
-      "color": [
-        203,
-        213,
-        225
-      ],
-      "hex": "#cbd5e1",
-      "category": "skeletal",
-      "file": "surfaces/digi_skel_lumbar.stl",
-      "filename": "digi_skel_lumbar.stl",
-      "sizeBytes": 47984,
-      "isOuterShell": false
-    },
-    {
-      "id": "digi_skel_pelvis",
-      "index": 203,
-      "emapaId": "EMAPA:18725",
-      "name": "Adult Pelvis & Sacrum",
-      "color": [
-        241,
-        245,
-        249
-      ],
-      "hex": "#f1f5f9",
-      "category": "skeletal",
-      "file": "surfaces/digi_skel_pelvis.stl",
-      "filename": "digi_skel_pelvis.stl",
-      "sizeBytes": 106434,
-      "isOuterShell": false
-    },
-    {
       "id": "digi_tail_bone",
       "index": 204,
       "emapaId": "EMAPA:16748",
@@ -483,23 +415,6 @@
       "filename": "digi_tail_outer_skin.stl",
       "sizeBytes": 66684,
       "isOuterShell": true
-    },
-    {
-      "id": "digi_sternum",
-      "index": 206,
-      "emapaId": "EMAPA:18015",
-      "name": "Adult Sternum",
-      "color": [
-        241,
-        245,
-        249
-      ],
-      "hex": "#f1f5f9",
-      "category": "skeletal",
-      "file": "surfaces/digi_sternum.stl",
-      "filename": "digi_sternum.stl",
-      "sizeBytes": 16084,
-      "isOuterShell": false
     },
     {
       "id": "digi_rib_l_1",
@@ -1875,7 +1790,7 @@
       "category": "muscular",
       "file": "surfaces/digi_fore_l_28_EMAPA36197_flexor_carpi_radialis.stl",
       "filename": "digi_fore_l_28_EMAPA36197_flexor_carpi_radialis.stl",
-      "sizeBytes": 24284,
+      "sizeBytes": 24234,
       "isOuterShell": false
     },
     {
@@ -1892,7 +1807,7 @@
       "category": "muscular",
       "file": "surfaces/digi_fore_r_28_EMAPA36197_flexor_carpi_radialis.stl",
       "filename": "digi_fore_r_28_EMAPA36197_flexor_carpi_radialis.stl",
-      "sizeBytes": 24284,
+      "sizeBytes": 24234,
       "isOuterShell": false
     },
     {
@@ -1943,7 +1858,7 @@
       "category": "muscular",
       "file": "surfaces/digi_fore_l_30_EMAPA36199_humeral_head_of_flexor_digitorum_profundus.stl",
       "filename": "digi_fore_l_30_EMAPA36199_humeral_head_of_flexor_digitorum_profundus.stl",
-      "sizeBytes": 34084,
+      "sizeBytes": 34134,
       "isOuterShell": false
     },
     {
@@ -1960,7 +1875,7 @@
       "category": "muscular",
       "file": "surfaces/digi_fore_r_30_EMAPA36199_humeral_head_of_flexor_digitorum_profundus.stl",
       "filename": "digi_fore_r_30_EMAPA36199_humeral_head_of_flexor_digitorum_profundus.stl",
-      "sizeBytes": 34084,
+      "sizeBytes": 34134,
       "isOuterShell": false
     },
     {
@@ -1977,7 +1892,7 @@
       "category": "muscular",
       "file": "surfaces/digi_fore_l_31_EMAPA36200_radial_head_of_flexor_digitorum_profundus.stl",
       "filename": "digi_fore_l_31_EMAPA36200_radial_head_of_flexor_digitorum_profundus.stl",
-      "sizeBytes": 26284,
+      "sizeBytes": 26184,
       "isOuterShell": false
     },
     {
@@ -1994,7 +1909,7 @@
       "category": "muscular",
       "file": "surfaces/digi_fore_r_31_EMAPA36200_radial_head_of_flexor_digitorum_profundus.stl",
       "filename": "digi_fore_r_31_EMAPA36200_radial_head_of_flexor_digitorum_profundus.stl",
-      "sizeBytes": 26284,
+      "sizeBytes": 26184,
       "isOuterShell": false
     },
     {
@@ -2181,7 +2096,7 @@
       "category": "muscular",
       "file": "surfaces/digi_fore_l_37_EMAPA36206_pronator_quadratus.stl",
       "filename": "digi_fore_l_37_EMAPA36206_pronator_quadratus.stl",
-      "sizeBytes": 52884,
+      "sizeBytes": 52784,
       "isOuterShell": false
     },
     {
@@ -2198,7 +2113,7 @@
       "category": "muscular",
       "file": "surfaces/digi_fore_r_37_EMAPA36206_pronator_quadratus.stl",
       "filename": "digi_fore_r_37_EMAPA36206_pronator_quadratus.stl",
-      "sizeBytes": 52884,
+      "sizeBytes": 52784,
       "isOuterShell": false
     },
     {
@@ -2317,7 +2232,7 @@
       "category": "muscular",
       "file": "surfaces/digi_fore_l_41_EMAPA18526_infraspinatus.stl",
       "filename": "digi_fore_l_41_EMAPA18526_infraspinatus.stl",
-      "sizeBytes": 28634,
+      "sizeBytes": 28584,
       "isOuterShell": false
     },
     {
@@ -2334,7 +2249,7 @@
       "category": "muscular",
       "file": "surfaces/digi_fore_r_41_EMAPA18526_infraspinatus.stl",
       "filename": "digi_fore_r_41_EMAPA18526_infraspinatus.stl",
-      "sizeBytes": 28634,
+      "sizeBytes": 28584,
       "isOuterShell": false
     },
     {
@@ -2725,7 +2640,7 @@
       "category": "muscular",
       "file": "surfaces/digi_fore_l_53_EMAPA36182_coracobrachialis.stl",
       "filename": "digi_fore_l_53_EMAPA36182_coracobrachialis.stl",
-      "sizeBytes": 47284,
+      "sizeBytes": 47334,
       "isOuterShell": false
     },
     {
@@ -2742,7 +2657,7 @@
       "category": "muscular",
       "file": "surfaces/digi_fore_r_53_EMAPA36182_coracobrachialis.stl",
       "filename": "digi_fore_r_53_EMAPA36182_coracobrachialis.stl",
-      "sizeBytes": 47284,
+      "sizeBytes": 47334,
       "isOuterShell": false
     },
     {
@@ -2759,7 +2674,7 @@
       "category": "muscular",
       "file": "surfaces/digi_fore_l_54_EMAPA36183_tensor_fasciae_antebrachii.stl",
       "filename": "digi_fore_l_54_EMAPA36183_tensor_fasciae_antebrachii.stl",
-      "sizeBytes": 42584,
+      "sizeBytes": 42634,
       "isOuterShell": false
     },
     {
@@ -2776,7 +2691,7 @@
       "category": "muscular",
       "file": "surfaces/digi_fore_r_54_EMAPA36183_tensor_fasciae_antebrachii.stl",
       "filename": "digi_fore_r_54_EMAPA36183_tensor_fasciae_antebrachii.stl",
-      "sizeBytes": 42584,
+      "sizeBytes": 42634,
       "isOuterShell": false
     },
     {
@@ -2895,7 +2810,7 @@
       "category": "muscular",
       "file": "surfaces/digi_fore_l_58_EMAPA36161_pars_acromialis_of_deltoid.stl",
       "filename": "digi_fore_l_58_EMAPA36161_pars_acromialis_of_deltoid.stl",
-      "sizeBytes": 48684,
+      "sizeBytes": 48634,
       "isOuterShell": false
     },
     {
@@ -2912,7 +2827,7 @@
       "category": "muscular",
       "file": "surfaces/digi_fore_r_58_EMAPA36161_pars_acromialis_of_deltoid.stl",
       "filename": "digi_fore_r_58_EMAPA36161_pars_acromialis_of_deltoid.stl",
-      "sizeBytes": 48684,
+      "sizeBytes": 48634,
       "isOuterShell": false
     },
     {
@@ -3643,7 +3558,7 @@
       "category": "muscular",
       "file": "surfaces/digi_hind_l_22_EMAPA36246_extensor_hallucis_longus.stl",
       "filename": "digi_hind_l_22_EMAPA36246_extensor_hallucis_longus.stl",
-      "sizeBytes": 9184,
+      "sizeBytes": 9234,
       "isOuterShell": false
     },
     {
@@ -3660,7 +3575,7 @@
       "category": "muscular",
       "file": "surfaces/digi_hind_r_22_EMAPA36246_extensor_hallucis_longus.stl",
       "filename": "digi_hind_r_22_EMAPA36246_extensor_hallucis_longus.stl",
-      "sizeBytes": 9184,
+      "sizeBytes": 9234,
       "isOuterShell": false
     },
     {
@@ -5037,7 +4952,7 @@
       "category": "muscular",
       "file": "surfaces/digi_hind_l_63_EMAPA36243_vastus_intermedius.stl",
       "filename": "digi_hind_l_63_EMAPA36243_vastus_intermedius.stl",
-      "sizeBytes": 22734,
+      "sizeBytes": 22784,
       "isOuterShell": false
     },
     {
@@ -5054,7 +4969,7 @@
       "category": "muscular",
       "file": "surfaces/digi_hind_r_63_EMAPA36243_vastus_intermedius.stl",
       "filename": "digi_hind_r_63_EMAPA36243_vastus_intermedius.stl",
-      "sizeBytes": 22734,
+      "sizeBytes": 22784,
       "isOuterShell": false
     },
     {
@@ -5634,9 +5549,1166 @@
       "filename": "digi_patella_r.stl",
       "sizeBytes": 19884,
       "isOuterShell": false
+    },
+    {
+      "id": "digi_sk_frontal_l",
+      "index": 757,
+      "emapaId": "EMAPA:18017",
+      "name": "Skull: Left Frontal Bone (Coronal & Supraorbital)",
+      "color": [
+        226,
+        232,
+        240
+      ],
+      "hex": "#e2e8f0",
+      "category": "skeletal",
+      "file": "surfaces/digi_sk_frontal_l.stl",
+      "filename": "digi_sk_frontal_l.stl",
+      "sizeBytes": 29584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_sk_frontal_r",
+      "index": 758,
+      "emapaId": "EMAPA:18017",
+      "name": "Skull: Right Frontal Bone (Coronal & Supraorbital)",
+      "color": [
+        226,
+        232,
+        240
+      ],
+      "hex": "#e2e8f0",
+      "category": "skeletal",
+      "file": "surfaces/digi_sk_frontal_r.stl",
+      "filename": "digi_sk_frontal_r.stl",
+      "sizeBytes": 21934,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_sk_parietal_l",
+      "index": 759,
+      "emapaId": "EMAPA:18019",
+      "name": "Skull: Left Parietal Bone",
+      "color": [
+        214,
+        185,
+        140
+      ],
+      "hex": "#d6b98c",
+      "category": "skeletal",
+      "file": "surfaces/digi_sk_parietal_l.stl",
+      "filename": "digi_sk_parietal_l.stl",
+      "sizeBytes": 29084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_sk_parietal_r",
+      "index": 760,
+      "emapaId": "EMAPA:18019",
+      "name": "Skull: Right Parietal Bone",
+      "color": [
+        214,
+        185,
+        140
+      ],
+      "hex": "#d6b98c",
+      "category": "skeletal",
+      "file": "surfaces/digi_sk_parietal_r.stl",
+      "filename": "digi_sk_parietal_r.stl",
+      "sizeBytes": 31684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_sk_interparietal",
+      "index": 761,
+      "emapaId": "EMAPA:18716",
+      "name": "Skull: Interparietal Bone (Lambdoid Suture)",
+      "color": [
+        132,
+        204,
+        22
+      ],
+      "hex": "#84cc16",
+      "category": "skeletal",
+      "file": "surfaces/digi_sk_interparietal.stl",
+      "filename": "digi_sk_interparietal.stl",
+      "sizeBytes": 20584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_sk_occipital",
+      "index": 762,
+      "emapaId": "EMAPA:18705",
+      "name": "Skull: Occipital Bone (Squamous, Basilar & Foramen Magnum)",
+      "color": [
+        59,
+        130,
+        246
+      ],
+      "hex": "#3b82f6",
+      "category": "skeletal",
+      "file": "surfaces/digi_sk_occipital.stl",
+      "filename": "digi_sk_occipital.stl",
+      "sizeBytes": 70384,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_sk_temp_sq_l",
+      "index": 763,
+      "emapaId": "EMAPA:17682",
+      "name": "Skull: Left Temporal Bone (Squamous Part)",
+      "color": [
+        16,
+        185,
+        129
+      ],
+      "hex": "#10b981",
+      "category": "skeletal",
+      "file": "surfaces/digi_sk_temp_sq_l.stl",
+      "filename": "digi_sk_temp_sq_l.stl",
+      "sizeBytes": 29634,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_sk_temp_sq_r",
+      "index": 764,
+      "emapaId": "EMAPA:17682",
+      "name": "Skull: Right Temporal Bone (Squamous Part)",
+      "color": [
+        16,
+        185,
+        129
+      ],
+      "hex": "#10b981",
+      "category": "skeletal",
+      "file": "surfaces/digi_sk_temp_sq_r.stl",
+      "filename": "digi_sk_temp_sq_r.stl",
+      "sizeBytes": 18334,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_sk_temp_bulla_l",
+      "index": 765,
+      "emapaId": "EMAPA:18712",
+      "name": "Skull: Left Temporal Bone (Tympanic Bulla & Petrous Part)",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "skeletal",
+      "file": "surfaces/digi_sk_temp_bulla_l.stl",
+      "filename": "digi_sk_temp_bulla_l.stl",
+      "sizeBytes": 28584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_sk_temp_bulla_r",
+      "index": 766,
+      "emapaId": "EMAPA:18712",
+      "name": "Skull: Right Temporal Bone (Tympanic Bulla & Petrous Part)",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "skeletal",
+      "file": "surfaces/digi_sk_temp_bulla_r.stl",
+      "filename": "digi_sk_temp_bulla_r.stl",
+      "sizeBytes": 24084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_sk_basisphenoid",
+      "index": 767,
+      "emapaId": "EMAPA:18704",
+      "name": "Skull: Basisphenoid Bone (Body & Alisphenoid Wings)",
+      "color": [
+        67,
+        56,
+        202
+      ],
+      "hex": "#4338ca",
+      "category": "skeletal",
+      "file": "surfaces/digi_sk_basisphenoid.stl",
+      "filename": "digi_sk_basisphenoid.stl",
+      "sizeBytes": 40634,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_sk_presphenoid",
+      "index": 768,
+      "emapaId": "EMAPA:18708",
+      "name": "Skull: Presphenoid Bone (Optic Canal & Wings)",
+      "color": [
+        99,
+        102,
+        241
+      ],
+      "hex": "#6366f1",
+      "category": "skeletal",
+      "file": "surfaces/digi_sk_presphenoid.stl",
+      "filename": "digi_sk_presphenoid.stl",
+      "sizeBytes": 40734,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_sk_nasal_l",
+      "index": 769,
+      "emapaId": "EMAPA:18709",
+      "name": "Left Skull: Nasal Bone",
+      "color": [
+        251,
+        146,
+        60
+      ],
+      "hex": "#fb923c",
+      "category": "skeletal",
+      "file": "surfaces/digi_sk_nasal_l.stl",
+      "filename": "digi_sk_nasal_l.stl",
+      "sizeBytes": 11884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_sk_nasal_r",
+      "index": 770,
+      "emapaId": "EMAPA:18709",
+      "name": "Right Skull: Nasal Bone",
+      "color": [
+        251,
+        146,
+        60
+      ],
+      "hex": "#fb923c",
+      "category": "skeletal",
+      "file": "surfaces/digi_sk_nasal_r.stl",
+      "filename": "digi_sk_nasal_r.stl",
+      "sizeBytes": 11884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_sk_incisive_l",
+      "index": 771,
+      "emapaId": "EMAPA:18710",
+      "name": "Left Skull: Incisive (Premaxilla) Bone",
+      "color": [
+        250,
+        204,
+        21
+      ],
+      "hex": "#facc15",
+      "category": "skeletal",
+      "file": "surfaces/digi_sk_incisive_l.stl",
+      "filename": "digi_sk_incisive_l.stl",
+      "sizeBytes": 10684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_sk_incisive_r",
+      "index": 772,
+      "emapaId": "EMAPA:18710",
+      "name": "Right Skull: Incisive (Premaxilla) Bone",
+      "color": [
+        250,
+        204,
+        21
+      ],
+      "hex": "#facc15",
+      "category": "skeletal",
+      "file": "surfaces/digi_sk_incisive_r.stl",
+      "filename": "digi_sk_incisive_r.stl",
+      "sizeBytes": 10684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_sk_maxilla_l",
+      "index": 773,
+      "emapaId": "EMAPA:18016",
+      "name": "Left Skull: Maxilla (Zygomatic Process, Infraorbital Foramen & Palate)",
+      "color": [
+        249,
+        168,
+        212
+      ],
+      "hex": "#f9a8d4",
+      "category": "skeletal",
+      "file": "surfaces/digi_sk_maxilla_l.stl",
+      "filename": "digi_sk_maxilla_l.stl",
+      "sizeBytes": 34684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_sk_maxilla_r",
+      "index": 774,
+      "emapaId": "EMAPA:18016",
+      "name": "Right Skull: Maxilla (Zygomatic Process, Infraorbital Foramen & Palate)",
+      "color": [
+        249,
+        168,
+        212
+      ],
+      "hex": "#f9a8d4",
+      "category": "skeletal",
+      "file": "surfaces/digi_sk_maxilla_r.stl",
+      "filename": "digi_sk_maxilla_r.stl",
+      "sizeBytes": 34684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_sk_zygomatic_l",
+      "index": 775,
+      "emapaId": "EMAPA:18711",
+      "name": "Left Skull: Zygomatic Bone (Zygomatic Arch)",
+      "color": [
+        239,
+        68,
+        68
+      ],
+      "hex": "#ef4444",
+      "category": "skeletal",
+      "file": "surfaces/digi_sk_zygomatic_l.stl",
+      "filename": "digi_sk_zygomatic_l.stl",
+      "sizeBytes": 10484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_sk_zygomatic_r",
+      "index": 776,
+      "emapaId": "EMAPA:18711",
+      "name": "Right Skull: Zygomatic Bone (Zygomatic Arch)",
+      "color": [
+        239,
+        68,
+        68
+      ],
+      "hex": "#ef4444",
+      "category": "skeletal",
+      "file": "surfaces/digi_sk_zygomatic_r.stl",
+      "filename": "digi_sk_zygomatic_r.stl",
+      "sizeBytes": 10484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_sk_lacrimal_l",
+      "index": 777,
+      "emapaId": "EMAPA:18713",
+      "name": "Left Skull: Lacrimal Bone",
+      "color": [
+        253,
+        224,
+        71
+      ],
+      "hex": "#fde047",
+      "category": "skeletal",
+      "file": "surfaces/digi_sk_lacrimal_l.stl",
+      "filename": "digi_sk_lacrimal_l.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_sk_lacrimal_r",
+      "index": 778,
+      "emapaId": "EMAPA:18713",
+      "name": "Right Skull: Lacrimal Bone",
+      "color": [
+        253,
+        224,
+        71
+      ],
+      "hex": "#fde047",
+      "category": "skeletal",
+      "file": "surfaces/digi_sk_lacrimal_r.stl",
+      "filename": "digi_sk_lacrimal_r.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_sk_palatine",
+      "index": 779,
+      "emapaId": "EMAPA:18714",
+      "name": "Skull: Palatine Bone (Caudal Hard Palate)",
+      "color": [
+        192,
+        132,
+        252
+      ],
+      "hex": "#c084fc",
+      "category": "skeletal",
+      "file": "surfaces/digi_sk_palatine.stl",
+      "filename": "digi_sk_palatine.stl",
+      "sizeBytes": 9684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_sk_pterygoid",
+      "index": 780,
+      "emapaId": "EMAPA:18715",
+      "name": "Skull: Pterygoid Bones & Hamulus Pterygoideus",
+      "color": [
+        190,
+        18,
+        60
+      ],
+      "hex": "#be123c",
+      "category": "skeletal",
+      "file": "surfaces/digi_sk_pterygoid.stl",
+      "filename": "digi_sk_pterygoid.stl",
+      "sizeBytes": 24084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_sk_ethmoid",
+      "index": 781,
+      "emapaId": "EMAPA:18706",
+      "name": "Skull: Ethmoid Bone & Cribriform Plate",
+      "color": [
+        167,
+        243,
+        208
+      ],
+      "hex": "#a7f3d0",
+      "category": "skeletal",
+      "file": "surfaces/digi_sk_ethmoid.stl",
+      "filename": "digi_sk_ethmoid.stl",
+      "sizeBytes": 11084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_sk_vomer",
+      "index": 782,
+      "emapaId": "EMAPA:18707",
+      "name": "Skull: Vomer & Vomeronasal Bone",
+      "color": [
+        56,
+        189,
+        248
+      ],
+      "hex": "#38bdf8",
+      "category": "skeletal",
+      "file": "surfaces/digi_sk_vomer.stl",
+      "filename": "digi_sk_vomer.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_sk_mandible_l",
+      "index": 783,
+      "emapaId": "EMAPA:18290",
+      "name": "Left Skull: Mandible (Body, Ramus, Coronoid, Condylar & Angular Processes)",
+      "color": [
+        254,
+        243,
+        199
+      ],
+      "hex": "#fef3c7",
+      "category": "skeletal",
+      "file": "surfaces/digi_sk_mandible_l.stl",
+      "filename": "digi_sk_mandible_l.stl",
+      "sizeBytes": 71084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_sk_mandible_r",
+      "index": 784,
+      "emapaId": "EMAPA:18290",
+      "name": "Right Skull: Mandible (Body, Ramus, Coronoid, Condylar & Angular Processes)",
+      "color": [
+        254,
+        243,
+        199
+      ],
+      "hex": "#fef3c7",
+      "category": "skeletal",
+      "file": "surfaces/digi_sk_mandible_r.stl",
+      "filename": "digi_sk_mandible_r.stl",
+      "sizeBytes": 71084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ear_ossicles_l",
+      "index": 791,
+      "emapaId": "EMAPA:18717",
+      "name": "Left Middle Ear: Auditory Ossicles (Malleus, Incus & Stapes)",
+      "color": [
+        254,
+        240,
+        138
+      ],
+      "hex": "#fef08a",
+      "category": "skeletal",
+      "file": "surfaces/digi_ear_ossicles_l.stl",
+      "filename": "digi_ear_ossicles_l.stl",
+      "sizeBytes": 18484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ear_ossicles_r",
+      "index": 792,
+      "emapaId": "EMAPA:18717",
+      "name": "Right Middle Ear: Auditory Ossicles (Malleus, Incus & Stapes)",
+      "color": [
+        254,
+        240,
+        138
+      ],
+      "hex": "#fef08a",
+      "category": "skeletal",
+      "file": "surfaces/digi_ear_ossicles_r.stl",
+      "filename": "digi_ear_ossicles_r.stl",
+      "sizeBytes": 18484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_eye_eom_l",
+      "index": 803,
+      "emapaId": "EMAPA:18630",
+      "name": "Left Eye: Extraocular Muscles (Rectus & Oblique Cone)",
+      "color": [
+        244,
+        63,
+        94
+      ],
+      "hex": "#f43f5e",
+      "category": "muscular",
+      "file": "surfaces/digi_eye_eom_l.stl",
+      "filename": "digi_eye_eom_l.stl",
+      "sizeBytes": 42084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_eye_eom_r",
+      "index": 804,
+      "emapaId": "EMAPA:18630",
+      "name": "Right Eye: Extraocular Muscles (Rectus & Oblique Cone)",
+      "color": [
+        244,
+        63,
+        94
+      ],
+      "hex": "#f43f5e",
+      "category": "muscular",
+      "file": "surfaces/digi_eye_eom_r.stl",
+      "filename": "digi_eye_eom_r.stl",
+      "sizeBytes": 42084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_vert_c1_atlas",
+      "index": 821,
+      "emapaId": "EMAPA:17675",
+      "name": "Axial Skeleton: C1 \u2014 Atlas (Dorsal & Ventral Arch)",
+      "color": [
+        248,
+        250,
+        252
+      ],
+      "hex": "#f8fafc",
+      "category": "skeletal",
+      "file": "surfaces/digi_vert_c1_atlas.stl",
+      "filename": "digi_vert_c1_atlas.stl",
+      "sizeBytes": 54084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_vert_c2_axis",
+      "index": 822,
+      "emapaId": "EMAPA:17676",
+      "name": "Axial Skeleton: C2 \u2014 Axis (with Odontoid Process / Dens)",
+      "color": [
+        241,
+        245,
+        249
+      ],
+      "hex": "#f1f5f9",
+      "category": "skeletal",
+      "file": "surfaces/digi_vert_c2_axis.stl",
+      "filename": "digi_vert_c2_axis.stl",
+      "sizeBytes": 39084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_vert_c3_c7",
+      "index": 823,
+      "emapaId": "EMAPA:17674",
+      "name": "Axial Skeleton: C3\u2013C7 Cervical Vertebrae (C7 Lacks Transverse Foramen)",
+      "color": [
+        226,
+        232,
+        240
+      ],
+      "hex": "#e2e8f0",
+      "category": "skeletal",
+      "file": "surfaces/digi_vert_c3_c7.stl",
+      "filename": "digi_vert_c3_c7.stl",
+      "sizeBytes": 21434,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_vert_t1_t13",
+      "index": 824,
+      "emapaId": "EMAPA:17704",
+      "name": "Axial Skeleton: T1\u2013T13 Thoracic Vertebrae (13 Segments)",
+      "color": [
+        203,
+        213,
+        225
+      ],
+      "hex": "#cbd5e1",
+      "category": "skeletal",
+      "file": "surfaces/digi_vert_t1_t13.stl",
+      "filename": "digi_vert_t1_t13.stl",
+      "sizeBytes": 49434,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_vert_l1_l6",
+      "index": 825,
+      "emapaId": "EMAPA:17713",
+      "name": "Axial Skeleton: L1\u2013L6 Lumbar Vertebrae (6 Segments)",
+      "color": [
+        148,
+        163,
+        184
+      ],
+      "hex": "#94a3b8",
+      "category": "skeletal",
+      "file": "surfaces/digi_vert_l1_l6.stl",
+      "filename": "digi_vert_l1_l6.stl",
+      "sizeBytes": 47984,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_vert_s1_s4",
+      "index": 826,
+      "emapaId": "EMAPA:17717",
+      "name": "Axial Skeleton: S1\u2013S4 Sacrum (4 Fused Sacral Vertebrae)",
+      "color": [
+        226,
+        232,
+        240
+      ],
+      "hex": "#e2e8f0",
+      "category": "skeletal",
+      "file": "surfaces/digi_vert_s1_s4.stl",
+      "filename": "digi_vert_s1_s4.stl",
+      "sizeBytes": 24834,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_pelvis_l",
+      "index": 827,
+      "emapaId": "EMAPA:18725",
+      "name": "Left Pelvic Bone (Ilium, Ischium & Pubis)",
+      "color": [
+        241,
+        245,
+        249
+      ],
+      "hex": "#f1f5f9",
+      "category": "skeletal",
+      "file": "surfaces/digi_pelvis_l.stl",
+      "filename": "digi_pelvis_l.stl",
+      "sizeBytes": 40684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_pelvis_r",
+      "index": 828,
+      "emapaId": "EMAPA:18725",
+      "name": "Right Pelvic Bone (Ilium, Ischium & Pubis)",
+      "color": [
+        241,
+        245,
+        249
+      ],
+      "hex": "#f1f5f9",
+      "category": "skeletal",
+      "file": "surfaces/digi_pelvis_r.stl",
+      "filename": "digi_pelvis_r.stl",
+      "sizeBytes": 41084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_stern_manubrium",
+      "index": 829,
+      "emapaId": "EMAPA:18015",
+      "name": "Sternum: Manubrium (Sternebra 1)",
+      "color": [
+        248,
+        250,
+        252
+      ],
+      "hex": "#f8fafc",
+      "category": "skeletal",
+      "file": "surfaces/digi_stern_manubrium.stl",
+      "filename": "digi_stern_manubrium.stl",
+      "sizeBytes": 15084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_stern_body",
+      "index": 830,
+      "emapaId": "EMAPA:18015",
+      "name": "Sternum: Body (Sternebrae 2\u20135)",
+      "color": [
+        226,
+        232,
+        240
+      ],
+      "hex": "#e2e8f0",
+      "category": "skeletal",
+      "file": "surfaces/digi_stern_body.stl",
+      "filename": "digi_stern_body.stl",
+      "sizeBytes": 22084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_stern_xiphoid",
+      "index": 831,
+      "emapaId": "EMAPA:18015",
+      "name": "Sternum: Xiphoid Process (Sternebra 6 & Cartilage)",
+      "color": [
+        186,
+        230,
+        253
+      ],
+      "hex": "#bae6fd",
+      "category": "skeletal",
+      "file": "surfaces/digi_stern_xiphoid.stl",
+      "filename": "digi_stern_xiphoid.stl",
+      "sizeBytes": 15084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_costal_cartilage_l",
+      "index": 832,
+      "emapaId": "EMAPA:18011",
+      "name": "Left Costal Cartilages (Sternal Ribs 1\u20137 & Costal Arch 8\u201310)",
+      "color": [
+        125,
+        211,
+        252
+      ],
+      "hex": "#7dd3fc",
+      "category": "skeletal",
+      "file": "surfaces/digi_costal_cartilage_l.stl",
+      "filename": "digi_costal_cartilage_l.stl",
+      "sizeBytes": 84084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_costal_cartilage_r",
+      "index": 833,
+      "emapaId": "EMAPA:18011",
+      "name": "Right Costal Cartilages (Sternal Ribs 1\u20137 & Costal Arch 8\u201310)",
+      "color": [
+        125,
+        211,
+        252
+      ],
+      "hex": "#7dd3fc",
+      "category": "skeletal",
+      "file": "surfaces/digi_costal_cartilage_r.stl",
+      "filename": "digi_costal_cartilage_r.stl",
+      "sizeBytes": 84084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_buccinator_l",
+      "index": 834,
+      "emapaId": "EMAPA:18631",
+      "name": "Left Head Muscle: Buccinator",
+      "color": [
+        244,
+        63,
+        94
+      ],
+      "hex": "#f43f5e",
+      "category": "muscular",
+      "file": "surfaces/digi_m_buccinator_l.stl",
+      "filename": "digi_m_buccinator_l.stl",
+      "sizeBytes": 15684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_buccinator_r",
+      "index": 835,
+      "emapaId": "EMAPA:18631",
+      "name": "Right Head Muscle: Buccinator",
+      "color": [
+        244,
+        63,
+        94
+      ],
+      "hex": "#f43f5e",
+      "category": "muscular",
+      "file": "surfaces/digi_m_buccinator_r.stl",
+      "filename": "digi_m_buccinator_r.stl",
+      "sizeBytes": 15684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_digastricus_l",
+      "index": 836,
+      "emapaId": "EMAPA:18632",
+      "name": "Left Head Muscle: Digastricus (Rostral Belly)",
+      "color": [
+        251,
+        113,
+        133
+      ],
+      "hex": "#fb7185",
+      "category": "muscular",
+      "file": "surfaces/digi_m_digastricus_l.stl",
+      "filename": "digi_m_digastricus_l.stl",
+      "sizeBytes": 13584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_digastricus_r",
+      "index": 837,
+      "emapaId": "EMAPA:18632",
+      "name": "Right Head Muscle: Digastricus (Rostral Belly)",
+      "color": [
+        251,
+        113,
+        133
+      ],
+      "hex": "#fb7185",
+      "category": "muscular",
+      "file": "surfaces/digi_m_digastricus_r.stl",
+      "filename": "digi_m_digastricus_r.stl",
+      "sizeBytes": 13584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_med_pterygoid_l",
+      "index": 838,
+      "emapaId": "EMAPA:18633",
+      "name": "Left Head Muscle: Medial Pterygoid",
+      "color": [
+        225,
+        29,
+        72
+      ],
+      "hex": "#e11d48",
+      "category": "muscular",
+      "file": "surfaces/digi_m_med_pterygoid_l.stl",
+      "filename": "digi_m_med_pterygoid_l.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_med_pterygoid_r",
+      "index": 839,
+      "emapaId": "EMAPA:18633",
+      "name": "Right Head Muscle: Medial Pterygoid",
+      "color": [
+        225,
+        29,
+        72
+      ],
+      "hex": "#e11d48",
+      "category": "muscular",
+      "file": "surfaces/digi_m_med_pterygoid_r.stl",
+      "filename": "digi_m_med_pterygoid_r.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_lat_pterygoid_l",
+      "index": 840,
+      "emapaId": "EMAPA:18634",
+      "name": "Left Head Muscle: Lateral Pterygoid",
+      "color": [
+        190,
+        18,
+        60
+      ],
+      "hex": "#be123c",
+      "category": "muscular",
+      "file": "surfaces/digi_m_lat_pterygoid_l.stl",
+      "filename": "digi_m_lat_pterygoid_l.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_lat_pterygoid_r",
+      "index": 841,
+      "emapaId": "EMAPA:18634",
+      "name": "Right Head Muscle: Lateral Pterygoid",
+      "color": [
+        190,
+        18,
+        60
+      ],
+      "hex": "#be123c",
+      "category": "muscular",
+      "file": "surfaces/digi_m_lat_pterygoid_r.stl",
+      "filename": "digi_m_lat_pterygoid_r.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_mylohyoid",
+      "index": 842,
+      "emapaId": "EMAPA:18635",
+      "name": "Head Muscle: Mylohyoid & Geniohyoid (Oral Floor)",
+      "color": [
+        253,
+        164,
+        175
+      ],
+      "hex": "#fda4af",
+      "category": "muscular",
+      "file": "surfaces/digi_m_mylohyoid.stl",
+      "filename": "digi_m_mylohyoid.stl",
+      "sizeBytes": 11084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_cervicoauric_l",
+      "index": 843,
+      "emapaId": "EMAPA:18636",
+      "name": "Left Head Muscle: Cervicoauricularis",
+      "color": [
+        244,
+        63,
+        94
+      ],
+      "hex": "#f43f5e",
+      "category": "muscular",
+      "file": "surfaces/digi_m_cervicoauric_l.stl",
+      "filename": "digi_m_cervicoauric_l.stl",
+      "sizeBytes": 15684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_cervicoauric_r",
+      "index": 844,
+      "emapaId": "EMAPA:18636",
+      "name": "Right Head Muscle: Cervicoauricularis",
+      "color": [
+        244,
+        63,
+        94
+      ],
+      "hex": "#f43f5e",
+      "category": "muscular",
+      "file": "surfaces/digi_m_cervicoauric_r.stl",
+      "filename": "digi_m_cervicoauric_r.stl",
+      "sizeBytes": 15684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_cleidoceph_l",
+      "index": 845,
+      "emapaId": "EMAPA:18637",
+      "name": "Left Neck Muscle: Cleidocephalicus",
+      "color": [
+        251,
+        113,
+        133
+      ],
+      "hex": "#fb7185",
+      "category": "muscular",
+      "file": "surfaces/digi_m_cleidoceph_l.stl",
+      "filename": "digi_m_cleidoceph_l.stl",
+      "sizeBytes": 13584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_cleidoceph_r",
+      "index": 846,
+      "emapaId": "EMAPA:18637",
+      "name": "Right Neck Muscle: Cleidocephalicus",
+      "color": [
+        251,
+        113,
+        133
+      ],
+      "hex": "#fb7185",
+      "category": "muscular",
+      "file": "surfaces/digi_m_cleidoceph_r.stl",
+      "filename": "digi_m_cleidoceph_r.stl",
+      "sizeBytes": 13584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_sternohyoid_l",
+      "index": 847,
+      "emapaId": "EMAPA:18638",
+      "name": "Left Neck Muscle: Sternohyoid",
+      "color": [
+        244,
+        63,
+        94
+      ],
+      "hex": "#f43f5e",
+      "category": "muscular",
+      "file": "surfaces/digi_m_sternohyoid_l.stl",
+      "filename": "digi_m_sternohyoid_l.stl",
+      "sizeBytes": 13584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_sternohyoid_r",
+      "index": 848,
+      "emapaId": "EMAPA:18638",
+      "name": "Right Neck Muscle: Sternohyoid",
+      "color": [
+        244,
+        63,
+        94
+      ],
+      "hex": "#f43f5e",
+      "category": "muscular",
+      "file": "surfaces/digi_m_sternohyoid_r.stl",
+      "filename": "digi_m_sternohyoid_r.stl",
+      "sizeBytes": 13584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_longus_capitis_l",
+      "index": 849,
+      "emapaId": "EMAPA:18639",
+      "name": "Left Neck Muscle: Longus Capitis",
+      "color": [
+        225,
+        29,
+        72
+      ],
+      "hex": "#e11d48",
+      "category": "muscular",
+      "file": "surfaces/digi_m_longus_capitis_l.stl",
+      "filename": "digi_m_longus_capitis_l.stl",
+      "sizeBytes": 13584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_longus_capitis_r",
+      "index": 850,
+      "emapaId": "EMAPA:18639",
+      "name": "Right Neck Muscle: Longus Capitis",
+      "color": [
+        225,
+        29,
+        72
+      ],
+      "hex": "#e11d48",
+      "category": "muscular",
+      "file": "surfaces/digi_m_longus_capitis_r.stl",
+      "filename": "digi_m_longus_capitis_r.stl",
+      "sizeBytes": 13584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_rhomboideus_l",
+      "index": 851,
+      "emapaId": "EMAPA:18680",
+      "name": "Left Neck Muscle: Rhomboideus Capitis",
+      "color": [
+        225,
+        29,
+        72
+      ],
+      "hex": "#e11d48",
+      "category": "muscular",
+      "file": "surfaces/digi_m_rhomboideus_l.stl",
+      "filename": "digi_m_rhomboideus_l.stl",
+      "sizeBytes": 15684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_rhomboideus_r",
+      "index": 852,
+      "emapaId": "EMAPA:18680",
+      "name": "Right Neck Muscle: Rhomboideus Capitis",
+      "color": [
+        225,
+        29,
+        72
+      ],
+      "hex": "#e11d48",
+      "category": "muscular",
+      "file": "surfaces/digi_m_rhomboideus_r.stl",
+      "filename": "digi_m_rhomboideus_r.stl",
+      "sizeBytes": 15684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_splenius_l",
+      "index": 853,
+      "emapaId": "EMAPA:18681",
+      "name": "Left Neck Muscle: Splenius Capitis",
+      "color": [
+        190,
+        18,
+        60
+      ],
+      "hex": "#be123c",
+      "category": "muscular",
+      "file": "surfaces/digi_m_splenius_l.stl",
+      "filename": "digi_m_splenius_l.stl",
+      "sizeBytes": 15684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_splenius_r",
+      "index": 854,
+      "emapaId": "EMAPA:18681",
+      "name": "Right Neck Muscle: Splenius Capitis",
+      "color": [
+        190,
+        18,
+        60
+      ],
+      "hex": "#be123c",
+      "category": "muscular",
+      "file": "surfaces/digi_m_splenius_r.stl",
+      "filename": "digi_m_splenius_r.stl",
+      "sizeBytes": 15684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_semispinalis_l",
+      "index": 855,
+      "emapaId": "EMAPA:18682",
+      "name": "Left Neck Muscle: Semispinalis Capitis",
+      "color": [
+        251,
+        113,
+        133
+      ],
+      "hex": "#fb7185",
+      "category": "muscular",
+      "file": "surfaces/digi_m_semispinalis_l.stl",
+      "filename": "digi_m_semispinalis_l.stl",
+      "sizeBytes": 13584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_semispinalis_r",
+      "index": 856,
+      "emapaId": "EMAPA:18682",
+      "name": "Right Neck Muscle: Semispinalis Capitis",
+      "color": [
+        251,
+        113,
+        133
+      ],
+      "hex": "#fb7185",
+      "category": "muscular",
+      "file": "surfaces/digi_m_semispinalis_r.stl",
+      "filename": "digi_m_semispinalis_r.stl",
+      "sizeBytes": 13584,
+      "isOuterShell": false
     }
   ],
-  "meshCount": 312,
+  "meshCount": 375,
+  "niftiSourceUuid": "00000000-0000-4000-8000-000000000001",
   "nifti": {
     "reference": {
       "file": "digimouse_ct_reference.nii",
@@ -5648,10 +6720,21 @@
     },
     "others": []
   },
-  "availableNifti": [],
+  "availableNifti": [
+    {
+      "name": "digimouse_ct_reference.nii",
+      "sizeBytes": 9801312,
+      "url": "https://neuroimage.usc.edu/mouse_atlas/ct_data.zip"
+    },
+    {
+      "name": "digimouse_atlas_anatomy.nii",
+      "sizeBytes": 9801312,
+      "url": "https://neuroimage.usc.edu/mouse_atlas/atlas.zip"
+    }
+  ],
   "texts": {
-    "modelInfo": "Full Adult Mouse Musculoskeletal 3D Atlas (312 smooth 3D parts)\n\n- Complete Skeleton: Skull, Cervical/Thoracic/Lumbar Spine, Pelvis, 13 Rib Pairs, Sternum, Clavicles, Patellae, Incisors, Molars & Tail\n- Complete Muscular System: Trunk/Back/Chest/Abdominal/Neck/Jaw muscles + Diaphragm + Individual Left & Right Forelimb & Hindlimb muscles",
-    "citation": "Built from open-access USC Digimouse Adult Whole-Body CT, Allen Institute Adult Mouse Brain CCFv3 (P56), Edinburgh eMouseAtlas (CC BY 4.0), and standard mouse anatomical references.",
+    "modelInfo": "Full Adult Mouse Musculoskeletal 3D Atlas (375 smooth 3D parts)\n\n- Complete Skeleton: Skull, Cervical/Thoracic/Lumbar Spine, Pelvis, 13 Rib Pairs, Sternum, Clavicles, Patellae, Incisors, Molars & Tail\n- Complete Muscular System: Trunk/Back/Chest/Abdominal/Neck/Jaw muscles + Diaphragm + Individual Left & Right Forelimb & Hindlimb muscles",
+    "citation": "USC Digimouse Whole-Body CT Atlas; Allen Institute Adult Mouse Brain CCFv3 (P56); Edinburgh eMouseAtlas (CC BY 4.0); Van den Broeck et al. (2006) Mouse Lymph Nodes; Anatomical subdivisions & 35 Cranial/Mandibular CT Landmarks modeled after EU MORPHOPHEN (Prof. J. Ruberte & Dr. M. Navarro, UAB) and Kraiger / Spassov et al. (2017) J. Anat. 231:736-748.",
     "readme": "Standalone focused 3D system atlas inside the translucent Standing Adult Mouse outline.",
     "url": "https://neuroimage.usc.edu/neuro/Digimouse"
   },
@@ -5660,5 +6743,426 @@
   "pdfs": [],
   "allBitstreams": [],
   "skippedFiles": [],
-  "niftiSourceUuid": "00000000-0000-4000-8000-000000000001"
+  "landmarks": [
+    {
+      "id": "LM1",
+      "group": "Cranial",
+      "pos": [
+        19.1,
+        4.3,
+        9.0
+      ],
+      "classical": "Most rostral end of internasal suture",
+      "morphophen": "Rostral end of the internasal suture (nasal tip midline)",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "LM2",
+      "group": "Cranial",
+      "pos": [
+        22.65,
+        11.4,
+        10.6
+      ],
+      "classical": "Left anterior notch on frontal process lateral to infraorbital fissure",
+      "morphophen": "Left rostral notch of zygomatic arch in maxillary zygomatic process",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "LM3",
+      "group": "Cranial",
+      "pos": [
+        15.85,
+        11.4,
+        10.6
+      ],
+      "classical": "Right anterior notch on frontal process lateral to infraorbital fissure",
+      "morphophen": "Right rostral notch of zygomatic arch in maxillary zygomatic process",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "LM4",
+      "group": "Cranial",
+      "pos": [
+        21.95,
+        15.6,
+        15.2
+      ],
+      "classical": "Left frontal-squamosal intersection at temporal crest (supraorbital)",
+      "morphophen": "Left orbital margin at squamosofrontal suture, dorsal to supraorbital foramen",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "LM5",
+      "group": "Cranial",
+      "pos": [
+        16.55,
+        15.6,
+        15.2
+      ],
+      "classical": "Right frontal-squamosal intersection at temporal crest (supraorbital)",
+      "morphophen": "Right orbital margin at squamosofrontal suture, dorsal to supraorbital foramen",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "LM6",
+      "group": "Cranial",
+      "pos": [
+        24.15,
+        20.0,
+        11.2
+      ],
+      "classical": "Left joining of squamosal body to zygomatic process of squamosal",
+      "morphophen": "Left caudal end of zygomatic arch at squamosal temporal junction",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "LM7",
+      "group": "Cranial",
+      "pos": [
+        14.35,
+        20.0,
+        11.2
+      ],
+      "classical": "Right joining of squamosal body to zygomatic process of squamosal",
+      "morphophen": "Right caudal end of zygomatic arch at squamosal temporal junction",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "LM8",
+      "group": "Cranial",
+      "pos": [
+        23.05,
+        24.4,
+        13.8
+      ],
+      "classical": "Left dorsal end of occipito-squamosal suture at temporal line",
+      "morphophen": "Left temporal line at level of occipitosquamous suture",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "LM9",
+      "group": "Cranial",
+      "pos": [
+        15.45,
+        24.4,
+        13.8
+      ],
+      "classical": "Right dorsal end of occipito-squamosal suture at temporal line",
+      "morphophen": "Right temporal line at level of occipitosquamous suture",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "LM10",
+      "group": "Cranial",
+      "pos": [
+        19.25,
+        22.8,
+        15.8
+      ],
+      "classical": "Intersection of parietal and interparietal bones",
+      "morphophen": "Intersection between sagittal and interparietal (lambdoid) sutures",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "LM11",
+      "group": "Cranial",
+      "pos": [
+        19.25,
+        24.8,
+        14.2
+      ],
+      "classical": "Intersection of interparietal and occipital bones at midline",
+      "morphophen": "Parieto-occipital suture at the dorsal midline",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "LM12",
+      "group": "Cranial",
+      "pos": [
+        23.85,
+        12.6,
+        9.7
+      ],
+      "classical": "Left dorsal end of zygomaticomaxillary suture",
+      "morphophen": "Left dorsal end of suture between maxillary zygomatic process and zygomatic bone",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "LM13",
+      "group": "Cranial",
+      "pos": [
+        14.65,
+        12.6,
+        9.7
+      ],
+      "classical": "Right dorsal end of zygomaticomaxillary suture",
+      "morphophen": "Right dorsal end of suture between maxillary zygomatic process and zygomatic bone",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "LM14",
+      "group": "Cranial",
+      "pos": [
+        24.35,
+        17.6,
+        9.4
+      ],
+      "classical": "Left temporozygomatic suture",
+      "morphophen": "Left dorsal end of temporozygomatic suture on zygomatic arch",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "LM15",
+      "group": "Cranial",
+      "pos": [
+        14.15,
+        17.6,
+        9.4
+      ],
+      "classical": "Right temporozygomatic suture",
+      "morphophen": "Right dorsal end of temporozygomatic suture on zygomatic arch",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "LM16",
+      "group": "Cranial",
+      "pos": [
+        22.05,
+        11.0,
+        8.2
+      ],
+      "classical": "Left masseteric tubercle (maxilla)",
+      "morphophen": "Left masseteric tubercle at maxilla, caudal to infraorbital foramen",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "LM17",
+      "group": "Cranial",
+      "pos": [
+        16.45,
+        11.0,
+        8.2
+      ],
+      "classical": "Right masseteric tubercle (maxilla)",
+      "morphophen": "Right masseteric tubercle at maxilla, caudal to infraorbital foramen",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "LM18",
+      "group": "Cranial",
+      "pos": [
+        20.6,
+        12.9,
+        8.0
+      ],
+      "classical": "Left most mesial point on alveolar ridge of M1",
+      "morphophen": "Left mesial surface of first upper molar tooth (M1)",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "LM19",
+      "group": "Cranial",
+      "pos": [
+        16.6,
+        12.9,
+        8.0
+      ],
+      "classical": "Right most mesial point on alveolar ridge of M1",
+      "morphophen": "Right mesial surface of first upper molar tooth (M1)",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "LM20",
+      "group": "Cranial",
+      "pos": [
+        20.8,
+        16.6,
+        8.0
+      ],
+      "classical": "Left most distal point on alveolar ridge of M3",
+      "morphophen": "Left distal surface of third upper molar tooth (M3)",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "LM21",
+      "group": "Cranial",
+      "pos": [
+        16.4,
+        16.6,
+        8.0
+      ],
+      "classical": "Right most distal point on alveolar ridge of M3",
+      "morphophen": "Right distal surface of third upper molar tooth (M3)",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "LM22",
+      "group": "Cranial",
+      "pos": [
+        19.25,
+        18.2,
+        8.4
+      ],
+      "classical": "Caudal-most point of palatine bone at mid-sagittal plane",
+      "morphophen": "Caudal border of palatine bone at the ventral midline",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "LM23",
+      "group": "Cranial",
+      "pos": [
+        19.25,
+        22.8,
+        9.4
+      ],
+      "classical": "Boundary of spheno-occipital synchondrosis & basisphenoid at midline",
+      "morphophen": "Spheno-occipital synchondrosis at the ventral midline",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "LM24",
+      "group": "Cranial",
+      "pos": [
+        19.25,
+        26.2,
+        10.4
+      ],
+      "classical": "Rostral end of occipital foramen in midline (Basion)",
+      "morphophen": "Ventral border of the foramen magnum at the midline (Basion)",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "M-LM1",
+      "group": "Mandibular",
+      "pos": [
+        20.6,
+        13.0,
+        7.2
+      ],
+      "classical": "Most mesial point on alveolar ridge of lower M1",
+      "morphophen": "Mesial surface of first lower molar tooth (Left Mandible)",
+      "color": "#fb7185"
+    },
+    {
+      "id": "M-LM2",
+      "group": "Mandibular",
+      "pos": [
+        20.9,
+        16.4,
+        7.2
+      ],
+      "classical": "Most distal point on alveolar ridge of lower M3",
+      "morphophen": "Distal surface of third lower molar tooth (Left Mandible)",
+      "color": "#fb7185"
+    },
+    {
+      "id": "M-LM3",
+      "group": "Mandibular",
+      "pos": [
+        21.6,
+        18.4,
+        10.6
+      ],
+      "classical": "Tip of the coronoid process",
+      "morphophen": "Dorsal end of coronoid process of mandible",
+      "color": "#fb7185"
+    },
+    {
+      "id": "M-LM4",
+      "group": "Mandibular",
+      "pos": [
+        22.0,
+        20.6,
+        9.9
+      ],
+      "classical": "Most rostral point of articular surface of condylar process",
+      "morphophen": "Rostral border of head of mandible in condylar process",
+      "color": "#fb7185"
+    },
+    {
+      "id": "M-LM5",
+      "group": "Mandibular",
+      "pos": [
+        22.1,
+        21.6,
+        9.9
+      ],
+      "classical": "Most caudal point of articular surface of condylar process",
+      "morphophen": "Caudal border of head of mandible in condylar process",
+      "color": "#fb7185"
+    },
+    {
+      "id": "M-LM6",
+      "group": "Mandibular",
+      "pos": [
+        22.1,
+        21.8,
+        9.5
+      ],
+      "classical": "Most caudal point of the condylar process",
+      "morphophen": "Caudal end of the condylar process",
+      "color": "#fb7185"
+    },
+    {
+      "id": "M-LM7",
+      "group": "Mandibular",
+      "pos": [
+        21.5,
+        21.2,
+        5.7
+      ],
+      "classical": "Tip of angular process of mandible (most medial)",
+      "morphophen": "Caudal end of angular process (medial tip)",
+      "color": "#fb7185"
+    },
+    {
+      "id": "M-LM8",
+      "group": "Mandibular",
+      "pos": [
+        22.1,
+        21.0,
+        5.6
+      ],
+      "classical": "Tip of angular process of mandible (most lateral)",
+      "morphophen": "Caudal end of masseteric line at angular process",
+      "color": "#fb7185"
+    },
+    {
+      "id": "M-LM9",
+      "group": "Mandibular",
+      "pos": [
+        20.0,
+        9.5,
+        4.4
+      ],
+      "classical": "Inferior-most point on border of ramus inferior to incisor alveolus",
+      "morphophen": "Digastricus tubercle at ventral border of body of mandible",
+      "color": "#fb7185"
+    },
+    {
+      "id": "M-LM10",
+      "group": "Mandibular",
+      "pos": [
+        19.2,
+        6.6,
+        4.7
+      ],
+      "classical": "Lowest point on alveolar ridge of lower incisor",
+      "morphophen": "Ventral end of the lower incisive alveolar border",
+      "color": "#fb7185"
+    },
+    {
+      "id": "M-LM11",
+      "group": "Mandibular",
+      "pos": [
+        21.1,
+        12.6,
+        5.8
+      ],
+      "classical": "Rostral end of the masseteric ridge",
+      "morphophen": "Rostral end of masseteric line on lateral mandible",
+      "color": "#fb7185"
+    }
+  ]
 }

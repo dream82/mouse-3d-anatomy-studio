@@ -34,6 +34,7 @@ def build_module(target_uuid, ema_id, title, short_type, abstract, model_info, p
     surf_dir.mkdir(parents=True, exist_ok=True)
 
     selected = []
+    keep_names = set()
     for x in src_m["meshes"]:
         if predicate(x):
             src_f = DIGI_DIR / x["file"]
@@ -41,7 +42,13 @@ def build_module(target_uuid, ema_id, title, short_type, abstract, model_info, p
                 continue
             dst_f = surf_dir / x["filename"]
             shutil.copy2(src_f, dst_f)
+            keep_names.add(x["filename"])
             selected.append(dict(x))
+
+    # Remove stale replaced STLs in system module surfaces directory
+    for existing in surf_dir.glob("*.stl"):
+        if existing.name not in keep_names:
+            existing.unlink()
 
     item_summary = {
         "uuid": target_uuid,
@@ -58,7 +65,7 @@ def build_module(target_uuid, ema_id, title, short_type, abstract, model_info, p
         "handleUrl": "https://atlas.brain-map.org/",
         "doi": "",
         "datashareUrl": "https://neuroimage.usc.edu/neuro/Digimouse",
-        "citation": "Built from open-access USC Digimouse Adult Whole-Body CT, Allen Institute Adult Mouse Brain CCFv3 (P56), Edinburgh eMouseAtlas (CC BY 4.0), and standard mouse anatomical references.",
+        "citation": src_m.get("item", {}).get("citation", "Built from open-access USC Digimouse Adult Whole-Body CT, Allen Institute Adult Mouse Brain CCFv3 (P56), Edinburgh eMouseAtlas (CC BY 4.0), and EU MORPHOPHEN mouse anatomical references."),
         "abstract": abstract.format(n=len(selected)),
         "subjects": ["Adult Mouse", short_type, "3D Anatomy"],
         "creators": ["USC Digimouse + Allen Brain Institute + eMouseAtlas 3D Studio"],
@@ -66,16 +73,18 @@ def build_module(target_uuid, ema_id, title, short_type, abstract, model_info, p
         "featured": True,
     }
 
+    # Share Adult Digimouse Micro-CT volume via niftiSourceUuid (0 extra bytes on GitHub Pages!)
     manifest = {
         "uuid": target_uuid,
         "loadedAt": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
         "displayRotation": src_m.get("displayRotation", [-1.57079632679, 0.0, 0.0]),
         "item": item_summary,
-        "domains": [],
+        "domains": src_m.get("domains", []),
         "meshes": selected,
         "meshCount": len(selected),
-        "nifti": {"reference": None, "anatomy": None, "others": []},
-        "availableNifti": [],
+        "niftiSourceUuid": "00000000-0000-4000-8000-000000000001",
+        "nifti": src_m.get("nifti", {"reference": None, "anatomy": None, "others": []}),
+        "availableNifti": src_m.get("availableNifti", []),
         "texts": {
             "modelInfo": model_info.format(n=len(selected)),
             "citation": item_summary["citation"],
@@ -88,6 +97,8 @@ def build_module(target_uuid, ema_id, title, short_type, abstract, model_info, p
         "allBitstreams": [],
         "skippedFiles": [],
     }
+    if target_uuid == MUSCULO_UUID and src_m.get("landmarks"):
+        manifest["landmarks"] = src_m["landmarks"]
 
     (out_dir / "manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
     mb = sum(x.get("sizeBytes", 0) for x in selected) / 1e6

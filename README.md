@@ -7,13 +7,13 @@ sdk: docker
 app_port: 7860
 pinned: true
 license: mit
-short_description: 573-part Adult & Fetal 3D Mouse Atlas, Micro-CT & Gene Studio
+short_description: 689-part Adult & Fetal 3D Mouse Atlas, 35 CT Landmarks & Micro-CT
 ---
 
 # Murine Anatomy Atlas — 3D Structural, Micro-CT & Gene Expression Studio
 
 **Live Interactive 3D Web Portal:** **[https://dream82.github.io/mouse-3d-anatomy-studio/](https://dream82.github.io/mouse-3d-anatomy-studio/)**  
-*(Runs 100% in your browser — explore all 8 flagship 3D atlases, 573-part Adult Mouse + Live 3-Plane Micro-CT, 340-part Fetal E15 Mouse, 360° Dynamic Labels, ♂/♀ Reproductive Switcher, and 32,679 EMAGE Gene Assays with zero installation.)*
+*(Runs 100% in your browser — explore all flagship 3D atlases, 689-part Adult Mouse + 35 Interactive MORPHOPHEN CT Landmarks + Live 3-Plane Micro-CT, 340-part Fetal E15 Mouse, 360° Dynamic Labels, ♂/♀ Reproductive Switcher, and 32,679 EMAGE Gene Assays with zero installation.)*
 
 An interactive, **100% offline-capable**, zero-dependency **3D WebGL & Multi-Planar Micro-CT Web Studio** for laboratory mouse (*Mus musculus*) anatomy, developmental stages, histology, and gene expression.
 
@@ -25,26 +25,26 @@ Built with pure **Python 3 (standard library only)** + locally vendored **Three.
 
 ## ✨ Key Capabilities
 
-- **🐀 Standing Adult Experimental Lab Mouse (`8–12 wk / 28 g` — 573 Smooth 3D Parts + Live Micro-CT)**:
-  - Standing prone posture with **split clickable adult skeleton** (Skull, Cervical/Thoracic Spine, Lumbar Spine, Pelvis, 13 Rib Pairs, Sternum, Clavicles, Patellae, Rodent Incisors/Molars & Smooth Tail).
-  - **ALL 25 Official Allen Institute Adult Brain CCFv3 (P56) regions** embedded inside the translucent Adult Brain.
-  - **All 12/12 Cranial Nerves (CN I–XII)**, Spinal Cord, Dorsal Root Ganglia, Sympathetic Autonomic Trunks, Celiac Plexus, Phrenic, Intercostal, Brachial & Lumbosacral Plexuses, Limb & Tail Nerves.
-  - **Complete Mouse Lymphatic System & All 13 Classical Mouse Lymph Node Groups** (*Van den Broeck et al., 2006*): Thoracic Duct, Cisterna Chyli, Right Lymphatic Duct, Peyer's Patches, Spleen, Thymus, plus Mandibular, Parotid, Deep Cervical, Axillary, Brachial, Mediastinal, Mesenteric, Pancreaticoduodenal, Renal, Lumbar, Inguinal, Sciatic, Popliteal & Caudal lymph nodes.
-  - **Translucent Adult Heart** with **8 smooth Chambers & all 4 Heart Valves** (`Aortic`, `Mitral`, `Pulmonary`, `Tricuspid`) + full arterial/venous tree & Circle of Willis.
-  - **Individual Left & Right Microscopic Kidneys** (29 Left + 29 Right nephron/tubule/glomerulus structures inside translucent kidney capsules).
-  - **Individual Left & Right Forelimb (116) & Hindlimb (132) muscles and bones** + major trunk musculature (`Pectoralis`, `Trapezius`, `Latissimus Dorsi`, `Erector Spinae`, `Rectus Abdominis`, `Obliques`, `Intercostals`, `Diaphragm`, `Sternocleidomastoid`, `Temporalis`).
-  - **1-Click `♂ Male / ♀ Female` Reproductive Switcher**: toggle between Adult Male (`Testes`, `Epididymis`, `Vas Deferens`, `Seminal Vesicles`, `Prostate`, `Bulbourethral Glands`) and Adult Female (`Ovaries`, `Oviducts`, `Bicornuate Uterus`, `Cervix & Vagina`, `5-Pair Mammary Glands`).
-  - **Synchronized 3-Plane Clinical Micro-CT Atlas** (`Transverse / Coronal / Sagittal`) with leader-line callouts, CT window presets, cine loop, organ-click jump, and **Anatomy Quiz Mode**.
+- **🐀 Standing Adult Experimental Lab Mouse (`8–12 wk / 28 g` — 689 Smooth 3D Parts + 35 CT Landmarks + Live Micro-CT)**:
+  - **MORPHOPHEN Color-Coded Skull & Mandibular Osteology**: individually clickable Neurocranium (`Frontal`, `Parietal`, `Interparietal`, `Occipital`, `Temporal Squamous`, `Tympanic Bulla & Petrous`, `Basisphenoid`, `Presphenoid`, `Ethmoid & Cribriform Plate`, `Pterygoid`) and Splanchnocranium (`Nasal`, `Incisive/Premaxilla`, `Maxilla`, `Zygomatic Arch`, `Lacrimal`, `Palatine`, `Vomer` & complete `Mandibles` with Coronoid, Condylar & Angular processes).
+  - **35 Interactive 3D CT Skull & Mandibular Landmarks** (*Kraiger / Ruberte / Spassov et al., 2017*): toggleable gold Cranial (`LM1–LM24`) and coral Mandibular (`M-LM1–M-LM11`) 3D pins with clickable classical & MORPHOPHEN anatomical definitions.
+  - **Segmented Axial Skeleton (`C7 · T13 · L6 · S4 · Cd20–30`)**: `C1 Atlas`, `C2 Axis (with Odontoid Dens)`, `C3–C7 Cervical`, `T1–T13 Thoracic`, `L1–L6 Lumbar`, `S1–S4 Sacrum`, Split L/R Pelvis, 13 Rib Pairs, Costal Cartilages, **6-Sternebra Sternum** (`Manubrium`, `Body Sternebrae 2–5`, `Xiphoid Process`), Clavicles, Patellae & Smooth Tail.
+  - **Detailed Middle & Internal Ear Labyrinth**: 2.5-turn **Spiral Cochlea**, **Vestibule (Utricle & Saccule)**, **3 Orthogonal Semicircular Canals (ASC, PSC, LSC)**, and articulated **Auditory Ossicles (Malleus, Incus & Stapes)**.
+  - **Multi-Layered Rodent Eye & Orbit**: `Cornea`, `Iris & Pupil`, spherical `Crystalline Lens`, `9-Layer OCT Retina & Choroid`, `Sclera`, `Extraocular Muscle Cone`, bilobed `Harderian Gland`, plus `Intraorbital` & `Exorbital Lacrimal Glands`.
+  - **Nasal Cavity & 3-Part Pharynx**: `Nasal Septum`, `Dorsal & Ventral Conchae`, `Ethmoidal Labyrinth (Endoturbinates I–IV & Ectoturbinates)`, `Maxillary Sinuses`, `Nasolacrimal Ducts`, `Vomeronasal Organ`, `Nasopharynx`, `Oropharynx` & `Laryngopharynx`.
+  - **Head Muscles, 3 Salivary Glands, Cranial Angiography & 14 Lymph Node Groups**: `Buccinator`, `Digastricus`, `Medial/Lateral Pterygoids`, `Mylohyoid`, `Cervicoauricularis`, `Cleidocephalicus`, `Sternohyoid`, `Longus Capitis`, `Rhomboideus`, `Splenius`, `Semispinalis Capitis`; `Mandibular`, `Sublingual` & `Parotid` glands; `Vertebral`, `ICA/ECA`, `Superficial Temporal`, `Lingual` arteries & `External Jugular`, `Maxillary`, `Facial`, `Lingual/Sublingual` veins; plus **Accessory Mandibular Lymph Nodes** alongside all 13 classical mouse lymph node groups (*Van den Broeck et al., 2006*).
+  - **ALL 25 Official Allen Institute Adult Brain CCFv3 (P56) regions** + CSF Ventriculography (`Aqueduct of Sylvius`, `Cisterna Magna`, `Fornix`) + **All 12/12 Cranial Nerves (CN I–XII)**, Spinal Cord, DRGs, Sympathetic Trunks & Limb Plexuses.
+  - **Translucent Adult Heart** with **8 smooth Chambers & all 4 Heart Valves** (`Aortic`, `Mitral`, `Pulmonary`, `Tricuspid`), **58 Individual Left & Right Microscopic Kidney structures**, **Forelimb (116) & Hindlimb (132)** bones/muscles, **1-Click `♂ Male / ♀ Female` Reproductive Switcher**, and **Synchronized 3-Plane Micro-CT Atlas**.
 
 - **🐭 Smooth Unified Fetal Mouse (`EMA147+`, TS23 E14.5–15.0 — 340 Smooth 3D Parts)**:
   - 100% continuous, gap-free whole-body developmental mouse built by 4-bone Kabsch/Umeyama 3D registration (`RMS = 1.69–2.51 vx`) combining `EMA147` core organs, `EMA108` bilateral forelimbs, `EMA109` bilateral hindlimbs, `EMA103` bilateral kidneys, `EMA146` vessels/airways/cranial nerves, smooth heart valves, and peripheral/lymphatic systems.
 
 - **🔬 5 Dedicated Standalone 3D System Atlas Modules**:
-  - **⚡ Nervous System Atlas (`85` parts)** — 25 Brain Regions + 12/12 Cranial Nerves + Spinal Cord + Plexuses
-  - **🟢 Lymphatic & Lymph Nodes Atlas (`32` parts)** — Spleen, Thymus, Ducts & All 13 Node Groups
-  - **❤️ Cardiovascular & Heart Valves Atlas (`30` parts)** — Heart + 4 Valves + Full Arterial/Venous Tree + Circle of Willis
-  - **🦴 Musculoskeletal Atlas (`312` parts)** — Complete Adult Skeleton + Trunk & 4-Limb Muscles
-  - **🫁 Visceral & ♂/♀ Reproductive Atlas (`120` parts)** — Airway, GI, Endocrine, 58 Kidney Parts & Sex Switcher
+  - **⚡ Nervous System Atlas (`100` parts)** — 25 Brain Regions + CSF Cisterns + 12/12 Cranial Nerves + 5-Layer Eye + Spiral Ear Labyrinth + Spinal Cord + Plexuses
+  - **🟢 Lymphatic & Lymph Nodes Atlas (`34` parts)** — Spleen, Thymus, Ducts & All 14 Node Groups (incl. Accessory Mandibular LN)
+  - **❤️ Cardiovascular & Heart Valves Atlas (`50` parts)** — Heart + 4 Valves + Full Arterial/Venous Tree + Cranial Angiography + Circle of Willis
+  - **🦴 Musculoskeletal Atlas (`375` parts + 35 CT Landmarks)** — Color-Coded Skull & Mandible + Segmented Axial Skeleton + Trunk, Head & 4-Limb Muscles
+  - **🫁 Visceral & ♂/♀ Reproductive Atlas (`136` parts)** — Nasal Conchae & Ethmoturbinates, 3-Part Pharynx, 3 Salivary Glands, GI, Endocrine, 58 Kidney Parts & Sex Switcher
 
 - **🏷️ 360° Live Dynamic & ALL-Parts 3D Labeling + Dissection Studio**:
   - Real-time camera-depth spatial labeling across all 360° angles (`Front`, `Back`, `Side`, `Top`, zoomed-in).

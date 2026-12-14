@@ -1,4 +1,4 @@
-import { AnatomyViewer3D } from './viewer3d.js?v=28';
+import { AnatomyViewer3D } from './viewer3d.js?v=30';
 import { NiftiSliceViewer, parseNiftiBuffer } from './nifti_viewer.js?v=28';
 
 // Surface any unexpected runtime error cleanly on screen instead of failing silently
@@ -122,6 +122,7 @@ const el = {
   shadingSelect: document.getElementById('shadingSelect'),
   btnAutoRotate: document.getElementById('btnAutoRotate'),
   btnToggle3DLabels: document.getElementById('btnToggle3DLabels'),
+  btnToggleLandmarks: document.getElementById('btnToggleLandmarks'),
   btnSexToggle: document.getElementById('btnSexToggle'),
   btnExportGLB: document.getElementById('btnExportGLB'),
   btnSnapshot: document.getElementById('btnSnapshot'),
@@ -211,6 +212,21 @@ try {
     onSelect(meta, entry) {
       updateSelectedCard(meta, entry);
     },
+    onLandmarkSelect(lm) {
+      if (!lm) return;
+      state.selectedPartId = null;
+      el.selSwatch.style.background = lm.color || '#f59e0b';
+      el.selName.textContent = `${lm.id} — ${lm.group} CT Landmark`;
+      el.selMeta.textContent = `MORPHOPHEN Standardized Osteological Landmark (Ruberte / Kraiger)`;
+      el.selGlobalInfo.innerHTML = `
+        <div style="margin-top:6px;line-height:1.45;font-size:12px;">
+          <div><strong>MORPHOPHEN Definition:</strong> ${escapeHtml(lm.morphophen)}</div>
+          <div style="margin-top:4px;opacity:0.82;"><strong>Classical Description:</strong> ${escapeHtml(lm.classical)}</div>
+          <div style="margin-top:4px;opacity:0.68;font-size:11px;">Digimouse CT Coords: (${lm.pos.join(', ')}) mm · Ref: J. Ruberte (UAB) / M. Kraiger / Spassov et al. (2017)</div>
+        </div>
+      `;
+      el.selectedCard.classList.remove('hidden');
+    },
   });
 } catch (webglErr) {
   console.error('WebGL init warning:', webglErr);
@@ -224,7 +240,8 @@ try {
     setShellOpacity: noop, setSolo: noop, setAllVisible: noop, filterByCategory: noop,
     setExplode: noop, setClipping: noop, flipClipping: noop, dissectOpen: () => ({ axis: 'none', normVal: 0 }),
     peelOuterLayer: () => null, restorePeeledLayers: noop, applyShadingMode: noop,
-    hasSexParts: () => false, setSexMode: () => 'male', setShow3DLabels: noop, setLabelMode: () => 'off', labelMode: 'off',
+    hasSexParts: () => false, setSexMode: () => 'male', hasLandmarks: () => false, setShowLandmarks: () => false, showLandmarks: false,
+    setShow3DLabels: noop, setLabelMode: () => 'off', labelMode: 'off',
     focusPart: noop, setCameraPreset: noop, setAutoRotate: noop, exportGLB: async () => {}, capturePNG: () => '',
   };
 }
@@ -482,7 +499,7 @@ function renderWholeMouseHub() {
   ].filter((s) => s.item);
 
   const featuredCards = [
-    { item: digimouse, code: 'P56', badge: 'Adult Laboratory Mouse — 573 Structures + Micro-CT', desc: 'Standing adult mouse (28 g, 8–12 wk) with synchronized 3-plane micro-CT: split skeleton, 13 rib pairs, tail, 25 Allen CCFv3 brain regions, 12/12 cranial & peripheral nerves, 13 mouse lymph node groups, heart with 4 valves, full vascular tree, 58 individual kidney structures, trunk & limb musculature, and Male/Female reproductive toggle.', openSplit: true },
+    { item: digimouse, code: 'P56', badge: 'Adult Laboratory Mouse — 689 Structures + 35 CT Landmarks + Micro-CT', desc: 'Standing adult mouse (28 g, 8–12 wk) with synchronized 3-plane micro-CT: MORPHOPHEN color-coded skull & mandible bones, 35 interactive Cranial/Mandibular CT landmarks (LM1–LM24 & M-LM1–M-LM11), segmented axial skeleton (C1 Atlas, C2 Axis, C3–C7, T1–T13, L1–L6, S1–S4, 13 ribs, 6-sternebra sternum), spiral cochlea & semicircular canals, 5-layer OCT eye, nasal conchae & ethmoturbinates, head muscles/angiography/salivary glands, 14 lymph node groups, 25 Allen CCFv3 brain regions + CSF cisterns, 58 kidney parts, limbs, and Male/Female toggle.', openSplit: true },
     { item: superMouse, code: 'E15', badge: 'Developmental Reference Mouse (EMA147+ · 340 Structures)', desc: 'Continuous smooth E14.5–E15.0 whole-body specimen combining EMA147 core organs, 4-bone Kabsch-aligned bilateral EMA108 forelimbs & EMA109 hindlimbs, EMA103 kidney tubules, EMA146 vessels/airways, heart valves, 12/12 cranial nerves, and lymphatic nodes.' },
     { item: nervousAtlas, code: 'CNS', badge: 'Nervous System Reference Atlas (85 Structures)', desc: 'Central, peripheral, and autonomic neuroanatomy: 25 Allen CCFv3 P56 brain parcellations, spinal cord, all 12 cranial nerves (CN I–XII), sympathetic trunks, dorsal root ganglia, celiac plexus, brachial and lumbosacral plexuses, limb and caudal nerves.' },
     { item: lymphAtlas, code: 'LYM', badge: 'Lymphatic & Immune System Atlas (32 Structures)', desc: 'Primary and secondary lymphoid anatomy following Van den Broeck et al. (2006): thymus, spleen, Peyer\'s patches, thoracic duct, cisterna chyli, right lymphatic duct, and all 13 classical murine lymph node groups.' },
@@ -868,9 +885,15 @@ async function activateManifest(manifest) {
     const res = await viewer3d.loadManifestMeshes(manifest.uuid, manifest.meshes, (done, total, name) => {
       const pct = Math.round((done / total) * 100);
       showLoading(`Building 3D Anatomy (${done}/${total})`, name, pct);
-    }, manifest.displayRotation || null);
+    }, manifest.displayRotation || null, manifest.landmarks || null);
     if (res?.cancelled) return;
     hideLoading();
+    if (el.btnToggleLandmarks) {
+      const hasLms = viewer3d.hasLandmarks();
+      el.btnToggleLandmarks.classList.toggle('hidden', !hasLms);
+      el.btnToggleLandmarks.classList.remove('active');
+      el.btnToggleLandmarks.textContent = hasLms ? `CT Landmarks (${(manifest.landmarks || []).length})` : 'CT Landmarks';
+    }
     if (el.btnSexToggle) {
       const hasSex = viewer3d.hasSexParts();
       el.btnSexToggle.classList.toggle('hidden', !hasSex);
@@ -1071,10 +1094,10 @@ function matchBodyRegion(meta, region) {
   if (region === 'all') return true;
   const n = (meta.name || '').toLowerCase();
   if (region === 'head') {
-    return /brain|skull|crani|cerebr|cerebell|medulla|pons|midbrain|diencephal|thalam|hippocamp|striat|pallid|amygdala|olfactory|optic|chiasm|oculomotor|eye|lens|cornea|retina|ear|cochlea|semicircular|vestibulocochlear|nasal|maxilla|mandib|meckel|tooth|incisor|molar|tongue|masseter|salivary|parotid|pituitary|pineal|adenohypophysis|trigeminal|facial nerve|glossopharyngeal|hypoglossal|deep cervical|occipital|sphenoid|frontal|temporal|hyoid|oral|pharynx|larynx|ventricle.*(3rd|4th|lateral)|subarachnoid|choroid|head|lachrymal/.test(n);
+    return /brain|skull|crani|cerebr|cerebell|medulla|pons|midbrain|diencephal|thalam|hippocamp|striat|pallid|amygdala|olfactory|optic|chiasm|oculomotor|eye|lens|cornea|retina|iris|sclera|vitreous|extraocular|harderian|lacrimal|ear|cochlea|vestibule|semicircular|vestibulocochlear|ossicle|malleus|incus|stapes|tympanic|bulla|nasal|concha|turbinate|ethmoid|maxilla|mandib|meckel|tooth|incisor|molar|tongue|masseter|buccinator|digastric|pterygoid|mylohyoid|geniohyoid|cervicoauricular|cleidocephalic|sternohyoid|longus capitis|rhomboid|splenius|semispinalis|salivary|parotid|sublingual|pituitary|pineal|adenohypophysis|trigeminal|facial|glossopharyngeal|hypoglossal|deep cervical|occipital|sphenoid|frontal|parietal|interparietal|temporal|zygomatic|incisive|palatine|vomer|hyoid|oral|pharynx|larynx|ventricle.*(3rd|4th|lateral)|subarachnoid|choroid|aqueduct|cisterna|fornix|carotid|jugular|lingual|vertebral artery|head|lachrymal|vomeronasal|nasolacrimal/.test(n);
   }
   if (region === 'thorax') {
-    return /heart|atrium|ventricle(?!.*(3rd|4th|lateral))|aort|mitral|tricuspid|pulmonary|coronary|pericardi|lung|bronch|trachea|pleural|rib|sternum|clavicle|diaphragm|thymus|thyroid|esophagus|oesophagus|thoracic|intercostal|azygos|vena cava|phrenic|mediastinal|axillary|brachial lymph|right lymphatic|vagus/.test(n);
+    return /heart|atrium|ventricle(?!.*(3rd|4th|lateral))|aort|mitral|tricuspid|pulmonary|coronary|pericardi|lung|bronch|trachea|pleural|rib|costal|sternum|sternebra|manubrium|xiphoid|clavicle|diaphragm|thymus|thyroid|esophagus|oesophagus|thoracic|intercostal|azygos|vena cava|phrenic|mediastinal|axillary|brachial lymph|right lymphatic|vagus/.test(n);
   }
   if (region === 'abdomen') {
     return /liver|hepatic|gallbladder|stomach|pancreas|pancreatic|spleen|gut|intestin|duoden|jejun|ileum|cecum|caecum|colon|rectum|kidney|metanephros|mesonephros|renal|calyx|ureter|bladder|urothel|adrenal|periton|ovary|testis|gonad|penile|bulbourethral|mullerian|abdomin|umbilical|mesentery|mesenteric|greater sac|portal vein|celiac|cisterna chyli|peyer|inguinal|lumbar.*lymph/.test(n);
@@ -1086,7 +1109,7 @@ function matchBodyRegion(meta, region) {
     return /hindlimb|pelv|ilium|ischium|pubis|femur|femoral|patella|tibia|tibial|fibula|calcane|talus|cuboid|cuneiform|navicular|tarsal|metatarsal|foot|glute|gastrocnemius|soleus|plantaris|peroneus|peroneal|gracilis|psoas|iliacus|piriformis|obturator|pectineus|popliteus|popliteal|quadratus|semimembranosus|semitendinosus|vastus|adductor muscle of leg|sartorius|tibialis|sciatic|iliac|lumbosacral/.test(n);
   }
   if (region === 'tail_spine') {
-    return /tail|vertebra|spine|spinal|notochord|sacr|lumbar|cervical|dorsal root|sympathetic|cauda equina|caudal|axial skeleton/.test(n);
+    return /tail|vertebra|spine|spinal|atlas|axis|notochord|sacr|lumbar|cervical|dorsal root|sympathetic|cauda equina|caudal|axial skeleton/.test(n);
   }
   return true;
 }
@@ -1730,6 +1753,17 @@ el.btnToggle3DLabels?.addEventListener('click', () => {
   el.btnToggle3DLabels.classList.toggle('active', next !== 'off');
   el.btnToggle3DLabels.textContent = next === 'all' ? 'Labels: All' : (next === 'smart' ? 'Labels: 360°' : 'Labels');
 });
+el.btnToggleLandmarks?.addEventListener('click', () => {
+  const next = !viewer3d.showLandmarks;
+  viewer3d.setShowLandmarks(next, next);
+  el.btnToggleLandmarks.classList.toggle('active', next);
+  if (next) {
+    showBanner('MORPHOPHEN CT Landmarks Active: 24 Cranial (LM1–LM24, Gold) + 11 Mandibular (M-LM1–M-LM11, Coral) • Click any pin to inspect');
+    setTimeout(() => showBanner(''), 5500);
+  } else {
+    showBanner('');
+  }
+});
 el.btnSexToggle?.addEventListener('click', () => {
   const nextSex = viewer3d.activeSex === 'male' ? 'female' : 'male';
   viewer3d.setSexMode(nextSex);
@@ -2068,6 +2102,13 @@ async function boot() {
             el.btnToggle3DLabels.classList.add('active');
             el.btnToggle3DLabels.textContent = lm === 'all' ? 'Labels: All' : 'Labels: 360°';
           }
+        }
+        const urlLandmarks = urlParams.get('landmarks');
+        if (urlLandmarks === '1' && viewer3d.hasLandmarks()) {
+          requestAnimationFrame(() => requestAnimationFrame(() => {
+            viewer3d.setShowLandmarks(true, true);
+            if (el.btnToggleLandmarks) el.btnToggleLandmarks.classList.add('active');
+          }));
         }
         const urlCam = urlParams.get('cam');
         if (urlCam) {

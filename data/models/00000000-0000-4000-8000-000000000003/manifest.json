@@ -1,6 +1,6 @@
 {
   "uuid": "00000000-0000-4000-8000-000000000003",
-  "loadedAt": "2026-12-13T22:33:05Z",
+  "loadedAt": "2026-12-14T08:36:28Z",
   "displayRotation": [
     -1.57079632679,
     0.0,
@@ -21,8 +21,8 @@
     "handleUrl": "https://atlas.brain-map.org/",
     "doi": "",
     "datashareUrl": "https://neuroimage.usc.edu/neuro/Digimouse",
-    "citation": "Built from open-access USC Digimouse Adult Whole-Body CT, Allen Institute Adult Mouse Brain CCFv3 (P56), Edinburgh eMouseAtlas (CC BY 4.0), and standard mouse anatomical references.",
-    "abstract": "Dedicated Adult Mouse Nervous System Atlas (85 smooth structures): ALL 25 Allen CCFv3 Adult Brain regions, Pineal & Pituitary, Spinal Cord, ALL 12/12 Cranial Nerves (CN I\u2013XII), Eyes, Inner Ears, Vomeronasal Organ, DRG Chains, Sympathetic Trunks, Celiac Plexus, Phrenic, Intercostal, Brachial & Lumbosacral Plexuses, Limb & Tail Nerves.",
+    "citation": "USC Digimouse Whole-Body CT Atlas; Allen Institute Adult Mouse Brain CCFv3 (P56); Edinburgh eMouseAtlas (CC BY 4.0); Van den Broeck et al. (2006) Mouse Lymph Nodes; Anatomical subdivisions & 35 Cranial/Mandibular CT Landmarks modeled after EU MORPHOPHEN (Prof. J. Ruberte & Dr. M. Navarro, UAB) and Kraiger / Spassov et al. (2017) J. Anat. 231:736-748.",
+    "abstract": "Dedicated Adult Mouse Nervous System Atlas (100 smooth structures): ALL 25 Allen CCFv3 Adult Brain regions, Pineal & Pituitary, Spinal Cord, ALL 12/12 Cranial Nerves (CN I\u2013XII), Eyes, Inner Ears, Vomeronasal Organ, DRG Chains, Sympathetic Trunks, Celiac Plexus, Phrenic, Intercostal, Brachial & Lumbosacral Plexuses, Limb & Tail Nerves.",
     "subjects": [
       "Adult Mouse",
       "Full Nervous System 3D Atlas",
@@ -856,74 +856,6 @@
       "file": "surfaces/digi_drg_r.stl",
       "filename": "digi_drg_r.stl",
       "sizeBytes": 71084,
-      "isOuterShell": false
-    },
-    {
-      "id": "digi_eye_l",
-      "index": 609,
-      "emapaId": "EMAPA:16193",
-      "name": "Left Eye (Eyeball & Lens)",
-      "color": [
-        34,
-        211,
-        238
-      ],
-      "hex": "#22d3ee",
-      "category": "nervous",
-      "file": "surfaces/digi_eye_l.stl",
-      "filename": "digi_eye_l.stl",
-      "sizeBytes": 19884,
-      "isOuterShell": false
-    },
-    {
-      "id": "digi_eye_r",
-      "index": 610,
-      "emapaId": "EMAPA:16193",
-      "name": "Right Eye (Eyeball & Lens)",
-      "color": [
-        34,
-        211,
-        238
-      ],
-      "hex": "#22d3ee",
-      "category": "nervous",
-      "file": "surfaces/digi_eye_r.stl",
-      "filename": "digi_eye_r.stl",
-      "sizeBytes": 19884,
-      "isOuterShell": false
-    },
-    {
-      "id": "digi_ear_l",
-      "index": 611,
-      "emapaId": "EMAPA:16611",
-      "name": "Left Inner Ear (Cochlea)",
-      "color": [
-        167,
-        139,
-        250
-      ],
-      "hex": "#a78bfa",
-      "category": "nervous",
-      "file": "surfaces/digi_ear_l.stl",
-      "filename": "digi_ear_l.stl",
-      "sizeBytes": 19884,
-      "isOuterShell": false
-    },
-    {
-      "id": "digi_ear_r",
-      "index": 612,
-      "emapaId": "EMAPA:16611",
-      "name": "Right Inner Ear (Cochlea)",
-      "color": [
-        167,
-        139,
-        250
-      ],
-      "hex": "#a78bfa",
-      "category": "nervous",
-      "file": "surfaces/digi_ear_r.stl",
-      "filename": "digi_ear_r.stl",
-      "sizeBytes": 19884,
       "isOuterShell": false
     },
     {
@@ -1775,9 +1707,333 @@
       "filename": "digi_vno.stl",
       "sizeBytes": 12884,
       "isOuterShell": false
+    },
+    {
+      "id": "digi_ear_cochlea_l",
+      "index": 785,
+      "emapaId": "EMAPA:16611",
+      "name": "Left Inner Ear: Cochlea & Cochlear Duct (Organ of Hearing)",
+      "color": [
+        168,
+        85,
+        247
+      ],
+      "hex": "#a855f7",
+      "category": "nervous",
+      "file": "surfaces/digi_ear_cochlea_l.stl",
+      "filename": "digi_ear_cochlea_l.stl",
+      "sizeBytes": 53684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ear_cochlea_r",
+      "index": 786,
+      "emapaId": "EMAPA:16611",
+      "name": "Right Inner Ear: Cochlea & Cochlear Duct (Organ of Hearing)",
+      "color": [
+        168,
+        85,
+        247
+      ],
+      "hex": "#a855f7",
+      "category": "nervous",
+      "file": "surfaces/digi_ear_cochlea_r.stl",
+      "filename": "digi_ear_cochlea_r.stl",
+      "sizeBytes": 53684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ear_vestibule_l",
+      "index": 787,
+      "emapaId": "EMAPA:16612",
+      "name": "Left Inner Ear: Vestibule (Utricle & Saccule)",
+      "color": [
+        192,
+        132,
+        252
+      ],
+      "hex": "#c084fc",
+      "category": "nervous",
+      "file": "surfaces/digi_ear_vestibule_l.stl",
+      "filename": "digi_ear_vestibule_l.stl",
+      "sizeBytes": 39684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ear_vestibule_r",
+      "index": 788,
+      "emapaId": "EMAPA:16612",
+      "name": "Right Inner Ear: Vestibule (Utricle & Saccule)",
+      "color": [
+        192,
+        132,
+        252
+      ],
+      "hex": "#c084fc",
+      "category": "nervous",
+      "file": "surfaces/digi_ear_vestibule_r.stl",
+      "filename": "digi_ear_vestibule_r.stl",
+      "sizeBytes": 39684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ear_semicircular_l",
+      "index": 789,
+      "emapaId": "EMAPA:16613",
+      "name": "Left Inner Ear: Semicircular Canals (Anterior ASC, Posterior PSC & Lateral LSC)",
+      "color": [
+        216,
+        180,
+        254
+      ],
+      "hex": "#d8b4fe",
+      "category": "nervous",
+      "file": "surfaces/digi_ear_semicircular_l.stl",
+      "filename": "digi_ear_semicircular_l.stl",
+      "sizeBytes": 38584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ear_semicircular_r",
+      "index": 790,
+      "emapaId": "EMAPA:16613",
+      "name": "Right Inner Ear: Semicircular Canals (Anterior ASC, Posterior PSC & Lateral LSC)",
+      "color": [
+        216,
+        180,
+        254
+      ],
+      "hex": "#d8b4fe",
+      "category": "nervous",
+      "file": "surfaces/digi_ear_semicircular_r.stl",
+      "filename": "digi_ear_semicircular_r.stl",
+      "sizeBytes": 38584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_eye_sclera_l",
+      "index": 793,
+      "emapaId": "EMAPA:18593",
+      "name": "Left Eye: Sclera & Vitreous Chamber",
+      "color": [
+        224,
+        242,
+        254
+      ],
+      "hex": "#e0f2fe",
+      "category": "nervous",
+      "file": "surfaces/digi_eye_sclera_l.stl",
+      "filename": "digi_eye_sclera_l.stl",
+      "sizeBytes": 39684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_eye_sclera_r",
+      "index": 794,
+      "emapaId": "EMAPA:18593",
+      "name": "Right Eye: Sclera & Vitreous Chamber",
+      "color": [
+        224,
+        242,
+        254
+      ],
+      "hex": "#e0f2fe",
+      "category": "nervous",
+      "file": "surfaces/digi_eye_sclera_r.stl",
+      "filename": "digi_eye_sclera_r.stl",
+      "sizeBytes": 39684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_eye_retina_l",
+      "index": 795,
+      "emapaId": "EMAPA:18590",
+      "name": "Left Eye: Retina & Choroid (9-Layer OCT Wall)",
+      "color": [
+        249,
+        115,
+        22
+      ],
+      "hex": "#f97316",
+      "category": "nervous",
+      "file": "surfaces/digi_eye_retina_l.stl",
+      "filename": "digi_eye_retina_l.stl",
+      "sizeBytes": 32084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_eye_retina_r",
+      "index": 796,
+      "emapaId": "EMAPA:18590",
+      "name": "Right Eye: Retina & Choroid (9-Layer OCT Wall)",
+      "color": [
+        249,
+        115,
+        22
+      ],
+      "hex": "#f97316",
+      "category": "nervous",
+      "file": "surfaces/digi_eye_retina_r.stl",
+      "filename": "digi_eye_retina_r.stl",
+      "sizeBytes": 32084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_eye_lens_l",
+      "index": 797,
+      "emapaId": "EMAPA:16196",
+      "name": "Left Eye: Crystalline Lens (Spherical Rodent Lens)",
+      "color": [
+        103,
+        232,
+        249
+      ],
+      "hex": "#67e8f9",
+      "category": "nervous",
+      "file": "surfaces/digi_eye_lens_l.stl",
+      "filename": "digi_eye_lens_l.stl",
+      "sizeBytes": 14484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_eye_lens_r",
+      "index": 798,
+      "emapaId": "EMAPA:16196",
+      "name": "Right Eye: Crystalline Lens (Spherical Rodent Lens)",
+      "color": [
+        103,
+        232,
+        249
+      ],
+      "hex": "#67e8f9",
+      "category": "nervous",
+      "file": "surfaces/digi_eye_lens_r.stl",
+      "filename": "digi_eye_lens_r.stl",
+      "sizeBytes": 14484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_eye_iris_l",
+      "index": 799,
+      "emapaId": "EMAPA:18591",
+      "name": "Left Eye: Iris & Pupil",
+      "color": [
+        2,
+        132,
+        199
+      ],
+      "hex": "#0284c7",
+      "category": "nervous",
+      "file": "surfaces/digi_eye_iris_l.stl",
+      "filename": "digi_eye_iris_l.stl",
+      "sizeBytes": 14484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_eye_iris_r",
+      "index": 800,
+      "emapaId": "EMAPA:18591",
+      "name": "Right Eye: Iris & Pupil",
+      "color": [
+        2,
+        132,
+        199
+      ],
+      "hex": "#0284c7",
+      "category": "nervous",
+      "file": "surfaces/digi_eye_iris_r.stl",
+      "filename": "digi_eye_iris_r.stl",
+      "sizeBytes": 14484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_eye_cornea_l",
+      "index": 801,
+      "emapaId": "EMAPA:18592",
+      "name": "Left Eye: Cornea & Anterior Chamber",
+      "color": [
+        186,
+        230,
+        253
+      ],
+      "hex": "#bae6fd",
+      "category": "nervous",
+      "file": "surfaces/digi_eye_cornea_l.stl",
+      "filename": "digi_eye_cornea_l.stl",
+      "sizeBytes": 25684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_eye_cornea_r",
+      "index": 802,
+      "emapaId": "EMAPA:18592",
+      "name": "Right Eye: Cornea & Anterior Chamber",
+      "color": [
+        186,
+        230,
+        253
+      ],
+      "hex": "#bae6fd",
+      "category": "nervous",
+      "file": "surfaces/digi_eye_cornea_r.stl",
+      "filename": "digi_eye_cornea_r.stl",
+      "sizeBytes": 25684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_csf_aqueduct",
+      "index": 885,
+      "emapaId": "EMAPA:16979",
+      "name": "Brain CSF: Cerebral Aqueduct (Sylvius) & Interventricular Foramina",
+      "color": [
+        56,
+        189,
+        248
+      ],
+      "hex": "#38bdf8",
+      "category": "nervous",
+      "file": "surfaces/digi_csf_aqueduct.stl",
+      "filename": "digi_csf_aqueduct.stl",
+      "sizeBytes": 24084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_csf_cisterna",
+      "index": 886,
+      "emapaId": "EMAPA:18692",
+      "name": "Brain CSF: Cerebellomedullary Cistern (Cisterna Magna)",
+      "color": [
+        125,
+        211,
+        252
+      ],
+      "hex": "#7dd3fc",
+      "category": "nervous",
+      "file": "surfaces/digi_csf_cisterna.stl",
+      "filename": "digi_csf_cisterna.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_brain_fornix",
+      "index": 887,
+      "emapaId": "EMAPA:18693",
+      "name": "Brain: Fornix & Anterior Commissure",
+      "color": [
+        253,
+        224,
+        71
+      ],
+      "hex": "#fde047",
+      "category": "nervous",
+      "file": "surfaces/digi_brain_fornix.stl",
+      "filename": "digi_brain_fornix.stl",
+      "sizeBytes": 36084,
+      "isOuterShell": false
     }
   ],
-  "meshCount": 85,
+  "meshCount": 100,
+  "niftiSourceUuid": "00000000-0000-4000-8000-000000000001",
   "nifti": {
     "reference": {
       "file": "digimouse_ct_reference.nii",
@@ -1789,10 +2045,21 @@
     },
     "others": []
   },
-  "availableNifti": [],
+  "availableNifti": [
+    {
+      "name": "digimouse_ct_reference.nii",
+      "sizeBytes": 9801312,
+      "url": "https://neuroimage.usc.edu/mouse_atlas/ct_data.zip"
+    },
+    {
+      "name": "digimouse_atlas_anatomy.nii",
+      "sizeBytes": 9801312,
+      "url": "https://neuroimage.usc.edu/mouse_atlas/atlas.zip"
+    }
+  ],
   "texts": {
-    "modelInfo": "Full Mouse Nervous System 3D Atlas (85 smooth 3D parts)\n\n- CNS: Translucent Brain + ALL 25 Allen CCFv3 Adult Brain regions + Pineal & Pituitary + Spinal Cord + Cauda Equina\n- 12/12 Cranial Nerves: CN I (Olfactory), CN II (Optic + Chiasm), CN III (Oculomotor), CN IV (Trochlear), CN V (Trigeminal), CN VI (Abducens), CN VII (Facial), CN VIII (Vestibulocochlear), CN IX (Glossopharyngeal), CN X (Vagus), CN XI (Accessory), CN XII (Hypoglossal)\n- Autonomic & Peripheral: Sympathetic Trunks, DRGs, Celiac Plexus, Phrenic, Intercostal, Brachial/Lumbosacral Plexuses, Limb & Tail Nerves",
-    "citation": "Built from open-access USC Digimouse Adult Whole-Body CT, Allen Institute Adult Mouse Brain CCFv3 (P56), Edinburgh eMouseAtlas (CC BY 4.0), and standard mouse anatomical references.",
+    "modelInfo": "Full Mouse Nervous System 3D Atlas (100 smooth 3D parts)\n\n- CNS: Translucent Brain + ALL 25 Allen CCFv3 Adult Brain regions + Pineal & Pituitary + Spinal Cord + Cauda Equina\n- 12/12 Cranial Nerves: CN I (Olfactory), CN II (Optic + Chiasm), CN III (Oculomotor), CN IV (Trochlear), CN V (Trigeminal), CN VI (Abducens), CN VII (Facial), CN VIII (Vestibulocochlear), CN IX (Glossopharyngeal), CN X (Vagus), CN XI (Accessory), CN XII (Hypoglossal)\n- Autonomic & Peripheral: Sympathetic Trunks, DRGs, Celiac Plexus, Phrenic, Intercostal, Brachial/Lumbosacral Plexuses, Limb & Tail Nerves",
+    "citation": "USC Digimouse Whole-Body CT Atlas; Allen Institute Adult Mouse Brain CCFv3 (P56); Edinburgh eMouseAtlas (CC BY 4.0); Van den Broeck et al. (2006) Mouse Lymph Nodes; Anatomical subdivisions & 35 Cranial/Mandibular CT Landmarks modeled after EU MORPHOPHEN (Prof. J. Ruberte & Dr. M. Navarro, UAB) and Kraiger / Spassov et al. (2017) J. Anat. 231:736-748.",
     "readme": "Standalone focused 3D system atlas inside the translucent Standing Adult Mouse outline.",
     "url": "https://neuroimage.usc.edu/neuro/Digimouse"
   },
@@ -1800,6 +2067,5 @@
   "images": [],
   "pdfs": [],
   "allBitstreams": [],
-  "skippedFiles": [],
-  "niftiSourceUuid": "00000000-0000-4000-8000-000000000001"
+  "skippedFiles": []
 }

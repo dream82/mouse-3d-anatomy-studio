@@ -31,6 +31,12 @@ export class AnatomyViewer3D {
     this.labelMode = 'off'; // 'off' | 'smart' | 'all'
     this.show3DLabels = false;
     this.activeSex = 'male';
+    this.landmarks = [];
+    this.landmarkMeshes = [];
+    this.landmarkGroup = null;
+    this.showLandmarks = false;
+    this.selectedLandmarkId = null;
+    this._normTransform = null;
 
     this.controls = new OrbitControls(this.camera, this.renderer.domElement);
     this.controls.enableDamping = true;
@@ -121,8 +127,15 @@ export class AnatomyViewer3D {
       const dx = e.clientX - this.pointerDownPos.x;
       const dy = e.clientY - this.pointerDownPos.y;
       if (Math.hypot(dx, dy) < 5 && e.button === 0) {
+        const lmHit = this._pickLandmark();
+        if (lmHit) {
+          this.selectedLandmarkId = lmHit.id;
+          if (this.callbacks.onLandmarkSelect) this.callbacks.onLandmarkSelect(lmHit);
+          return;
+        }
         const hit = this._pickPart();
         if (hit) {
+          this.selectedLandmarkId = null;
           this.selectPart(hit.meta.id, true);
         }
       }
@@ -147,9 +160,164 @@ export class AnatomyViewer3D {
     requestAnimationFrame(() => this._animate());
     this.controls.update();
     this.renderer.render(this.scene, this.camera);
-    if (this.labelMode !== 'off') {
-      this._render3DLabels();
+    const hasLabels = this.labelMode !== 'off';
+    const hasLms = this.showLandmarks && this.landmarkMeshes.length > 0;
+    if (hasLabels || hasLms) {
+      if (this.labelCtx) {
+        const w = this.container.clientWidth || 640;
+        const h = this.container.clientHeight || 480;
+        this.labelCtx.clearRect(0, 0, w, h);
+      }
+      if (hasLabels) this._render3DLabels(true);
+      if (hasLms) this._renderLandmarkLabels();
     }
+  }
+
+  hasLandmarks() {
+    return this.landmarkMeshes.length > 0;
+  }
+
+  setShowLandmarks(enabled, focusSkull = false) {
+    this.showLandmarks = Boolean(enabled) && this.landmarkMeshes.length > 0;
+    if (this.landmarkGroup) {
+      this.landmarkGroup.visible = this.showLandmarks;
+    }
+    if (!this.showLandmarks && !this.show3DLabels && this.labelCtx && this.labelCanvas) {
+      this.labelCtx.clearRect(0, 0, this.labelCanvas.width, this.labelCanvas.height);
+    }
+    if (this.showLandmarks && focusSkull && this.landmarkMeshes.length > 0) {
+      const box = new THREE.Box3();
+      for (const m of this.landmarkMeshes) box.expandByPoint(m.position);
+      const c = new THREE.Vector3();
+      box.getCenter(c);
+      this.controls.target.copy(c);
+      this.camera.position.set(c.x + 2.4, c.y + 1.5, c.z - 2.3);
+      this.controls.update();
+    }
+    return this.showLandmarks;
+  }
+
+  setLandmarks(landmarks) {
+    if (this.landmarkGroup) {
+      for (const m of this.landmarkMeshes) {
+        m.geometry.dispose();
+        m.material.dispose();
+      }
+      this.modelRoot.remove(this.landmarkGroup);
+    }
+    this.landmarks = Array.isArray(landmarks) ? landmarks : [];
+    this.landmarkMeshes = [];
+    this.landmarkGroup = new THREE.Group();
+    this.landmarkGroup.visible = false;
+    this.showLandmarks = false;
+    this.selectedLandmarkId = null;
+
+    if (!this.landmarks.length || !this._normTransform) return;
+    const { displayRotation, center, scale } = this._normTransform;
+    const xAxis = new THREE.Vector3(1, 0, 0);
+    const yAxis = new THREE.Vector3(0, 1, 0);
+    const zAxis = new THREE.Vector3(0, 0, 1);
+
+    for (const lm of this.landmarks) {
+      const p = new THREE.Vector3(lm.pos[0], lm.pos[1], lm.pos[2]);
+      if (Array.isArray(displayRotation) && displayRotation.length === 3) {
+        if (displayRotation[0]) p.applyAxisAngle(xAxis, displayRotation[0]);
+        if (displayRotation[1]) p.applyAxisAngle(yAxis, displayRotation[1]);
+        if (displayRotation[2]) p.applyAxisAngle(zAxis, displayRotation[2]);
+      }
+      p.sub(center).multiplyScalar(scale);
+
+      const geom = new THREE.SphereGeometry(0.055, 12, 10);
+      const col = new THREE.Color(lm.color || (lm.group === 'Mandibular' ? '#fb7185' : '#f59e0b'));
+      const mat = new THREE.MeshStandardMaterial({
+        color: col,
+        emissive: col,
+        emissiveIntensity: 0.65,
+        roughness: 0.25,
+        metalness: 0.1,
+      });
+      const sphere = new THREE.Mesh(geom, mat);
+      sphere.position.copy(p);
+      sphere.userData.landmark = lm;
+      this.landmarkGroup.add(sphere);
+      this.landmarkMeshes.push(sphere);
+    }
+    this.modelRoot.add(this.landmarkGroup);
+  }
+
+  _renderLandmarkLabels() {
+    const ctx = this.labelCtx;
+    if (!ctx || !this.landmarkMeshes.length) return;
+    const w = this.container.clientWidth || 640;
+    const h = this.container.clientHeight || 480;
+    this.modelRoot.updateMatrixWorld();
+
+    const wp = new THREE.Vector3();
+    const proj = new THREE.Vector3();
+    const drawn = [];
+    ctx.font = '700 9.5px ui-monospace, SFMono-Regular, Menlo, monospace';
+    ctx.textBaseline = 'middle';
+
+    // Sort closest to camera first so front landmarks get priority
+    const items = [];
+    for (const mesh of this.landmarkMeshes) {
+      mesh.getWorldPosition(wp);
+      proj.copy(wp).project(this.camera);
+      if (proj.z < -1 || proj.z > 1) continue;
+      const sx = (proj.x * 0.5 + 0.5) * w;
+      const sy = (-proj.y * 0.5 + 0.5) * h;
+      if (sx < 8 || sx > w - 8 || sy < 8 || sy > h - 8) continue;
+      items.push({ lm: mesh.userData.landmark, sx, sy, dist: wp.distanceTo(this.camera.position) });
+    }
+    items.sort((a, b) => a.dist - b.dist);
+
+    for (const it of items) {
+      const isSel = it.lm.id === this.selectedLandmarkId;
+      const tag = it.lm.id;
+      const tw = ctx.measureText(tag).width + 8;
+      const bh = 14;
+      const bx = it.sx + 6;
+      const by = it.sy - bh / 2;
+      // Avoid severe overlap unless selected
+      if (!isSel && drawn.some((r) => !(bx + tw < r.x || bx > r.x + r.w || by + bh < r.y || by > r.y + r.h))) {
+        // Still draw subtle pinpoint dot
+        ctx.beginPath();
+        ctx.arc(it.sx, it.sy, 3, 0, Math.PI * 2);
+        ctx.fillStyle = it.lm.color || '#f59e0b';
+        ctx.fill();
+        continue;
+      }
+      drawn.push({ x: bx - 1, y: by - 1, w: tw + 2, h: bh + 2 });
+      ctx.beginPath();
+      ctx.arc(it.sx, it.sy, isSel ? 4.5 : 3.2, 0, Math.PI * 2);
+      ctx.fillStyle = isSel ? '#ffffff' : (it.lm.color || '#f59e0b');
+      ctx.fill();
+
+      ctx.fillStyle = isSel ? 'rgba(15,23,42,0.96)' : 'rgba(15,20,28,0.84)';
+      ctx.strokeStyle = isSel ? '#ffffff' : (it.lm.color || '#f59e0b');
+      ctx.lineWidth = isSel ? 1.4 : 0.9;
+      this._drawRoundedRect(ctx, bx, by, tw, bh, 3);
+      ctx.fill();
+      ctx.stroke();
+
+      ctx.fillStyle = isSel ? '#ffffff' : (it.lm.group === 'Mandibular' ? '#fda4af' : '#fcd34d');
+      ctx.fillText(tag, bx + 4, it.sy + 0.5);
+    }
+
+    // Compact legend banner at top
+    const legend = `MORPHOPHEN CT Landmarks · 24 Cranial (LM1–LM24, Gold) · 11 Mandibular (M-LM1–M-LM11, Coral) · Click any pin to inspect`;
+    ctx.font = '500 10.5px -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif';
+    const lw = ctx.measureText(legend).width + 20;
+    const lx = (w - lw) / 2;
+    const ly = this.labelMode !== 'off' ? 38 : 12;
+    ctx.fillStyle = 'rgba(20,23,29,0.90)';
+    ctx.strokeStyle = 'rgba(245,158,11,0.45)';
+    ctx.lineWidth = 1;
+    this._drawRoundedRect(ctx, lx, ly, lw, 22, 3);
+    ctx.fill();
+    ctx.stroke();
+    ctx.fillStyle = '#fef3c7';
+    ctx.fillText(legend, lx + 10, ly + 11.5);
   }
 
   setLabelMode(mode) {
@@ -196,12 +364,12 @@ export class AnatomyViewer3D {
     ctx.closePath();
   }
 
-  _render3DLabels() {
+  _render3DLabels(skipClear = false) {
     const ctx = this.labelCtx;
     if (!ctx) return;
     const w = this.container.clientWidth || 640;
     const h = this.container.clientHeight || 480;
-    ctx.clearRect(0, 0, w, h);
+    if (!skipClear) ctx.clearRect(0, 0, w, h);
 
     // Project EVERY visible non-shell part in O(1) using precomputed geometry boundingBox + world matrix
     this.modelRoot.updateMatrixWorld();
@@ -484,6 +652,18 @@ export class AnatomyViewer3D {
       this.pointCloud.material.dispose();
       this.pointCloud = null;
     }
+    if (this.landmarkGroup) {
+      for (const m of this.landmarkMeshes) {
+        m.geometry.dispose();
+        m.material.dispose();
+      }
+      this.landmarkGroup = null;
+      this.landmarkMeshes = [];
+      this.landmarks = [];
+      this.showLandmarks = false;
+      this.selectedLandmarkId = null;
+    }
+    this._normTransform = null;
     while (this.modelRoot.children.length > 0) {
       this.modelRoot.remove(this.modelRoot.children[0]);
     }
@@ -498,7 +678,7 @@ export class AnatomyViewer3D {
     this.clipFlip = false;
   }
 
-  async loadManifestMeshes(uuid, meshesMeta, onProgress, displayRotation = null) {
+  async loadManifestMeshes(uuid, meshesMeta, onProgress, displayRotation = null, landmarks = null) {
     this.clearModel();
     const token = this._loadToken;
     if (!meshesMeta || meshesMeta.length === 0) {
@@ -518,7 +698,7 @@ export class AnatomyViewer3D {
       const slice = meshesMeta.slice(i, i + batchSize);
       await Promise.all(
         slice.map(async (meta, offset) => {
-          const url = `/api/models/${uuid}/files/${encodeURI(meta.file)}?v=28`;
+          const url = `/api/models/${uuid}/files/${encodeURI(meta.file)}?v=29`;
           try {
             const geom = await loader.loadAsync(url);
             if (token !== this._loadToken) {
@@ -563,6 +743,7 @@ export class AnatomyViewer3D {
     overallBox.getSize(size);
     const maxDim = Math.max(size.x, size.y, size.z, 1e-5);
     const scale = 8.5 / maxDim;
+    this._normTransform = { displayRotation, center: center.clone(), scale };
 
     // Build Three.js meshes
     for (let i = 0; i < total; i++) {
@@ -593,8 +774,10 @@ export class AnatomyViewer3D {
         && meshesMeta.some((m) => (m.name || '').startsWith('Brain: '));
       const isHeartCapsule = /^heart$/i.test((meta.name || '').trim())
         && meshesMeta.some((m) => (m.name || '').startsWith('Heart: '));
-      const isTranslucentOrgan = isKidneyCapsule || isBrainCapsule || isHeartCapsule;
-      const initOpacity = isShell ? this.shellOpacity : (isTranslucentOrgan ? 0.28 : 1.0);
+      const isEyeOuter = /^((left|right) )?eye: (sclera|cornea)/i.test((meta.name || '').trim());
+      const isTympanicBulla = /tympanic bulla & petrous/i.test((meta.name || '').trim());
+      const isTranslucentOrgan = isKidneyCapsule || isBrainCapsule || isHeartCapsule || isEyeOuter || isTympanicBulla;
+      const initOpacity = isShell ? this.shellOpacity : (isEyeOuter ? 0.36 : (isTympanicBulla ? 0.48 : (isTranslucentOrgan ? 0.28 : 1.0)));
 
       const mat = new THREE.MeshPhysicalMaterial({
         color,
@@ -635,6 +818,7 @@ export class AnatomyViewer3D {
     this.modelRadius = Math.max(finalSphere.radius, 2.5);
     this.grid.position.y = finalBox.min.y - 0.5;
 
+    this.setLandmarks(landmarks || []);
     this.applyShadingMode(this.shadingMode);
     this.applyClipping();
     this.resize();
@@ -757,7 +941,28 @@ export class AnatomyViewer3D {
     return this.partMap.get(hits[0].object.userData.partId) || null;
   }
 
+  _pickLandmark() {
+    if (!this.showLandmarks || !this.landmarkMeshes.length) return null;
+    this.raycaster.setFromCamera(this.pointer, this.camera);
+    const hits = this.raycaster.intersectObjects(this.landmarkMeshes, false);
+    if (hits.length === 0) return null;
+    return hits[0].object.userData.landmark || null;
+  }
+
   _handleHover(clientX, clientY) {
+    const lmHit = this._pickLandmark();
+    if (lmHit) {
+      this._setHovered(null);
+      if (this.callbacks.onHover) {
+        this.callbacks.onHover({
+          name: `${lmHit.id} (${lmHit.group} CT Landmark)`,
+          emapaId: lmHit.morphophen,
+          category: 'skeletal',
+          hex: lmHit.color,
+        }, clientX, clientY);
+      }
+      return;
+    }
     const hit = this._pickPart();
     const id = hit ? hit.meta.id : null;
     if (id !== this.hoveredId) {
@@ -1219,6 +1424,7 @@ export class AnatomyViewer3D {
     this.modelRadius = Math.max(finalSphere.radius, 4.5);
     this.grid.position.y = centeredBox.min.y - 0.5;
 
+    this.setLandmarks(landmarks || []);
     this.applyShadingMode(this.shadingMode);
     this.applyClipping();
     this.resize();

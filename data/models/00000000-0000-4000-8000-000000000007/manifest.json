@@ -1,6 +1,6 @@
 {
   "uuid": "00000000-0000-4000-8000-000000000007",
-  "loadedAt": "2026-12-13T22:33:05Z",
+  "loadedAt": "2026-12-14T08:36:28Z",
   "displayRotation": [
     -1.57079632679,
     0.0,
@@ -21,8 +21,8 @@
     "handleUrl": "https://atlas.brain-map.org/",
     "doi": "",
     "datashareUrl": "https://neuroimage.usc.edu/neuro/Digimouse",
-    "citation": "Built from open-access USC Digimouse Adult Whole-Body CT, Allen Institute Adult Mouse Brain CCFv3 (P56), Edinburgh eMouseAtlas (CC BY 4.0), and standard mouse anatomical references.",
-    "abstract": "Dedicated Adult Mouse Internal Organs Atlas (120 smooth structures) with 1-click Male/Female switcher: Upper Airway (Nasal Cavity, Pharynx, Larynx, Trachea, Bronchial Trees, Lungs), Full GI (Esophagus, Stomach, Liver, Gallbladder, Bile/Pancreatic Ducts, Duodenum, Jejunum/Ileum, Cecum, Colon/Rectum, Pancreas, Spleen), Endocrine (Thyroid, Parathyroids, Adrenals, Thymus, Harderian/Lacrimal/Salivary Glands), Urinary (58 individual Left/Right Kidney tubules + Ureters, Bladder, Urethra) & Male + Female Reproductive Systems!",
+    "citation": "USC Digimouse Whole-Body CT Atlas; Allen Institute Adult Mouse Brain CCFv3 (P56); Edinburgh eMouseAtlas (CC BY 4.0); Van den Broeck et al. (2006) Mouse Lymph Nodes; Anatomical subdivisions & 35 Cranial/Mandibular CT Landmarks modeled after EU MORPHOPHEN (Prof. J. Ruberte & Dr. M. Navarro, UAB) and Kraiger / Spassov et al. (2017) J. Anat. 231:736-748.",
+    "abstract": "Dedicated Adult Mouse Internal Organs Atlas (136 smooth structures) with 1-click Male/Female switcher: Upper Airway (Nasal Cavity, Pharynx, Larynx, Trachea, Bronchial Trees, Lungs), Full GI (Esophagus, Stomach, Liver, Gallbladder, Bile/Pancreatic Ducts, Duodenum, Jejunum/Ileum, Cecum, Colon/Rectum, Pancreas, Spleen), Endocrine (Thyroid, Parathyroids, Adrenals, Thymus, Harderian/Lacrimal/Salivary Glands), Urinary (58 individual Left/Right Kidney tubules + Ureters, Bladder, Urethra) & Male + Female Reproductive Systems!",
     "subjects": [
       "Adult Mouse",
       "Visceral & Reproductive 3D Atlas",
@@ -602,7 +602,7 @@
       "category": "visceral",
       "file": "surfaces/digi_kl_01_EMAPA27681_comma-shaped_body.stl",
       "filename": "digi_kl_01_EMAPA27681_comma-shaped_body.stl",
-      "sizeBytes": 3384,
+      "sizeBytes": 3334,
       "isOuterShell": false
     },
     {
@@ -619,7 +619,7 @@
       "category": "visceral",
       "file": "surfaces/digi_kr_01_EMAPA27681_comma-shaped_body.stl",
       "filename": "digi_kr_01_EMAPA27681_comma-shaped_body.stl",
-      "sizeBytes": 3384,
+      "sizeBytes": 3334,
       "isOuterShell": false
     },
     {
@@ -806,7 +806,7 @@
       "category": "visceral",
       "file": "surfaces/digi_kl_07_EMAPA27949_maturing_glomerular_tuft.stl",
       "filename": "digi_kl_07_EMAPA27949_maturing_glomerular_tuft.stl",
-      "sizeBytes": 3584,
+      "sizeBytes": 3534,
       "isOuterShell": false
     },
     {
@@ -823,7 +823,7 @@
       "category": "visceral",
       "file": "surfaces/digi_kr_07_EMAPA27949_maturing_glomerular_tuft.stl",
       "filename": "digi_kr_07_EMAPA27949_maturing_glomerular_tuft.stl",
-      "sizeBytes": 3584,
+      "sizeBytes": 3534,
       "isOuterShell": false
     },
     {
@@ -976,7 +976,7 @@
       "category": "visceral",
       "file": "surfaces/digi_kl_12_EMAPA28355_thin_descending_limb_of_inner_medulla.stl",
       "filename": "digi_kl_12_EMAPA28355_thin_descending_limb_of_inner_medulla.stl",
-      "sizeBytes": 41184,
+      "sizeBytes": 41134,
       "isOuterShell": false
     },
     {
@@ -993,7 +993,7 @@
       "category": "visceral",
       "file": "surfaces/digi_kr_12_EMAPA28355_thin_descending_limb_of_inner_medulla.stl",
       "filename": "digi_kr_12_EMAPA28355_thin_descending_limb_of_inner_medulla.stl",
-      "sizeBytes": 41184,
+      "sizeBytes": 41134,
       "isOuterShell": false
     },
     {
@@ -1813,74 +1813,6 @@
       "isOuterShell": false
     },
     {
-      "id": "digi_saliv_l",
-      "index": 614,
-      "emapaId": "EMAPA:17985",
-      "name": "Left Salivary Gland",
-      "color": [
-        253,
-        164,
-        175
-      ],
-      "hex": "#fda4af",
-      "category": "visceral",
-      "file": "surfaces/digi_saliv_l.stl",
-      "filename": "digi_saliv_l.stl",
-      "sizeBytes": 19884,
-      "isOuterShell": false
-    },
-    {
-      "id": "digi_saliv_r",
-      "index": 615,
-      "emapaId": "EMAPA:17985",
-      "name": "Right Salivary Gland",
-      "color": [
-        253,
-        164,
-        175
-      ],
-      "hex": "#fda4af",
-      "category": "visceral",
-      "file": "surfaces/digi_saliv_r.stl",
-      "filename": "digi_saliv_r.stl",
-      "sizeBytes": 19884,
-      "isOuterShell": false
-    },
-    {
-      "id": "digi_harderian_l",
-      "index": 695,
-      "emapaId": "EMAPA:19186",
-      "name": "Left Harderian Gland (Retro-orbital)",
-      "color": [
-        251,
-        113,
-        133
-      ],
-      "hex": "#fb7185",
-      "category": "visceral",
-      "file": "surfaces/digi_harderian_l.stl",
-      "filename": "digi_harderian_l.stl",
-      "sizeBytes": 15084,
-      "isOuterShell": false
-    },
-    {
-      "id": "digi_harderian_r",
-      "index": 696,
-      "emapaId": "EMAPA:19186",
-      "name": "Right Harderian Gland (Retro-orbital)",
-      "color": [
-        251,
-        113,
-        133
-      ],
-      "hex": "#fb7185",
-      "category": "visceral",
-      "file": "surfaces/digi_harderian_r.stl",
-      "filename": "digi_harderian_r.stl",
-      "sizeBytes": 15084,
-      "isOuterShell": false
-    },
-    {
       "id": "digi_lacrimal_l",
       "index": 697,
       "emapaId": "EMAPA:19185",
@@ -2266,40 +2198,6 @@
       "defaultHidden": true
     },
     {
-      "id": "digi_nasal",
-      "index": 736,
-      "emapaId": "EMAPA:17097",
-      "name": "Nasal Cavity & Turbinates",
-      "color": [
-        125,
-        211,
-        252
-      ],
-      "hex": "#7dd3fc",
-      "category": "visceral",
-      "file": "surfaces/digi_nasal.stl",
-      "filename": "digi_nasal.stl",
-      "sizeBytes": 18084,
-      "isOuterShell": false
-    },
-    {
-      "id": "digi_pharynx",
-      "index": 738,
-      "emapaId": "EMAPA:17670",
-      "name": "Pharynx (Nasopharynx & Oropharynx)",
-      "color": [
-        103,
-        232,
-        249
-      ],
-      "hex": "#67e8f9",
-      "category": "visceral",
-      "file": "surfaces/digi_pharynx.stl",
-      "filename": "digi_pharynx.stl",
-      "sizeBytes": 15084,
-      "isOuterShell": false
-    },
-    {
       "id": "digi_larynx",
       "index": 739,
       "emapaId": "EMAPA:16765",
@@ -2400,9 +2298,384 @@
       "filename": "digi_urethra.stl",
       "sizeBytes": 12084,
       "isOuterShell": false
+    },
+    {
+      "id": "digi_harderian_l",
+      "index": 805,
+      "emapaId": "EMAPA:19186",
+      "name": "Left Harderian Gland (Dorsal & Ventral Retro-orbital Lobes)",
+      "color": [
+        251,
+        113,
+        133
+      ],
+      "hex": "#fb7185",
+      "category": "visceral",
+      "file": "surfaces/digi_harderian_l.stl",
+      "filename": "digi_harderian_l.stl",
+      "sizeBytes": 51684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_harderian_r",
+      "index": 806,
+      "emapaId": "EMAPA:19186",
+      "name": "Right Harderian Gland (Dorsal & Ventral Retro-orbital Lobes)",
+      "color": [
+        251,
+        113,
+        133
+      ],
+      "hex": "#fb7185",
+      "category": "visceral",
+      "file": "surfaces/digi_harderian_r.stl",
+      "filename": "digi_harderian_r.stl",
+      "sizeBytes": 51684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_lacrimal_intra_l",
+      "index": 807,
+      "emapaId": "EMAPA:19187",
+      "name": "Left Intraorbital Lacrimal Gland",
+      "color": [
+        251,
+        207,
+        232
+      ],
+      "hex": "#fbcfe8",
+      "category": "visceral",
+      "file": "surfaces/digi_lacrimal_intra_l.stl",
+      "filename": "digi_lacrimal_intra_l.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_lacrimal_intra_r",
+      "index": 808,
+      "emapaId": "EMAPA:19187",
+      "name": "Right Intraorbital Lacrimal Gland",
+      "color": [
+        251,
+        207,
+        232
+      ],
+      "hex": "#fbcfe8",
+      "category": "visceral",
+      "file": "surfaces/digi_lacrimal_intra_r.stl",
+      "filename": "digi_lacrimal_intra_r.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_nasal_septum",
+      "index": 809,
+      "emapaId": "EMAPA:17098",
+      "name": "Nasal Septum (Cartilaginous & Perpendicular Plate)",
+      "color": [
+        186,
+        230,
+        253
+      ],
+      "hex": "#bae6fd",
+      "category": "visceral",
+      "file": "surfaces/digi_nasal_septum.stl",
+      "filename": "digi_nasal_septum.stl",
+      "sizeBytes": 10684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_nasal_conchae_l",
+      "index": 810,
+      "emapaId": "EMAPA:17099",
+      "name": "Left Nasal Cavity: Dorsal & Ventral Nasal Conchae",
+      "color": [
+        56,
+        189,
+        248
+      ],
+      "hex": "#38bdf8",
+      "category": "visceral",
+      "file": "surfaces/digi_nasal_conchae_l.stl",
+      "filename": "digi_nasal_conchae_l.stl",
+      "sizeBytes": 24084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_nasal_conchae_r",
+      "index": 811,
+      "emapaId": "EMAPA:17099",
+      "name": "Right Nasal Cavity: Dorsal & Ventral Nasal Conchae",
+      "color": [
+        56,
+        189,
+        248
+      ],
+      "hex": "#38bdf8",
+      "category": "visceral",
+      "file": "surfaces/digi_nasal_conchae_r.stl",
+      "filename": "digi_nasal_conchae_r.stl",
+      "sizeBytes": 24084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ethmoturbinates_l",
+      "index": 812,
+      "emapaId": "EMAPA:17100",
+      "name": "Left Nasal Cavity: Ethmoidal Labyrinth (Endoturbinates I\u2013IV & Ectoturbinates)",
+      "color": [
+        14,
+        165,
+        233
+      ],
+      "hex": "#0ea5e9",
+      "category": "visceral",
+      "file": "surfaces/digi_ethmoturbinates_l.stl",
+      "filename": "digi_ethmoturbinates_l.stl",
+      "sizeBytes": 48084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ethmoturbinates_r",
+      "index": 813,
+      "emapaId": "EMAPA:17100",
+      "name": "Right Nasal Cavity: Ethmoidal Labyrinth (Endoturbinates I\u2013IV & Ectoturbinates)",
+      "color": [
+        14,
+        165,
+        233
+      ],
+      "hex": "#0ea5e9",
+      "category": "visceral",
+      "file": "surfaces/digi_ethmoturbinates_r.stl",
+      "filename": "digi_ethmoturbinates_r.stl",
+      "sizeBytes": 48084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_maxillary_sinus_l",
+      "index": 814,
+      "emapaId": "EMAPA:17101",
+      "name": "Left Maxillary Sinus",
+      "color": [
+        125,
+        211,
+        252
+      ],
+      "hex": "#7dd3fc",
+      "category": "visceral",
+      "file": "surfaces/digi_maxillary_sinus_l.stl",
+      "filename": "digi_maxillary_sinus_l.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_maxillary_sinus_r",
+      "index": 815,
+      "emapaId": "EMAPA:17101",
+      "name": "Right Maxillary Sinus",
+      "color": [
+        125,
+        211,
+        252
+      ],
+      "hex": "#7dd3fc",
+      "category": "visceral",
+      "file": "surfaces/digi_maxillary_sinus_r.stl",
+      "filename": "digi_maxillary_sinus_r.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_nasolacrimal_duct_l",
+      "index": 816,
+      "emapaId": "EMAPA:17102",
+      "name": "Left Nasolacrimal Duct",
+      "color": [
+        34,
+        211,
+        238
+      ],
+      "hex": "#22d3ee",
+      "category": "visceral",
+      "file": "surfaces/digi_nasolacrimal_duct_l.stl",
+      "filename": "digi_nasolacrimal_duct_l.stl",
+      "sizeBytes": 15484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_nasolacrimal_duct_r",
+      "index": 817,
+      "emapaId": "EMAPA:17102",
+      "name": "Right Nasolacrimal Duct",
+      "color": [
+        34,
+        211,
+        238
+      ],
+      "hex": "#22d3ee",
+      "category": "visceral",
+      "file": "surfaces/digi_nasolacrimal_duct_r.stl",
+      "filename": "digi_nasolacrimal_duct_r.stl",
+      "sizeBytes": 15484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_nasopharynx",
+      "index": 818,
+      "emapaId": "EMAPA:17671",
+      "name": "Pharynx: Nasopharynx",
+      "color": [
+        103,
+        232,
+        249
+      ],
+      "hex": "#67e8f9",
+      "category": "visceral",
+      "file": "surfaces/digi_nasopharynx.stl",
+      "filename": "digi_nasopharynx.stl",
+      "sizeBytes": 15084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_oropharynx",
+      "index": 819,
+      "emapaId": "EMAPA:17672",
+      "name": "Pharynx: Oropharynx",
+      "color": [
+        34,
+        211,
+        238
+      ],
+      "hex": "#22d3ee",
+      "category": "visceral",
+      "file": "surfaces/digi_oropharynx.stl",
+      "filename": "digi_oropharynx.stl",
+      "sizeBytes": 15084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_laryngopharynx",
+      "index": 820,
+      "emapaId": "EMAPA:17673",
+      "name": "Pharynx: Laryngopharynx",
+      "color": [
+        6,
+        182,
+        212
+      ],
+      "hex": "#06b6d4",
+      "category": "visceral",
+      "file": "surfaces/digi_laryngopharynx.stl",
+      "filename": "digi_laryngopharynx.stl",
+      "sizeBytes": 15084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_gl_mandibular_l",
+      "index": 857,
+      "emapaId": "EMAPA:17985",
+      "name": "Left Mandibular (Submandibular) Salivary Gland",
+      "color": [
+        253,
+        164,
+        175
+      ],
+      "hex": "#fda4af",
+      "category": "visceral",
+      "file": "surfaces/digi_gl_mandibular_l.stl",
+      "filename": "digi_gl_mandibular_l.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_gl_mandibular_r",
+      "index": 858,
+      "emapaId": "EMAPA:17985",
+      "name": "Right Mandibular (Submandibular) Salivary Gland",
+      "color": [
+        253,
+        164,
+        175
+      ],
+      "hex": "#fda4af",
+      "category": "visceral",
+      "file": "surfaces/digi_gl_mandibular_r.stl",
+      "filename": "digi_gl_mandibular_r.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_gl_sublingual_l",
+      "index": 859,
+      "emapaId": "EMAPA:17986",
+      "name": "Left Sublingual Salivary Gland",
+      "color": [
+        254,
+        205,
+        211
+      ],
+      "hex": "#fecdd3",
+      "category": "visceral",
+      "file": "surfaces/digi_gl_sublingual_l.stl",
+      "filename": "digi_gl_sublingual_l.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_gl_sublingual_r",
+      "index": 860,
+      "emapaId": "EMAPA:17986",
+      "name": "Right Sublingual Salivary Gland",
+      "color": [
+        254,
+        205,
+        211
+      ],
+      "hex": "#fecdd3",
+      "category": "visceral",
+      "file": "surfaces/digi_gl_sublingual_r.stl",
+      "filename": "digi_gl_sublingual_r.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_gl_parotid_l",
+      "index": 861,
+      "emapaId": "EMAPA:17987",
+      "name": "Left Parotid Salivary Gland",
+      "color": [
+        249,
+        168,
+        212
+      ],
+      "hex": "#f9a8d4",
+      "category": "visceral",
+      "file": "surfaces/digi_gl_parotid_l.stl",
+      "filename": "digi_gl_parotid_l.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_gl_parotid_r",
+      "index": 862,
+      "emapaId": "EMAPA:17987",
+      "name": "Right Parotid Salivary Gland",
+      "color": [
+        249,
+        168,
+        212
+      ],
+      "hex": "#f9a8d4",
+      "category": "visceral",
+      "file": "surfaces/digi_gl_parotid_r.stl",
+      "filename": "digi_gl_parotid_r.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
     }
   ],
-  "meshCount": 120,
+  "meshCount": 136,
+  "niftiSourceUuid": "00000000-0000-4000-8000-000000000001",
   "nifti": {
     "reference": {
       "file": "digimouse_ct_reference.nii",
@@ -2414,10 +2687,21 @@
     },
     "others": []
   },
-  "availableNifti": [],
+  "availableNifti": [
+    {
+      "name": "digimouse_ct_reference.nii",
+      "sizeBytes": 9801312,
+      "url": "https://neuroimage.usc.edu/mouse_atlas/ct_data.zip"
+    },
+    {
+      "name": "digimouse_atlas_anatomy.nii",
+      "sizeBytes": 9801312,
+      "url": "https://neuroimage.usc.edu/mouse_atlas/atlas.zip"
+    }
+  ],
   "texts": {
-    "modelInfo": "Full Adult Mouse Visceral & Reproductive 3D Atlas (120 smooth 3D parts)\n\n- Respiratory: Nasal Cavity, Pharynx, Larynx, Trachea, Bronchi, Intrapulmonary Trees & Lungs\n- Digestive & Endocrine: Esophagus, Stomach, Liver, Gallbladder, Bile Ducts, Small & Large Intestine, Pancreas, Thyroid, Parathyroids, Adrenals\n- Urinary: Left & Right Kidneys (58 individual microscopic nephron/tubule parts), Ureters, Bladder & Urethra\n- Male & Female Reproductive (1-click Sex Toggle): Testes, Epididymis, Vas Deferens, Seminal Vesicles, Prostate OR Ovaries, Oviducts, Bicornuate Uterus, Cervix & 5-Pair Mammary Glands",
-    "citation": "Built from open-access USC Digimouse Adult Whole-Body CT, Allen Institute Adult Mouse Brain CCFv3 (P56), Edinburgh eMouseAtlas (CC BY 4.0), and standard mouse anatomical references.",
+    "modelInfo": "Full Adult Mouse Visceral & Reproductive 3D Atlas (136 smooth 3D parts)\n\n- Respiratory: Nasal Cavity, Pharynx, Larynx, Trachea, Bronchi, Intrapulmonary Trees & Lungs\n- Digestive & Endocrine: Esophagus, Stomach, Liver, Gallbladder, Bile Ducts, Small & Large Intestine, Pancreas, Thyroid, Parathyroids, Adrenals\n- Urinary: Left & Right Kidneys (58 individual microscopic nephron/tubule parts), Ureters, Bladder & Urethra\n- Male & Female Reproductive (1-click Sex Toggle): Testes, Epididymis, Vas Deferens, Seminal Vesicles, Prostate OR Ovaries, Oviducts, Bicornuate Uterus, Cervix & 5-Pair Mammary Glands",
+    "citation": "USC Digimouse Whole-Body CT Atlas; Allen Institute Adult Mouse Brain CCFv3 (P56); Edinburgh eMouseAtlas (CC BY 4.0); Van den Broeck et al. (2006) Mouse Lymph Nodes; Anatomical subdivisions & 35 Cranial/Mandibular CT Landmarks modeled after EU MORPHOPHEN (Prof. J. Ruberte & Dr. M. Navarro, UAB) and Kraiger / Spassov et al. (2017) J. Anat. 231:736-748.",
     "readme": "Standalone focused 3D system atlas inside the translucent Standing Adult Mouse outline.",
     "url": "https://neuroimage.usc.edu/neuro/Digimouse"
   },
@@ -2425,6 +2709,5 @@
   "images": [],
   "pdfs": [],
   "allBitstreams": [],
-  "skippedFiles": [],
-  "niftiSourceUuid": "00000000-0000-4000-8000-000000000001"
+  "skippedFiles": []
 }

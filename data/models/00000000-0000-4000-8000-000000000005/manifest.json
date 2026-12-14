@@ -1,6 +1,6 @@
 {
   "uuid": "00000000-0000-4000-8000-000000000005",
-  "loadedAt": "2026-12-13T22:33:05Z",
+  "loadedAt": "2026-12-14T08:36:28Z",
   "displayRotation": [
     -1.57079632679,
     0.0,
@@ -21,8 +21,8 @@
     "handleUrl": "https://atlas.brain-map.org/",
     "doi": "",
     "datashareUrl": "https://neuroimage.usc.edu/neuro/Digimouse",
-    "citation": "Built from open-access USC Digimouse Adult Whole-Body CT, Allen Institute Adult Mouse Brain CCFv3 (P56), Edinburgh eMouseAtlas (CC BY 4.0), and standard mouse anatomical references.",
-    "abstract": "Dedicated Adult Mouse Cardiovascular System Atlas (30 smooth structures): Translucent Adult Heart containing ALL 8 smooth Chambers & 4 Heart Valves (Aortic, Mitral, Pulmonary, Tricuspid), Aortic Arch, Thoracic & Abdominal Aorta, Superior & Inferior Vena Cava, Pulmonary/Carotid/Subclavian/Jugular/Renal/Iliac/Portal Vessels, Circle of Willis & Dural Venous Sinuses.",
+    "citation": "USC Digimouse Whole-Body CT Atlas; Allen Institute Adult Mouse Brain CCFv3 (P56); Edinburgh eMouseAtlas (CC BY 4.0); Van den Broeck et al. (2006) Mouse Lymph Nodes; Anatomical subdivisions & 35 Cranial/Mandibular CT Landmarks modeled after EU MORPHOPHEN (Prof. J. Ruberte & Dr. M. Navarro, UAB) and Kraiger / Spassov et al. (2017) J. Anat. 231:736-748.",
+    "abstract": "Dedicated Adult Mouse Cardiovascular System Atlas (50 smooth structures): Translucent Adult Heart containing ALL 8 smooth Chambers & 4 Heart Valves (Aortic, Mitral, Pulmonary, Tricuspid), Aortic Arch, Thoracic & Abdominal Aorta, Superior & Inferior Vena Cava, Pulmonary/Carotid/Subclavian/Jugular/Renal/Iliac/Portal Vessels, Circle of Willis & Dural Venous Sinuses.",
     "subjects": [
       "Adult Mouse",
       "Cardiovascular & Heart 3D Atlas",
@@ -840,9 +840,350 @@
       "filename": "digi_v_sinuses.stl",
       "sizeBytes": 36084,
       "isOuterShell": false
+    },
+    {
+      "id": "digi_v_vertebral_a_l",
+      "index": 863,
+      "emapaId": "EMAPA:18683",
+      "name": "Left Head Angiography: Vertebral Artery",
+      "color": [
+        220,
+        38,
+        38
+      ],
+      "hex": "#dc2626",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_vertebral_a_l.stl",
+      "filename": "digi_v_vertebral_a_l.stl",
+      "sizeBytes": 17684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_vertebral_a_r",
+      "index": 864,
+      "emapaId": "EMAPA:18683",
+      "name": "Right Head Angiography: Vertebral Artery",
+      "color": [
+        220,
+        38,
+        38
+      ],
+      "hex": "#dc2626",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_vertebral_a_r.stl",
+      "filename": "digi_v_vertebral_a_r.stl",
+      "sizeBytes": 17684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_ica_l",
+      "index": 865,
+      "emapaId": "EMAPA:16328",
+      "name": "Left Head Angiography: Internal Carotid Artery",
+      "color": [
+        239,
+        68,
+        68
+      ],
+      "hex": "#ef4444",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_ica_l.stl",
+      "filename": "digi_v_ica_l.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_ica_r",
+      "index": 866,
+      "emapaId": "EMAPA:16328",
+      "name": "Right Head Angiography: Internal Carotid Artery",
+      "color": [
+        239,
+        68,
+        68
+      ],
+      "hex": "#ef4444",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_ica_r.stl",
+      "filename": "digi_v_ica_r.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_eca_l",
+      "index": 867,
+      "emapaId": "EMAPA:18684",
+      "name": "Left Head Angiography: External Carotid Artery",
+      "color": [
+        239,
+        68,
+        68
+      ],
+      "hex": "#ef4444",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_eca_l.stl",
+      "filename": "digi_v_eca_l.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_eca_r",
+      "index": 868,
+      "emapaId": "EMAPA:18684",
+      "name": "Right Head Angiography: External Carotid Artery",
+      "color": [
+        239,
+        68,
+        68
+      ],
+      "hex": "#ef4444",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_eca_r.stl",
+      "filename": "digi_v_eca_r.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_sup_temp_a_l",
+      "index": 869,
+      "emapaId": "EMAPA:18685",
+      "name": "Left Head Angiography: Superficial Temporal Artery",
+      "color": [
+        248,
+        113,
+        113
+      ],
+      "hex": "#f87171",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_sup_temp_a_l.stl",
+      "filename": "digi_v_sup_temp_a_l.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_sup_temp_a_r",
+      "index": 870,
+      "emapaId": "EMAPA:18685",
+      "name": "Right Head Angiography: Superficial Temporal Artery",
+      "color": [
+        248,
+        113,
+        113
+      ],
+      "hex": "#f87171",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_sup_temp_a_r.stl",
+      "filename": "digi_v_sup_temp_a_r.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_lingual_a_l",
+      "index": 871,
+      "emapaId": "EMAPA:18686",
+      "name": "Left Head Angiography: Lingual Artery",
+      "color": [
+        248,
+        113,
+        113
+      ],
+      "hex": "#f87171",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_lingual_a_l.stl",
+      "filename": "digi_v_lingual_a_l.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_lingual_a_r",
+      "index": 872,
+      "emapaId": "EMAPA:18686",
+      "name": "Right Head Angiography: Lingual Artery",
+      "color": [
+        248,
+        113,
+        113
+      ],
+      "hex": "#f87171",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_lingual_a_r.stl",
+      "filename": "digi_v_lingual_a_r.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_ext_jugular_l",
+      "index": 873,
+      "emapaId": "EMAPA:18687",
+      "name": "Left Head Angiography: External Jugular Vein",
+      "color": [
+        37,
+        99,
+        235
+      ],
+      "hex": "#2563eb",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_ext_jugular_l.stl",
+      "filename": "digi_v_ext_jugular_l.stl",
+      "sizeBytes": 15084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_ext_jugular_r",
+      "index": 874,
+      "emapaId": "EMAPA:18687",
+      "name": "Right Head Angiography: External Jugular Vein",
+      "color": [
+        37,
+        99,
+        235
+      ],
+      "hex": "#2563eb",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_ext_jugular_r.stl",
+      "filename": "digi_v_ext_jugular_r.stl",
+      "sizeBytes": 15084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_maxillary_v_l",
+      "index": 875,
+      "emapaId": "EMAPA:18688",
+      "name": "Left Head Angiography: Maxillary Vein",
+      "color": [
+        59,
+        130,
+        246
+      ],
+      "hex": "#3b82f6",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_maxillary_v_l.stl",
+      "filename": "digi_v_maxillary_v_l.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_maxillary_v_r",
+      "index": 876,
+      "emapaId": "EMAPA:18688",
+      "name": "Right Head Angiography: Maxillary Vein",
+      "color": [
+        59,
+        130,
+        246
+      ],
+      "hex": "#3b82f6",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_maxillary_v_r.stl",
+      "filename": "digi_v_maxillary_v_r.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_facial_v_l",
+      "index": 877,
+      "emapaId": "EMAPA:18689",
+      "name": "Left Head Angiography: Facial Vein",
+      "color": [
+        59,
+        130,
+        246
+      ],
+      "hex": "#3b82f6",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_facial_v_l.stl",
+      "filename": "digi_v_facial_v_l.stl",
+      "sizeBytes": 17684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_facial_v_r",
+      "index": 878,
+      "emapaId": "EMAPA:18689",
+      "name": "Right Head Angiography: Facial Vein",
+      "color": [
+        59,
+        130,
+        246
+      ],
+      "hex": "#3b82f6",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_facial_v_r.stl",
+      "filename": "digi_v_facial_v_r.stl",
+      "sizeBytes": 17684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_sup_temp_v_l",
+      "index": 879,
+      "emapaId": "EMAPA:18690",
+      "name": "Left Head Angiography: Superficial Temporal Vein",
+      "color": [
+        96,
+        165,
+        250
+      ],
+      "hex": "#60a5fa",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_sup_temp_v_l.stl",
+      "filename": "digi_v_sup_temp_v_l.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_sup_temp_v_r",
+      "index": 880,
+      "emapaId": "EMAPA:18690",
+      "name": "Right Head Angiography: Superficial Temporal Vein",
+      "color": [
+        96,
+        165,
+        250
+      ],
+      "hex": "#60a5fa",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_sup_temp_v_r.stl",
+      "filename": "digi_v_sup_temp_v_r.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_lingual_v_l",
+      "index": 881,
+      "emapaId": "EMAPA:18691",
+      "name": "Left Head Angiography: Lingual & Sublingual Veins",
+      "color": [
+        96,
+        165,
+        250
+      ],
+      "hex": "#60a5fa",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_lingual_v_l.stl",
+      "filename": "digi_v_lingual_v_l.stl",
+      "sizeBytes": 24084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_lingual_v_r",
+      "index": 882,
+      "emapaId": "EMAPA:18691",
+      "name": "Right Head Angiography: Lingual & Sublingual Veins",
+      "color": [
+        96,
+        165,
+        250
+      ],
+      "hex": "#60a5fa",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_lingual_v_r.stl",
+      "filename": "digi_v_lingual_v_r.stl",
+      "sizeBytes": 24084,
+      "isOuterShell": false
     }
   ],
-  "meshCount": 30,
+  "meshCount": 50,
+  "niftiSourceUuid": "00000000-0000-4000-8000-000000000001",
   "nifti": {
     "reference": {
       "file": "digimouse_ct_reference.nii",
@@ -854,10 +1195,21 @@
     },
     "others": []
   },
-  "availableNifti": [],
+  "availableNifti": [
+    {
+      "name": "digimouse_ct_reference.nii",
+      "sizeBytes": 9801312,
+      "url": "https://neuroimage.usc.edu/mouse_atlas/ct_data.zip"
+    },
+    {
+      "name": "digimouse_atlas_anatomy.nii",
+      "sizeBytes": 9801312,
+      "url": "https://neuroimage.usc.edu/mouse_atlas/atlas.zip"
+    }
+  ],
   "texts": {
-    "modelInfo": "Full Mouse Cardiovascular & Heart Valves 3D Atlas (30 smooth 3D parts)\n\n- Heart & All 4 Valves: Translucent Heart wall + Left/Right Ventricle Lumens, Atrium, Aortic, Mitral, Pulmonary & Tricuspid Valves, Coronary Artery\n- Systemic & Cerebral Circulation: Aorta, Vena Cava, Pulmonary, Carotid, Subclavian, Jugular, Renal, Iliac, Hepatic Portal Vein, Circle of Willis & Dural Venous Sinuses",
-    "citation": "Built from open-access USC Digimouse Adult Whole-Body CT, Allen Institute Adult Mouse Brain CCFv3 (P56), Edinburgh eMouseAtlas (CC BY 4.0), and standard mouse anatomical references.",
+    "modelInfo": "Full Mouse Cardiovascular & Heart Valves 3D Atlas (50 smooth 3D parts)\n\n- Heart & All 4 Valves: Translucent Heart wall + Left/Right Ventricle Lumens, Atrium, Aortic, Mitral, Pulmonary & Tricuspid Valves, Coronary Artery\n- Systemic & Cerebral Circulation: Aorta, Vena Cava, Pulmonary, Carotid, Subclavian, Jugular, Renal, Iliac, Hepatic Portal Vein, Circle of Willis & Dural Venous Sinuses",
+    "citation": "USC Digimouse Whole-Body CT Atlas; Allen Institute Adult Mouse Brain CCFv3 (P56); Edinburgh eMouseAtlas (CC BY 4.0); Van den Broeck et al. (2006) Mouse Lymph Nodes; Anatomical subdivisions & 35 Cranial/Mandibular CT Landmarks modeled after EU MORPHOPHEN (Prof. J. Ruberte & Dr. M. Navarro, UAB) and Kraiger / Spassov et al. (2017) J. Anat. 231:736-748.",
     "readme": "Standalone focused 3D system atlas inside the translucent Standing Adult Mouse outline.",
     "url": "https://neuroimage.usc.edu/neuro/Digimouse"
   },
@@ -865,6 +1217,5 @@
   "images": [],
   "pdfs": [],
   "allBitstreams": [],
-  "skippedFiles": [],
-  "niftiSourceUuid": "00000000-0000-4000-8000-000000000001"
+  "skippedFiles": []
 }

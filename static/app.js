@@ -428,7 +428,7 @@ function renderCatalogList() {
       return `
         <div class="catalog-card ${isActive ? 'active-model' : ''}" data-uuid="${escapeHtml(it.uuid)}">
           <div class="card-thumb">
-            <img src="/api/thumb/${escapeHtml(it.uuid)}" alt="" loading="lazy" onerror="this.remove()" />
+            <img src="${window.apiThumbUrl ? window.apiThumbUrl(escapeHtml(it.uuid)) : `/api/thumb/${escapeHtml(it.uuid)}`}" alt="" loading="lazy" onerror="this.remove()" />
             <span>${escapeHtml(it.theilerStage || '3D')}</span>
           </div>
           <div class="card-body">
@@ -538,7 +538,7 @@ function renderWholeMouseHub() {
             (s) => `
           <div class="dev-stage-card ${s.highlight ? 'highlight' : ''}" data-open-uuid="${escapeHtml(s.item.uuid)}" ${s.openSplit ? 'data-open-split="1"' : ''}>
             <div class="dev-stage-thumb">
-              <img src="/api/thumb/${escapeHtml(s.item.uuid)}?v=29" alt="${escapeHtml(s.title)}" loading="lazy" onerror="this.remove()" />
+              <img src="${window.apiThumbUrl ? window.apiThumbUrl(escapeHtml(s.item.uuid), '?v=29') : `/api/thumb/${escapeHtml(s.item.uuid)}?v=29`}" alt="${escapeHtml(s.title)}" loading="lazy" onerror="this.remove()" />
             </div>
             <div class="dev-stage-body">
               <div class="dev-stage-step">${escapeHtml(s.step)}</div>
@@ -563,7 +563,7 @@ function renderWholeMouseHub() {
           <div class="hub-card" data-open-uuid="${escapeHtml(item.uuid)}" ${openSplit ? 'data-open-split="1"' : ''}>
             <div class="hub-card-top">
               <div class="hub-card-thumb">
-                <img src="/api/thumb/${escapeHtml(item.uuid)}?v=29" alt="" onerror="this.remove()" />
+                <img src="${window.apiThumbUrl ? window.apiThumbUrl(escapeHtml(item.uuid), '?v=29') : `/api/thumb/${escapeHtml(item.uuid)}?v=29`}" alt="" onerror="this.remove()" />
                 <span>${escapeHtml(code || item.emaId || '3D')}</span>
               </div>
               <div>
@@ -1228,7 +1228,7 @@ function renderHistologyPane() {
   const sections = items.filter((i) => i.collectionKey === 'histology');
   const curImgs = (state.manifest?.images || []).map((im) => ({
     name: im,
-    url: `/api/models/${state.manifest.uuid}/files/${encodeURI(im)}`,
+    url: window.apiModelFileUrl ? window.apiModelFileUrl(state.manifest.uuid, im) : `/api/models/${state.manifest.uuid}/files/${encodeURI(im)}`,
   }));
 
   el.histologyContainer.innerHTML = `
@@ -1263,7 +1263,7 @@ function renderHistologyPane() {
         ${kaufman.slice(0, 24).map((it) => `
           <div class="hub-card" data-hist-uuid="${escapeHtml(it.uuid)}">
             <div class="hub-card-top">
-              <div class="hub-card-thumb"><img src="/api/thumb/${escapeHtml(it.uuid)}" alt="" loading="lazy" onerror="this.remove()" /></div>
+              <div class="hub-card-thumb"><img src="${window.apiThumbUrl ? window.apiThumbUrl(escapeHtml(it.uuid)) : `/api/thumb/${escapeHtml(it.uuid)}`}" alt="" loading="lazy" onerror="this.remove()" /></div>
               <div>
                 <h4>${escapeHtml(it.title)}</h4>
                 <div class="card-tags" style="margin-top:4px;">
@@ -1282,7 +1282,7 @@ function renderHistologyPane() {
         ${sections.slice(0, 24).map((it) => `
           <div class="hub-card" data-hist-uuid="${escapeHtml(it.uuid)}">
             <div class="hub-card-top">
-              <div class="hub-card-thumb"><img src="/api/thumb/${escapeHtml(it.uuid)}" alt="" loading="lazy" onerror="this.remove()" /></div>
+              <div class="hub-card-thumb"><img src="${window.apiThumbUrl ? window.apiThumbUrl(escapeHtml(it.uuid)) : `/api/thumb/${escapeHtml(it.uuid)}`}" alt="" loading="lazy" onerror="this.remove()" /></div>
               <div>
                 <h4>${escapeHtml(it.title)}</h4>
                 <div class="card-tags" style="margin-top:4px;">
@@ -1497,8 +1497,8 @@ function renderInfoPane(manifest) {
   const item = manifest.item || {};
   const texts = manifest.texts || {};
   const thumbUrl = manifest.thumbnail
-    ? `/api/models/${manifest.uuid}/files/${encodeURI(manifest.thumbnail)}`
-    : `/api/thumb/${manifest.uuid}`;
+    ? (window.apiModelFileUrl ? window.apiModelFileUrl(manifest.uuid, manifest.thumbnail) : `/api/models/${manifest.uuid}/files/${encodeURI(manifest.thumbnail)}`)
+    : (window.apiThumbUrl ? window.apiThumbUrl(manifest.uuid) : `/api/thumb/${manifest.uuid}`);
 
   const filesRows = (manifest.allBitstreams || [])
     .map(

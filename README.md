@@ -7,12 +7,15 @@ sdk: docker
 app_port: 7860
 pinned: true
 license: mit
-short_description: Interactive 573-part Adult & Fetal 3D Mouse Atlas, Micro-CT & Gene Studio
+short_description: 573-part Adult & Fetal 3D Mouse Atlas, Micro-CT & Gene Studio
 ---
 
-# 🐭 Mouse 3D Anatomy, Micro-CT & Gene Expression Studio
+# Murine Anatomy Atlas — 3D Structural, Micro-CT & Gene Expression Studio
 
-An interactive, **100% offline-capable**, zero-dependency **3D WebGL & Multi-Planar Micro-CT Web Studio** for laboratory mouse anatomy, developmental stages, histology, and gene expression.
+**Live Interactive 3D Web Portal:** **[https://dream82.github.io/mouse-3d-anatomy-studio/](https://dream82.github.io/mouse-3d-anatomy-studio/)**  
+*(Runs 100% in your browser — explore all 8 flagship 3D atlases, 573-part Adult Mouse + Live 3-Plane Micro-CT, 340-part Fetal E15 Mouse, 360° Dynamic Labels, ♂/♀ Reproductive Switcher, and 32,679 EMAGE Gene Assays with zero installation.)*
+
+An interactive, **100% offline-capable**, zero-dependency **3D WebGL & Multi-Planar Micro-CT Web Studio** for laboratory mouse (*Mus musculus*) anatomy, developmental stages, histology, and gene expression.
 
 Built with pure **Python 3 (standard library only)** + locally vendored **Three.js / WebGL** + a custom **NIfTI-1 3-plane CT slice engine**.
 

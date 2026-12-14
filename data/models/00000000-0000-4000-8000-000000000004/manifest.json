@@ -1,6 +1,6 @@
 {
   "uuid": "00000000-0000-4000-8000-000000000004",
-  "loadedAt": "2026-12-14T08:36:28Z",
+  "loadedAt": "2026-12-14T09:10:57Z",
   "displayRotation": [
     -1.57079632679,
     0.0,
@@ -22,7 +22,7 @@
     "doi": "",
     "datashareUrl": "https://neuroimage.usc.edu/neuro/Digimouse",
     "citation": "USC Digimouse Whole-Body CT Atlas; Allen Institute Adult Mouse Brain CCFv3 (P56); Edinburgh eMouseAtlas (CC BY 4.0); Van den Broeck et al. (2006) Mouse Lymph Nodes; Anatomical subdivisions & 35 Cranial/Mandibular CT Landmarks modeled after EU MORPHOPHEN (Prof. J. Ruberte & Dr. M. Navarro, UAB) and Kraiger / Spassov et al. (2017) J. Anat. 231:736-748.",
-    "abstract": "Dedicated Adult Mouse Lymphatic & Immune System Atlas (34 smooth structures): Thoracic Duct, Cisterna Chyli, Right Lymphatic Duct, Peyer's Patches, Spleen & Thymus, plus ALL 13 classical mouse lymph node groups (Mandibular, Parotid, Deep Cervical, Axillary, Brachial, Mediastinal, Mesenteric, Pancreaticoduodenal, Renal, Lumbar, Inguinal, Sciatic, Popliteal & Caudal).",
+    "abstract": "Dedicated Adult Mouse Lymphatic & Immune System Atlas (37 smooth structures): Thoracic Duct, Cisterna Chyli, Right Lymphatic Duct, Peyer's Patches, Spleen & Thymus, plus ALL 13 classical mouse lymph node groups (Mandibular, Parotid, Deep Cervical, Axillary, Brachial, Mediastinal, Mesenteric, Pancreaticoduodenal, Renal, Lumbar, Inguinal, Sciatic, Popliteal & Caudal).",
     "subjects": [
       "Adult Mouse",
       "Lymphatic & Lymph Nodes 3D Atlas",
@@ -703,7 +703,10 @@
       "file": "surfaces/digi_ln_renal_l.stl",
       "filename": "digi_ln_renal_l.stl",
       "sizeBytes": 22284,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Lymphonodus renalis",
+      "ossification": "Hemolymphatic",
+      "morphophenNote": "Renal lymph nodes in rodents can act as physiological hemolymphatic nodes."
     },
     {
       "id": "digi_ln_renal_r",
@@ -720,7 +723,10 @@
       "file": "surfaces/digi_ln_renal_r.stl",
       "filename": "digi_ln_renal_r.stl",
       "sizeBytes": 22284,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Lymphonodus renalis",
+      "ossification": "Hemolymphatic",
+      "morphophenNote": "Renal lymph nodes in rodents can act as physiological hemolymphatic nodes."
     },
     {
       "id": "digi_ln_lumbar_l",
@@ -890,7 +896,10 @@
       "file": "surfaces/digi_ln_acc_mandib_l.stl",
       "filename": "digi_ln_acc_mandib_l.stl",
       "sizeBytes": 24684,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Lymphonodus mandibularis accessorius",
+      "ossification": "Mandibular lymph centre",
+      "morphophenNote": "Distinct head node lateral to the Mandibular LN and ventral to the Facial vein (MorphoPHEN Ultrasound/MRI landmark)."
     },
     {
       "id": "digi_ln_acc_mandib_r",
@@ -907,10 +916,64 @@
       "file": "surfaces/digi_ln_acc_mandib_r.stl",
       "filename": "digi_ln_acc_mandib_r.stl",
       "sizeBytes": 24684,
+      "isOuterShell": false,
+      "latinName": "Lymphonodus mandibularis accessorius",
+      "ossification": "Mandibular lymph centre",
+      "morphophenNote": "Distinct head node lateral to the Mandibular LN and ventral to the Facial vein (MorphoPHEN Ultrasound/MRI landmark)."
+    },
+    {
+      "id": "digi_ln_iliac_l",
+      "index": 932,
+      "emapaId": "EMAPA:35527",
+      "name": "Left Iliac Lymph Node (Caudal Vena Cava Bifurcation)",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/digi_ln_iliac_l.stl",
+      "filename": "digi_ln_iliac_l.stl",
+      "sizeBytes": 24684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ln_iliac_r",
+      "index": 933,
+      "emapaId": "EMAPA:35527",
+      "name": "Right Iliac Lymph Node (Caudal Vena Cava Bifurcation)",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/digi_ln_iliac_r.stl",
+      "filename": "digi_ln_iliac_r.stl",
+      "sizeBytes": 24684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_lym_cecal_patch",
+      "index": 934,
+      "emapaId": "EMAPA:18668",
+      "name": "Cecal Apex Lymphoid Patch (Peyer's Patch)",
+      "color": [
+        110,
+        231,
+        183
+      ],
+      "hex": "#6ee7b7",
+      "category": "lymphatic",
+      "file": "surfaces/digi_lym_cecal_patch.stl",
+      "filename": "digi_lym_cecal_patch.stl",
+      "sizeBytes": 19884,
       "isOuterShell": false
     }
   ],
-  "meshCount": 34,
+  "meshCount": 37,
   "niftiSourceUuid": "00000000-0000-4000-8000-000000000001",
   "nifti": {
     "reference": {
@@ -936,7 +999,7 @@
     }
   ],
   "texts": {
-    "modelInfo": "Full Mouse Lymphatic System & Lymph Nodes 3D Atlas (34 smooth 3D parts)\n\n- Lymphoid Organs: Thymus Gland, Spleen, Peyer's Patches\n- Main Trunks: Thoracic Duct, Cisterna Chyli, Right Lymphatic Duct\n- All 13 Mouse Lymph Node Groups: Mandibular, Parotid, Deep Cervical, Axillary, Brachial, Mediastinal, Mesenteric Chain, Pancreaticoduodenal, Renal, Lumbar, Inguinal, Sciatic, Popliteal & Caudal",
+    "modelInfo": "Full Mouse Lymphatic System & Lymph Nodes 3D Atlas (37 smooth 3D parts)\n\n- Lymphoid Organs: Thymus Gland, Spleen, Peyer's Patches\n- Main Trunks: Thoracic Duct, Cisterna Chyli, Right Lymphatic Duct\n- All 13 Mouse Lymph Node Groups: Mandibular, Parotid, Deep Cervical, Axillary, Brachial, Mediastinal, Mesenteric Chain, Pancreaticoduodenal, Renal, Lumbar, Inguinal, Sciatic, Popliteal & Caudal",
     "citation": "USC Digimouse Whole-Body CT Atlas; Allen Institute Adult Mouse Brain CCFv3 (P56); Edinburgh eMouseAtlas (CC BY 4.0); Van den Broeck et al. (2006) Mouse Lymph Nodes; Anatomical subdivisions & 35 Cranial/Mandibular CT Landmarks modeled after EU MORPHOPHEN (Prof. J. Ruberte & Dr. M. Navarro, UAB) and Kraiger / Spassov et al. (2017) J. Anat. 231:736-748.",
     "readme": "Standalone focused 3D system atlas inside the translucent Standing Adult Mouse outline.",
     "url": "https://neuroimage.usc.edu/neuro/Digimouse"

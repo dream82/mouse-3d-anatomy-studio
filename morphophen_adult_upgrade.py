@@ -185,10 +185,10 @@ def make_spherical_cap(center, radius, axis_dir, theta_start_deg, theta_end_deg,
 
 
 def build_spiral_cochlea(center, side_sign=1.0, make_tube=None):
-    """Build a 2.5-turn 3D helical mouse cochlea (organ of hearing & cochlear duct)."""
+    """Build a 2.0-turn 3D helical mouse cochlea (2 gyri in mouse vs 2.5 in humans — MorphoPHEN Unit 37)."""
     pts = []
-    turns = 2.4
-    steps = 34
+    turns = 2.0
+    steps = 30
     for i in range(steps):
         t = i / (steps - 1)
         ang = t * turns * 2.0 * math.pi
@@ -411,6 +411,7 @@ def apply_morphophen_upgrades(
         "digi_ear_l", "digi_ear_r",
         "digi_harderian_l", "digi_harderian_r",
         "digi_nasal", "digi_pharynx",
+        "digi_larynx", "digi_parathyroid",
         "digi_saliv_l", "digi_saliv_r",
     }
     kept[:] = [entry for entry in kept if entry.get("id") not in replace_ids]
@@ -922,4 +923,293 @@ def apply_morphophen_upgrades(
     add_mesh("digi_brain_fornix", "Brain: Fornix & Anterior Commissure", "EMAPA:18693", "#fde047", "nervous",
              fornix, "digi_brain_fornix.stl")
 
+    # =========================================================================
+    # MODULE 8: MORPHOPHEN MODULE I & OSTEOLOGY SET MOUSE-SPECIFIC ADDITIONS
+    # (Prof. J. Ruberte, Dr. M. Navarro, Prof. Carretero, Prof. Nacher, Prof. Mendes-Jorge)
+    # =========================================================================
+    print("[MORPHOPHEN 8/8] Building Hyoid Bone, 4 Laryngeal Cartilages, 2 Mouse Parathyroids, Os Penis/Clitoridis, Coagulating/Preputial/Zymbal Glands, Stifle Menisci/Fabellae, Left Cranial Vena Cava, Left Azygos Vein, Tail Veins & Intervertebral Discs...")
+
+    # 1) Hyoid Bone (Os hyoideum: Basihyoid body + Ceratohyoid lesser horns + Thyrohyoid greater horns)
+    hyoid_tris = (
+        make_tube([(x_mid - 1.2, 22.8, 7.6), (x_mid, 22.4, 7.4), (x_mid + 1.2, 22.8, 7.6)], 0.24, 0.24, rings=8)  # Basihyoid
+        + make_tube([(x_mid + 1.1, 22.8, 7.6), (x_mid + 1.5, 22.1, 8.2)], 0.16, 0.13, rings=7)  # Left Ceratohyoid
+        + make_tube([(x_mid - 1.1, 22.8, 7.6), (x_mid - 1.5, 22.1, 8.2)], 0.16, 0.13, rings=7)  # Right Ceratohyoid
+        + make_tube([(x_mid + 1.1, 22.8, 7.6), (x_mid + 1.4, 24.0, 8.3)], 0.18, 0.14, rings=7)  # Left Thyrohyoid
+        + make_tube([(x_mid - 1.1, 22.8, 7.6), (x_mid - 1.4, 24.0, 8.3)], 0.18, 0.14, rings=7)  # Right Thyrohyoid
+    )
+    add_mesh("digi_sk_hyoid", "Hyoid Bone (Basihyoid, Ceratohyoid & Thyrohyoid Horns)", "EMAPA:18718", "#fef9c3", "skeletal",
+             hyoid_tris, "digi_sk_hyoid.stl")
+
+    # 2) 4 Laryngeal Cartilages (Epiglottis, Thyroid, Cricoid & Paired Arytenoids + Vocal Folds — Unit 22)
+    add_mesh("digi_lar_epiglottis", "Larynx: Epiglottic Cartilage (Epiglottis)", "EMAPA:16765", "#67e8f9", "visceral",
+             make_ellipsoid((x_mid, 23.4, 9.2), (0.65, 0.45, 0.85)), "digi_lar_epiglottis.stl")
+    add_mesh("digi_lar_thyroid", "Larynx: Thyroid Cartilage", "EMAPA:16765", "#22d3ee", "visceral",
+             make_torus_arc((x_mid, 24.4, 8.6), 0.92, 0.28, (1.0, 0.0, 0.0), (0.0, 0.0, 1.0), -170.0, 10.0, seg_major=14, seg_minor=7, closed_loop=False),
+             "digi_lar_thyroid.stl")
+    add_mesh("digi_lar_cricoid", "Larynx: Cricoid Cartilage (Signet Ring)", "EMAPA:16765", "#06b6d4", "visceral",
+             make_torus_arc((x_mid, 25.4, 8.7), 0.78, 0.24, (1.0, 0.0, 0.0), (0.0, 0.0, 1.0), 0.0, 360.0, seg_major=16, seg_minor=7),
+             "digi_lar_cricoid.stl")
+    aryt_tris = (
+        make_ellipsoid((x_mid + 0.48, 24.6, 9.4), (0.28, 0.42, 0.35))
+        + make_ellipsoid((x_mid - 0.48, 24.6, 9.4), (0.28, 0.42, 0.35))
+    )
+    add_mesh("digi_lar_arytenoids", "Larynx: Arytenoid Cartilages & Vocal Folds (Glottis)", "EMAPA:16765", "#a5f3fc", "visceral",
+             aryt_tris, "digi_lar_arytenoids.stl")
+
+    # 3) Mouse-Accurate 2 Parathyroid Glands (1 per Thyroid lobe — NOT 4 like humans! Unit 29 L706)
+    para2_tris = (
+        make_ellipsoid((20.0, 27.1, 8.4), (0.36, 0.38, 0.32))
+        + make_ellipsoid((17.2, 27.1, 8.4), (0.36, 0.38, 0.32))
+    )
+    add_mesh("digi_parathyroid", "Parathyroid Glands (2 Mouse Glandules — 1 per Thyroid Lobe)", "EMAPA:17174", "#fde047", "visceral",
+             para2_tris, "digi_parathyroid.stl")
+
+    # 4) Soft Palate, Auditory (Eustachian) Tubes, Tympanic Membrane, Eye Ciliary Body & Zymbal's Gland
+    def soft_pal_grid(u, v):
+        y = 18.2 + u * 3.4
+        x = x_mid - 1.3 + v * 2.6
+        z = 8.7 - 0.18 * u - 0.12 * math.sin(math.pi * v)
+        return (x, y, z), (0.0, 0.0, 1.0)
+
+    add_mesh("digi_soft_palate", "Soft Palate (Musculus Palatinus)", "EMAPA:18719", "#fda4af", "visceral",
+             make_curved_shell_plate(soft_pal_grid, u_steps=6, v_steps=5, thick=0.28), "digi_soft_palate.stl")
+
+    eust_l = make_tube([(22.8, 22.2, 10.2), (21.0, 20.6, 9.7), (19.4, 19.2, 9.5)], 0.22, 0.18, rings=8)
+    add_pair("ear_eustachian", "Middle Ear: Auditory (Eustachian / Pharyngotympanic) Tube", "EMAPA:16614", "#67e8f9", "visceral", eust_l)
+
+    tymp_l = make_ellipsoid((24.1, 22.6, 10.6), (0.12, 0.72, 0.72))
+    add_pair("ear_tympanic_mem", "Middle Ear: Tympanic Membrane (Eardrum)", "EMAPA:16615", "#e2e8f0", "nervous", tymp_l)
+
+    # Eye Ciliary Body (vascular aqueous-humor ring immediately posterior to Iris — Unit 38)
+    cb_c_l = _add3(eye_c_l, tuple(0.68 * c for c in eye_axis_l))
+    cb_l = make_torus_arc(cb_c_l, 0.92, 0.18, iris_u, iris_v, 0.0, 360.0, seg_major=18, seg_minor=8, closed_loop=True)
+    add_pair("eye_ciliary", "Eye: Ciliary Body (Aqueous Humor & Zonules)", "EMAPA:18594", "#ea580c", "nervous", cb_l)
+
+    # Zymbal's Gland (Rodent-specific auditory sebaceous gland at base of external ear canal — Unit 38)
+    zymb_l = make_ellipsoid((24.5, 22.2, 11.4), (0.62, 0.78, 0.68))
+    add_pair("gl_zymbal", "Zymbal's Gland (Auditory Sebaceous Gland)", "EMAPA:19188", "#fde68a", "visceral", zymb_l)
+
+    # 5) Facial & Shoulder Muscles from Unit 14 (Levator Nasolabialis, Orbicularis Oculi, Serratus Ventralis)
+    lnaso_l = make_muscle_band([(20.2, 5.8, 8.6), (21.2, 8.8, 9.6), (21.8, 11.4, 10.6)], 0.45, 0.38, 0.55, 0.35)
+    add_pair("m_lev_nasolab", "Head Muscle: Levator Nasolabialis (Snout)", "EMAPA:18694", "#fb7185", "muscular", lnaso_l)
+
+    orb_c_l = _add3(eye_c_l, tuple(1.15 * c for c in eye_axis_l))
+    orb_l = make_torus_arc(orb_c_l, 1.05, 0.22, iris_u, iris_v, 0.0, 360.0, seg_major=18, seg_minor=8, closed_loop=True)
+    add_pair("m_orb_oculi", "Head Muscle: Orbicularis Oculi (Eyelid Sphincter)", "EMAPA:18695", "#f43f5e", "muscular", orb_l)
+
+    serr_l = make_muscle_band([(23.6, 31.2, 12.6), (25.2, 36.2, 11.4), (25.4, 41.2, 10.2)], 0.65, 2.2, 0.55, 1.8)
+    add_pair("m_serratus_vent", "Trunk Muscle: Serratus Ventralis (Scapular Suspensory & Inspiratory)", "EMAPA:18696", "#e11d48", "muscular", serr_l)
+
+    # 6) Intervertebral Discs (Annulus Fibrosus & Nucleus Pulposus — Units 8, 13 & 31)
+    ivd_tris = []
+    for iy in [28.7, 30.3, 31.8, 33.4, 35.0, 36.6, 38.2, 39.8, 41.5, 43.2, 45.0, 46.8, 48.6, 51.0, 53.6, 56.2, 58.8, 61.4, 64.0]:
+        sx, sz = spine_xz(iy)
+        ivd_tris.extend(make_ellipsoid((sx, iy, sz - 0.1), (1.15, 0.32, 0.88), lat=7, lon=12))
+    add_mesh("digi_iv_discs", "Intervertebral Discs (Annulus Fibrosus & Nucleus Pulposus)", "EMAPA:18720", "#38bdf8", "skeletal",
+             ivd_tris, "digi_iv_discs.stl")
+
+    # 7) Stifle (Knee) Joint Apparatus: Partially Ossified Menisci, Cruciate/Collateral Ligaments & Fabellae (Unit 13 & Osteology p.16)
+    men_l = (
+        make_torus_arc((24.8, 72.8, 8.6), 0.72, 0.18, (1.0, 0.0, 0.0), (0.0, 1.0, 0.0), -110.0, 110.0, seg_major=12, seg_minor=6, closed_loop=False)
+        + make_torus_arc((25.5, 72.8, 8.6), 0.68, 0.18, (1.0, 0.0, 0.0), (0.0, 1.0, 0.0), 70.0, 290.0, seg_major=12, seg_minor=6, closed_loop=False)
+    )
+    add_pair("knee_menisci", "Stifle Joint: Medial & Lateral Menisci (Partially Ossified)", "EMAPA:18722", "#bae6fd", "skeletal", men_l)
+
+    cruc_l = (
+        make_tube([(24.9, 72.3, 9.2), (25.3, 73.1, 8.0)], 0.14, 0.14, rings=6)  # Cranial cruciate
+        + make_tube([(25.4, 72.3, 9.2), (24.9, 73.1, 8.0)], 0.14, 0.14, rings=6)  # Caudal cruciate
+        + make_tube([(24.2, 72.4, 9.2), (24.2, 73.2, 7.8)], 0.13, 0.13, rings=6)  # Medial collateral
+        + make_tube([(26.0, 72.4, 9.2), (26.0, 73.2, 7.8)], 0.13, 0.13, rings=6)  # Lateral collateral
+    )
+    add_pair("knee_ligaments", "Stifle Joint: Cruciate & Collateral Ligaments", "EMAPA:18723", "#f1f5f9", "skeletal", cruc_l)
+
+    fab_l = (
+        make_ellipsoid((24.6, 73.6, 9.3), (0.34, 0.38, 0.32))  # Medial fabella
+        + make_ellipsoid((25.7, 73.6, 9.3), (0.36, 0.40, 0.34))  # Lateral fabella
+    )
+    add_pair("knee_fabellae", "Stifle Joint: Gastrocnemius Sesamoid Bones (Medial & Lateral Fabellae)", "EMAPA:18724", "#fef9c3", "skeletal", fab_l)
+
+    # 8) Mouse-Specific Cardiovascular System (Unit 18: Left Cranial Vena Cava, Left Azygos Vein, Visceral Arteries, Tail Vessels & Carotid Bodies!)
+    # Mice have BOTH Left and Right Cranial Vena Cava!
+    lcvc = make_tube([(21.4, 31.4, 9.2), (20.8, 34.4, 9.4), (20.2, 37.2, 9.2), (18.8, 38.6, 9.8)], 0.48, 0.56, rings=10)
+    add_mesh("digi_v_left_cvc", "Left Cranial (Superior) Vena Cava (Mouse-Specific Paired SVC)", "EMAPA:18697", "#2563eb", "cardiovascular",
+             lcvc, "digi_v_left_cvc.stl")
+
+    # Mice have ONLY a Left Azygos Vein (draining thoracic wall into Left Cranial Vena Cava!)
+    lazygos = make_tube([(19.6, 48.0, 15.2), (19.9, 43.0, 14.8), (20.2, 38.0, 13.6), (20.6, 35.6, 10.6)], 0.32, 0.36, rings=9)
+    add_mesh("digi_v_left_azygos", "Left Azygos Vein (Mouse-Specific Thoracic Venous Drainage)", "EMAPA:18698", "#3b82f6", "cardiovascular",
+             lazygos, "digi_v_left_azygos.stl")
+
+    # Brachiocephalic Trunk, Celiac, Cranial & Caudal Mesenteric Arteries
+    add_mesh("digi_v_brachioceph", "Brachiocephalic Trunk (Right Common Carotid & Subclavian)", "EMAPA:18699", "#dc2626", "cardiovascular",
+             make_tube([(18.4, 34.6, 11.2), (17.2, 33.0, 10.6), (16.4, 31.4, 10.2)], 0.44, 0.38, rings=9), "digi_v_brachioceph.stl")
+
+    visc_art = (
+        make_tube([(17.8, 49.6, 15.2), (18.6, 50.6, 12.6), (21.2, 50.8, 11.4)], 0.32, 0.22, rings=8)  # Celiac trunk
+        + make_tube([(17.8, 53.0, 15.2), (18.2, 55.2, 12.2), (18.6, 58.6, 9.2)], 0.30, 0.20, rings=8)  # Cranial mesenteric
+        + make_tube([(17.8, 63.5, 14.0), (18.4, 65.8, 11.6), (18.6, 68.5, 10.4)], 0.24, 0.18, rings=8)  # Caudal mesenteric
+    )
+    add_mesh("digi_v_mesenteric_a", "Celiac, Cranial & Caudal Mesenteric Arteries", "EMAPA:18700", "#ef4444", "cardiovascular",
+             visc_art, "digi_v_mesenteric_a.stl")
+
+    # Medial Caudal (Tail) Artery + Left & Right Lateral Caudal (Tail) Veins (Mouse IV injection veins!)
+    t_art_pts, t_vl_pts, t_vr_pts = [], [], []
+    for i in range(10):
+        t = i / 9.0
+        ty = 84.0 + t * 54.0
+        tx = 17.6 + 3.2 * math.sin(t * math.pi * 1.15) * (t ** 1.1)
+        tz = 10.7 - 2.4 * math.sin(t * math.pi * 0.75) + 0.8 * (t ** 2)
+        rad_off = 1.65 * (1.0 - 0.68 * t)
+        t_art_pts.append((tx, ty, tz - rad_off * 0.72))
+        t_vl_pts.append((tx + rad_off, ty, tz))
+        t_vr_pts.append((tx - rad_off, ty, tz))
+    add_mesh("digi_v_tail_art", "Median Sacral & Medial Caudal (Tail) Artery", "EMAPA:18701", "#ef4444", "cardiovascular",
+             make_tube([(17.8, 69.5, 11.4), (17.8, 77.0, 10.8)] + t_art_pts, 0.26, 0.11, rings=8, samples_per_seg=3), "digi_v_tail_art.stl")
+    add_mesh("digi_v_tail_vein_l", "Left Lateral Caudal (Tail) Vein (IV Injection Site)", "EMAPA:18702", "#2563eb", "cardiovascular",
+             make_tube([(18.8, 78.0, 10.6)] + t_vl_pts, 0.30, 0.12, rings=8, samples_per_seg=3), "digi_v_tail_vein_l.stl")
+    add_mesh("digi_v_tail_vein_r", "Right Lateral Caudal (Tail) Vein (IV Injection Site)", "EMAPA:18702", "#2563eb", "cardiovascular",
+             make_tube([(16.8, 78.0, 10.6)] + t_vr_pts, 0.30, 0.12, rings=8, samples_per_seg=3), "digi_v_tail_vein_r.stl")
+
+    # Bilateral Carotid Bodies (O2/CO2 chemoreceptors at carotid bifurcation, CN IX — Unit 18 L350)
+    cbod_l = make_ellipsoid((20.3, 25.3, 9.3), (0.32, 0.36, 0.30))
+    add_pair("carotid_body", "Carotid Body (O₂/CO₂ Chemoreceptor, CN IX)", "EMAPA:18703", "#facc15", "nervous", cbod_l)
+
+    # Superficial Saphenous Vein & Saphenous Nerve (Hindlimb medial/lateral — Units 15 & 18)
+    saph_v_l = make_tube([(23.6, 72.4, 8.8), (25.2, 74.8, 6.8), (25.6, 77.4, 4.6)], 0.22, 0.14, rings=8)
+    add_pair("v_saphenous", "Superficial Saphenous Vein & Artery (Hindlimb)", "EMAPA:18726", "#3b82f6", "cardiovascular", saph_v_l)
+
+    saph_n_l = make_tube([(23.2, 70.6, 10.2), (24.4, 73.6, 7.6), (24.8, 77.2, 4.8)], 0.16, 0.11, rings=7)
+    add_pair("n_saphenous", "Saphenous Nerve (Sensory Branch of Femoral Nerve)", "EMAPA:18727", "#fde047", "nervous", saph_n_l)
+
+    # Complete 6-Branch Mouse Brachial Plexus: Suprascapular, Axillary & Musculocutaneous Nerves (Unit 15)
+    br_ext_l = (
+        make_tube([(23.4, 30.2, 11.4), (24.0, 31.8, 13.4)], 0.16, 0.12, rings=7)  # Suprascapular
+        + make_tube([(24.2, 29.4, 11.2), (25.4, 28.4, 10.6)], 0.16, 0.12, rings=7)  # Axillary
+        + make_tube([(24.2, 29.2, 11.0), (24.6, 26.8, 8.8)], 0.16, 0.12, rings=7)  # Musculocutaneous
+    )
+    add_pair("n_brachial_branches", "Suprascapular, Axillary & Musculocutaneous Nerves", "EMAPA:18728", "#fef08a", "nervous", br_ext_l)
+
+    # Conus Medullaris (L5) & Filum Terminale (Unit 31 L758)
+    add_mesh("digi_conus_med", "Spinal Cord: Conus Medullaris (Ends at L5) & Filum Terminale", "EMAPA:18729", "#a855f7", "nervous",
+             make_tube([(17.8, 61.0, 15.6), (17.9, 65.5, 14.2), (17.9, 73.5, 11.8)], 0.50, 0.14, rings=9), "digi_conus_med.stl")
+
+    # 9) Mouse-Specific Iliac Lymph Nodes & Cecal Apex Peyer's Patch (Unit 20 L406-409)
+    iliac_ln_l = (
+        make_ellipsoid((19.6, 69.8, 11.8), (0.85, 1.05, 0.70))
+        + make_tube([(19.6, 69.8, 11.8), (19.8, 65.5, 13.0)], 0.15, 0.14, rings=6)
+    )
+    add_pair("ln_iliac", "Iliac Lymph Node (Caudal Vena Cava Bifurcation)", "EMAPA:35527", "#34d399", "lymphatic", iliac_ln_l)
+
+    add_mesh("digi_lym_cecal_patch", "Cecal Apex Lymphoid Patch (Peyer's Patch)", "EMAPA:18668", "#6ee7b7", "lymphatic",
+             make_ellipsoid((12.4, 57.6, 7.6), (0.85, 0.75, 0.55)), "digi_lym_cecal_patch.stl")
+
+    # 10) Mouse-Specific Male & Female Visceral Bones & Accessory Glands (Unit 0.1, Unit 8 & Unit 26)
+    # Male: Os Penis (Baculum), Coagulating Glands (Anterior Prostate), Ampullary Glands & Preputial Glands
+    add_mesh("digi_rep_os_penis", "Os Penis / Baculum (Mouse Visceral Bone — Male)", "EMAPA:18730", "#fef3c7", "skeletal",
+             make_tube([(17.6, 77.2, 4.2), (17.6, 79.4, 3.6)], 0.24, 0.16, rings=8), "digi_rep_os_penis.stl", sex="male")
+
+    coag_l = make_tube([(19.0, 69.2, 7.6), (20.6, 66.8, 8.2), (21.6, 64.4, 8.0)], 0.45, 0.55, rings=8)
+    add_mesh("digi_rep_coag_l", "Left Coagulating Gland / Anterior Prostate (Male)", "EMAPA:17415", "#e879f9", "visceral",
+             coag_l, "digi_rep_coag_l.stl", sex="male")
+    add_mesh("digi_rep_coag_r", "Right Coagulating Gland / Anterior Prostate (Male)", "EMAPA:17415", "#e879f9", "visceral",
+             mirror_tris_x(coag_l, x_mid), "digi_rep_coag_r.stl", sex="male")
+
+    amp_l = make_ellipsoid((19.0, 70.0, 7.1), (0.55, 0.65, 0.48))
+    add_mesh("digi_rep_ampull_l", "Left Ampullary Gland (Male)", "EMAPA:17417", "#f0abfc", "visceral",
+             amp_l, "digi_rep_ampull_l.stl", sex="male")
+    add_mesh("digi_rep_ampull_r", "Right Ampullary Gland (Male)", "EMAPA:17417", "#f0abfc", "visceral",
+             mirror_tris_x(amp_l, x_mid), "digi_rep_ampull_r.stl", sex="male")
+
+    prep_l = make_ellipsoid((19.6, 76.2, 4.2), (0.95, 1.55, 0.55))
+    add_mesh("digi_rep_preputial_l", "Left Preputial Pheromone Gland (Male)", "EMAPA:17419", "#fbcfe8", "visceral",
+             prep_l, "digi_rep_preputial_l.stl", sex="male")
+    add_mesh("digi_rep_preputial_r", "Right Preputial Pheromone Gland (Male)", "EMAPA:17419", "#fbcfe8", "visceral",
+             mirror_tris_x(prep_l, x_mid), "digi_rep_preputial_r.stl", sex="male")
+
+    # Female: Os Clitoridis (Visceral Bone) & Paired Clitoral Pheromone Glands
+    add_mesh("digi_rep_os_clit", "Os Clitoridis (Mouse Visceral Bone — Female)", "EMAPA:18731", "#fef3c7", "skeletal",
+             make_tube([(17.8, 78.2, 5.4), (17.8, 79.4, 5.1)], 0.16, 0.11, rings=7), "digi_rep_os_clit.stl", sex="female", default_hidden=True)
+
+    clit_l = make_ellipsoid((19.3, 77.6, 5.0), (0.72, 1.15, 0.45))
+    add_mesh("digi_rep_clitoral_l", "Left Clitoral Pheromone Gland (Female)", "EMAPA:17420", "#fbcfe8", "visceral",
+             clit_l, "digi_rep_clitoral_l.stl", sex="female", default_hidden=True)
+    add_mesh("digi_rep_clitoral_r", "Right Clitoral Pheromone Gland (Female)", "EMAPA:17420", "#fbcfe8", "visceral",
+             mirror_tris_x(clit_l, x_mid), "digi_rep_clitoral_r.stl", sex="female", default_hidden=True)
+
+    # Enrich manifest entries with official MORPHOPHEN Latin NAV names, Ossification Chronology (Wirtschafter 1960),
+    # and Mouse vs. Human Comparative Phenotyping Notes from Module I Lectures & Osteology Set!
+    annotate_morphophen_metadata(kept)
+
     return build_morphophen_landmarks(x_mid=x_mid, x_sk=x_sk)
+
+
+def annotate_morphophen_metadata(kept):
+    """Attach MorphoPHEN Latin NAV nomenclature, ossification day (Wirtschafter 1960), & mouse-vs-human notes."""
+    rules = [
+        ("frontal bone", "Os frontale", "E15", "Forms frontonasal, interfrontal & coronal sutures; houses supraorbital & ethmoidal foramina."),
+        ("parietal bone", "Os parietale", "E15", "Paired neurocranial roof plates meeting at sagittal, coronal & lambdoid sutures."),
+        ("interparietal bone", "Os interparietale", "E15", "Distinct unpaired caudal cranial plate in mice between sagittal and parieto-occipital sutures."),
+        ("occipital bone", "Os occipitale", "E15 (Basilar/Lateral), E17 (Squamous)", "Surrounds foramen magnum; contains occipital condyles, paracondylar process & hypoglossal canal (CN XII)."),
+        ("squamous part", "Os temporale (Pars squamosa)", "E15", "Forms lateral cranial wall, zygomatic process & mandibular fossa (TMJ)."),
+        ("tympanic bulla", "Os temporale (Pars tympanica & petrosa)", "E16", "Thin-walled ventral acoustic bulla housing ossicles & petrous osseous labyrinth."),
+        ("basisphenoid", "Os basisphenoidale", "E15 (Body), E18 (Wing)", "Ventral cranial floor with sella turcica, orbital fissure (CN III/IV/V/VI) & alar canal."),
+        ("presphenoid", "Os presphenoidale", "E15 (Wing), E17 (Body)", "Rostral sphenoid housing the optic canal (CN II)."),
+        ("ethmoid bone", "Os ethmoidale", "E21 (P2)", "Cribriform plate perforated for olfactory nerve fibers; perpendicular plate & ethmoidal labyrinth."),
+        ("pterygoid", "Os pterygoideum", "E15", "Ventral sphenoid plate ending in the hooked hamulus pterygoideus."),
+        ("nasal bone", "Os nasale", "E16", "Paired dorsal snout bones roofing the nasal cavity and dorsal nasal concha."),
+        ("incisive", "Os incisivum", "E15", "Premaxilla housing the roots of the continuously growing (elodont) upper incisors."),
+        ("maxilla", "Maxilla", "E15", "Forms infraorbital canal, zygomatic root, maxillary sinus, hard palate & upper molar alveoli (M1–M3)."),
+        ("zygomatic bone", "Os zygomaticum", "E16", "Slender arch bridging maxillary and temporal zygomatic processes lateral to the orbit."),
+        ("lacrimal bone", "Os lacrimale", "E16", "Rostro-medial orbital margin enclosing the lacrimal sac fossa."),
+        ("palatine bone", "Os palatinum", "E15", "Horizontal & perpendicular laminae forming the caudal hard palate (8 palatine ridges in mouse)."),
+        ("vomer", "Vomer & Cartilago vomeronasalis", "E15", "Groove supporting cartilaginous nasal septum; vomeronasal cylinder ossifies in adult mice."),
+        ("mandible", "Mandibula", "E15", "Paired hemimandibles joined by persistent fibrocartilaginous symphysis; coronoid, condylar & angular processes."),
+        ("hyoid bone", "Os hyoideum", "E16 (Body), E22 (Horns)", "Mouse hyoid (Basihyoid, Ceratohyoid, Thyrohyoid) is not attached directly to the cranium, closely resembling human hyoid."),
+        ("incisors", "Dentes incisivi", "E15–E16", "Mouse dental formula: I 1/1 C 0/0 PM 0/0 M 3/3 (monophyodont, heterodont, elodont continuously growing incisors with iron-tinted enamel)."),
+        ("molar", "Dentes molares (M1–M3)", "E16–P5", "Brachyodont (limited-growth) rooted molars; mouse dental formula I 1/1 C 0/0 PM 0/0 M 3/3."),
+        ("atlas", "Atlas (C1)", "E15 (Arch), E16 (Centrum)", "Ring vertebra with dorsal/ventral arches, shelf-like wings (alae atlantis) & alar foramen for vertebral artery."),
+        ("axis", "Axis (C2)", "E15 (Arch), E18 (Dens)", "Features prominent odontoid process (dens) articulating with C1 fovea dentis and tall spinous crest."),
+        ("c3–c7", "Vertebrae cervicales (C3–C7)", "E15 (Arches), E18 (Centra)", "Mammalian rule of 7 cervical vertebrae; C6 has unique ventral lamina; C7 lacks transverse foramen."),
+        ("t1–t13", "Vertebrae thoracicae (T1–T13)", "E15–E17", "Normal mouse vertebral formula: C7 · T13 · L6 · S4 · Cd20–30 (7.23% of IMPC mutants show homeotic variations)."),
+        ("l1–l6", "Vertebrae lumbales (L1–L6)", "E15–E16", "6 lumbar vertebrae (vs. 5 in humans) with mammillary processes; sacralization occurs in ~3.3% of IMPC mutants."),
+        ("s1–s4", "Os sacrum (S1–S4)", "E16", "4 fused sacral vertebrae articulating with ilium via auricular surface; promontorium marks pelvic inlet."),
+        ("pelvic bone", "Os coxae (Ilium, Ischium, Pubis)", "E15 (Ilium), E16 (Ischium/Pubis)", "Comprises wing of ilium, acetabulum, obturator foramen, ischial tuberosity & pubic symphysis."),
+        ("manubrium", "Manubrium sterni (Sternebra 1)", "E16", "Cranial sternum with clavicular notch, omosternum & 1st costal notch."),
+        ("sternebrae 2–5", "Corpus sterni (Sternebrae 2–5)", "E16 (2–4), E18 (5)", "Segmented sternebrae joined by sternal synchondroses receiving sternal ribs 1–7."),
+        ("xiphoid", "Processus xiphoideus (Sternebra 6)", "E16", "Final sternebra prolonged caudally by xiphoid cartilage."),
+        ("clavicle", "Clavicula", "E14 (1st bone to ossify!)", "First bone to ossify in the mouse (E14); articulates sternal manubrium to scapular acromion."),
+        ("patella", "Patella", "Postnatal", "Sesamoid kneecap gliding on femoral trochlea within quadriceps/patellar ligament."),
+        ("fabellae", "Ossa sesamoidea m. gastrocnemii", "Postnatal", "Paired medial & lateral sesamoid bones inside mouse gastrocnemius heads (present in mice/dogs, rare in humans)."),
+        ("menisci", "Meniscus medialis et lateralis", "Partially ossified in rodents", "Stifle (knee) joint fibrocartilage discs that are characteristically partially ossified in adult mice."),
+        ("os penis", "Os penis (Baculum)", "Postnatal visceral bone", "Mouse-specific visceral bone inside glans penis (not derived from somites; common X-ray positioning landmark)."),
+        ("os clitoridis", "Os clitoridis", "Postnatal visceral bone", "Mouse-specific small visceral bone inside the female clitoris."),
+        ("auditory ossicles", "Ossicula auditus (Malleus, Incus, Stapes)", "E18", "Transmit sound vibrations from tympanic membrane to vestibular oval window; stapedial artery passes through stapes in mice."),
+        ("cochlea", "Cochlea & Ductus cochlearis", "E16–E18", "Mouse cochlea has 2 full spiral turns (vs. 2.5 in humans), tuned to ultrasonic frequencies."),
+        ("semicircular canals", "Canales semicirculares ossei (ASC, PSC, LSC)", "E16–E18", "Three orthogonal balance canals (X/Y/Z axes) with ampullary crests; endolymph expands in Foxi1-/- mutants."),
+        ("retina", "Retina & Choroidea", "CNS optic cup derivative", "Mouse retina is 95% rods (nocturnal); 9 OCT layers; persistent hyaloid vessels normal in ~15% of adult mice."),
+        ("crystalline lens", "Lens crystallina", "Surface ectoderm", "Large spherical rodent lens (~65% of globe volume) for high light-gathering power; virtually no ciliary accommodation."),
+        ("harderian", "Glandula harderiana", "Orbital gland", "Horseshoe-shaped retro-orbital gland producing porphyrin-rich lipids (absent in Sirt1-/- mutants; absent in humans)."),
+        ("zymbal", "Glandula auditiva (Zymbal's gland)", "Rodent-specific", "Specialized auditory sebaceous gland at the base of the external ear canal in mice & rats."),
+        ("parathyroid", "Glandulae parathyroideae (2)", "3rd pharyngeal pouch", "Mouse-specific: mice possess ONLY 2 parathyroid glands (1 per thyroid lobe), whereas humans have 4."),
+        ("left cranial (superior) vena cava", "Vena cava cranialis sinistra", "Mouse-specific", "Mice have TWO cranial venae cavae (left & right), whereas humans have only one right SVC."),
+        ("left azygos vein", "Vena azygos sinistra", "Mouse-specific", "Mice drain the thoracic wall via a LEFT azygos vein (humans have a right azygos vein)."),
+        ("lateral caudal (tail) vein", "Vena caudalis lateralis", "Tail vasculature", "Paired lateral tail veins flanking the medial caudal artery — primary site for murine IV injections."),
+        ("carotid body", "Glomus caroticum", "Neural crest", "O2/CO2 chemoreceptor cluster at the carotid bifurcation innervated by glossopharyngeal nerve (CN IX)."),
+        ("accessory mandibular lymph node", "Lymphonodus mandibularis accessorius", "Mandibular lymph centre", "Distinct head node lateral to the Mandibular LN and ventral to the Facial vein (MorphoPHEN Ultrasound/MRI landmark)."),
+        ("renal lymph node", "Lymphonodus renalis", "Hemolymphatic", "Renal lymph nodes in rodents can act as physiological hemolymphatic nodes."),
+        ("kidney", "Ren (Unipapillary)", "Metanephros", "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."),
+        ("pancreas", "Pancreas (Gastric, Splenic & Duodenal)", "Foregut buds", "Diffuse organ (~1% of mouse body weight vs. 0.2% in humans); 1,000–2,500 islets with mantle-core beta-cell center."),
+        ("adrenal", "Glandula adrenalis", "Mesoderm + Neural crest", "25% larger in female mice; mouse cortex contains transient X-zone (degenerates at puberty in males / first pregnancy in females)."),
+        ("conus medullaris", "Conus medullaris & Filum terminale", "Neural tube", "Mouse spinal cord ends at vertebral level L5 (vs. L1–L2 in humans); filum terminale extends to S4/Cd1."),
+        ("vomeronasal", "Organum vomeronasale (Jacobson's organ)", "Olfactory placode", "Detects non-volatile pheromones inside ossified vomeronasal cylinder (vestigial in humans)."),
+        ("mandibular (submandibular) salivary", "Glandula mandibularis", "Sexually dimorphic", "Largest mouse salivary gland; 200–250% larger in adult males due to testosterone-dependent granular convoluted ducts."),
+    ]
+    for entry in kept:
+        nm = (entry.get("name") or "").lower()
+        for kw, latin, oss, note in rules:
+            if kw in nm:
+                entry["latinName"] = latin
+                entry["ossification"] = oss
+                entry["morphophenNote"] = note
+                break
+

@@ -698,7 +698,7 @@ export class AnatomyViewer3D {
       const slice = meshesMeta.slice(i, i + batchSize);
       await Promise.all(
         slice.map(async (meta, offset) => {
-          const url = `/api/models/${uuid}/files/${encodeURI(meta.file)}?v=29`;
+          const url = `/api/models/${uuid}/files/${encodeURI(meta.file)}?v=31`;
           try {
             const geom = await loader.loadAsync(url);
             if (token !== this._loadToken) {

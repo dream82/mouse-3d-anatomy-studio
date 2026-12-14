@@ -1,4 +1,4 @@
-import { AnatomyViewer3D } from './viewer3d.js?v=30';
+import { AnatomyViewer3D } from './viewer3d.js?v=31';
 import { NiftiSliceViewer, parseNiftiBuffer } from './nifti_viewer.js?v=28';
 
 // Surface any unexpected runtime error cleanly on screen instead of failing silently
@@ -499,7 +499,7 @@ function renderWholeMouseHub() {
   ].filter((s) => s.item);
 
   const featuredCards = [
-    { item: digimouse, code: 'P56', badge: 'Adult Laboratory Mouse — 689 Structures + 35 CT Landmarks + Micro-CT', desc: 'Standing adult mouse (28 g, 8–12 wk) with synchronized 3-plane micro-CT: MORPHOPHEN color-coded skull & mandible bones, 35 interactive Cranial/Mandibular CT landmarks (LM1–LM24 & M-LM1–M-LM11), segmented axial skeleton (C1 Atlas, C2 Axis, C3–C7, T1–T13, L1–L6, S1–S4, 13 ribs, 6-sternebra sternum), spiral cochlea & semicircular canals, 5-layer OCT eye, nasal conchae & ethmoturbinates, head muscles/angiography/salivary glands, 14 lymph node groups, 25 Allen CCFv3 brain regions + CSF cisterns, 58 kidney parts, limbs, and Male/Female toggle.', openSplit: true },
+    { item: digimouse, code: 'P56', badge: 'Adult Laboratory Mouse — 744 Structures + 35 CT Landmarks + Micro-CT', desc: 'Standing adult mouse (28 g, 8–12 wk) with synchronized 3-plane micro-CT: MorphoPHEN color-coded skull, mandible & hyoid bones, 35 interactive CT landmarks (LM1–LM24 & M-LM1–M-LM11), segmented axial skeleton (C1–Cd + intervertebral discs, 6-sternebra sternum, stifle menisci & fabellae), 2-turn spiral cochlea & semicircular canals, 5-layer OCT eye + ciliary body + Zymbal gland, 4 laryngeal cartilages, 2 mouse parathyroids, paired Left & Right cranial venae cavae + Left azygos + tail veins, 15 lymph node groups, 25 Allen CCFv3 brain regions + CSF cisterns, 58 kidney parts, Os penis/clitoridis & Male/Female toggle, plus 160 Latin NAV & Wirtschafter ossification notes.', openSplit: true },
     { item: superMouse, code: 'E15', badge: 'Developmental Reference Mouse (EMA147+ · 340 Structures)', desc: 'Continuous smooth E14.5–E15.0 whole-body specimen combining EMA147 core organs, 4-bone Kabsch-aligned bilateral EMA108 forelimbs & EMA109 hindlimbs, EMA103 kidney tubules, EMA146 vessels/airways, heart valves, 12/12 cranial nerves, and lymphatic nodes.' },
     { item: nervousAtlas, code: 'CNS', badge: 'Nervous System Reference Atlas (85 Structures)', desc: 'Central, peripheral, and autonomic neuroanatomy: 25 Allen CCFv3 P56 brain parcellations, spinal cord, all 12 cranial nerves (CN I–XII), sympathetic trunks, dorsal root ganglia, celiac plexus, brachial and lumbosacral plexuses, limb and caudal nerves.' },
     { item: lymphAtlas, code: 'LYM', badge: 'Lymphatic & Immune System Atlas (32 Structures)', desc: 'Primary and secondary lymphoid anatomy following Van den Broeck et al. (2006): thymus, spleen, Peyer\'s patches, thoracic duct, cisterna chyli, right lymphatic duct, and all 13 classical murine lymph node groups.' },
@@ -1094,22 +1094,22 @@ function matchBodyRegion(meta, region) {
   if (region === 'all') return true;
   const n = (meta.name || '').toLowerCase();
   if (region === 'head') {
-    return /brain|skull|crani|cerebr|cerebell|medulla|pons|midbrain|diencephal|thalam|hippocamp|striat|pallid|amygdala|olfactory|optic|chiasm|oculomotor|eye|lens|cornea|retina|iris|sclera|vitreous|extraocular|harderian|lacrimal|ear|cochlea|vestibule|semicircular|vestibulocochlear|ossicle|malleus|incus|stapes|tympanic|bulla|nasal|concha|turbinate|ethmoid|maxilla|mandib|meckel|tooth|incisor|molar|tongue|masseter|buccinator|digastric|pterygoid|mylohyoid|geniohyoid|cervicoauricular|cleidocephalic|sternohyoid|longus capitis|rhomboid|splenius|semispinalis|salivary|parotid|sublingual|pituitary|pineal|adenohypophysis|trigeminal|facial|glossopharyngeal|hypoglossal|deep cervical|occipital|sphenoid|frontal|parietal|interparietal|temporal|zygomatic|incisive|palatine|vomer|hyoid|oral|pharynx|larynx|ventricle.*(3rd|4th|lateral)|subarachnoid|choroid|aqueduct|cisterna|fornix|carotid|jugular|lingual|vertebral artery|head|lachrymal|vomeronasal|nasolacrimal/.test(n);
+    return /brain|skull|crani|cerebr|cerebell|medulla|pons|midbrain|diencephal|thalam|hippocamp|striat|pallid|amygdala|olfactory|optic|chiasm|oculomotor|eye|lens|cornea|retina|iris|sclera|vitreous|ciliary|extraocular|harderian|lacrimal|zymbal|ear|cochlea|vestibule|semicircular|vestibulocochlear|ossicle|malleus|incus|stapes|tympanic|bulla|eustachian|nasal|concha|turbinate|ethmoid|maxilla|mandib|meckel|tooth|incisor|molar|tongue|masseter|buccinator|digastric|pterygoid|mylohyoid|geniohyoid|cervicoauricular|cleidocephalic|sternohyoid|longus capitis|rhomboid|splenius|semispinalis|levator nasolabialis|orbicularis oculi|salivary|parotid|sublingual|pituitary|pineal|adenohypophysis|trigeminal|facial|glossopharyngeal|hypoglossal|deep cervical|occipital|sphenoid|frontal|parietal|interparietal|temporal|zygomatic|incisive|palatine|soft palate|vomer|hyoid|oral|pharynx|larynx|epiglott|cricoid|arytenoid|ventricle.*(3rd|4th|lateral)|subarachnoid|choroid|aqueduct|cisterna|fornix|carotid|jugular|lingual|vertebral artery|head|lachrymal|vomeronasal|nasolacrimal/.test(n);
   }
   if (region === 'thorax') {
-    return /heart|atrium|ventricle(?!.*(3rd|4th|lateral))|aort|mitral|tricuspid|pulmonary|coronary|pericardi|lung|bronch|trachea|pleural|rib|costal|sternum|sternebra|manubrium|xiphoid|clavicle|diaphragm|thymus|thyroid|esophagus|oesophagus|thoracic|intercostal|azygos|vena cava|phrenic|mediastinal|axillary|brachial lymph|right lymphatic|vagus/.test(n);
+    return /heart|atrium|ventricle(?!.*(3rd|4th|lateral))|aort|mitral|tricuspid|pulmonary|coronary|pericardi|lung|bronch|trachea|pleural|rib|costal|sternum|sternebra|manubrium|xiphoid|clavicle|diaphragm|serratus ventralis|thymus|thyroid(?! cartilage)|parathyroid|esophagus|oesophagus|thoracic|intercostal|azygos|brachiocephalic|vena cava|phrenic|mediastinal|axillary|brachial lymph|right lymphatic|vagus/.test(n);
   }
   if (region === 'abdomen') {
-    return /liver|hepatic|gallbladder|stomach|pancreas|pancreatic|spleen|gut|intestin|duoden|jejun|ileum|cecum|caecum|colon|rectum|kidney|metanephros|mesonephros|renal|calyx|ureter|bladder|urothel|adrenal|periton|ovary|testis|gonad|penile|bulbourethral|mullerian|abdomin|umbilical|mesentery|mesenteric|greater sac|portal vein|celiac|cisterna chyli|peyer|inguinal|lumbar.*lymph/.test(n);
+    return /liver|hepatic|gallbladder|stomach|pancreas|pancreatic|spleen|gut|intestin|duoden|jejun|ileum|cecum|cecal|caecum|colon|rectum|kidney|metanephros|mesonephros|renal|calyx|ureter|bladder|urothel|adrenal|periton|ovary|testis|gonad|penis|penile|clitor|coagulating|ampullary|preputial|bulbourethral|mullerian|abdomin|umbilical|mesentery|mesenteric|greater sac|portal vein|celiac|cisterna chyli|peyer|inguinal|iliac lymph|lumbar.*lymph/.test(n);
   }
   if (region === 'forelimb') {
-    return /forelimb|scapula|clavicle|humerus|radius|ulna|carpal|metacarpal|capitate|centrale|falciform|hamate|scapholunate|trapezium|trapezoid|triquetrum|biceps brachii|triceps|deltoid|brachialis|pronator|supinator|palmaris|subscapularis|supraspinatus|infraspinatus|teres|anconeus|hand|flexor.*(carpi|digitorum|digiti|pollicis)|extensor.*(carpi|digitorum|indicis|pollicis)|abductor|adductor pollicis|lumbrical|interosseus|brachial plexus|radial nerve|median & ulnar|axillary|brachial \(proper/.test(n);
+    return /forelimb|scapula|clavicle|humerus|radius|ulna|carpal|metacarpal|capitate|centrale|falciform|hamate|scapholunate|trapezium|trapezoid|triquetrum|biceps brachii|triceps|deltoid|brachialis|pronator|supinator|palmaris|subscapularis|supraspinatus|infraspinatus|teres|anconeus|hand|flexor.*(carpi|digitorum|digiti|pollicis)|extensor.*(carpi|digitorum|indicis|pollicis)|abductor|adductor pollicis|lumbrical|interosseus|brachial plexus|suprascapular|musculocutaneous|radial nerve|median & ulnar|axillary|brachial \(proper/.test(n);
   }
   if (region === 'hindlimb') {
-    return /hindlimb|pelv|ilium|ischium|pubis|femur|femoral|patella|tibia|tibial|fibula|calcane|talus|cuboid|cuneiform|navicular|tarsal|metatarsal|foot|glute|gastrocnemius|soleus|plantaris|peroneus|peroneal|gracilis|psoas|iliacus|piriformis|obturator|pectineus|popliteus|popliteal|quadratus|semimembranosus|semitendinosus|vastus|adductor muscle of leg|sartorius|tibialis|sciatic|iliac|lumbosacral/.test(n);
+    return /hindlimb|pelv|ilium|ischium|pubis|femur|femoral|patella|stifle|menisc|cruciate|fabella|tibia|tibial|fibula|calcane|talus|cuboid|cuneiform|navicular|tarsal|metatarsal|foot|glute|gastrocnemius|soleus|plantaris|peroneus|peroneal|gracilis|psoas|iliacus|piriformis|obturator|pectineus|popliteus|popliteal|quadratus|semimembranosus|semitendinosus|vastus|adductor muscle of leg|sartorius|tibialis|sciatic|saphenous|iliac(?! lymph)|lumbosacral/.test(n);
   }
   if (region === 'tail_spine') {
-    return /tail|vertebra|spine|spinal|atlas|axis|notochord|sacr|lumbar|cervical|dorsal root|sympathetic|cauda equina|caudal|axial skeleton/.test(n);
+    return /tail|vertebra|intervertebral|spine|spinal|conus medullaris|atlas|axis|notochord|sacr|lumbar|cervical|dorsal root|sympathetic|cauda equina|caudal|axial skeleton/.test(n);
   }
   return true;
 }
@@ -1203,7 +1203,13 @@ async function updateSelectedCard(meta, entry) {
   el.selOpacity.value = String(op);
   el.selOpacityVal.textContent = `${Math.round(op * 100)}%`;
   el.selSoloBtn.textContent = viewer3d.soloId === meta.id ? 'Show All' : 'Isolate';
-  el.selGlobalInfo.innerHTML = `<span style="color:var(--text-2)">Querying EMBL-EBI Ontology &amp; EMAGE genes...</span>`;
+  const morphoHtml = meta.morphophenNote
+    ? `<div style="margin-bottom:6px;padding:6px 8px;border-radius:4px;background:rgba(245,158,11,0.08);border:1px solid rgba(245,158,11,0.28);font-size:11.5px;line-height:1.4;">
+         ${meta.latinName ? `<div style="color:#fcd34d;font-weight:600;">${escapeHtml(meta.latinName)}${meta.ossification ? ` <span style="opacity:0.78;font-weight:400;">· ${escapeHtml(meta.ossification)}</span>` : ''}</div>` : ''}
+         <div style="color:var(--text-1);margin-top:2px;">${escapeHtml(meta.morphophenNote)}</div>
+       </div>`
+    : '';
+  el.selGlobalInfo.innerHTML = `${morphoHtml}<span style="color:var(--text-2)">Querying EMBL-EBI Ontology &amp; EMAGE genes...</span>`;
   el.selectedCard.classList.remove('hidden');
 
   sliceViewer.jumpToDomain(meta.index) || sliceViewer.setHighlightDomain(meta.index);
@@ -1224,6 +1230,7 @@ async function updateSelectedCard(meta, entry) {
     const stageStr = onto.startsAt || onto.endsAt ? `Active: ${onto.startsAt || '?'} – ${onto.endsAt || '?'}` : '';
 
     el.selGlobalInfo.innerHTML = `
+      ${morphoHtml}
       ${stageStr ? `<div style="color:var(--cyan);font-family:var(--mono);font-size:10.5px;">${escapeHtml(stageStr)}</div>` : ''}
       ${onto.description ? `<div style="color:var(--text-1);line-height:1.35;">${escapeHtml(onto.description.slice(0, 140))}</div>` : ''}
       <div>
@@ -1250,7 +1257,7 @@ async function updateSelectedCard(meta, entry) {
       runAnatomyGeneSearch(cleanTermName);
     });
   } catch (err) {
-    el.selGlobalInfo.innerHTML = `<span style="color:var(--text-2)">Global lookup unavailable offline.</span>`;
+    el.selGlobalInfo.innerHTML = `${morphoHtml}<span style="color:var(--text-2)">Global lookup unavailable offline.</span>`;
   }
 }
 

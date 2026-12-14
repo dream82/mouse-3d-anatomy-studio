@@ -1,6 +1,6 @@
 {
   "uuid": "00000000-0000-4000-8000-000000000005",
-  "loadedAt": "2026-12-14T08:36:28Z",
+  "loadedAt": "2026-12-14T09:10:57Z",
   "displayRotation": [
     -1.57079632679,
     0.0,
@@ -22,7 +22,7 @@
     "doi": "",
     "datashareUrl": "https://neuroimage.usc.edu/neuro/Digimouse",
     "citation": "USC Digimouse Whole-Body CT Atlas; Allen Institute Adult Mouse Brain CCFv3 (P56); Edinburgh eMouseAtlas (CC BY 4.0); Van den Broeck et al. (2006) Mouse Lymph Nodes; Anatomical subdivisions & 35 Cranial/Mandibular CT Landmarks modeled after EU MORPHOPHEN (Prof. J. Ruberte & Dr. M. Navarro, UAB) and Kraiger / Spassov et al. (2017) J. Anat. 231:736-748.",
-    "abstract": "Dedicated Adult Mouse Cardiovascular System Atlas (50 smooth structures): Translucent Adult Heart containing ALL 8 smooth Chambers & 4 Heart Valves (Aortic, Mitral, Pulmonary, Tricuspid), Aortic Arch, Thoracic & Abdominal Aorta, Superior & Inferior Vena Cava, Pulmonary/Carotid/Subclavian/Jugular/Renal/Iliac/Portal Vessels, Circle of Willis & Dural Venous Sinuses.",
+    "abstract": "Dedicated Adult Mouse Cardiovascular System Atlas (59 smooth structures): Translucent Adult Heart containing ALL 8 smooth Chambers & 4 Heart Valves (Aortic, Mitral, Pulmonary, Tricuspid), Aortic Arch, Thoracic & Abdominal Aorta, Superior & Inferior Vena Cava, Pulmonary/Carotid/Subclavian/Jugular/Renal/Iliac/Portal Vessels, Circle of Willis & Dural Venous Sinuses.",
     "subjects": [
       "Adult Mouse",
       "Cardiovascular & Heart 3D Atlas",
@@ -1060,7 +1060,10 @@
       "file": "surfaces/digi_v_maxillary_v_l.stl",
       "filename": "digi_v_maxillary_v_l.stl",
       "sizeBytes": 12084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Maxilla",
+      "ossification": "E15",
+      "morphophenNote": "Forms infraorbital canal, zygomatic root, maxillary sinus, hard palate & upper molar alveoli (M1\u2013M3)."
     },
     {
       "id": "digi_v_maxillary_v_r",
@@ -1077,7 +1080,10 @@
       "file": "surfaces/digi_v_maxillary_v_r.stl",
       "filename": "digi_v_maxillary_v_r.stl",
       "sizeBytes": 12084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Maxilla",
+      "ossification": "E15",
+      "morphophenNote": "Forms infraorbital canal, zygomatic root, maxillary sinus, hard palate & upper molar alveoli (M1\u2013M3)."
     },
     {
       "id": "digi_v_facial_v_l",
@@ -1180,9 +1186,174 @@
       "filename": "digi_v_lingual_v_r.stl",
       "sizeBytes": 24084,
       "isOuterShell": false
+    },
+    {
+      "id": "digi_v_left_cvc",
+      "index": 916,
+      "emapaId": "EMAPA:18697",
+      "name": "Left Cranial (Superior) Vena Cava (Mouse-Specific Paired SVC)",
+      "color": [
+        37,
+        99,
+        235
+      ],
+      "hex": "#2563eb",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_left_cvc.stl",
+      "filename": "digi_v_left_cvc.stl",
+      "sizeBytes": 22084,
+      "isOuterShell": false,
+      "latinName": "Vena cava cranialis sinistra",
+      "ossification": "Mouse-specific",
+      "morphophenNote": "Mice have TWO cranial venae cavae (left & right), whereas humans have only one right SVC."
+    },
+    {
+      "id": "digi_v_left_azygos",
+      "index": 917,
+      "emapaId": "EMAPA:18698",
+      "name": "Left Azygos Vein (Mouse-Specific Thoracic Venous Drainage)",
+      "color": [
+        59,
+        130,
+        246
+      ],
+      "hex": "#3b82f6",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_left_azygos.stl",
+      "filename": "digi_v_left_azygos.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false,
+      "latinName": "Vena azygos sinistra",
+      "ossification": "Mouse-specific",
+      "morphophenNote": "Mice drain the thoracic wall via a LEFT azygos vein (humans have a right azygos vein)."
+    },
+    {
+      "id": "digi_v_brachioceph",
+      "index": 918,
+      "emapaId": "EMAPA:18699",
+      "name": "Brachiocephalic Trunk (Right Common Carotid & Subclavian)",
+      "color": [
+        220,
+        38,
+        38
+      ],
+      "hex": "#dc2626",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_brachioceph.stl",
+      "filename": "digi_v_brachioceph.stl",
+      "sizeBytes": 13584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_mesenteric_a",
+      "index": 919,
+      "emapaId": "EMAPA:18700",
+      "name": "Celiac, Cranial & Caudal Mesenteric Arteries",
+      "color": [
+        239,
+        68,
+        68
+      ],
+      "hex": "#ef4444",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_mesenteric_a.stl",
+      "filename": "digi_v_mesenteric_a.stl",
+      "sizeBytes": 36084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_tail_art",
+      "index": 920,
+      "emapaId": "EMAPA:18701",
+      "name": "Median Sacral & Medial Caudal (Tail) Artery",
+      "color": [
+        239,
+        68,
+        68
+      ],
+      "hex": "#ef4444",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_tail_art.stl",
+      "filename": "digi_v_tail_art.stl",
+      "sizeBytes": 27284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_tail_vein_l",
+      "index": 921,
+      "emapaId": "EMAPA:18702",
+      "name": "Left Lateral Caudal (Tail) Vein (IV Injection Site)",
+      "color": [
+        37,
+        99,
+        235
+      ],
+      "hex": "#2563eb",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_tail_vein_l.stl",
+      "filename": "digi_v_tail_vein_l.stl",
+      "sizeBytes": 24884,
+      "isOuterShell": false,
+      "latinName": "Vena caudalis lateralis",
+      "ossification": "Tail vasculature",
+      "morphophenNote": "Paired lateral tail veins flanking the medial caudal artery \u2014 primary site for murine IV injections."
+    },
+    {
+      "id": "digi_v_tail_vein_r",
+      "index": 922,
+      "emapaId": "EMAPA:18702",
+      "name": "Right Lateral Caudal (Tail) Vein (IV Injection Site)",
+      "color": [
+        37,
+        99,
+        235
+      ],
+      "hex": "#2563eb",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_tail_vein_r.stl",
+      "filename": "digi_v_tail_vein_r.stl",
+      "sizeBytes": 24884,
+      "isOuterShell": false,
+      "latinName": "Vena caudalis lateralis",
+      "ossification": "Tail vasculature",
+      "morphophenNote": "Paired lateral tail veins flanking the medial caudal artery \u2014 primary site for murine IV injections."
+    },
+    {
+      "id": "digi_v_saphenous_l",
+      "index": 925,
+      "emapaId": "EMAPA:18726",
+      "name": "Left Superficial Saphenous Vein & Artery (Hindlimb)",
+      "color": [
+        59,
+        130,
+        246
+      ],
+      "hex": "#3b82f6",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_saphenous_l.stl",
+      "filename": "digi_v_saphenous_l.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_saphenous_r",
+      "index": 926,
+      "emapaId": "EMAPA:18726",
+      "name": "Right Superficial Saphenous Vein & Artery (Hindlimb)",
+      "color": [
+        59,
+        130,
+        246
+      ],
+      "hex": "#3b82f6",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_saphenous_r.stl",
+      "filename": "digi_v_saphenous_r.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
     }
   ],
-  "meshCount": 50,
+  "meshCount": 59,
   "niftiSourceUuid": "00000000-0000-4000-8000-000000000001",
   "nifti": {
     "reference": {
@@ -1208,7 +1379,7 @@
     }
   ],
   "texts": {
-    "modelInfo": "Full Mouse Cardiovascular & Heart Valves 3D Atlas (50 smooth 3D parts)\n\n- Heart & All 4 Valves: Translucent Heart wall + Left/Right Ventricle Lumens, Atrium, Aortic, Mitral, Pulmonary & Tricuspid Valves, Coronary Artery\n- Systemic & Cerebral Circulation: Aorta, Vena Cava, Pulmonary, Carotid, Subclavian, Jugular, Renal, Iliac, Hepatic Portal Vein, Circle of Willis & Dural Venous Sinuses",
+    "modelInfo": "Full Mouse Cardiovascular & Heart Valves 3D Atlas (59 smooth 3D parts)\n\n- Heart & All 4 Valves: Translucent Heart wall + Left/Right Ventricle Lumens, Atrium, Aortic, Mitral, Pulmonary & Tricuspid Valves, Coronary Artery\n- Systemic & Cerebral Circulation: Aorta, Vena Cava, Pulmonary, Carotid, Subclavian, Jugular, Renal, Iliac, Hepatic Portal Vein, Circle of Willis & Dural Venous Sinuses",
     "citation": "USC Digimouse Whole-Body CT Atlas; Allen Institute Adult Mouse Brain CCFv3 (P56); Edinburgh eMouseAtlas (CC BY 4.0); Van den Broeck et al. (2006) Mouse Lymph Nodes; Anatomical subdivisions & 35 Cranial/Mandibular CT Landmarks modeled after EU MORPHOPHEN (Prof. J. Ruberte & Dr. M. Navarro, UAB) and Kraiger / Spassov et al. (2017) J. Anat. 231:736-748.",
     "readme": "Standalone focused 3D system atlas inside the translucent Standing Adult Mouse outline.",
     "url": "https://neuroimage.usc.edu/neuro/Digimouse"

@@ -52,7 +52,7 @@
   "items": [
     {
       "uuid": "00000000-0000-4000-8000-000000000001",
-      "title": "Complete Standing Adult Lab Mouse (8\u201312 wk, 28 g \u2022 689 Smooth 3D Parts + 35 CT Landmarks + Live CT)",
+      "title": "Complete Standing Adult Lab Mouse (8\u201312 wk, 28 g \u2022 744 Smooth 3D Parts + 35 CT Landmarks + Live CT)",
       "emaId": "DIGIMOUSE",
       "theilerStage": "ADULT",
       "theilerNum": 28,
@@ -66,7 +66,7 @@
       "doi": "https://doi.org/10.1088/0031-9155/52/2/014",
       "datashareUrl": "https://neuroimage.usc.edu/neuro/Digimouse_Download",
       "citation": "USC Digimouse Whole-Body CT Atlas; Allen Institute Adult Mouse Brain CCFv3 (P56); Edinburgh eMouseAtlas (CC BY 4.0); Van den Broeck et al. (2006) Mouse Lymph Nodes; Anatomical subdivisions & 35 Cranial/Mandibular CT Landmarks modeled after EU MORPHOPHEN (Prof. J. Ruberte & Dr. M. Navarro, UAB) and Kraiger / Spassov et al. (2017) J. Anat. 231:736-748.",
-      "abstract": "Complete Standing Adult Experimental Laboratory Mouse (8\u201312 weeks old, 28 g) with 689 individually clickable smooth 3D anatomical structures, 35 interactive Cranial/Mandibular CT Landmarks (LM1\u2013LM24 & M-LM1\u2013M-LM11), and synchronized 3-plane micro-CT: Color-coded individual Neurocranium, Splanchnocranium & Mandibles, Segmented Axial Skeleton (C1 Atlas, C2 Axis w/ Dens, C3\u2013C7, T1\u2013T13, L1\u2013L6, S1\u2013S4 Sacrum, 13 Rib Pairs, 6-Sternebra Sternum & Tail), Spiral Cochlea + 3 Orthogonal Semicircular Canals + Auditory Ossicles, Multi-Layered Eye (Cornea, Iris, Lens, 9-Layer OCT Retina, Sclera, Extraocular Muscles & Bilobed Harderian), Nasal Conchae & Ethmoidal Labyrinth, 3-Part Pharynx, Head Muscles, 3 Salivary Glands, Cranial Angiography Vessels, Accessory Mandibular + all 14 Lymph Node Groups, 25 Allen CCFv3 Brain Regions + CSF Cisterns, Heart + 4 Valves, 58 Kidney structures, Forelimbs (116) & Hindlimbs (132), and Male/Female toggle.",
+      "abstract": "Complete Standing Adult Experimental Laboratory Mouse (8\u201312 weeks old, 28 g) with 744 individually clickable smooth 3D anatomical structures, 35 interactive Cranial/Mandibular CT Landmarks (LM1\u2013LM24 & M-LM1\u2013M-LM11), and synchronized 3-plane micro-CT: Color-coded individual Neurocranium, Splanchnocranium & Mandibles, Segmented Axial Skeleton (C1 Atlas, C2 Axis w/ Dens, C3\u2013C7, T1\u2013T13, L1\u2013L6, S1\u2013S4 Sacrum, 13 Rib Pairs, 6-Sternebra Sternum & Tail), Spiral Cochlea + 3 Orthogonal Semicircular Canals + Auditory Ossicles, Multi-Layered Eye (Cornea, Iris, Lens, 9-Layer OCT Retina, Sclera, Extraocular Muscles & Bilobed Harderian), Nasal Conchae & Ethmoidal Labyrinth, 3-Part Pharynx, Head Muscles, 3 Salivary Glands, Cranial Angiography Vessels, Accessory Mandibular + all 14 Lymph Node Groups, 25 Allen CCFv3 Brain Regions + CSF Cisterns, Heart + 4 Valves, 58 Kidney structures, Forelimbs (116) & Hindlimbs (132), and Male/Female toggle.",
       "subjects": [
         "Micro-CT",
         "Adult Mouse",
@@ -86,7 +86,7 @@
       "cached": true,
       "loadState": "ready",
       "loadProgress": 100,
-      "meshCount": 689,
+      "meshCount": 744,
       "landmarkCount": 35
     },
     {
@@ -177,7 +177,7 @@
       "doi": "",
       "datashareUrl": "https://neuroimage.usc.edu/neuro/Digimouse",
       "citation": "USC Digimouse Whole-Body CT Atlas; Allen Institute Adult Mouse Brain CCFv3 (P56); Edinburgh eMouseAtlas (CC BY 4.0); Van den Broeck et al. (2006) Mouse Lymph Nodes; Anatomical subdivisions & 35 Cranial/Mandibular CT Landmarks modeled after EU MORPHOPHEN (Prof. J. Ruberte & Dr. M. Navarro, UAB) and Kraiger / Spassov et al. (2017) J. Anat. 231:736-748.",
-      "abstract": "Dedicated Adult Mouse Nervous System Atlas (100 smooth structures): ALL 25 Allen CCFv3 Adult Brain regions, Pineal & Pituitary, Spinal Cord, ALL 12/12 Cranial Nerves (CN I\u2013XII), Eyes, Inner Ears, Vomeronasal Organ, DRG Chains, Sympathetic Trunks, Celiac Plexus, Phrenic, Intercostal, Brachial & Lumbosacral Plexuses, Limb & Tail Nerves.",
+      "abstract": "Dedicated Adult Mouse Nervous System Atlas (111 smooth structures): ALL 25 Allen CCFv3 Adult Brain regions, Pineal & Pituitary, Spinal Cord, ALL 12/12 Cranial Nerves (CN I\u2013XII), Eyes, Inner Ears, Vomeronasal Organ, DRG Chains, Sympathetic Trunks, Celiac Plexus, Phrenic, Intercostal, Brachial & Lumbosacral Plexuses, Limb & Tail Nerves.",
       "subjects": [
         "Adult Mouse",
         "Full Nervous System 3D Atlas",
@@ -191,7 +191,7 @@
       "cached": true,
       "loadState": "ready",
       "loadProgress": 100,
-      "meshCount": 100,
+      "meshCount": 111,
       "landmarkCount": 0
     },
     {
@@ -210,7 +210,7 @@
       "doi": "",
       "datashareUrl": "https://neuroimage.usc.edu/neuro/Digimouse",
       "citation": "USC Digimouse Whole-Body CT Atlas; Allen Institute Adult Mouse Brain CCFv3 (P56); Edinburgh eMouseAtlas (CC BY 4.0); Van den Broeck et al. (2006) Mouse Lymph Nodes; Anatomical subdivisions & 35 Cranial/Mandibular CT Landmarks modeled after EU MORPHOPHEN (Prof. J. Ruberte & Dr. M. Navarro, UAB) and Kraiger / Spassov et al. (2017) J. Anat. 231:736-748.",
-      "abstract": "Dedicated Adult Mouse Lymphatic & Immune System Atlas (34 smooth structures): Thoracic Duct, Cisterna Chyli, Right Lymphatic Duct, Peyer's Patches, Spleen & Thymus, plus ALL 13 classical mouse lymph node groups (Mandibular, Parotid, Deep Cervical, Axillary, Brachial, Mediastinal, Mesenteric, Pancreaticoduodenal, Renal, Lumbar, Inguinal, Sciatic, Popliteal & Caudal).",
+      "abstract": "Dedicated Adult Mouse Lymphatic & Immune System Atlas (37 smooth structures): Thoracic Duct, Cisterna Chyli, Right Lymphatic Duct, Peyer's Patches, Spleen & Thymus, plus ALL 13 classical mouse lymph node groups (Mandibular, Parotid, Deep Cervical, Axillary, Brachial, Mediastinal, Mesenteric, Pancreaticoduodenal, Renal, Lumbar, Inguinal, Sciatic, Popliteal & Caudal).",
       "subjects": [
         "Adult Mouse",
         "Lymphatic & Lymph Nodes 3D Atlas",
@@ -224,7 +224,7 @@
       "cached": true,
       "loadState": "ready",
       "loadProgress": 100,
-      "meshCount": 34,
+      "meshCount": 37,
       "landmarkCount": 0
     },
     {
@@ -243,7 +243,7 @@
       "doi": "",
       "datashareUrl": "https://neuroimage.usc.edu/neuro/Digimouse",
       "citation": "USC Digimouse Whole-Body CT Atlas; Allen Institute Adult Mouse Brain CCFv3 (P56); Edinburgh eMouseAtlas (CC BY 4.0); Van den Broeck et al. (2006) Mouse Lymph Nodes; Anatomical subdivisions & 35 Cranial/Mandibular CT Landmarks modeled after EU MORPHOPHEN (Prof. J. Ruberte & Dr. M. Navarro, UAB) and Kraiger / Spassov et al. (2017) J. Anat. 231:736-748.",
-      "abstract": "Dedicated Adult Mouse Cardiovascular System Atlas (50 smooth structures): Translucent Adult Heart containing ALL 8 smooth Chambers & 4 Heart Valves (Aortic, Mitral, Pulmonary, Tricuspid), Aortic Arch, Thoracic & Abdominal Aorta, Superior & Inferior Vena Cava, Pulmonary/Carotid/Subclavian/Jugular/Renal/Iliac/Portal Vessels, Circle of Willis & Dural Venous Sinuses.",
+      "abstract": "Dedicated Adult Mouse Cardiovascular System Atlas (59 smooth structures): Translucent Adult Heart containing ALL 8 smooth Chambers & 4 Heart Valves (Aortic, Mitral, Pulmonary, Tricuspid), Aortic Arch, Thoracic & Abdominal Aorta, Superior & Inferior Vena Cava, Pulmonary/Carotid/Subclavian/Jugular/Renal/Iliac/Portal Vessels, Circle of Willis & Dural Venous Sinuses.",
       "subjects": [
         "Adult Mouse",
         "Cardiovascular & Heart 3D Atlas",
@@ -257,7 +257,7 @@
       "cached": true,
       "loadState": "ready",
       "loadProgress": 100,
-      "meshCount": 50,
+      "meshCount": 59,
       "landmarkCount": 0
     },
     {
@@ -276,7 +276,7 @@
       "doi": "",
       "datashareUrl": "https://neuroimage.usc.edu/neuro/Digimouse",
       "citation": "USC Digimouse Whole-Body CT Atlas; Allen Institute Adult Mouse Brain CCFv3 (P56); Edinburgh eMouseAtlas (CC BY 4.0); Van den Broeck et al. (2006) Mouse Lymph Nodes; Anatomical subdivisions & 35 Cranial/Mandibular CT Landmarks modeled after EU MORPHOPHEN (Prof. J. Ruberte & Dr. M. Navarro, UAB) and Kraiger / Spassov et al. (2017) J. Anat. 231:736-748.",
-      "abstract": "Dedicated Adult Mouse Musculoskeletal Atlas (375 smooth structures): Split Skull, Spine, Pelvis, 13 Rib Pairs, Sternum, Clavicles, Patellae, Rodent Incisors & Molars, Smooth Tail, Major Trunk Muscles (Pectoralis, Trapezius, Latissimus Dorsi, Erector Spinae, Rectus Abdominis, Obliques, Intercostals, Diaphragm, Sternocleidomastoid, Temporalis, Masseter) plus individual Left & Right Forelimb and Hindlimb bones & muscles.",
+      "abstract": "Dedicated Adult Mouse Musculoskeletal Atlas (391 smooth structures): Split Skull, Spine, Pelvis, 13 Rib Pairs, Sternum, Clavicles, Patellae, Rodent Incisors & Molars, Smooth Tail, Major Trunk Muscles (Pectoralis, Trapezius, Latissimus Dorsi, Erector Spinae, Rectus Abdominis, Obliques, Intercostals, Diaphragm, Sternocleidomastoid, Temporalis, Masseter) plus individual Left & Right Forelimb and Hindlimb bones & muscles.",
       "subjects": [
         "Adult Mouse",
         "Musculoskeletal 3D Atlas",
@@ -290,7 +290,7 @@
       "cached": true,
       "loadState": "ready",
       "loadProgress": 100,
-      "meshCount": 375,
+      "meshCount": 391,
       "landmarkCount": 35
     },
     {
@@ -309,7 +309,7 @@
       "doi": "",
       "datashareUrl": "https://neuroimage.usc.edu/neuro/Digimouse",
       "citation": "USC Digimouse Whole-Body CT Atlas; Allen Institute Adult Mouse Brain CCFv3 (P56); Edinburgh eMouseAtlas (CC BY 4.0); Van den Broeck et al. (2006) Mouse Lymph Nodes; Anatomical subdivisions & 35 Cranial/Mandibular CT Landmarks modeled after EU MORPHOPHEN (Prof. J. Ruberte & Dr. M. Navarro, UAB) and Kraiger / Spassov et al. (2017) J. Anat. 231:736-748.",
-      "abstract": "Dedicated Adult Mouse Internal Organs Atlas (136 smooth structures) with 1-click Male/Female switcher: Upper Airway (Nasal Cavity, Pharynx, Larynx, Trachea, Bronchial Trees, Lungs), Full GI (Esophagus, Stomach, Liver, Gallbladder, Bile/Pancreatic Ducts, Duodenum, Jejunum/Ileum, Cecum, Colon/Rectum, Pancreas, Spleen), Endocrine (Thyroid, Parathyroids, Adrenals, Thymus, Harderian/Lacrimal/Salivary Glands), Urinary (58 individual Left/Right Kidney tubules + Ureters, Bladder, Urethra) & Male + Female Reproductive Systems!",
+      "abstract": "Dedicated Adult Mouse Internal Organs Atlas (152 smooth structures) with 1-click Male/Female switcher: Upper Airway (Nasal Cavity, Pharynx, Larynx, Trachea, Bronchial Trees, Lungs), Full GI (Esophagus, Stomach, Liver, Gallbladder, Bile/Pancreatic Ducts, Duodenum, Jejunum/Ileum, Cecum, Colon/Rectum, Pancreas, Spleen), Endocrine (Thyroid, Parathyroids, Adrenals, Thymus, Harderian/Lacrimal/Salivary Glands), Urinary (58 individual Left/Right Kidney tubules + Ureters, Bladder, Urethra) & Male + Female Reproductive Systems!",
       "subjects": [
         "Adult Mouse",
         "Visceral & Reproductive 3D Atlas",
@@ -323,7 +323,7 @@
       "cached": true,
       "loadState": "ready",
       "loadProgress": 100,
-      "meshCount": 136,
+      "meshCount": 152,
       "landmarkCount": 0
     },
     {

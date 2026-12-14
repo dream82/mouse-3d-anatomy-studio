@@ -1,6 +1,6 @@
 {
   "uuid": "00000000-0000-4000-8000-000000000007",
-  "loadedAt": "2026-12-14T08:36:28Z",
+  "loadedAt": "2026-12-14T09:10:57Z",
   "displayRotation": [
     -1.57079632679,
     0.0,
@@ -22,7 +22,7 @@
     "doi": "",
     "datashareUrl": "https://neuroimage.usc.edu/neuro/Digimouse",
     "citation": "USC Digimouse Whole-Body CT Atlas; Allen Institute Adult Mouse Brain CCFv3 (P56); Edinburgh eMouseAtlas (CC BY 4.0); Van den Broeck et al. (2006) Mouse Lymph Nodes; Anatomical subdivisions & 35 Cranial/Mandibular CT Landmarks modeled after EU MORPHOPHEN (Prof. J. Ruberte & Dr. M. Navarro, UAB) and Kraiger / Spassov et al. (2017) J. Anat. 231:736-748.",
-    "abstract": "Dedicated Adult Mouse Internal Organs Atlas (136 smooth structures) with 1-click Male/Female switcher: Upper Airway (Nasal Cavity, Pharynx, Larynx, Trachea, Bronchial Trees, Lungs), Full GI (Esophagus, Stomach, Liver, Gallbladder, Bile/Pancreatic Ducts, Duodenum, Jejunum/Ileum, Cecum, Colon/Rectum, Pancreas, Spleen), Endocrine (Thyroid, Parathyroids, Adrenals, Thymus, Harderian/Lacrimal/Salivary Glands), Urinary (58 individual Left/Right Kidney tubules + Ureters, Bladder, Urethra) & Male + Female Reproductive Systems!",
+    "abstract": "Dedicated Adult Mouse Internal Organs Atlas (152 smooth structures) with 1-click Male/Female switcher: Upper Airway (Nasal Cavity, Pharynx, Larynx, Trachea, Bronchial Trees, Lungs), Full GI (Esophagus, Stomach, Liver, Gallbladder, Bile/Pancreatic Ducts, Duodenum, Jejunum/Ileum, Cecum, Colon/Rectum, Pancreas, Spleen), Endocrine (Thyroid, Parathyroids, Adrenals, Thymus, Harderian/Lacrimal/Salivary Glands), Urinary (58 individual Left/Right Kidney tubules + Ureters, Bladder, Urethra) & Male + Female Reproductive Systems!",
     "subjects": [
       "Adult Mouse",
       "Visceral & Reproductive 3D Atlas",
@@ -414,7 +414,10 @@
       "file": "surfaces/digimouse_07_left_kidney.stl",
       "filename": "digimouse_07_left_kidney.stl",
       "sizeBytes": 67484,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_8",
@@ -431,7 +434,10 @@
       "file": "surfaces/digimouse_08_right_kidney.stl",
       "filename": "digimouse_08_right_kidney.stl",
       "sizeBytes": 48084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_9",
@@ -482,7 +488,10 @@
       "file": "surfaces/digimouse_11_pancreas.stl",
       "filename": "digimouse_11_pancreas.stl",
       "sizeBytes": 27684,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Pancreas (Gastric, Splenic & Duodenal)",
+      "ossification": "Foregut buds",
+      "morphophenNote": "Diffuse organ (~1% of mouse body weight vs. 0.2% in humans); 1,000\u20132,500 islets with mantle-core beta-cell center."
     },
     {
       "id": "digi_12",
@@ -569,7 +578,10 @@
       "file": "surfaces/digi_kl_00_EMAPA27973_Bowmans_capsule_of_maturing_renal_corpuscle.stl",
       "filename": "digi_kl_00_EMAPA27973_Bowmans_capsule_of_maturing_renal_corpuscle.stl",
       "sizeBytes": 2984,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_0",
@@ -586,7 +598,10 @@
       "file": "surfaces/digi_kr_00_EMAPA27973_Bowmans_capsule_of_maturing_renal_corpuscle.stl",
       "filename": "digi_kr_00_EMAPA27973_Bowmans_capsule_of_maturing_renal_corpuscle.stl",
       "sizeBytes": 2984,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_1",
@@ -603,7 +618,10 @@
       "file": "surfaces/digi_kl_01_EMAPA27681_comma-shaped_body.stl",
       "filename": "digi_kl_01_EMAPA27681_comma-shaped_body.stl",
       "sizeBytes": 3334,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_1",
@@ -620,7 +638,10 @@
       "file": "surfaces/digi_kr_01_EMAPA27681_comma-shaped_body.stl",
       "filename": "digi_kr_01_EMAPA27681_comma-shaped_body.stl",
       "sizeBytes": 3334,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_2",
@@ -637,7 +658,10 @@
       "file": "surfaces/digi_kl_02_EMAPA28011_renal_connecting_tubule.stl",
       "filename": "digi_kl_02_EMAPA28011_renal_connecting_tubule.stl",
       "sizeBytes": 2484,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_2",
@@ -654,7 +678,10 @@
       "file": "surfaces/digi_kr_02_EMAPA28011_renal_connecting_tubule.stl",
       "filename": "digi_kr_02_EMAPA28011_renal_connecting_tubule.stl",
       "sizeBytes": 2484,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_3",
@@ -671,7 +698,10 @@
       "file": "surfaces/digi_kl_03_EMAPA28393_distal_convoluted_tubule.stl",
       "filename": "digi_kl_03_EMAPA28393_distal_convoluted_tubule.stl",
       "sizeBytes": 54884,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_3",
@@ -688,7 +718,10 @@
       "file": "surfaces/digi_kr_03_EMAPA28393_distal_convoluted_tubule.stl",
       "filename": "digi_kr_03_EMAPA28393_distal_convoluted_tubule.stl",
       "sizeBytes": 54884,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_4",
@@ -705,7 +738,10 @@
       "file": "surfaces/digi_kl_04_EMAPA28130_cortical_collecting_duct.stl",
       "filename": "digi_kl_04_EMAPA28130_cortical_collecting_duct.stl",
       "sizeBytes": 7534,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_4",
@@ -722,7 +758,10 @@
       "file": "surfaces/digi_kr_04_EMAPA28130_cortical_collecting_duct.stl",
       "filename": "digi_kr_04_EMAPA28130_cortical_collecting_duct.stl",
       "sizeBytes": 7534,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_5",
@@ -739,7 +778,10 @@
       "file": "surfaces/digi_kl_05_EMAPA27605_ureteric_tip.stl",
       "filename": "digi_kl_05_EMAPA27605_ureteric_tip.stl",
       "sizeBytes": 8234,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_5",
@@ -756,7 +798,10 @@
       "file": "surfaces/digi_kr_05_EMAPA27605_ureteric_tip.stl",
       "filename": "digi_kr_05_EMAPA27605_ureteric_tip.stl",
       "sizeBytes": 8234,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_6",
@@ -773,7 +818,10 @@
       "file": "surfaces/digi_kl_06_EMAPA31045_ureteric_tree_terminal_branch_excluding_tip_itself.stl",
       "filename": "digi_kl_06_EMAPA31045_ureteric_tree_terminal_branch_excluding_tip_itself.stl",
       "sizeBytes": 5984,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_6",
@@ -790,7 +838,10 @@
       "file": "surfaces/digi_kr_06_EMAPA31045_ureteric_tree_terminal_branch_excluding_tip_itself.stl",
       "filename": "digi_kr_06_EMAPA31045_ureteric_tree_terminal_branch_excluding_tip_itself.stl",
       "sizeBytes": 5984,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_7",
@@ -807,7 +858,10 @@
       "file": "surfaces/digi_kl_07_EMAPA27949_maturing_glomerular_tuft.stl",
       "filename": "digi_kl_07_EMAPA27949_maturing_glomerular_tuft.stl",
       "sizeBytes": 3534,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_7",
@@ -824,7 +878,10 @@
       "file": "surfaces/digi_kr_07_EMAPA27949_maturing_glomerular_tuft.stl",
       "filename": "digi_kr_07_EMAPA27949_maturing_glomerular_tuft.stl",
       "sizeBytes": 3534,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_8",
@@ -841,7 +898,10 @@
       "file": "surfaces/digi_kl_08_EMAPA31281_anlage_of_loop_of_Henle_of_cortical_renal_tubule.stl",
       "filename": "digi_kl_08_EMAPA31281_anlage_of_loop_of_Henle_of_cortical_renal_tubule.stl",
       "sizeBytes": 2534,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_8",
@@ -858,7 +918,10 @@
       "file": "surfaces/digi_kr_08_EMAPA31281_anlage_of_loop_of_Henle_of_cortical_renal_tubule.stl",
       "filename": "digi_kr_08_EMAPA31281_anlage_of_loop_of_Henle_of_cortical_renal_tubule.stl",
       "sizeBytes": 2534,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_9",
@@ -875,7 +938,10 @@
       "file": "surfaces/digi_kl_09_EMAPA28399_macula_densa.stl",
       "filename": "digi_kl_09_EMAPA28399_macula_densa.stl",
       "sizeBytes": 2334,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_9",
@@ -892,7 +958,10 @@
       "file": "surfaces/digi_kr_09_EMAPA28399_macula_densa.stl",
       "filename": "digi_kr_09_EMAPA28399_macula_densa.stl",
       "sizeBytes": 2334,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_10",
@@ -909,7 +978,10 @@
       "file": "surfaces/digi_kl_10_EMAPA28284_early_proximal_tubule.stl",
       "filename": "digi_kl_10_EMAPA28284_early_proximal_tubule.stl",
       "sizeBytes": 2334,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_10",
@@ -926,7 +998,10 @@
       "file": "surfaces/digi_kr_10_EMAPA28284_early_proximal_tubule.stl",
       "filename": "digi_kr_10_EMAPA28284_early_proximal_tubule.stl",
       "sizeBytes": 2334,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_11",
@@ -943,7 +1018,10 @@
       "file": "surfaces/digi_kl_11_EMAPA28328_thin_ascending_limb_of_outer_medulla.stl",
       "filename": "digi_kl_11_EMAPA28328_thin_ascending_limb_of_outer_medulla.stl",
       "sizeBytes": 89084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_11",
@@ -960,7 +1038,10 @@
       "file": "surfaces/digi_kr_11_EMAPA28328_thin_ascending_limb_of_outer_medulla.stl",
       "filename": "digi_kr_11_EMAPA28328_thin_ascending_limb_of_outer_medulla.stl",
       "sizeBytes": 89084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_12",
@@ -977,7 +1058,10 @@
       "file": "surfaces/digi_kl_12_EMAPA28355_thin_descending_limb_of_inner_medulla.stl",
       "filename": "digi_kl_12_EMAPA28355_thin_descending_limb_of_inner_medulla.stl",
       "sizeBytes": 41134,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_12",
@@ -994,7 +1078,10 @@
       "file": "surfaces/digi_kr_12_EMAPA28355_thin_descending_limb_of_inner_medulla.stl",
       "filename": "digi_kr_12_EMAPA28355_thin_descending_limb_of_inner_medulla.stl",
       "sizeBytes": 41134,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_13",
@@ -1011,7 +1098,10 @@
       "file": "surfaces/digi_kl_13_EMAPA28358_bend_of_loop_of_Henle_inner_medullary_portion.stl",
       "filename": "digi_kl_13_EMAPA28358_bend_of_loop_of_Henle_inner_medullary_portion.stl",
       "sizeBytes": 136784,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_13",
@@ -1028,7 +1118,10 @@
       "file": "surfaces/digi_kr_13_EMAPA28358_bend_of_loop_of_Henle_inner_medullary_portion.stl",
       "filename": "digi_kr_13_EMAPA28358_bend_of_loop_of_Henle_inner_medullary_portion.stl",
       "sizeBytes": 136784,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_14",
@@ -1045,7 +1138,10 @@
       "file": "surfaces/digi_kl_14_EMAPA28361_thin_ascending_limb_of_inner_medulla.stl",
       "filename": "digi_kl_14_EMAPA28361_thin_ascending_limb_of_inner_medulla.stl",
       "sizeBytes": 24534,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_14",
@@ -1062,7 +1158,10 @@
       "file": "surfaces/digi_kr_14_EMAPA28361_thin_ascending_limb_of_inner_medulla.stl",
       "filename": "digi_kr_14_EMAPA28361_thin_ascending_limb_of_inner_medulla.stl",
       "sizeBytes": 24534,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_15",
@@ -1079,7 +1178,10 @@
       "file": "surfaces/digi_kl_15_EMAPA28281_renal_proximal_tubule.stl",
       "filename": "digi_kl_15_EMAPA28281_renal_proximal_tubule.stl",
       "sizeBytes": 86034,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_15",
@@ -1096,7 +1198,10 @@
       "file": "surfaces/digi_kr_15_EMAPA28281_renal_proximal_tubule.stl",
       "filename": "digi_kr_15_EMAPA28281_renal_proximal_tubule.stl",
       "sizeBytes": 86034,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_16",
@@ -1113,7 +1218,10 @@
       "file": "surfaces/digi_kl_16_EMAPA28278_extraglomerular_mesangium.stl",
       "filename": "digi_kl_16_EMAPA28278_extraglomerular_mesangium.stl",
       "sizeBytes": 80484,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_16",
@@ -1130,7 +1238,10 @@
       "file": "surfaces/digi_kr_16_EMAPA28278_extraglomerular_mesangium.stl",
       "filename": "digi_kr_16_EMAPA28278_extraglomerular_mesangium.stl",
       "sizeBytes": 80484,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_17",
@@ -1147,7 +1258,10 @@
       "file": "surfaces/digi_kl_17_EMAPA28239_glomerular_tuft.stl",
       "filename": "digi_kl_17_EMAPA28239_glomerular_tuft.stl",
       "sizeBytes": 211034,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_17",
@@ -1164,7 +1278,10 @@
       "file": "surfaces/digi_kr_17_EMAPA28239_glomerular_tuft.stl",
       "filename": "digi_kr_17_EMAPA28239_glomerular_tuft.stl",
       "sizeBytes": 211034,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_18",
@@ -1181,7 +1298,10 @@
       "file": "surfaces/digi_kl_18_EMAPA28257_Bowmans_capsule_of_mature_renal_corpuscle.stl",
       "filename": "digi_kl_18_EMAPA28257_Bowmans_capsule_of_mature_renal_corpuscle.stl",
       "sizeBytes": 125934,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_18",
@@ -1198,7 +1318,10 @@
       "file": "surfaces/digi_kr_18_EMAPA28257_Bowmans_capsule_of_mature_renal_corpuscle.stl",
       "filename": "digi_kr_18_EMAPA28257_Bowmans_capsule_of_mature_renal_corpuscle.stl",
       "sizeBytes": 125934,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_19",
@@ -1215,7 +1338,10 @@
       "file": "surfaces/digi_kl_19_EMAPA18676_kidney_calyx.stl",
       "filename": "digi_kl_19_EMAPA18676_kidney_calyx.stl",
       "sizeBytes": 67184,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_19",
@@ -1232,7 +1358,10 @@
       "file": "surfaces/digi_kr_19_EMAPA18676_kidney_calyx.stl",
       "filename": "digi_kr_19_EMAPA18676_kidney_calyx.stl",
       "sizeBytes": 67184,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_20",
@@ -1249,7 +1378,10 @@
       "file": "surfaces/digi_kl_20_EMAPA27621_cap_mesenchyme.stl",
       "filename": "digi_kl_20_EMAPA27621_cap_mesenchyme.stl",
       "sizeBytes": 22034,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_20",
@@ -1266,7 +1398,10 @@
       "file": "surfaces/digi_kr_20_EMAPA27621_cap_mesenchyme.stl",
       "filename": "digi_kr_20_EMAPA27621_cap_mesenchyme.stl",
       "sizeBytes": 22034,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_21",
@@ -1283,7 +1418,10 @@
       "file": "surfaces/digi_kl_21_EMAPA27979_parietal_epithelium_of_maturing_renal_corpuscle.stl",
       "filename": "digi_kl_21_EMAPA27979_parietal_epithelium_of_maturing_renal_corpuscle.stl",
       "sizeBytes": 176584,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_21",
@@ -1300,7 +1438,10 @@
       "file": "surfaces/digi_kr_21_EMAPA27979_parietal_epithelium_of_maturing_renal_corpuscle.stl",
       "filename": "digi_kr_21_EMAPA27979_parietal_epithelium_of_maturing_renal_corpuscle.stl",
       "sizeBytes": 176584,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_22",
@@ -1317,7 +1458,10 @@
       "file": "surfaces/digi_kl_22_EMAPA27780_presumptive_endothelium_of_capillary_loop_renal_corpuscle.stl",
       "filename": "digi_kl_22_EMAPA27780_presumptive_endothelium_of_capillary_loop_renal_corpuscle.stl",
       "sizeBytes": 55034,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_22",
@@ -1334,7 +1478,10 @@
       "file": "surfaces/digi_kr_22_EMAPA27780_presumptive_endothelium_of_capillary_loop_renal_corpuscle.stl",
       "filename": "digi_kr_22_EMAPA27780_presumptive_endothelium_of_capillary_loop_renal_corpuscle.stl",
       "sizeBytes": 55034,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_23",
@@ -1351,7 +1498,10 @@
       "file": "surfaces/digi_kl_23_EMAPA27760_distal_segment_of_s-shaped_body.stl",
       "filename": "digi_kl_23_EMAPA27760_distal_segment_of_s-shaped_body.stl",
       "sizeBytes": 125734,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_23",
@@ -1368,7 +1518,10 @@
       "file": "surfaces/digi_kr_23_EMAPA27760_distal_segment_of_s-shaped_body.stl",
       "filename": "digi_kr_23_EMAPA27760_distal_segment_of_s-shaped_body.stl",
       "sizeBytes": 125734,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_24",
@@ -1385,7 +1538,10 @@
       "file": "surfaces/digi_kl_24_EMAPA27762_medial_segment_of_s-shaped_body.stl",
       "filename": "digi_kl_24_EMAPA27762_medial_segment_of_s-shaped_body.stl",
       "sizeBytes": 110784,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_24",
@@ -1402,7 +1558,10 @@
       "file": "surfaces/digi_kr_24_EMAPA27762_medial_segment_of_s-shaped_body.stl",
       "filename": "digi_kr_24_EMAPA27762_medial_segment_of_s-shaped_body.stl",
       "sizeBytes": 110784,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_25",
@@ -1419,7 +1578,10 @@
       "file": "surfaces/digi_kl_25_EMAPA27764_proximal_segment_of_s-shaped_body.stl",
       "filename": "digi_kl_25_EMAPA27764_proximal_segment_of_s-shaped_body.stl",
       "sizeBytes": 196484,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_25",
@@ -1436,7 +1598,10 @@
       "file": "surfaces/digi_kr_25_EMAPA27764_proximal_segment_of_s-shaped_body.stl",
       "filename": "digi_kr_25_EMAPA27764_proximal_segment_of_s-shaped_body.stl",
       "sizeBytes": 196484,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_26",
@@ -1453,7 +1618,10 @@
       "file": "surfaces/digi_kl_26_EMAPA27756_s-shaped_body.stl",
       "filename": "digi_kl_26_EMAPA27756_s-shaped_body.stl",
       "sizeBytes": 4234,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_26",
@@ -1470,7 +1638,10 @@
       "file": "surfaces/digi_kr_26_EMAPA27756_s-shaped_body.stl",
       "filename": "digi_kr_26_EMAPA27756_s-shaped_body.stl",
       "sizeBytes": 4234,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_27",
@@ -1487,7 +1658,10 @@
       "file": "surfaces/digi_kl_27_EMAPA17950_ureter.stl",
       "filename": "digi_kl_27_EMAPA17950_ureter.stl",
       "sizeBytes": 10834,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_27",
@@ -1504,7 +1678,10 @@
       "file": "surfaces/digi_kr_27_EMAPA17950_ureter.stl",
       "filename": "digi_kr_27_EMAPA17950_ureter.stl",
       "sizeBytes": 10834,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_28",
@@ -1521,7 +1698,10 @@
       "file": "surfaces/digi_kl_28_EMAPA35970_metanephros_visceral_epithelium.stl",
       "filename": "digi_kl_28_EMAPA35970_metanephros_visceral_epithelium.stl",
       "sizeBytes": 182684,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_28",
@@ -1538,7 +1718,10 @@
       "file": "surfaces/digi_kr_28_EMAPA35970_metanephros_visceral_epithelium.stl",
       "filename": "digi_kr_28_EMAPA35970_metanephros_visceral_epithelium.stl",
       "sizeBytes": 182684,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_trachea",
@@ -1742,7 +1925,10 @@
       "file": "surfaces/digi_adrenal_l.stl",
       "filename": "digi_adrenal_l.stl",
       "sizeBytes": 19884,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Glandula adrenalis",
+      "ossification": "Mesoderm + Neural crest",
+      "morphophenNote": "25% larger in female mice; mouse cortex contains transient X-zone (degenerates at puberty in males / first pregnancy in females)."
     },
     {
       "id": "digi_adrenal_r",
@@ -1759,7 +1945,10 @@
       "file": "surfaces/digi_adrenal_r.stl",
       "filename": "digi_adrenal_r.stl",
       "sizeBytes": 19884,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Glandula adrenalis",
+      "ossification": "Mesoderm + Neural crest",
+      "morphophenNote": "25% larger in female mice; mouse cortex contains transient X-zone (degenerates at puberty in males / first pregnancy in females)."
     },
     {
       "id": "digi_ureter_l",
@@ -2198,23 +2387,6 @@
       "defaultHidden": true
     },
     {
-      "id": "digi_larynx",
-      "index": 739,
-      "emapaId": "EMAPA:16765",
-      "name": "Larynx (Voice Box)",
-      "color": [
-        34,
-        211,
-        238
-      ],
-      "hex": "#22d3ee",
-      "category": "visceral",
-      "file": "surfaces/digi_larynx.stl",
-      "filename": "digi_larynx.stl",
-      "sizeBytes": 19884,
-      "isOuterShell": false
-    },
-    {
       "id": "digi_brtree_l",
       "index": 740,
       "emapaId": "EMAPA:16774",
@@ -2246,23 +2418,6 @@
       "file": "surfaces/digi_brtree_r.stl",
       "filename": "digi_brtree_r.stl",
       "sizeBytes": 48084,
-      "isOuterShell": false
-    },
-    {
-      "id": "digi_parathyroid",
-      "index": 746,
-      "emapaId": "EMAPA:17174",
-      "name": "Parathyroid Glands (4 Glandules)",
-      "color": [
-        253,
-        224,
-        71
-      ],
-      "hex": "#fde047",
-      "category": "visceral",
-      "file": "surfaces/digi_parathyroid.stl",
-      "filename": "digi_parathyroid.stl",
-      "sizeBytes": 79284,
       "isOuterShell": false
     },
     {
@@ -2314,7 +2469,10 @@
       "file": "surfaces/digi_harderian_l.stl",
       "filename": "digi_harderian_l.stl",
       "sizeBytes": 51684,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Glandula harderiana",
+      "ossification": "Orbital gland",
+      "morphophenNote": "Horseshoe-shaped retro-orbital gland producing porphyrin-rich lipids (absent in Sirt1-/- mutants; absent in humans)."
     },
     {
       "id": "digi_harderian_r",
@@ -2331,7 +2489,10 @@
       "file": "surfaces/digi_harderian_r.stl",
       "filename": "digi_harderian_r.stl",
       "sizeBytes": 51684,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Glandula harderiana",
+      "ossification": "Orbital gland",
+      "morphophenNote": "Horseshoe-shaped retro-orbital gland producing porphyrin-rich lipids (absent in Sirt1-/- mutants; absent in humans)."
     },
     {
       "id": "digi_lacrimal_intra_l",
@@ -2467,7 +2628,10 @@
       "file": "surfaces/digi_maxillary_sinus_l.stl",
       "filename": "digi_maxillary_sinus_l.stl",
       "sizeBytes": 19884,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Maxilla",
+      "ossification": "E15",
+      "morphophenNote": "Forms infraorbital canal, zygomatic root, maxillary sinus, hard palate & upper molar alveoli (M1\u2013M3)."
     },
     {
       "id": "digi_maxillary_sinus_r",
@@ -2484,7 +2648,10 @@
       "file": "surfaces/digi_maxillary_sinus_r.stl",
       "filename": "digi_maxillary_sinus_r.stl",
       "sizeBytes": 19884,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Maxilla",
+      "ossification": "E15",
+      "morphophenNote": "Forms infraorbital canal, zygomatic root, maxillary sinus, hard palate & upper molar alveoli (M1\u2013M3)."
     },
     {
       "id": "digi_nasolacrimal_duct_l",
@@ -2586,7 +2753,10 @@
       "file": "surfaces/digi_gl_mandibular_l.stl",
       "filename": "digi_gl_mandibular_l.stl",
       "sizeBytes": 19884,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Glandula mandibularis",
+      "ossification": "Sexually dimorphic",
+      "morphophenNote": "Largest mouse salivary gland; 200\u2013250% larger in adult males due to testosterone-dependent granular convoluted ducts."
     },
     {
       "id": "digi_gl_mandibular_r",
@@ -2603,7 +2773,10 @@
       "file": "surfaces/digi_gl_mandibular_r.stl",
       "filename": "digi_gl_mandibular_r.stl",
       "sizeBytes": 19884,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Glandula mandibularis",
+      "ossification": "Sexually dimorphic",
+      "morphophenNote": "Largest mouse salivary gland; 200\u2013250% larger in adult males due to testosterone-dependent granular convoluted ducts."
     },
     {
       "id": "digi_gl_sublingual_l",
@@ -2672,9 +2845,334 @@
       "filename": "digi_gl_parotid_r.stl",
       "sizeBytes": 19884,
       "isOuterShell": false
+    },
+    {
+      "id": "digi_lar_epiglottis",
+      "index": 889,
+      "emapaId": "EMAPA:16765",
+      "name": "Larynx: Epiglottic Cartilage (Epiglottis)",
+      "color": [
+        103,
+        232,
+        249
+      ],
+      "hex": "#67e8f9",
+      "category": "visceral",
+      "file": "surfaces/digi_lar_epiglottis.stl",
+      "filename": "digi_lar_epiglottis.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_lar_thyroid",
+      "index": 890,
+      "emapaId": "EMAPA:16765",
+      "name": "Larynx: Thyroid Cartilage",
+      "color": [
+        34,
+        211,
+        238
+      ],
+      "hex": "#22d3ee",
+      "category": "visceral",
+      "file": "surfaces/digi_lar_thyroid.stl",
+      "filename": "digi_lar_thyroid.stl",
+      "sizeBytes": 10584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_lar_cricoid",
+      "index": 891,
+      "emapaId": "EMAPA:16765",
+      "name": "Larynx: Cricoid Cartilage (Signet Ring)",
+      "color": [
+        6,
+        182,
+        212
+      ],
+      "hex": "#06b6d4",
+      "category": "visceral",
+      "file": "surfaces/digi_lar_cricoid.stl",
+      "filename": "digi_lar_cricoid.stl",
+      "sizeBytes": 11284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_lar_arytenoids",
+      "index": 892,
+      "emapaId": "EMAPA:16765",
+      "name": "Larynx: Arytenoid Cartilages & Vocal Folds (Glottis)",
+      "color": [
+        165,
+        243,
+        252
+      ],
+      "hex": "#a5f3fc",
+      "category": "visceral",
+      "file": "surfaces/digi_lar_arytenoids.stl",
+      "filename": "digi_lar_arytenoids.stl",
+      "sizeBytes": 39684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_parathyroid",
+      "index": 893,
+      "emapaId": "EMAPA:17174",
+      "name": "Parathyroid Glands (2 Mouse Glandules \u2014 1 per Thyroid Lobe)",
+      "color": [
+        253,
+        224,
+        71
+      ],
+      "hex": "#fde047",
+      "category": "visceral",
+      "file": "surfaces/digi_parathyroid.stl",
+      "filename": "digi_parathyroid.stl",
+      "sizeBytes": 39684,
+      "isOuterShell": false,
+      "latinName": "Glandulae parathyroideae (2)",
+      "ossification": "3rd pharyngeal pouch",
+      "morphophenNote": "Mouse-specific: mice possess ONLY 2 parathyroid glands (1 per thyroid lobe), whereas humans have 4."
+    },
+    {
+      "id": "digi_soft_palate",
+      "index": 894,
+      "emapaId": "EMAPA:18719",
+      "name": "Soft Palate (Musculus Palatinus)",
+      "color": [
+        253,
+        164,
+        175
+      ],
+      "hex": "#fda4af",
+      "category": "visceral",
+      "file": "surfaces/digi_soft_palate.stl",
+      "filename": "digi_soft_palate.stl",
+      "sizeBytes": 8284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ear_eustachian_l",
+      "index": 895,
+      "emapaId": "EMAPA:16614",
+      "name": "Left Middle Ear: Auditory (Eustachian / Pharyngotympanic) Tube",
+      "color": [
+        103,
+        232,
+        249
+      ],
+      "hex": "#67e8f9",
+      "category": "visceral",
+      "file": "surfaces/digi_ear_eustachian_l.stl",
+      "filename": "digi_ear_eustachian_l.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ear_eustachian_r",
+      "index": 896,
+      "emapaId": "EMAPA:16614",
+      "name": "Right Middle Ear: Auditory (Eustachian / Pharyngotympanic) Tube",
+      "color": [
+        103,
+        232,
+        249
+      ],
+      "hex": "#67e8f9",
+      "category": "visceral",
+      "file": "surfaces/digi_ear_eustachian_r.stl",
+      "filename": "digi_ear_eustachian_r.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_gl_zymbal_l",
+      "index": 901,
+      "emapaId": "EMAPA:19188",
+      "name": "Left Zymbal's Gland (Auditory Sebaceous Gland)",
+      "color": [
+        253,
+        230,
+        138
+      ],
+      "hex": "#fde68a",
+      "category": "visceral",
+      "file": "surfaces/digi_gl_zymbal_l.stl",
+      "filename": "digi_gl_zymbal_l.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false,
+      "latinName": "Glandula auditiva (Zymbal's gland)",
+      "ossification": "Rodent-specific",
+      "morphophenNote": "Specialized auditory sebaceous gland at the base of the external ear canal in mice & rats."
+    },
+    {
+      "id": "digi_gl_zymbal_r",
+      "index": 902,
+      "emapaId": "EMAPA:19188",
+      "name": "Right Zymbal's Gland (Auditory Sebaceous Gland)",
+      "color": [
+        253,
+        230,
+        138
+      ],
+      "hex": "#fde68a",
+      "category": "visceral",
+      "file": "surfaces/digi_gl_zymbal_r.stl",
+      "filename": "digi_gl_zymbal_r.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false,
+      "latinName": "Glandula auditiva (Zymbal's gland)",
+      "ossification": "Rodent-specific",
+      "morphophenNote": "Specialized auditory sebaceous gland at the base of the external ear canal in mice & rats."
+    },
+    {
+      "id": "digi_rep_coag_l",
+      "index": 936,
+      "emapaId": "EMAPA:17415",
+      "name": "Left Coagulating Gland / Anterior Prostate (Male)",
+      "color": [
+        232,
+        121,
+        249
+      ],
+      "hex": "#e879f9",
+      "category": "visceral",
+      "file": "surfaces/digi_rep_coag_l.stl",
+      "filename": "digi_rep_coag_l.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false,
+      "sex": "male"
+    },
+    {
+      "id": "digi_rep_coag_r",
+      "index": 937,
+      "emapaId": "EMAPA:17415",
+      "name": "Right Coagulating Gland / Anterior Prostate (Male)",
+      "color": [
+        232,
+        121,
+        249
+      ],
+      "hex": "#e879f9",
+      "category": "visceral",
+      "file": "surfaces/digi_rep_coag_r.stl",
+      "filename": "digi_rep_coag_r.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false,
+      "sex": "male"
+    },
+    {
+      "id": "digi_rep_ampull_l",
+      "index": 938,
+      "emapaId": "EMAPA:17417",
+      "name": "Left Ampullary Gland (Male)",
+      "color": [
+        240,
+        171,
+        252
+      ],
+      "hex": "#f0abfc",
+      "category": "visceral",
+      "file": "surfaces/digi_rep_ampull_l.stl",
+      "filename": "digi_rep_ampull_l.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false,
+      "sex": "male"
+    },
+    {
+      "id": "digi_rep_ampull_r",
+      "index": 939,
+      "emapaId": "EMAPA:17417",
+      "name": "Right Ampullary Gland (Male)",
+      "color": [
+        240,
+        171,
+        252
+      ],
+      "hex": "#f0abfc",
+      "category": "visceral",
+      "file": "surfaces/digi_rep_ampull_r.stl",
+      "filename": "digi_rep_ampull_r.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false,
+      "sex": "male"
+    },
+    {
+      "id": "digi_rep_preputial_l",
+      "index": 940,
+      "emapaId": "EMAPA:17419",
+      "name": "Left Preputial Pheromone Gland (Male)",
+      "color": [
+        251,
+        207,
+        232
+      ],
+      "hex": "#fbcfe8",
+      "category": "visceral",
+      "file": "surfaces/digi_rep_preputial_l.stl",
+      "filename": "digi_rep_preputial_l.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false,
+      "sex": "male"
+    },
+    {
+      "id": "digi_rep_preputial_r",
+      "index": 941,
+      "emapaId": "EMAPA:17419",
+      "name": "Right Preputial Pheromone Gland (Male)",
+      "color": [
+        251,
+        207,
+        232
+      ],
+      "hex": "#fbcfe8",
+      "category": "visceral",
+      "file": "surfaces/digi_rep_preputial_r.stl",
+      "filename": "digi_rep_preputial_r.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false,
+      "sex": "male"
+    },
+    {
+      "id": "digi_rep_clitoral_l",
+      "index": 943,
+      "emapaId": "EMAPA:17420",
+      "name": "Left Clitoral Pheromone Gland (Female)",
+      "color": [
+        251,
+        207,
+        232
+      ],
+      "hex": "#fbcfe8",
+      "category": "visceral",
+      "file": "surfaces/digi_rep_clitoral_l.stl",
+      "filename": "digi_rep_clitoral_l.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false,
+      "sex": "female",
+      "defaultHidden": true
+    },
+    {
+      "id": "digi_rep_clitoral_r",
+      "index": 944,
+      "emapaId": "EMAPA:17420",
+      "name": "Right Clitoral Pheromone Gland (Female)",
+      "color": [
+        251,
+        207,
+        232
+      ],
+      "hex": "#fbcfe8",
+      "category": "visceral",
+      "file": "surfaces/digi_rep_clitoral_r.stl",
+      "filename": "digi_rep_clitoral_r.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false,
+      "sex": "female",
+      "defaultHidden": true
     }
   ],
-  "meshCount": 136,
+  "meshCount": 152,
   "niftiSourceUuid": "00000000-0000-4000-8000-000000000001",
   "nifti": {
     "reference": {
@@ -2700,7 +3198,7 @@
     }
   ],
   "texts": {
-    "modelInfo": "Full Adult Mouse Visceral & Reproductive 3D Atlas (136 smooth 3D parts)\n\n- Respiratory: Nasal Cavity, Pharynx, Larynx, Trachea, Bronchi, Intrapulmonary Trees & Lungs\n- Digestive & Endocrine: Esophagus, Stomach, Liver, Gallbladder, Bile Ducts, Small & Large Intestine, Pancreas, Thyroid, Parathyroids, Adrenals\n- Urinary: Left & Right Kidneys (58 individual microscopic nephron/tubule parts), Ureters, Bladder & Urethra\n- Male & Female Reproductive (1-click Sex Toggle): Testes, Epididymis, Vas Deferens, Seminal Vesicles, Prostate OR Ovaries, Oviducts, Bicornuate Uterus, Cervix & 5-Pair Mammary Glands",
+    "modelInfo": "Full Adult Mouse Visceral & Reproductive 3D Atlas (152 smooth 3D parts)\n\n- Respiratory: Nasal Cavity, Pharynx, Larynx, Trachea, Bronchi, Intrapulmonary Trees & Lungs\n- Digestive & Endocrine: Esophagus, Stomach, Liver, Gallbladder, Bile Ducts, Small & Large Intestine, Pancreas, Thyroid, Parathyroids, Adrenals\n- Urinary: Left & Right Kidneys (58 individual microscopic nephron/tubule parts), Ureters, Bladder & Urethra\n- Male & Female Reproductive (1-click Sex Toggle): Testes, Epididymis, Vas Deferens, Seminal Vesicles, Prostate OR Ovaries, Oviducts, Bicornuate Uterus, Cervix & 5-Pair Mammary Glands",
     "citation": "USC Digimouse Whole-Body CT Atlas; Allen Institute Adult Mouse Brain CCFv3 (P56); Edinburgh eMouseAtlas (CC BY 4.0); Van den Broeck et al. (2006) Mouse Lymph Nodes; Anatomical subdivisions & 35 Cranial/Mandibular CT Landmarks modeled after EU MORPHOPHEN (Prof. J. Ruberte & Dr. M. Navarro, UAB) and Kraiger / Spassov et al. (2017) J. Anat. 231:736-748.",
     "readme": "Standalone focused 3D system atlas inside the translucent Standing Adult Mouse outline.",
     "url": "https://neuroimage.usc.edu/neuro/Digimouse"

@@ -1,6 +1,6 @@
 {
   "uuid": "00000000-0000-4000-8000-000000000003",
-  "loadedAt": "2026-12-14T08:36:28Z",
+  "loadedAt": "2026-12-14T09:10:57Z",
   "displayRotation": [
     -1.57079632679,
     0.0,
@@ -22,7 +22,7 @@
     "doi": "",
     "datashareUrl": "https://neuroimage.usc.edu/neuro/Digimouse",
     "citation": "USC Digimouse Whole-Body CT Atlas; Allen Institute Adult Mouse Brain CCFv3 (P56); Edinburgh eMouseAtlas (CC BY 4.0); Van den Broeck et al. (2006) Mouse Lymph Nodes; Anatomical subdivisions & 35 Cranial/Mandibular CT Landmarks modeled after EU MORPHOPHEN (Prof. J. Ruberte & Dr. M. Navarro, UAB) and Kraiger / Spassov et al. (2017) J. Anat. 231:736-748.",
-    "abstract": "Dedicated Adult Mouse Nervous System Atlas (100 smooth structures): ALL 25 Allen CCFv3 Adult Brain regions, Pineal & Pituitary, Spinal Cord, ALL 12/12 Cranial Nerves (CN I\u2013XII), Eyes, Inner Ears, Vomeronasal Organ, DRG Chains, Sympathetic Trunks, Celiac Plexus, Phrenic, Intercostal, Brachial & Lumbosacral Plexuses, Limb & Tail Nerves.",
+    "abstract": "Dedicated Adult Mouse Nervous System Atlas (111 smooth structures): ALL 25 Allen CCFv3 Adult Brain regions, Pineal & Pituitary, Spinal Cord, ALL 12/12 Cranial Nerves (CN I\u2013XII), Eyes, Inner Ears, Vomeronasal Organ, DRG Chains, Sympathetic Trunks, Celiac Plexus, Phrenic, Intercostal, Brachial & Lumbosacral Plexuses, Limb & Tail Nerves.",
     "subjects": [
       "Adult Mouse",
       "Full Nervous System 3D Atlas",
@@ -1145,7 +1145,10 @@
       "file": "surfaces/digi_cn8_l.stl",
       "filename": "digi_cn8_l.stl",
       "sizeBytes": 12084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Cochlea & Ductus cochlearis",
+      "ossification": "E16\u2013E18",
+      "morphophenNote": "Mouse cochlea has 2 full spiral turns (vs. 2.5 in humans), tuned to ultrasonic frequencies."
     },
     {
       "id": "digi_cn8_r",
@@ -1162,7 +1165,10 @@
       "file": "surfaces/digi_cn8_r.stl",
       "filename": "digi_cn8_r.stl",
       "sizeBytes": 12084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Cochlea & Ductus cochlearis",
+      "ossification": "E16\u2013E18",
+      "morphophenNote": "Mouse cochlea has 2 full spiral turns (vs. 2.5 in humans), tuned to ultrasonic frequencies."
     },
     {
       "id": "digi_cn9_l",
@@ -1706,7 +1712,10 @@
       "file": "surfaces/digi_vno.stl",
       "filename": "digi_vno.stl",
       "sizeBytes": 12884,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Vomer & Cartilago vomeronasalis",
+      "ossification": "E15",
+      "morphophenNote": "Groove supporting cartilaginous nasal septum; vomeronasal cylinder ossifies in adult mice."
     },
     {
       "id": "digi_ear_cochlea_l",
@@ -1722,8 +1731,11 @@
       "category": "nervous",
       "file": "surfaces/digi_ear_cochlea_l.stl",
       "filename": "digi_ear_cochlea_l.stl",
-      "sizeBytes": 53684,
-      "isOuterShell": false
+      "sizeBytes": 47284,
+      "isOuterShell": false,
+      "latinName": "Cochlea & Ductus cochlearis",
+      "ossification": "E16\u2013E18",
+      "morphophenNote": "Mouse cochlea has 2 full spiral turns (vs. 2.5 in humans), tuned to ultrasonic frequencies."
     },
     {
       "id": "digi_ear_cochlea_r",
@@ -1739,8 +1751,11 @@
       "category": "nervous",
       "file": "surfaces/digi_ear_cochlea_r.stl",
       "filename": "digi_ear_cochlea_r.stl",
-      "sizeBytes": 53684,
-      "isOuterShell": false
+      "sizeBytes": 47284,
+      "isOuterShell": false,
+      "latinName": "Cochlea & Ductus cochlearis",
+      "ossification": "E16\u2013E18",
+      "morphophenNote": "Mouse cochlea has 2 full spiral turns (vs. 2.5 in humans), tuned to ultrasonic frequencies."
     },
     {
       "id": "digi_ear_vestibule_l",
@@ -1791,7 +1806,10 @@
       "file": "surfaces/digi_ear_semicircular_l.stl",
       "filename": "digi_ear_semicircular_l.stl",
       "sizeBytes": 38584,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Canales semicirculares ossei (ASC, PSC, LSC)",
+      "ossification": "E16\u2013E18",
+      "morphophenNote": "Three orthogonal balance canals (X/Y/Z axes) with ampullary crests; endolymph expands in Foxi1-/- mutants."
     },
     {
       "id": "digi_ear_semicircular_r",
@@ -1808,7 +1826,10 @@
       "file": "surfaces/digi_ear_semicircular_r.stl",
       "filename": "digi_ear_semicircular_r.stl",
       "sizeBytes": 38584,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Canales semicirculares ossei (ASC, PSC, LSC)",
+      "ossification": "E16\u2013E18",
+      "morphophenNote": "Three orthogonal balance canals (X/Y/Z axes) with ampullary crests; endolymph expands in Foxi1-/- mutants."
     },
     {
       "id": "digi_eye_sclera_l",
@@ -1859,7 +1880,10 @@
       "file": "surfaces/digi_eye_retina_l.stl",
       "filename": "digi_eye_retina_l.stl",
       "sizeBytes": 32084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Retina & Choroidea",
+      "ossification": "CNS optic cup derivative",
+      "morphophenNote": "Mouse retina is 95% rods (nocturnal); 9 OCT layers; persistent hyaloid vessels normal in ~15% of adult mice."
     },
     {
       "id": "digi_eye_retina_r",
@@ -1876,7 +1900,10 @@
       "file": "surfaces/digi_eye_retina_r.stl",
       "filename": "digi_eye_retina_r.stl",
       "sizeBytes": 32084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Retina & Choroidea",
+      "ossification": "CNS optic cup derivative",
+      "morphophenNote": "Mouse retina is 95% rods (nocturnal); 9 OCT layers; persistent hyaloid vessels normal in ~15% of adult mice."
     },
     {
       "id": "digi_eye_lens_l",
@@ -1893,7 +1920,10 @@
       "file": "surfaces/digi_eye_lens_l.stl",
       "filename": "digi_eye_lens_l.stl",
       "sizeBytes": 14484,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Lens crystallina",
+      "ossification": "Surface ectoderm",
+      "morphophenNote": "Large spherical rodent lens (~65% of globe volume) for high light-gathering power; virtually no ciliary accommodation."
     },
     {
       "id": "digi_eye_lens_r",
@@ -1910,7 +1940,10 @@
       "file": "surfaces/digi_eye_lens_r.stl",
       "filename": "digi_eye_lens_r.stl",
       "sizeBytes": 14484,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Lens crystallina",
+      "ossification": "Surface ectoderm",
+      "morphophenNote": "Large spherical rodent lens (~65% of globe volume) for high light-gathering power; virtually no ciliary accommodation."
     },
     {
       "id": "digi_eye_iris_l",
@@ -2030,9 +2063,205 @@
       "filename": "digi_brain_fornix.stl",
       "sizeBytes": 36084,
       "isOuterShell": false
+    },
+    {
+      "id": "digi_ear_tympanic_mem_l",
+      "index": 897,
+      "emapaId": "EMAPA:16615",
+      "name": "Left Middle Ear: Tympanic Membrane (Eardrum)",
+      "color": [
+        226,
+        232,
+        240
+      ],
+      "hex": "#e2e8f0",
+      "category": "nervous",
+      "file": "surfaces/digi_ear_tympanic_mem_l.stl",
+      "filename": "digi_ear_tympanic_mem_l.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ear_tympanic_mem_r",
+      "index": 898,
+      "emapaId": "EMAPA:16615",
+      "name": "Right Middle Ear: Tympanic Membrane (Eardrum)",
+      "color": [
+        226,
+        232,
+        240
+      ],
+      "hex": "#e2e8f0",
+      "category": "nervous",
+      "file": "surfaces/digi_ear_tympanic_mem_r.stl",
+      "filename": "digi_ear_tympanic_mem_r.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_eye_ciliary_l",
+      "index": 899,
+      "emapaId": "EMAPA:18594",
+      "name": "Left Eye: Ciliary Body (Aqueous Humor & Zonules)",
+      "color": [
+        234,
+        88,
+        12
+      ],
+      "hex": "#ea580c",
+      "category": "nervous",
+      "file": "surfaces/digi_eye_ciliary_l.stl",
+      "filename": "digi_eye_ciliary_l.stl",
+      "sizeBytes": 14484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_eye_ciliary_r",
+      "index": 900,
+      "emapaId": "EMAPA:18594",
+      "name": "Right Eye: Ciliary Body (Aqueous Humor & Zonules)",
+      "color": [
+        234,
+        88,
+        12
+      ],
+      "hex": "#ea580c",
+      "category": "nervous",
+      "file": "surfaces/digi_eye_ciliary_r.stl",
+      "filename": "digi_eye_ciliary_r.stl",
+      "sizeBytes": 14484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_carotid_body_l",
+      "index": 923,
+      "emapaId": "EMAPA:18703",
+      "name": "Left Carotid Body (O\u2082/CO\u2082 Chemoreceptor, CN IX)",
+      "color": [
+        250,
+        204,
+        21
+      ],
+      "hex": "#facc15",
+      "category": "nervous",
+      "file": "surfaces/digi_carotid_body_l.stl",
+      "filename": "digi_carotid_body_l.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false,
+      "latinName": "Glomus caroticum",
+      "ossification": "Neural crest",
+      "morphophenNote": "O2/CO2 chemoreceptor cluster at the carotid bifurcation innervated by glossopharyngeal nerve (CN IX)."
+    },
+    {
+      "id": "digi_carotid_body_r",
+      "index": 924,
+      "emapaId": "EMAPA:18703",
+      "name": "Right Carotid Body (O\u2082/CO\u2082 Chemoreceptor, CN IX)",
+      "color": [
+        250,
+        204,
+        21
+      ],
+      "hex": "#facc15",
+      "category": "nervous",
+      "file": "surfaces/digi_carotid_body_r.stl",
+      "filename": "digi_carotid_body_r.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false,
+      "latinName": "Glomus caroticum",
+      "ossification": "Neural crest",
+      "morphophenNote": "O2/CO2 chemoreceptor cluster at the carotid bifurcation innervated by glossopharyngeal nerve (CN IX)."
+    },
+    {
+      "id": "digi_n_saphenous_l",
+      "index": 927,
+      "emapaId": "EMAPA:18727",
+      "name": "Left Saphenous Nerve (Sensory Branch of Femoral Nerve)",
+      "color": [
+        253,
+        224,
+        71
+      ],
+      "hex": "#fde047",
+      "category": "nervous",
+      "file": "surfaces/digi_n_saphenous_l.stl",
+      "filename": "digi_n_saphenous_l.stl",
+      "sizeBytes": 10584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_n_saphenous_r",
+      "index": 928,
+      "emapaId": "EMAPA:18727",
+      "name": "Right Saphenous Nerve (Sensory Branch of Femoral Nerve)",
+      "color": [
+        253,
+        224,
+        71
+      ],
+      "hex": "#fde047",
+      "category": "nervous",
+      "file": "surfaces/digi_n_saphenous_r.stl",
+      "filename": "digi_n_saphenous_r.stl",
+      "sizeBytes": 10584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_n_brachial_branches_l",
+      "index": 929,
+      "emapaId": "EMAPA:18728",
+      "name": "Left Suprascapular, Axillary & Musculocutaneous Nerves",
+      "color": [
+        254,
+        240,
+        138
+      ],
+      "hex": "#fef08a",
+      "category": "nervous",
+      "file": "surfaces/digi_n_brachial_branches_l.stl",
+      "filename": "digi_n_brachial_branches_l.stl",
+      "sizeBytes": 16884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_n_brachial_branches_r",
+      "index": 930,
+      "emapaId": "EMAPA:18728",
+      "name": "Right Suprascapular, Axillary & Musculocutaneous Nerves",
+      "color": [
+        254,
+        240,
+        138
+      ],
+      "hex": "#fef08a",
+      "category": "nervous",
+      "file": "surfaces/digi_n_brachial_branches_r.stl",
+      "filename": "digi_n_brachial_branches_r.stl",
+      "sizeBytes": 16884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_conus_med",
+      "index": 931,
+      "emapaId": "EMAPA:18729",
+      "name": "Spinal Cord: Conus Medullaris (Ends at L5) & Filum Terminale",
+      "color": [
+        168,
+        85,
+        247
+      ],
+      "hex": "#a855f7",
+      "category": "nervous",
+      "file": "surfaces/digi_conus_med.stl",
+      "filename": "digi_conus_med.stl",
+      "sizeBytes": 13584,
+      "isOuterShell": false,
+      "latinName": "Conus medullaris & Filum terminale",
+      "ossification": "Neural tube",
+      "morphophenNote": "Mouse spinal cord ends at vertebral level L5 (vs. L1\u2013L2 in humans); filum terminale extends to S4/Cd1."
     }
   ],
-  "meshCount": 100,
+  "meshCount": 111,
   "niftiSourceUuid": "00000000-0000-4000-8000-000000000001",
   "nifti": {
     "reference": {
@@ -2058,7 +2287,7 @@
     }
   ],
   "texts": {
-    "modelInfo": "Full Mouse Nervous System 3D Atlas (100 smooth 3D parts)\n\n- CNS: Translucent Brain + ALL 25 Allen CCFv3 Adult Brain regions + Pineal & Pituitary + Spinal Cord + Cauda Equina\n- 12/12 Cranial Nerves: CN I (Olfactory), CN II (Optic + Chiasm), CN III (Oculomotor), CN IV (Trochlear), CN V (Trigeminal), CN VI (Abducens), CN VII (Facial), CN VIII (Vestibulocochlear), CN IX (Glossopharyngeal), CN X (Vagus), CN XI (Accessory), CN XII (Hypoglossal)\n- Autonomic & Peripheral: Sympathetic Trunks, DRGs, Celiac Plexus, Phrenic, Intercostal, Brachial/Lumbosacral Plexuses, Limb & Tail Nerves",
+    "modelInfo": "Full Mouse Nervous System 3D Atlas (111 smooth 3D parts)\n\n- CNS: Translucent Brain + ALL 25 Allen CCFv3 Adult Brain regions + Pineal & Pituitary + Spinal Cord + Cauda Equina\n- 12/12 Cranial Nerves: CN I (Olfactory), CN II (Optic + Chiasm), CN III (Oculomotor), CN IV (Trochlear), CN V (Trigeminal), CN VI (Abducens), CN VII (Facial), CN VIII (Vestibulocochlear), CN IX (Glossopharyngeal), CN X (Vagus), CN XI (Accessory), CN XII (Hypoglossal)\n- Autonomic & Peripheral: Sympathetic Trunks, DRGs, Celiac Plexus, Phrenic, Intercostal, Brachial/Lumbosacral Plexuses, Limb & Tail Nerves",
     "citation": "USC Digimouse Whole-Body CT Atlas; Allen Institute Adult Mouse Brain CCFv3 (P56); Edinburgh eMouseAtlas (CC BY 4.0); Van den Broeck et al. (2006) Mouse Lymph Nodes; Anatomical subdivisions & 35 Cranial/Mandibular CT Landmarks modeled after EU MORPHOPHEN (Prof. J. Ruberte & Dr. M. Navarro, UAB) and Kraiger / Spassov et al. (2017) J. Anat. 231:736-748.",
     "readme": "Standalone focused 3D system atlas inside the translucent Standing Adult Mouse outline.",
     "url": "https://neuroimage.usc.edu/neuro/Digimouse"

@@ -1,6 +1,6 @@
 {
   "uuid": "00000000-0000-4000-8000-000000000006",
-  "loadedAt": "2026-12-14T08:36:28Z",
+  "loadedAt": "2026-12-14T09:10:57Z",
   "displayRotation": [
     -1.57079632679,
     0.0,
@@ -22,7 +22,7 @@
     "doi": "",
     "datashareUrl": "https://neuroimage.usc.edu/neuro/Digimouse",
     "citation": "USC Digimouse Whole-Body CT Atlas; Allen Institute Adult Mouse Brain CCFv3 (P56); Edinburgh eMouseAtlas (CC BY 4.0); Van den Broeck et al. (2006) Mouse Lymph Nodes; Anatomical subdivisions & 35 Cranial/Mandibular CT Landmarks modeled after EU MORPHOPHEN (Prof. J. Ruberte & Dr. M. Navarro, UAB) and Kraiger / Spassov et al. (2017) J. Anat. 231:736-748.",
-    "abstract": "Dedicated Adult Mouse Musculoskeletal Atlas (375 smooth structures): Split Skull, Spine, Pelvis, 13 Rib Pairs, Sternum, Clavicles, Patellae, Rodent Incisors & Molars, Smooth Tail, Major Trunk Muscles (Pectoralis, Trapezius, Latissimus Dorsi, Erector Spinae, Rectus Abdominis, Obliques, Intercostals, Diaphragm, Sternocleidomastoid, Temporalis, Masseter) plus individual Left & Right Forelimb and Hindlimb bones & muscles.",
+    "abstract": "Dedicated Adult Mouse Musculoskeletal Atlas (391 smooth structures): Split Skull, Spine, Pelvis, 13 Rib Pairs, Sternum, Clavicles, Patellae, Rodent Incisors & Molars, Smooth Tail, Major Trunk Muscles (Pectoralis, Trapezius, Latissimus Dorsi, Erector Spinae, Rectus Abdominis, Obliques, Intercostals, Diaphragm, Sternocleidomastoid, Temporalis, Masseter) plus individual Left & Right Forelimb and Hindlimb bones & muscles.",
     "subjects": [
       "Adult Mouse",
       "Musculoskeletal 3D Atlas",
@@ -4545,7 +4545,10 @@
       "file": "surfaces/digi_hind_l_51_EMAPA18509_ligamentum_patellae.stl",
       "filename": "digi_hind_l_51_EMAPA18509_ligamentum_patellae.stl",
       "sizeBytes": 35284,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Patella",
+      "ossification": "Postnatal",
+      "morphophenNote": "Sesamoid kneecap gliding on femoral trochlea within quadriceps/patellar ligament."
     },
     {
       "id": "digi_hind_r_51",
@@ -4562,7 +4565,10 @@
       "file": "surfaces/digi_hind_r_51_EMAPA18509_ligamentum_patellae.stl",
       "filename": "digi_hind_r_51_EMAPA18509_ligamentum_patellae.stl",
       "sizeBytes": 35284,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Patella",
+      "ossification": "Postnatal",
+      "morphophenNote": "Sesamoid kneecap gliding on femoral trochlea within quadriceps/patellar ligament."
     },
     {
       "id": "digi_hind_l_52",
@@ -5055,7 +5061,10 @@
       "file": "surfaces/digi_hind_l_66_EMAPA35668_patella.stl",
       "filename": "digi_hind_l_66_EMAPA35668_patella.stl",
       "sizeBytes": 137584,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Patella",
+      "ossification": "Postnatal",
+      "morphophenNote": "Sesamoid kneecap gliding on femoral trochlea within quadriceps/patellar ligament."
     },
     {
       "id": "digi_hind_r_66",
@@ -5072,7 +5081,10 @@
       "file": "surfaces/digi_hind_r_66_EMAPA35668_patella.stl",
       "filename": "digi_hind_r_66_EMAPA35668_patella.stl",
       "sizeBytes": 137584,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Patella",
+      "ossification": "Postnatal",
+      "morphophenNote": "Sesamoid kneecap gliding on femoral trochlea within quadriceps/patellar ligament."
     },
     {
       "id": "digi_diaphragm",
@@ -5429,7 +5441,10 @@
       "file": "surfaces/digi_incisors_u.stl",
       "filename": "digi_incisors_u.stl",
       "sizeBytes": 24084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Dentes incisivi",
+      "ossification": "E15\u2013E16",
+      "morphophenNote": "Mouse dental formula: I 1/1 C 0/0 PM 0/0 M 3/3 (monophyodont, heterodont, elodont continuously growing incisors with iron-tinted enamel)."
     },
     {
       "id": "digi_incisors_l",
@@ -5446,7 +5461,10 @@
       "file": "surfaces/digi_incisors_l.stl",
       "filename": "digi_incisors_l.stl",
       "sizeBytes": 24084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Dentes incisivi",
+      "ossification": "E15\u2013E16",
+      "morphophenNote": "Mouse dental formula: I 1/1 C 0/0 PM 0/0 M 3/3 (monophyodont, heterodont, elodont continuously growing incisors with iron-tinted enamel)."
     },
     {
       "id": "digi_molars_l",
@@ -5463,7 +5481,10 @@
       "file": "surfaces/digi_molars_l.stl",
       "filename": "digi_molars_l.stl",
       "sizeBytes": 6484,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Dentes molares (M1\u2013M3)",
+      "ossification": "E16\u2013P5",
+      "morphophenNote": "Brachyodont (limited-growth) rooted molars; mouse dental formula I 1/1 C 0/0 PM 0/0 M 3/3."
     },
     {
       "id": "digi_molars_r",
@@ -5480,7 +5501,10 @@
       "file": "surfaces/digi_molars_r.stl",
       "filename": "digi_molars_r.stl",
       "sizeBytes": 6484,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Dentes molares (M1\u2013M3)",
+      "ossification": "E16\u2013P5",
+      "morphophenNote": "Brachyodont (limited-growth) rooted molars; mouse dental formula I 1/1 C 0/0 PM 0/0 M 3/3."
     },
     {
       "id": "digi_clavicle_l",
@@ -5497,7 +5521,10 @@
       "file": "surfaces/digi_clavicle_l.stl",
       "filename": "digi_clavicle_l.stl",
       "sizeBytes": 12084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Clavicula",
+      "ossification": "E14 (1st bone to ossify!)",
+      "morphophenNote": "First bone to ossify in the mouse (E14); articulates sternal manubrium to scapular acromion."
     },
     {
       "id": "digi_clavicle_r",
@@ -5514,7 +5541,10 @@
       "file": "surfaces/digi_clavicle_r.stl",
       "filename": "digi_clavicle_r.stl",
       "sizeBytes": 12084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Clavicula",
+      "ossification": "E14 (1st bone to ossify!)",
+      "morphophenNote": "First bone to ossify in the mouse (E14); articulates sternal manubrium to scapular acromion."
     },
     {
       "id": "digi_patella_l",
@@ -5531,7 +5561,10 @@
       "file": "surfaces/digi_patella_l.stl",
       "filename": "digi_patella_l.stl",
       "sizeBytes": 19884,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Patella",
+      "ossification": "Postnatal",
+      "morphophenNote": "Sesamoid kneecap gliding on femoral trochlea within quadriceps/patellar ligament."
     },
     {
       "id": "digi_patella_r",
@@ -5548,7 +5581,10 @@
       "file": "surfaces/digi_patella_r.stl",
       "filename": "digi_patella_r.stl",
       "sizeBytes": 19884,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Patella",
+      "ossification": "Postnatal",
+      "morphophenNote": "Sesamoid kneecap gliding on femoral trochlea within quadriceps/patellar ligament."
     },
     {
       "id": "digi_sk_frontal_l",
@@ -5565,7 +5601,10 @@
       "file": "surfaces/digi_sk_frontal_l.stl",
       "filename": "digi_sk_frontal_l.stl",
       "sizeBytes": 29584,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os frontale",
+      "ossification": "E15",
+      "morphophenNote": "Forms frontonasal, interfrontal & coronal sutures; houses supraorbital & ethmoidal foramina."
     },
     {
       "id": "digi_sk_frontal_r",
@@ -5582,7 +5621,10 @@
       "file": "surfaces/digi_sk_frontal_r.stl",
       "filename": "digi_sk_frontal_r.stl",
       "sizeBytes": 21934,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os frontale",
+      "ossification": "E15",
+      "morphophenNote": "Forms frontonasal, interfrontal & coronal sutures; houses supraorbital & ethmoidal foramina."
     },
     {
       "id": "digi_sk_parietal_l",
@@ -5599,7 +5641,10 @@
       "file": "surfaces/digi_sk_parietal_l.stl",
       "filename": "digi_sk_parietal_l.stl",
       "sizeBytes": 29084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os parietale",
+      "ossification": "E15",
+      "morphophenNote": "Paired neurocranial roof plates meeting at sagittal, coronal & lambdoid sutures."
     },
     {
       "id": "digi_sk_parietal_r",
@@ -5616,7 +5661,10 @@
       "file": "surfaces/digi_sk_parietal_r.stl",
       "filename": "digi_sk_parietal_r.stl",
       "sizeBytes": 31684,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os parietale",
+      "ossification": "E15",
+      "morphophenNote": "Paired neurocranial roof plates meeting at sagittal, coronal & lambdoid sutures."
     },
     {
       "id": "digi_sk_interparietal",
@@ -5633,7 +5681,10 @@
       "file": "surfaces/digi_sk_interparietal.stl",
       "filename": "digi_sk_interparietal.stl",
       "sizeBytes": 20584,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os parietale",
+      "ossification": "E15",
+      "morphophenNote": "Paired neurocranial roof plates meeting at sagittal, coronal & lambdoid sutures."
     },
     {
       "id": "digi_sk_occipital",
@@ -5650,7 +5701,10 @@
       "file": "surfaces/digi_sk_occipital.stl",
       "filename": "digi_sk_occipital.stl",
       "sizeBytes": 70384,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os occipitale",
+      "ossification": "E15 (Basilar/Lateral), E17 (Squamous)",
+      "morphophenNote": "Surrounds foramen magnum; contains occipital condyles, paracondylar process & hypoglossal canal (CN XII)."
     },
     {
       "id": "digi_sk_temp_sq_l",
@@ -5667,7 +5721,10 @@
       "file": "surfaces/digi_sk_temp_sq_l.stl",
       "filename": "digi_sk_temp_sq_l.stl",
       "sizeBytes": 29634,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os temporale (Pars squamosa)",
+      "ossification": "E15",
+      "morphophenNote": "Forms lateral cranial wall, zygomatic process & mandibular fossa (TMJ)."
     },
     {
       "id": "digi_sk_temp_sq_r",
@@ -5684,7 +5741,10 @@
       "file": "surfaces/digi_sk_temp_sq_r.stl",
       "filename": "digi_sk_temp_sq_r.stl",
       "sizeBytes": 18334,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os temporale (Pars squamosa)",
+      "ossification": "E15",
+      "morphophenNote": "Forms lateral cranial wall, zygomatic process & mandibular fossa (TMJ)."
     },
     {
       "id": "digi_sk_temp_bulla_l",
@@ -5701,7 +5761,10 @@
       "file": "surfaces/digi_sk_temp_bulla_l.stl",
       "filename": "digi_sk_temp_bulla_l.stl",
       "sizeBytes": 28584,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os temporale (Pars tympanica & petrosa)",
+      "ossification": "E16",
+      "morphophenNote": "Thin-walled ventral acoustic bulla housing ossicles & petrous osseous labyrinth."
     },
     {
       "id": "digi_sk_temp_bulla_r",
@@ -5718,7 +5781,10 @@
       "file": "surfaces/digi_sk_temp_bulla_r.stl",
       "filename": "digi_sk_temp_bulla_r.stl",
       "sizeBytes": 24084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os temporale (Pars tympanica & petrosa)",
+      "ossification": "E16",
+      "morphophenNote": "Thin-walled ventral acoustic bulla housing ossicles & petrous osseous labyrinth."
     },
     {
       "id": "digi_sk_basisphenoid",
@@ -5735,7 +5801,10 @@
       "file": "surfaces/digi_sk_basisphenoid.stl",
       "filename": "digi_sk_basisphenoid.stl",
       "sizeBytes": 40634,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os basisphenoidale",
+      "ossification": "E15 (Body), E18 (Wing)",
+      "morphophenNote": "Ventral cranial floor with sella turcica, orbital fissure (CN III/IV/V/VI) & alar canal."
     },
     {
       "id": "digi_sk_presphenoid",
@@ -5752,7 +5821,10 @@
       "file": "surfaces/digi_sk_presphenoid.stl",
       "filename": "digi_sk_presphenoid.stl",
       "sizeBytes": 40734,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os presphenoidale",
+      "ossification": "E15 (Wing), E17 (Body)",
+      "morphophenNote": "Rostral sphenoid housing the optic canal (CN II)."
     },
     {
       "id": "digi_sk_nasal_l",
@@ -5769,7 +5841,10 @@
       "file": "surfaces/digi_sk_nasal_l.stl",
       "filename": "digi_sk_nasal_l.stl",
       "sizeBytes": 11884,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os nasale",
+      "ossification": "E16",
+      "morphophenNote": "Paired dorsal snout bones roofing the nasal cavity and dorsal nasal concha."
     },
     {
       "id": "digi_sk_nasal_r",
@@ -5786,7 +5861,10 @@
       "file": "surfaces/digi_sk_nasal_r.stl",
       "filename": "digi_sk_nasal_r.stl",
       "sizeBytes": 11884,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os nasale",
+      "ossification": "E16",
+      "morphophenNote": "Paired dorsal snout bones roofing the nasal cavity and dorsal nasal concha."
     },
     {
       "id": "digi_sk_incisive_l",
@@ -5803,7 +5881,10 @@
       "file": "surfaces/digi_sk_incisive_l.stl",
       "filename": "digi_sk_incisive_l.stl",
       "sizeBytes": 10684,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os incisivum",
+      "ossification": "E15",
+      "morphophenNote": "Premaxilla housing the roots of the continuously growing (elodont) upper incisors."
     },
     {
       "id": "digi_sk_incisive_r",
@@ -5820,7 +5901,10 @@
       "file": "surfaces/digi_sk_incisive_r.stl",
       "filename": "digi_sk_incisive_r.stl",
       "sizeBytes": 10684,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os incisivum",
+      "ossification": "E15",
+      "morphophenNote": "Premaxilla housing the roots of the continuously growing (elodont) upper incisors."
     },
     {
       "id": "digi_sk_maxilla_l",
@@ -5837,7 +5921,10 @@
       "file": "surfaces/digi_sk_maxilla_l.stl",
       "filename": "digi_sk_maxilla_l.stl",
       "sizeBytes": 34684,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Maxilla",
+      "ossification": "E15",
+      "morphophenNote": "Forms infraorbital canal, zygomatic root, maxillary sinus, hard palate & upper molar alveoli (M1\u2013M3)."
     },
     {
       "id": "digi_sk_maxilla_r",
@@ -5854,7 +5941,10 @@
       "file": "surfaces/digi_sk_maxilla_r.stl",
       "filename": "digi_sk_maxilla_r.stl",
       "sizeBytes": 34684,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Maxilla",
+      "ossification": "E15",
+      "morphophenNote": "Forms infraorbital canal, zygomatic root, maxillary sinus, hard palate & upper molar alveoli (M1\u2013M3)."
     },
     {
       "id": "digi_sk_zygomatic_l",
@@ -5871,7 +5961,10 @@
       "file": "surfaces/digi_sk_zygomatic_l.stl",
       "filename": "digi_sk_zygomatic_l.stl",
       "sizeBytes": 10484,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os zygomaticum",
+      "ossification": "E16",
+      "morphophenNote": "Slender arch bridging maxillary and temporal zygomatic processes lateral to the orbit."
     },
     {
       "id": "digi_sk_zygomatic_r",
@@ -5888,7 +5981,10 @@
       "file": "surfaces/digi_sk_zygomatic_r.stl",
       "filename": "digi_sk_zygomatic_r.stl",
       "sizeBytes": 10484,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os zygomaticum",
+      "ossification": "E16",
+      "morphophenNote": "Slender arch bridging maxillary and temporal zygomatic processes lateral to the orbit."
     },
     {
       "id": "digi_sk_lacrimal_l",
@@ -5905,7 +6001,10 @@
       "file": "surfaces/digi_sk_lacrimal_l.stl",
       "filename": "digi_sk_lacrimal_l.stl",
       "sizeBytes": 19884,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os lacrimale",
+      "ossification": "E16",
+      "morphophenNote": "Rostro-medial orbital margin enclosing the lacrimal sac fossa."
     },
     {
       "id": "digi_sk_lacrimal_r",
@@ -5922,7 +6021,10 @@
       "file": "surfaces/digi_sk_lacrimal_r.stl",
       "filename": "digi_sk_lacrimal_r.stl",
       "sizeBytes": 19884,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os lacrimale",
+      "ossification": "E16",
+      "morphophenNote": "Rostro-medial orbital margin enclosing the lacrimal sac fossa."
     },
     {
       "id": "digi_sk_palatine",
@@ -5939,7 +6041,10 @@
       "file": "surfaces/digi_sk_palatine.stl",
       "filename": "digi_sk_palatine.stl",
       "sizeBytes": 9684,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os palatinum",
+      "ossification": "E15",
+      "morphophenNote": "Horizontal & perpendicular laminae forming the caudal hard palate (8 palatine ridges in mouse)."
     },
     {
       "id": "digi_sk_pterygoid",
@@ -5956,7 +6061,10 @@
       "file": "surfaces/digi_sk_pterygoid.stl",
       "filename": "digi_sk_pterygoid.stl",
       "sizeBytes": 24084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os pterygoideum",
+      "ossification": "E15",
+      "morphophenNote": "Ventral sphenoid plate ending in the hooked hamulus pterygoideus."
     },
     {
       "id": "digi_sk_ethmoid",
@@ -5973,7 +6081,10 @@
       "file": "surfaces/digi_sk_ethmoid.stl",
       "filename": "digi_sk_ethmoid.stl",
       "sizeBytes": 11084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os ethmoidale",
+      "ossification": "E21 (P2)",
+      "morphophenNote": "Cribriform plate perforated for olfactory nerve fibers; perpendicular plate & ethmoidal labyrinth."
     },
     {
       "id": "digi_sk_vomer",
@@ -5990,7 +6101,10 @@
       "file": "surfaces/digi_sk_vomer.stl",
       "filename": "digi_sk_vomer.stl",
       "sizeBytes": 12084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os nasale",
+      "ossification": "E16",
+      "morphophenNote": "Paired dorsal snout bones roofing the nasal cavity and dorsal nasal concha."
     },
     {
       "id": "digi_sk_mandible_l",
@@ -6007,7 +6121,10 @@
       "file": "surfaces/digi_sk_mandible_l.stl",
       "filename": "digi_sk_mandible_l.stl",
       "sizeBytes": 71084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Mandibula",
+      "ossification": "E15",
+      "morphophenNote": "Paired hemimandibles joined by persistent fibrocartilaginous symphysis; coronoid, condylar & angular processes."
     },
     {
       "id": "digi_sk_mandible_r",
@@ -6024,7 +6141,10 @@
       "file": "surfaces/digi_sk_mandible_r.stl",
       "filename": "digi_sk_mandible_r.stl",
       "sizeBytes": 71084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Mandibula",
+      "ossification": "E15",
+      "morphophenNote": "Paired hemimandibles joined by persistent fibrocartilaginous symphysis; coronoid, condylar & angular processes."
     },
     {
       "id": "digi_ear_ossicles_l",
@@ -6041,7 +6161,10 @@
       "file": "surfaces/digi_ear_ossicles_l.stl",
       "filename": "digi_ear_ossicles_l.stl",
       "sizeBytes": 18484,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ossicula auditus (Malleus, Incus, Stapes)",
+      "ossification": "E18",
+      "morphophenNote": "Transmit sound vibrations from tympanic membrane to vestibular oval window; stapedial artery passes through stapes in mice."
     },
     {
       "id": "digi_ear_ossicles_r",
@@ -6058,7 +6181,10 @@
       "file": "surfaces/digi_ear_ossicles_r.stl",
       "filename": "digi_ear_ossicles_r.stl",
       "sizeBytes": 18484,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ossicula auditus (Malleus, Incus, Stapes)",
+      "ossification": "E18",
+      "morphophenNote": "Transmit sound vibrations from tympanic membrane to vestibular oval window; stapedial artery passes through stapes in mice."
     },
     {
       "id": "digi_eye_eom_l",
@@ -6109,7 +6235,10 @@
       "file": "surfaces/digi_vert_c1_atlas.stl",
       "filename": "digi_vert_c1_atlas.stl",
       "sizeBytes": 54084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Atlas (C1)",
+      "ossification": "E15 (Arch), E16 (Centrum)",
+      "morphophenNote": "Ring vertebra with dorsal/ventral arches, shelf-like wings (alae atlantis) & alar foramen for vertebral artery."
     },
     {
       "id": "digi_vert_c2_axis",
@@ -6126,7 +6255,10 @@
       "file": "surfaces/digi_vert_c2_axis.stl",
       "filename": "digi_vert_c2_axis.stl",
       "sizeBytes": 39084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Axis (C2)",
+      "ossification": "E15 (Arch), E18 (Dens)",
+      "morphophenNote": "Features prominent odontoid process (dens) articulating with C1 fovea dentis and tall spinous crest."
     },
     {
       "id": "digi_vert_c3_c7",
@@ -6143,7 +6275,10 @@
       "file": "surfaces/digi_vert_c3_c7.stl",
       "filename": "digi_vert_c3_c7.stl",
       "sizeBytes": 21434,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Vertebrae cervicales (C3\u2013C7)",
+      "ossification": "E15 (Arches), E18 (Centra)",
+      "morphophenNote": "Mammalian rule of 7 cervical vertebrae; C6 has unique ventral lamina; C7 lacks transverse foramen."
     },
     {
       "id": "digi_vert_t1_t13",
@@ -6160,7 +6295,10 @@
       "file": "surfaces/digi_vert_t1_t13.stl",
       "filename": "digi_vert_t1_t13.stl",
       "sizeBytes": 49434,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Vertebrae thoracicae (T1\u2013T13)",
+      "ossification": "E15\u2013E17",
+      "morphophenNote": "Normal mouse vertebral formula: C7 \u00b7 T13 \u00b7 L6 \u00b7 S4 \u00b7 Cd20\u201330 (7.23% of IMPC mutants show homeotic variations)."
     },
     {
       "id": "digi_vert_l1_l6",
@@ -6177,7 +6315,10 @@
       "file": "surfaces/digi_vert_l1_l6.stl",
       "filename": "digi_vert_l1_l6.stl",
       "sizeBytes": 47984,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Vertebrae lumbales (L1\u2013L6)",
+      "ossification": "E15\u2013E16",
+      "morphophenNote": "6 lumbar vertebrae (vs. 5 in humans) with mammillary processes; sacralization occurs in ~3.3% of IMPC mutants."
     },
     {
       "id": "digi_vert_s1_s4",
@@ -6194,7 +6335,10 @@
       "file": "surfaces/digi_vert_s1_s4.stl",
       "filename": "digi_vert_s1_s4.stl",
       "sizeBytes": 24834,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os sacrum (S1\u2013S4)",
+      "ossification": "E16",
+      "morphophenNote": "4 fused sacral vertebrae articulating with ilium via auricular surface; promontorium marks pelvic inlet."
     },
     {
       "id": "digi_pelvis_l",
@@ -6211,7 +6355,10 @@
       "file": "surfaces/digi_pelvis_l.stl",
       "filename": "digi_pelvis_l.stl",
       "sizeBytes": 40684,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os coxae (Ilium, Ischium, Pubis)",
+      "ossification": "E15 (Ilium), E16 (Ischium/Pubis)",
+      "morphophenNote": "Comprises wing of ilium, acetabulum, obturator foramen, ischial tuberosity & pubic symphysis."
     },
     {
       "id": "digi_pelvis_r",
@@ -6228,7 +6375,10 @@
       "file": "surfaces/digi_pelvis_r.stl",
       "filename": "digi_pelvis_r.stl",
       "sizeBytes": 41084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os coxae (Ilium, Ischium, Pubis)",
+      "ossification": "E15 (Ilium), E16 (Ischium/Pubis)",
+      "morphophenNote": "Comprises wing of ilium, acetabulum, obturator foramen, ischial tuberosity & pubic symphysis."
     },
     {
       "id": "digi_stern_manubrium",
@@ -6245,7 +6395,10 @@
       "file": "surfaces/digi_stern_manubrium.stl",
       "filename": "digi_stern_manubrium.stl",
       "sizeBytes": 15084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Manubrium sterni (Sternebra 1)",
+      "ossification": "E16",
+      "morphophenNote": "Cranial sternum with clavicular notch, omosternum & 1st costal notch."
     },
     {
       "id": "digi_stern_body",
@@ -6262,7 +6415,10 @@
       "file": "surfaces/digi_stern_body.stl",
       "filename": "digi_stern_body.stl",
       "sizeBytes": 22084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Corpus sterni (Sternebrae 2\u20135)",
+      "ossification": "E16 (2\u20134), E18 (5)",
+      "morphophenNote": "Segmented sternebrae joined by sternal synchondroses receiving sternal ribs 1\u20137."
     },
     {
       "id": "digi_stern_xiphoid",
@@ -6279,7 +6435,10 @@
       "file": "surfaces/digi_stern_xiphoid.stl",
       "filename": "digi_stern_xiphoid.stl",
       "sizeBytes": 15084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Processus xiphoideus (Sternebra 6)",
+      "ossification": "E16",
+      "morphophenNote": "Final sternebra prolonged caudally by xiphoid cartilage."
     },
     {
       "id": "digi_costal_cartilage_l",
@@ -6398,7 +6557,10 @@
       "file": "surfaces/digi_m_med_pterygoid_l.stl",
       "filename": "digi_m_med_pterygoid_l.stl",
       "sizeBytes": 19884,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os pterygoideum",
+      "ossification": "E15",
+      "morphophenNote": "Ventral sphenoid plate ending in the hooked hamulus pterygoideus."
     },
     {
       "id": "digi_m_med_pterygoid_r",
@@ -6415,7 +6577,10 @@
       "file": "surfaces/digi_m_med_pterygoid_r.stl",
       "filename": "digi_m_med_pterygoid_r.stl",
       "sizeBytes": 19884,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os pterygoideum",
+      "ossification": "E15",
+      "morphophenNote": "Ventral sphenoid plate ending in the hooked hamulus pterygoideus."
     },
     {
       "id": "digi_m_lat_pterygoid_l",
@@ -6432,7 +6597,10 @@
       "file": "surfaces/digi_m_lat_pterygoid_l.stl",
       "filename": "digi_m_lat_pterygoid_l.stl",
       "sizeBytes": 19884,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os pterygoideum",
+      "ossification": "E15",
+      "morphophenNote": "Ventral sphenoid plate ending in the hooked hamulus pterygoideus."
     },
     {
       "id": "digi_m_lat_pterygoid_r",
@@ -6449,7 +6617,10 @@
       "file": "surfaces/digi_m_lat_pterygoid_r.stl",
       "filename": "digi_m_lat_pterygoid_r.stl",
       "sizeBytes": 19884,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os pterygoideum",
+      "ossification": "E15",
+      "morphophenNote": "Ventral sphenoid plate ending in the hooked hamulus pterygoideus."
     },
     {
       "id": "digi_m_mylohyoid",
@@ -6705,9 +6876,305 @@
       "filename": "digi_m_semispinalis_r.stl",
       "sizeBytes": 13584,
       "isOuterShell": false
+    },
+    {
+      "id": "digi_sk_hyoid",
+      "index": 888,
+      "emapaId": "EMAPA:18718",
+      "name": "Hyoid Bone (Basihyoid, Ceratohyoid & Thyrohyoid Horns)",
+      "color": [
+        254,
+        249,
+        195
+      ],
+      "hex": "#fef9c3",
+      "category": "skeletal",
+      "file": "surfaces/digi_sk_hyoid.stl",
+      "filename": "digi_sk_hyoid.stl",
+      "sizeBytes": 34484,
+      "isOuterShell": false,
+      "latinName": "Os hyoideum",
+      "ossification": "E16 (Body), E22 (Horns)",
+      "morphophenNote": "Mouse hyoid (Basihyoid, Ceratohyoid, Thyrohyoid) is not attached directly to the cranium, closely resembling human hyoid."
+    },
+    {
+      "id": "digi_m_lev_nasolab_l",
+      "index": 903,
+      "emapaId": "EMAPA:18694",
+      "name": "Left Head Muscle: Levator Nasolabialis (Snout)",
+      "color": [
+        251,
+        113,
+        133
+      ],
+      "hex": "#fb7185",
+      "category": "muscular",
+      "file": "surfaces/digi_m_lev_nasolab_l.stl",
+      "filename": "digi_m_lev_nasolab_l.stl",
+      "sizeBytes": 15684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_lev_nasolab_r",
+      "index": 904,
+      "emapaId": "EMAPA:18694",
+      "name": "Right Head Muscle: Levator Nasolabialis (Snout)",
+      "color": [
+        251,
+        113,
+        133
+      ],
+      "hex": "#fb7185",
+      "category": "muscular",
+      "file": "surfaces/digi_m_lev_nasolab_r.stl",
+      "filename": "digi_m_lev_nasolab_r.stl",
+      "sizeBytes": 15684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_orb_oculi_l",
+      "index": 905,
+      "emapaId": "EMAPA:18695",
+      "name": "Left Head Muscle: Orbicularis Oculi (Eyelid Sphincter)",
+      "color": [
+        244,
+        63,
+        94
+      ],
+      "hex": "#f43f5e",
+      "category": "muscular",
+      "file": "surfaces/digi_m_orb_oculi_l.stl",
+      "filename": "digi_m_orb_oculi_l.stl",
+      "sizeBytes": 14484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_orb_oculi_r",
+      "index": 906,
+      "emapaId": "EMAPA:18695",
+      "name": "Right Head Muscle: Orbicularis Oculi (Eyelid Sphincter)",
+      "color": [
+        244,
+        63,
+        94
+      ],
+      "hex": "#f43f5e",
+      "category": "muscular",
+      "file": "surfaces/digi_m_orb_oculi_r.stl",
+      "filename": "digi_m_orb_oculi_r.stl",
+      "sizeBytes": 14484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_serratus_vent_l",
+      "index": 907,
+      "emapaId": "EMAPA:18696",
+      "name": "Left Trunk Muscle: Serratus Ventralis (Scapular Suspensory & Inspiratory)",
+      "color": [
+        225,
+        29,
+        72
+      ],
+      "hex": "#e11d48",
+      "category": "muscular",
+      "file": "surfaces/digi_m_serratus_vent_l.stl",
+      "filename": "digi_m_serratus_vent_l.stl",
+      "sizeBytes": 15684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_serratus_vent_r",
+      "index": 908,
+      "emapaId": "EMAPA:18696",
+      "name": "Right Trunk Muscle: Serratus Ventralis (Scapular Suspensory & Inspiratory)",
+      "color": [
+        225,
+        29,
+        72
+      ],
+      "hex": "#e11d48",
+      "category": "muscular",
+      "file": "surfaces/digi_m_serratus_vent_r.stl",
+      "filename": "digi_m_serratus_vent_r.stl",
+      "sizeBytes": 15684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_iv_discs",
+      "index": 909,
+      "emapaId": "EMAPA:18720",
+      "name": "Intervertebral Discs (Annulus Fibrosus & Nucleus Pulposus)",
+      "color": [
+        56,
+        189,
+        248
+      ],
+      "hex": "#38bdf8",
+      "category": "skeletal",
+      "file": "surfaces/digi_iv_discs.stl",
+      "filename": "digi_iv_discs.stl",
+      "sizeBytes": 136884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_knee_menisci_l",
+      "index": 910,
+      "emapaId": "EMAPA:18722",
+      "name": "Left Stifle Joint: Medial & Lateral Menisci (Partially Ossified)",
+      "color": [
+        186,
+        230,
+        253
+      ],
+      "hex": "#bae6fd",
+      "category": "skeletal",
+      "file": "surfaces/digi_knee_menisci_l.stl",
+      "filename": "digi_knee_menisci_l.stl",
+      "sizeBytes": 15684,
+      "isOuterShell": false,
+      "latinName": "Meniscus medialis et lateralis",
+      "ossification": "Partially ossified in rodents",
+      "morphophenNote": "Stifle (knee) joint fibrocartilage discs that are characteristically partially ossified in adult mice."
+    },
+    {
+      "id": "digi_knee_menisci_r",
+      "index": 911,
+      "emapaId": "EMAPA:18722",
+      "name": "Right Stifle Joint: Medial & Lateral Menisci (Partially Ossified)",
+      "color": [
+        186,
+        230,
+        253
+      ],
+      "hex": "#bae6fd",
+      "category": "skeletal",
+      "file": "surfaces/digi_knee_menisci_r.stl",
+      "filename": "digi_knee_menisci_r.stl",
+      "sizeBytes": 15684,
+      "isOuterShell": false,
+      "latinName": "Meniscus medialis et lateralis",
+      "ossification": "Partially ossified in rodents",
+      "morphophenNote": "Stifle (knee) joint fibrocartilage discs that are characteristically partially ossified in adult mice."
+    },
+    {
+      "id": "digi_knee_ligaments_l",
+      "index": 912,
+      "emapaId": "EMAPA:18723",
+      "name": "Left Stifle Joint: Cruciate & Collateral Ligaments",
+      "color": [
+        241,
+        245,
+        249
+      ],
+      "hex": "#f1f5f9",
+      "category": "skeletal",
+      "file": "surfaces/digi_knee_ligaments_l.stl",
+      "filename": "digi_knee_ligaments_l.stl",
+      "sizeBytes": 19284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_knee_ligaments_r",
+      "index": 913,
+      "emapaId": "EMAPA:18723",
+      "name": "Right Stifle Joint: Cruciate & Collateral Ligaments",
+      "color": [
+        241,
+        245,
+        249
+      ],
+      "hex": "#f1f5f9",
+      "category": "skeletal",
+      "file": "surfaces/digi_knee_ligaments_r.stl",
+      "filename": "digi_knee_ligaments_r.stl",
+      "sizeBytes": 19284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_knee_fabellae_l",
+      "index": 914,
+      "emapaId": "EMAPA:18724",
+      "name": "Left Stifle Joint: Gastrocnemius Sesamoid Bones (Medial & Lateral Fabellae)",
+      "color": [
+        254,
+        249,
+        195
+      ],
+      "hex": "#fef9c3",
+      "category": "skeletal",
+      "file": "surfaces/digi_knee_fabellae_l.stl",
+      "filename": "digi_knee_fabellae_l.stl",
+      "sizeBytes": 39684,
+      "isOuterShell": false,
+      "latinName": "Ossa sesamoidea m. gastrocnemii",
+      "ossification": "Postnatal",
+      "morphophenNote": "Paired medial & lateral sesamoid bones inside mouse gastrocnemius heads (present in mice/dogs, rare in humans)."
+    },
+    {
+      "id": "digi_knee_fabellae_r",
+      "index": 915,
+      "emapaId": "EMAPA:18724",
+      "name": "Right Stifle Joint: Gastrocnemius Sesamoid Bones (Medial & Lateral Fabellae)",
+      "color": [
+        254,
+        249,
+        195
+      ],
+      "hex": "#fef9c3",
+      "category": "skeletal",
+      "file": "surfaces/digi_knee_fabellae_r.stl",
+      "filename": "digi_knee_fabellae_r.stl",
+      "sizeBytes": 39684,
+      "isOuterShell": false,
+      "latinName": "Ossa sesamoidea m. gastrocnemii",
+      "ossification": "Postnatal",
+      "morphophenNote": "Paired medial & lateral sesamoid bones inside mouse gastrocnemius heads (present in mice/dogs, rare in humans)."
+    },
+    {
+      "id": "digi_rep_os_penis",
+      "index": 935,
+      "emapaId": "EMAPA:18730",
+      "name": "Os Penis / Baculum (Mouse Visceral Bone \u2014 Male)",
+      "color": [
+        254,
+        243,
+        199
+      ],
+      "hex": "#fef3c7",
+      "category": "skeletal",
+      "file": "surfaces/digi_rep_os_penis.stl",
+      "filename": "digi_rep_os_penis.stl",
+      "sizeBytes": 6484,
+      "isOuterShell": false,
+      "sex": "male",
+      "latinName": "Os penis (Baculum)",
+      "ossification": "Postnatal visceral bone",
+      "morphophenNote": "Mouse-specific visceral bone inside glans penis (not derived from somites; common X-ray positioning landmark)."
+    },
+    {
+      "id": "digi_rep_os_clit",
+      "index": 942,
+      "emapaId": "EMAPA:18731",
+      "name": "Os Clitoridis (Mouse Visceral Bone \u2014 Female)",
+      "color": [
+        254,
+        243,
+        199
+      ],
+      "hex": "#fef3c7",
+      "category": "skeletal",
+      "file": "surfaces/digi_rep_os_clit.stl",
+      "filename": "digi_rep_os_clit.stl",
+      "sizeBytes": 5684,
+      "isOuterShell": false,
+      "sex": "female",
+      "defaultHidden": true,
+      "latinName": "Os clitoridis",
+      "ossification": "Postnatal visceral bone",
+      "morphophenNote": "Mouse-specific small visceral bone inside the female clitoris."
     }
   ],
-  "meshCount": 375,
+  "meshCount": 391,
   "niftiSourceUuid": "00000000-0000-4000-8000-000000000001",
   "nifti": {
     "reference": {
@@ -6733,7 +7200,7 @@
     }
   ],
   "texts": {
-    "modelInfo": "Full Adult Mouse Musculoskeletal 3D Atlas (375 smooth 3D parts)\n\n- Complete Skeleton: Skull, Cervical/Thoracic/Lumbar Spine, Pelvis, 13 Rib Pairs, Sternum, Clavicles, Patellae, Incisors, Molars & Tail\n- Complete Muscular System: Trunk/Back/Chest/Abdominal/Neck/Jaw muscles + Diaphragm + Individual Left & Right Forelimb & Hindlimb muscles",
+    "modelInfo": "Full Adult Mouse Musculoskeletal 3D Atlas (391 smooth 3D parts)\n\n- Complete Skeleton: Skull, Cervical/Thoracic/Lumbar Spine, Pelvis, 13 Rib Pairs, Sternum, Clavicles, Patellae, Incisors, Molars & Tail\n- Complete Muscular System: Trunk/Back/Chest/Abdominal/Neck/Jaw muscles + Diaphragm + Individual Left & Right Forelimb & Hindlimb muscles",
     "citation": "USC Digimouse Whole-Body CT Atlas; Allen Institute Adult Mouse Brain CCFv3 (P56); Edinburgh eMouseAtlas (CC BY 4.0); Van den Broeck et al. (2006) Mouse Lymph Nodes; Anatomical subdivisions & 35 Cranial/Mandibular CT Landmarks modeled after EU MORPHOPHEN (Prof. J. Ruberte & Dr. M. Navarro, UAB) and Kraiger / Spassov et al. (2017) J. Anat. 231:736-748.",
     "readme": "Standalone focused 3D system atlas inside the translucent Standing Adult Mouse outline.",
     "url": "https://neuroimage.usc.edu/neuro/Digimouse"

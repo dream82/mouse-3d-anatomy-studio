@@ -1151,7 +1151,7 @@ def main():
         "digi_skel_skull.stl", "digi_skel_thoracic.stl", "digi_skel_lumbar.stl",
         "digi_skel_pelvis.stl", "digi_sternum.stl", "digi_eye_l.stl", "digi_eye_r.stl",
         "digi_ear_l.stl", "digi_ear_r.stl", "digi_nasal.stl", "digi_pharynx.stl",
-        "digi_saliv_l.stl", "digi_saliv_r.stl",
+        "digi_larynx.stl", "digi_saliv_l.stl", "digi_saliv_r.stl",
     ]:
         if stale_name not in kept_filenames:
             sp = SURF_DIR / stale_name

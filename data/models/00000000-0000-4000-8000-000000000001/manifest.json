@@ -1,9 +1,9 @@
 {
   "uuid": "00000000-0000-4000-8000-000000000001",
-  "loadedAt": "2026-12-14T08:36:28Z",
+  "loadedAt": "2026-12-14T09:10:57Z",
   "item": {
     "uuid": "00000000-0000-4000-8000-000000000001",
-    "title": "Complete Standing Adult Lab Mouse (8\u201312 wk, 28 g \u2022 689 Smooth 3D Parts + 35 CT Landmarks + Live CT)",
+    "title": "Complete Standing Adult Lab Mouse (8\u201312 wk, 28 g \u2022 744 Smooth 3D Parts + 35 CT Landmarks + Live CT)",
     "emaId": "DIGIMOUSE",
     "theilerStage": "ADULT",
     "theilerNum": 28,
@@ -17,7 +17,7 @@
     "doi": "https://doi.org/10.1088/0031-9155/52/2/014",
     "datashareUrl": "https://neuroimage.usc.edu/neuro/Digimouse_Download",
     "citation": "USC Digimouse Whole-Body CT Atlas; Allen Institute Adult Mouse Brain CCFv3 (P56); Edinburgh eMouseAtlas (CC BY 4.0); Van den Broeck et al. (2006) Mouse Lymph Nodes; Anatomical subdivisions & 35 Cranial/Mandibular CT Landmarks modeled after EU MORPHOPHEN (Prof. J. Ruberte & Dr. M. Navarro, UAB) and Kraiger / Spassov et al. (2017) J. Anat. 231:736-748.",
-    "abstract": "Complete Standing Adult Experimental Laboratory Mouse (8\u201312 weeks old, 28 g) with 689 individually clickable smooth 3D anatomical structures, 35 interactive Cranial/Mandibular CT Landmarks (LM1\u2013LM24 & M-LM1\u2013M-LM11), and synchronized 3-plane micro-CT: Color-coded individual Neurocranium, Splanchnocranium & Mandibles, Segmented Axial Skeleton (C1 Atlas, C2 Axis w/ Dens, C3\u2013C7, T1\u2013T13, L1\u2013L6, S1\u2013S4 Sacrum, 13 Rib Pairs, 6-Sternebra Sternum & Tail), Spiral Cochlea + 3 Orthogonal Semicircular Canals + Auditory Ossicles, Multi-Layered Eye (Cornea, Iris, Lens, 9-Layer OCT Retina, Sclera, Extraocular Muscles & Bilobed Harderian), Nasal Conchae & Ethmoidal Labyrinth, 3-Part Pharynx, Head Muscles, 3 Salivary Glands, Cranial Angiography Vessels, Accessory Mandibular + all 14 Lymph Node Groups, 25 Allen CCFv3 Brain Regions + CSF Cisterns, Heart + 4 Valves, 58 Kidney structures, Forelimbs (116) & Hindlimbs (132), and Male/Female toggle.",
+    "abstract": "Complete Standing Adult Experimental Laboratory Mouse (8\u201312 weeks old, 28 g) with 744 individually clickable smooth 3D anatomical structures, 35 interactive Cranial/Mandibular CT Landmarks (LM1\u2013LM24 & M-LM1\u2013M-LM11), and synchronized 3-plane micro-CT: Color-coded individual Neurocranium, Splanchnocranium & Mandibles, Segmented Axial Skeleton (C1 Atlas, C2 Axis w/ Dens, C3\u2013C7, T1\u2013T13, L1\u2013L6, S1\u2013S4 Sacrum, 13 Rib Pairs, 6-Sternebra Sternum & Tail), Spiral Cochlea + 3 Orthogonal Semicircular Canals + Auditory Ossicles, Multi-Layered Eye (Cornea, Iris, Lens, 9-Layer OCT Retina, Sclera, Extraocular Muscles & Bilobed Harderian), Nasal Conchae & Ethmoidal Labyrinth, 3-Part Pharynx, Head Muscles, 3 Salivary Glands, Cranial Angiography Vessels, Accessory Mandibular + all 14 Lymph Node Groups, 25 Allen CCFv3 Brain Regions + CSF Cisterns, Heart + 4 Valves, 58 Kidney structures, Forelimbs (116) & Hindlimbs (132), and Male/Female toggle.",
     "subjects": [
       "Micro-CT",
       "Adult Mouse",
@@ -449,7 +449,10 @@
       "file": "surfaces/digimouse_07_left_kidney.stl",
       "filename": "digimouse_07_left_kidney.stl",
       "sizeBytes": 67484,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_8",
@@ -466,7 +469,10 @@
       "file": "surfaces/digimouse_08_right_kidney.stl",
       "filename": "digimouse_08_right_kidney.stl",
       "sizeBytes": 48084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_9",
@@ -517,7 +523,10 @@
       "file": "surfaces/digimouse_11_pancreas.stl",
       "filename": "digimouse_11_pancreas.stl",
       "sizeBytes": 27684,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Pancreas (Gastric, Splenic & Duodenal)",
+      "ossification": "Foregut buds",
+      "morphophenNote": "Diffuse organ (~1% of mouse body weight vs. 0.2% in humans); 1,000\u20132,500 islets with mantle-core beta-cell center."
     },
     {
       "id": "digi_12",
@@ -1658,7 +1667,10 @@
       "file": "surfaces/digi_kl_00_EMAPA27973_Bowmans_capsule_of_maturing_renal_corpuscle.stl",
       "filename": "digi_kl_00_EMAPA27973_Bowmans_capsule_of_maturing_renal_corpuscle.stl",
       "sizeBytes": 2984,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_0",
@@ -1675,7 +1687,10 @@
       "file": "surfaces/digi_kr_00_EMAPA27973_Bowmans_capsule_of_maturing_renal_corpuscle.stl",
       "filename": "digi_kr_00_EMAPA27973_Bowmans_capsule_of_maturing_renal_corpuscle.stl",
       "sizeBytes": 2984,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_1",
@@ -1692,7 +1707,10 @@
       "file": "surfaces/digi_kl_01_EMAPA27681_comma-shaped_body.stl",
       "filename": "digi_kl_01_EMAPA27681_comma-shaped_body.stl",
       "sizeBytes": 3334,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_1",
@@ -1709,7 +1727,10 @@
       "file": "surfaces/digi_kr_01_EMAPA27681_comma-shaped_body.stl",
       "filename": "digi_kr_01_EMAPA27681_comma-shaped_body.stl",
       "sizeBytes": 3334,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_2",
@@ -1726,7 +1747,10 @@
       "file": "surfaces/digi_kl_02_EMAPA28011_renal_connecting_tubule.stl",
       "filename": "digi_kl_02_EMAPA28011_renal_connecting_tubule.stl",
       "sizeBytes": 2484,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_2",
@@ -1743,7 +1767,10 @@
       "file": "surfaces/digi_kr_02_EMAPA28011_renal_connecting_tubule.stl",
       "filename": "digi_kr_02_EMAPA28011_renal_connecting_tubule.stl",
       "sizeBytes": 2484,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_3",
@@ -1760,7 +1787,10 @@
       "file": "surfaces/digi_kl_03_EMAPA28393_distal_convoluted_tubule.stl",
       "filename": "digi_kl_03_EMAPA28393_distal_convoluted_tubule.stl",
       "sizeBytes": 54884,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_3",
@@ -1777,7 +1807,10 @@
       "file": "surfaces/digi_kr_03_EMAPA28393_distal_convoluted_tubule.stl",
       "filename": "digi_kr_03_EMAPA28393_distal_convoluted_tubule.stl",
       "sizeBytes": 54884,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_4",
@@ -1794,7 +1827,10 @@
       "file": "surfaces/digi_kl_04_EMAPA28130_cortical_collecting_duct.stl",
       "filename": "digi_kl_04_EMAPA28130_cortical_collecting_duct.stl",
       "sizeBytes": 7534,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_4",
@@ -1811,7 +1847,10 @@
       "file": "surfaces/digi_kr_04_EMAPA28130_cortical_collecting_duct.stl",
       "filename": "digi_kr_04_EMAPA28130_cortical_collecting_duct.stl",
       "sizeBytes": 7534,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_5",
@@ -1828,7 +1867,10 @@
       "file": "surfaces/digi_kl_05_EMAPA27605_ureteric_tip.stl",
       "filename": "digi_kl_05_EMAPA27605_ureteric_tip.stl",
       "sizeBytes": 8234,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_5",
@@ -1845,7 +1887,10 @@
       "file": "surfaces/digi_kr_05_EMAPA27605_ureteric_tip.stl",
       "filename": "digi_kr_05_EMAPA27605_ureteric_tip.stl",
       "sizeBytes": 8234,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_6",
@@ -1862,7 +1907,10 @@
       "file": "surfaces/digi_kl_06_EMAPA31045_ureteric_tree_terminal_branch_excluding_tip_itself.stl",
       "filename": "digi_kl_06_EMAPA31045_ureteric_tree_terminal_branch_excluding_tip_itself.stl",
       "sizeBytes": 5984,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_6",
@@ -1879,7 +1927,10 @@
       "file": "surfaces/digi_kr_06_EMAPA31045_ureteric_tree_terminal_branch_excluding_tip_itself.stl",
       "filename": "digi_kr_06_EMAPA31045_ureteric_tree_terminal_branch_excluding_tip_itself.stl",
       "sizeBytes": 5984,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_7",
@@ -1896,7 +1947,10 @@
       "file": "surfaces/digi_kl_07_EMAPA27949_maturing_glomerular_tuft.stl",
       "filename": "digi_kl_07_EMAPA27949_maturing_glomerular_tuft.stl",
       "sizeBytes": 3534,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_7",
@@ -1913,7 +1967,10 @@
       "file": "surfaces/digi_kr_07_EMAPA27949_maturing_glomerular_tuft.stl",
       "filename": "digi_kr_07_EMAPA27949_maturing_glomerular_tuft.stl",
       "sizeBytes": 3534,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_8",
@@ -1930,7 +1987,10 @@
       "file": "surfaces/digi_kl_08_EMAPA31281_anlage_of_loop_of_Henle_of_cortical_renal_tubule.stl",
       "filename": "digi_kl_08_EMAPA31281_anlage_of_loop_of_Henle_of_cortical_renal_tubule.stl",
       "sizeBytes": 2534,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_8",
@@ -1947,7 +2007,10 @@
       "file": "surfaces/digi_kr_08_EMAPA31281_anlage_of_loop_of_Henle_of_cortical_renal_tubule.stl",
       "filename": "digi_kr_08_EMAPA31281_anlage_of_loop_of_Henle_of_cortical_renal_tubule.stl",
       "sizeBytes": 2534,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_9",
@@ -1964,7 +2027,10 @@
       "file": "surfaces/digi_kl_09_EMAPA28399_macula_densa.stl",
       "filename": "digi_kl_09_EMAPA28399_macula_densa.stl",
       "sizeBytes": 2334,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_9",
@@ -1981,7 +2047,10 @@
       "file": "surfaces/digi_kr_09_EMAPA28399_macula_densa.stl",
       "filename": "digi_kr_09_EMAPA28399_macula_densa.stl",
       "sizeBytes": 2334,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_10",
@@ -1998,7 +2067,10 @@
       "file": "surfaces/digi_kl_10_EMAPA28284_early_proximal_tubule.stl",
       "filename": "digi_kl_10_EMAPA28284_early_proximal_tubule.stl",
       "sizeBytes": 2334,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_10",
@@ -2015,7 +2087,10 @@
       "file": "surfaces/digi_kr_10_EMAPA28284_early_proximal_tubule.stl",
       "filename": "digi_kr_10_EMAPA28284_early_proximal_tubule.stl",
       "sizeBytes": 2334,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_11",
@@ -2032,7 +2107,10 @@
       "file": "surfaces/digi_kl_11_EMAPA28328_thin_ascending_limb_of_outer_medulla.stl",
       "filename": "digi_kl_11_EMAPA28328_thin_ascending_limb_of_outer_medulla.stl",
       "sizeBytes": 89084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_11",
@@ -2049,7 +2127,10 @@
       "file": "surfaces/digi_kr_11_EMAPA28328_thin_ascending_limb_of_outer_medulla.stl",
       "filename": "digi_kr_11_EMAPA28328_thin_ascending_limb_of_outer_medulla.stl",
       "sizeBytes": 89084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_12",
@@ -2066,7 +2147,10 @@
       "file": "surfaces/digi_kl_12_EMAPA28355_thin_descending_limb_of_inner_medulla.stl",
       "filename": "digi_kl_12_EMAPA28355_thin_descending_limb_of_inner_medulla.stl",
       "sizeBytes": 41134,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_12",
@@ -2083,7 +2167,10 @@
       "file": "surfaces/digi_kr_12_EMAPA28355_thin_descending_limb_of_inner_medulla.stl",
       "filename": "digi_kr_12_EMAPA28355_thin_descending_limb_of_inner_medulla.stl",
       "sizeBytes": 41134,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_13",
@@ -2100,7 +2187,10 @@
       "file": "surfaces/digi_kl_13_EMAPA28358_bend_of_loop_of_Henle_inner_medullary_portion.stl",
       "filename": "digi_kl_13_EMAPA28358_bend_of_loop_of_Henle_inner_medullary_portion.stl",
       "sizeBytes": 136784,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_13",
@@ -2117,7 +2207,10 @@
       "file": "surfaces/digi_kr_13_EMAPA28358_bend_of_loop_of_Henle_inner_medullary_portion.stl",
       "filename": "digi_kr_13_EMAPA28358_bend_of_loop_of_Henle_inner_medullary_portion.stl",
       "sizeBytes": 136784,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_14",
@@ -2134,7 +2227,10 @@
       "file": "surfaces/digi_kl_14_EMAPA28361_thin_ascending_limb_of_inner_medulla.stl",
       "filename": "digi_kl_14_EMAPA28361_thin_ascending_limb_of_inner_medulla.stl",
       "sizeBytes": 24534,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_14",
@@ -2151,7 +2247,10 @@
       "file": "surfaces/digi_kr_14_EMAPA28361_thin_ascending_limb_of_inner_medulla.stl",
       "filename": "digi_kr_14_EMAPA28361_thin_ascending_limb_of_inner_medulla.stl",
       "sizeBytes": 24534,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_15",
@@ -2168,7 +2267,10 @@
       "file": "surfaces/digi_kl_15_EMAPA28281_renal_proximal_tubule.stl",
       "filename": "digi_kl_15_EMAPA28281_renal_proximal_tubule.stl",
       "sizeBytes": 86034,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_15",
@@ -2185,7 +2287,10 @@
       "file": "surfaces/digi_kr_15_EMAPA28281_renal_proximal_tubule.stl",
       "filename": "digi_kr_15_EMAPA28281_renal_proximal_tubule.stl",
       "sizeBytes": 86034,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_16",
@@ -2202,7 +2307,10 @@
       "file": "surfaces/digi_kl_16_EMAPA28278_extraglomerular_mesangium.stl",
       "filename": "digi_kl_16_EMAPA28278_extraglomerular_mesangium.stl",
       "sizeBytes": 80484,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_16",
@@ -2219,7 +2327,10 @@
       "file": "surfaces/digi_kr_16_EMAPA28278_extraglomerular_mesangium.stl",
       "filename": "digi_kr_16_EMAPA28278_extraglomerular_mesangium.stl",
       "sizeBytes": 80484,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_17",
@@ -2236,7 +2347,10 @@
       "file": "surfaces/digi_kl_17_EMAPA28239_glomerular_tuft.stl",
       "filename": "digi_kl_17_EMAPA28239_glomerular_tuft.stl",
       "sizeBytes": 211034,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_17",
@@ -2253,7 +2367,10 @@
       "file": "surfaces/digi_kr_17_EMAPA28239_glomerular_tuft.stl",
       "filename": "digi_kr_17_EMAPA28239_glomerular_tuft.stl",
       "sizeBytes": 211034,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_18",
@@ -2270,7 +2387,10 @@
       "file": "surfaces/digi_kl_18_EMAPA28257_Bowmans_capsule_of_mature_renal_corpuscle.stl",
       "filename": "digi_kl_18_EMAPA28257_Bowmans_capsule_of_mature_renal_corpuscle.stl",
       "sizeBytes": 125934,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_18",
@@ -2287,7 +2407,10 @@
       "file": "surfaces/digi_kr_18_EMAPA28257_Bowmans_capsule_of_mature_renal_corpuscle.stl",
       "filename": "digi_kr_18_EMAPA28257_Bowmans_capsule_of_mature_renal_corpuscle.stl",
       "sizeBytes": 125934,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_19",
@@ -2304,7 +2427,10 @@
       "file": "surfaces/digi_kl_19_EMAPA18676_kidney_calyx.stl",
       "filename": "digi_kl_19_EMAPA18676_kidney_calyx.stl",
       "sizeBytes": 67184,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_19",
@@ -2321,7 +2447,10 @@
       "file": "surfaces/digi_kr_19_EMAPA18676_kidney_calyx.stl",
       "filename": "digi_kr_19_EMAPA18676_kidney_calyx.stl",
       "sizeBytes": 67184,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_20",
@@ -2338,7 +2467,10 @@
       "file": "surfaces/digi_kl_20_EMAPA27621_cap_mesenchyme.stl",
       "filename": "digi_kl_20_EMAPA27621_cap_mesenchyme.stl",
       "sizeBytes": 22034,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_20",
@@ -2355,7 +2487,10 @@
       "file": "surfaces/digi_kr_20_EMAPA27621_cap_mesenchyme.stl",
       "filename": "digi_kr_20_EMAPA27621_cap_mesenchyme.stl",
       "sizeBytes": 22034,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_21",
@@ -2372,7 +2507,10 @@
       "file": "surfaces/digi_kl_21_EMAPA27979_parietal_epithelium_of_maturing_renal_corpuscle.stl",
       "filename": "digi_kl_21_EMAPA27979_parietal_epithelium_of_maturing_renal_corpuscle.stl",
       "sizeBytes": 176584,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_21",
@@ -2389,7 +2527,10 @@
       "file": "surfaces/digi_kr_21_EMAPA27979_parietal_epithelium_of_maturing_renal_corpuscle.stl",
       "filename": "digi_kr_21_EMAPA27979_parietal_epithelium_of_maturing_renal_corpuscle.stl",
       "sizeBytes": 176584,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_22",
@@ -2406,7 +2547,10 @@
       "file": "surfaces/digi_kl_22_EMAPA27780_presumptive_endothelium_of_capillary_loop_renal_corpuscle.stl",
       "filename": "digi_kl_22_EMAPA27780_presumptive_endothelium_of_capillary_loop_renal_corpuscle.stl",
       "sizeBytes": 55034,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_22",
@@ -2423,7 +2567,10 @@
       "file": "surfaces/digi_kr_22_EMAPA27780_presumptive_endothelium_of_capillary_loop_renal_corpuscle.stl",
       "filename": "digi_kr_22_EMAPA27780_presumptive_endothelium_of_capillary_loop_renal_corpuscle.stl",
       "sizeBytes": 55034,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_23",
@@ -2440,7 +2587,10 @@
       "file": "surfaces/digi_kl_23_EMAPA27760_distal_segment_of_s-shaped_body.stl",
       "filename": "digi_kl_23_EMAPA27760_distal_segment_of_s-shaped_body.stl",
       "sizeBytes": 125734,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_23",
@@ -2457,7 +2607,10 @@
       "file": "surfaces/digi_kr_23_EMAPA27760_distal_segment_of_s-shaped_body.stl",
       "filename": "digi_kr_23_EMAPA27760_distal_segment_of_s-shaped_body.stl",
       "sizeBytes": 125734,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_24",
@@ -2474,7 +2627,10 @@
       "file": "surfaces/digi_kl_24_EMAPA27762_medial_segment_of_s-shaped_body.stl",
       "filename": "digi_kl_24_EMAPA27762_medial_segment_of_s-shaped_body.stl",
       "sizeBytes": 110784,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_24",
@@ -2491,7 +2647,10 @@
       "file": "surfaces/digi_kr_24_EMAPA27762_medial_segment_of_s-shaped_body.stl",
       "filename": "digi_kr_24_EMAPA27762_medial_segment_of_s-shaped_body.stl",
       "sizeBytes": 110784,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_25",
@@ -2508,7 +2667,10 @@
       "file": "surfaces/digi_kl_25_EMAPA27764_proximal_segment_of_s-shaped_body.stl",
       "filename": "digi_kl_25_EMAPA27764_proximal_segment_of_s-shaped_body.stl",
       "sizeBytes": 196484,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_25",
@@ -2525,7 +2687,10 @@
       "file": "surfaces/digi_kr_25_EMAPA27764_proximal_segment_of_s-shaped_body.stl",
       "filename": "digi_kr_25_EMAPA27764_proximal_segment_of_s-shaped_body.stl",
       "sizeBytes": 196484,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_26",
@@ -2542,7 +2707,10 @@
       "file": "surfaces/digi_kl_26_EMAPA27756_s-shaped_body.stl",
       "filename": "digi_kl_26_EMAPA27756_s-shaped_body.stl",
       "sizeBytes": 4234,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_26",
@@ -2559,7 +2727,10 @@
       "file": "surfaces/digi_kr_26_EMAPA27756_s-shaped_body.stl",
       "filename": "digi_kr_26_EMAPA27756_s-shaped_body.stl",
       "sizeBytes": 4234,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_27",
@@ -2576,7 +2747,10 @@
       "file": "surfaces/digi_kl_27_EMAPA17950_ureter.stl",
       "filename": "digi_kl_27_EMAPA17950_ureter.stl",
       "sizeBytes": 10834,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_27",
@@ -2593,7 +2767,10 @@
       "file": "surfaces/digi_kr_27_EMAPA17950_ureter.stl",
       "filename": "digi_kr_27_EMAPA17950_ureter.stl",
       "sizeBytes": 10834,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kl_28",
@@ -2610,7 +2787,10 @@
       "file": "surfaces/digi_kl_28_EMAPA35970_metanephros_visceral_epithelium.stl",
       "filename": "digi_kl_28_EMAPA35970_metanephros_visceral_epithelium.stl",
       "sizeBytes": 182684,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_kr_28",
@@ -2627,7 +2807,10 @@
       "file": "surfaces/digi_kr_28_EMAPA35970_metanephros_visceral_epithelium.stl",
       "filename": "digi_kr_28_EMAPA35970_metanephros_visceral_epithelium.stl",
       "sizeBytes": 182684,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ren (Unipapillary)",
+      "ossification": "Metanephros",
+      "morphophenNote": "Mouse kidney is unipapillary (all collecting ducts open into 1 single papilla), unlike human multipapillary kidneys."
     },
     {
       "id": "digi_fore_l_1",
@@ -6316,7 +6499,10 @@
       "file": "surfaces/digi_hind_l_51_EMAPA18509_ligamentum_patellae.stl",
       "filename": "digi_hind_l_51_EMAPA18509_ligamentum_patellae.stl",
       "sizeBytes": 35284,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Patella",
+      "ossification": "Postnatal",
+      "morphophenNote": "Sesamoid kneecap gliding on femoral trochlea within quadriceps/patellar ligament."
     },
     {
       "id": "digi_hind_r_51",
@@ -6333,7 +6519,10 @@
       "file": "surfaces/digi_hind_r_51_EMAPA18509_ligamentum_patellae.stl",
       "filename": "digi_hind_r_51_EMAPA18509_ligamentum_patellae.stl",
       "sizeBytes": 35284,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Patella",
+      "ossification": "Postnatal",
+      "morphophenNote": "Sesamoid kneecap gliding on femoral trochlea within quadriceps/patellar ligament."
     },
     {
       "id": "digi_hind_l_52",
@@ -6826,7 +7015,10 @@
       "file": "surfaces/digi_hind_l_66_EMAPA35668_patella.stl",
       "filename": "digi_hind_l_66_EMAPA35668_patella.stl",
       "sizeBytes": 137584,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Patella",
+      "ossification": "Postnatal",
+      "morphophenNote": "Sesamoid kneecap gliding on femoral trochlea within quadriceps/patellar ligament."
     },
     {
       "id": "digi_hind_r_66",
@@ -6843,7 +7035,10 @@
       "file": "surfaces/digi_hind_r_66_EMAPA35668_patella.stl",
       "filename": "digi_hind_r_66_EMAPA35668_patella.stl",
       "sizeBytes": 137584,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Patella",
+      "ossification": "Postnatal",
+      "morphophenNote": "Sesamoid kneecap gliding on femoral trochlea within quadriceps/patellar ligament."
     },
     {
       "id": "digi_v_aorta_thor",
@@ -7353,7 +7548,10 @@
       "file": "surfaces/digi_adrenal_l.stl",
       "filename": "digi_adrenal_l.stl",
       "sizeBytes": 19884,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Glandula adrenalis",
+      "ossification": "Mesoderm + Neural crest",
+      "morphophenNote": "25% larger in female mice; mouse cortex contains transient X-zone (degenerates at puberty in males / first pregnancy in females)."
     },
     {
       "id": "digi_adrenal_r",
@@ -7370,7 +7568,10 @@
       "file": "surfaces/digi_adrenal_r.stl",
       "filename": "digi_adrenal_r.stl",
       "sizeBytes": 19884,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Glandula adrenalis",
+      "ossification": "Mesoderm + Neural crest",
+      "morphophenNote": "25% larger in female mice; mouse cortex contains transient X-zone (degenerates at puberty in males / first pregnancy in females)."
     },
     {
       "id": "digi_ureter_l",
@@ -7778,7 +7979,10 @@
       "file": "surfaces/digi_cn8_l.stl",
       "filename": "digi_cn8_l.stl",
       "sizeBytes": 12084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Cochlea & Ductus cochlearis",
+      "ossification": "E16\u2013E18",
+      "morphophenNote": "Mouse cochlea has 2 full spiral turns (vs. 2.5 in humans), tuned to ultrasonic frequencies."
     },
     {
       "id": "digi_cn8_r",
@@ -7795,7 +7999,10 @@
       "file": "surfaces/digi_cn8_r.stl",
       "filename": "digi_cn8_r.stl",
       "sizeBytes": 12084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Cochlea & Ductus cochlearis",
+      "ossification": "E16\u2013E18",
+      "morphophenNote": "Mouse cochlea has 2 full spiral turns (vs. 2.5 in humans), tuned to ultrasonic frequencies."
     },
     {
       "id": "digi_cn9_l",
@@ -8509,7 +8716,10 @@
       "file": "surfaces/digi_ln_renal_l.stl",
       "filename": "digi_ln_renal_l.stl",
       "sizeBytes": 22284,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Lymphonodus renalis",
+      "ossification": "Hemolymphatic",
+      "morphophenNote": "Renal lymph nodes in rodents can act as physiological hemolymphatic nodes."
     },
     {
       "id": "digi_ln_renal_r",
@@ -8526,7 +8736,10 @@
       "file": "surfaces/digi_ln_renal_r.stl",
       "filename": "digi_ln_renal_r.stl",
       "sizeBytes": 22284,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Lymphonodus renalis",
+      "ossification": "Hemolymphatic",
+      "morphophenNote": "Renal lymph nodes in rodents can act as physiological hemolymphatic nodes."
     },
     {
       "id": "digi_ln_lumbar_l",
@@ -9540,24 +9753,10 @@
       "file": "surfaces/digi_vno.stl",
       "filename": "digi_vno.stl",
       "sizeBytes": 12884,
-      "isOuterShell": false
-    },
-    {
-      "id": "digi_larynx",
-      "index": 739,
-      "emapaId": "EMAPA:16765",
-      "name": "Larynx (Voice Box)",
-      "color": [
-        34,
-        211,
-        238
-      ],
-      "hex": "#22d3ee",
-      "category": "visceral",
-      "file": "surfaces/digi_larynx.stl",
-      "filename": "digi_larynx.stl",
-      "sizeBytes": 19884,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Vomer & Cartilago vomeronasalis",
+      "ossification": "E15",
+      "morphophenNote": "Groove supporting cartilaginous nasal septum; vomeronasal cylinder ossifies in adult mice."
     },
     {
       "id": "digi_brtree_l",
@@ -9608,7 +9807,10 @@
       "file": "surfaces/digi_incisors_u.stl",
       "filename": "digi_incisors_u.stl",
       "sizeBytes": 24084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Dentes incisivi",
+      "ossification": "E15\u2013E16",
+      "morphophenNote": "Mouse dental formula: I 1/1 C 0/0 PM 0/0 M 3/3 (monophyodont, heterodont, elodont continuously growing incisors with iron-tinted enamel)."
     },
     {
       "id": "digi_incisors_l",
@@ -9625,7 +9827,10 @@
       "file": "surfaces/digi_incisors_l.stl",
       "filename": "digi_incisors_l.stl",
       "sizeBytes": 24084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Dentes incisivi",
+      "ossification": "E15\u2013E16",
+      "morphophenNote": "Mouse dental formula: I 1/1 C 0/0 PM 0/0 M 3/3 (monophyodont, heterodont, elodont continuously growing incisors with iron-tinted enamel)."
     },
     {
       "id": "digi_molars_l",
@@ -9642,7 +9847,10 @@
       "file": "surfaces/digi_molars_l.stl",
       "filename": "digi_molars_l.stl",
       "sizeBytes": 6484,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Dentes molares (M1\u2013M3)",
+      "ossification": "E16\u2013P5",
+      "morphophenNote": "Brachyodont (limited-growth) rooted molars; mouse dental formula I 1/1 C 0/0 PM 0/0 M 3/3."
     },
     {
       "id": "digi_molars_r",
@@ -9659,24 +9867,10 @@
       "file": "surfaces/digi_molars_r.stl",
       "filename": "digi_molars_r.stl",
       "sizeBytes": 6484,
-      "isOuterShell": false
-    },
-    {
-      "id": "digi_parathyroid",
-      "index": 746,
-      "emapaId": "EMAPA:17174",
-      "name": "Parathyroid Glands (4 Glandules)",
-      "color": [
-        253,
-        224,
-        71
-      ],
-      "hex": "#fde047",
-      "category": "visceral",
-      "file": "surfaces/digi_parathyroid.stl",
-      "filename": "digi_parathyroid.stl",
-      "sizeBytes": 79284,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Dentes molares (M1\u2013M3)",
+      "ossification": "E16\u2013P5",
+      "morphophenNote": "Brachyodont (limited-growth) rooted molars; mouse dental formula I 1/1 C 0/0 PM 0/0 M 3/3."
     },
     {
       "id": "digi_bile_duct",
@@ -9795,7 +9989,10 @@
       "file": "surfaces/digi_clavicle_l.stl",
       "filename": "digi_clavicle_l.stl",
       "sizeBytes": 12084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Clavicula",
+      "ossification": "E14 (1st bone to ossify!)",
+      "morphophenNote": "First bone to ossify in the mouse (E14); articulates sternal manubrium to scapular acromion."
     },
     {
       "id": "digi_clavicle_r",
@@ -9812,7 +10009,10 @@
       "file": "surfaces/digi_clavicle_r.stl",
       "filename": "digi_clavicle_r.stl",
       "sizeBytes": 12084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Clavicula",
+      "ossification": "E14 (1st bone to ossify!)",
+      "morphophenNote": "First bone to ossify in the mouse (E14); articulates sternal manubrium to scapular acromion."
     },
     {
       "id": "digi_patella_l",
@@ -9829,7 +10029,10 @@
       "file": "surfaces/digi_patella_l.stl",
       "filename": "digi_patella_l.stl",
       "sizeBytes": 19884,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Patella",
+      "ossification": "Postnatal",
+      "morphophenNote": "Sesamoid kneecap gliding on femoral trochlea within quadriceps/patellar ligament."
     },
     {
       "id": "digi_patella_r",
@@ -9846,7 +10049,10 @@
       "file": "surfaces/digi_patella_r.stl",
       "filename": "digi_patella_r.stl",
       "sizeBytes": 19884,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Patella",
+      "ossification": "Postnatal",
+      "morphophenNote": "Sesamoid kneecap gliding on femoral trochlea within quadriceps/patellar ligament."
     },
     {
       "id": "digi_sk_frontal_l",
@@ -9863,7 +10069,10 @@
       "file": "surfaces/digi_sk_frontal_l.stl",
       "filename": "digi_sk_frontal_l.stl",
       "sizeBytes": 29584,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os frontale",
+      "ossification": "E15",
+      "morphophenNote": "Forms frontonasal, interfrontal & coronal sutures; houses supraorbital & ethmoidal foramina."
     },
     {
       "id": "digi_sk_frontal_r",
@@ -9880,7 +10089,10 @@
       "file": "surfaces/digi_sk_frontal_r.stl",
       "filename": "digi_sk_frontal_r.stl",
       "sizeBytes": 21934,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os frontale",
+      "ossification": "E15",
+      "morphophenNote": "Forms frontonasal, interfrontal & coronal sutures; houses supraorbital & ethmoidal foramina."
     },
     {
       "id": "digi_sk_parietal_l",
@@ -9897,7 +10109,10 @@
       "file": "surfaces/digi_sk_parietal_l.stl",
       "filename": "digi_sk_parietal_l.stl",
       "sizeBytes": 29084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os parietale",
+      "ossification": "E15",
+      "morphophenNote": "Paired neurocranial roof plates meeting at sagittal, coronal & lambdoid sutures."
     },
     {
       "id": "digi_sk_parietal_r",
@@ -9914,7 +10129,10 @@
       "file": "surfaces/digi_sk_parietal_r.stl",
       "filename": "digi_sk_parietal_r.stl",
       "sizeBytes": 31684,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os parietale",
+      "ossification": "E15",
+      "morphophenNote": "Paired neurocranial roof plates meeting at sagittal, coronal & lambdoid sutures."
     },
     {
       "id": "digi_sk_interparietal",
@@ -9931,7 +10149,10 @@
       "file": "surfaces/digi_sk_interparietal.stl",
       "filename": "digi_sk_interparietal.stl",
       "sizeBytes": 20584,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os parietale",
+      "ossification": "E15",
+      "morphophenNote": "Paired neurocranial roof plates meeting at sagittal, coronal & lambdoid sutures."
     },
     {
       "id": "digi_sk_occipital",
@@ -9948,7 +10169,10 @@
       "file": "surfaces/digi_sk_occipital.stl",
       "filename": "digi_sk_occipital.stl",
       "sizeBytes": 70384,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os occipitale",
+      "ossification": "E15 (Basilar/Lateral), E17 (Squamous)",
+      "morphophenNote": "Surrounds foramen magnum; contains occipital condyles, paracondylar process & hypoglossal canal (CN XII)."
     },
     {
       "id": "digi_sk_temp_sq_l",
@@ -9965,7 +10189,10 @@
       "file": "surfaces/digi_sk_temp_sq_l.stl",
       "filename": "digi_sk_temp_sq_l.stl",
       "sizeBytes": 29634,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os temporale (Pars squamosa)",
+      "ossification": "E15",
+      "morphophenNote": "Forms lateral cranial wall, zygomatic process & mandibular fossa (TMJ)."
     },
     {
       "id": "digi_sk_temp_sq_r",
@@ -9982,7 +10209,10 @@
       "file": "surfaces/digi_sk_temp_sq_r.stl",
       "filename": "digi_sk_temp_sq_r.stl",
       "sizeBytes": 18334,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os temporale (Pars squamosa)",
+      "ossification": "E15",
+      "morphophenNote": "Forms lateral cranial wall, zygomatic process & mandibular fossa (TMJ)."
     },
     {
       "id": "digi_sk_temp_bulla_l",
@@ -9999,7 +10229,10 @@
       "file": "surfaces/digi_sk_temp_bulla_l.stl",
       "filename": "digi_sk_temp_bulla_l.stl",
       "sizeBytes": 28584,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os temporale (Pars tympanica & petrosa)",
+      "ossification": "E16",
+      "morphophenNote": "Thin-walled ventral acoustic bulla housing ossicles & petrous osseous labyrinth."
     },
     {
       "id": "digi_sk_temp_bulla_r",
@@ -10016,7 +10249,10 @@
       "file": "surfaces/digi_sk_temp_bulla_r.stl",
       "filename": "digi_sk_temp_bulla_r.stl",
       "sizeBytes": 24084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os temporale (Pars tympanica & petrosa)",
+      "ossification": "E16",
+      "morphophenNote": "Thin-walled ventral acoustic bulla housing ossicles & petrous osseous labyrinth."
     },
     {
       "id": "digi_sk_basisphenoid",
@@ -10033,7 +10269,10 @@
       "file": "surfaces/digi_sk_basisphenoid.stl",
       "filename": "digi_sk_basisphenoid.stl",
       "sizeBytes": 40634,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os basisphenoidale",
+      "ossification": "E15 (Body), E18 (Wing)",
+      "morphophenNote": "Ventral cranial floor with sella turcica, orbital fissure (CN III/IV/V/VI) & alar canal."
     },
     {
       "id": "digi_sk_presphenoid",
@@ -10050,7 +10289,10 @@
       "file": "surfaces/digi_sk_presphenoid.stl",
       "filename": "digi_sk_presphenoid.stl",
       "sizeBytes": 40734,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os presphenoidale",
+      "ossification": "E15 (Wing), E17 (Body)",
+      "morphophenNote": "Rostral sphenoid housing the optic canal (CN II)."
     },
     {
       "id": "digi_sk_nasal_l",
@@ -10067,7 +10309,10 @@
       "file": "surfaces/digi_sk_nasal_l.stl",
       "filename": "digi_sk_nasal_l.stl",
       "sizeBytes": 11884,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os nasale",
+      "ossification": "E16",
+      "morphophenNote": "Paired dorsal snout bones roofing the nasal cavity and dorsal nasal concha."
     },
     {
       "id": "digi_sk_nasal_r",
@@ -10084,7 +10329,10 @@
       "file": "surfaces/digi_sk_nasal_r.stl",
       "filename": "digi_sk_nasal_r.stl",
       "sizeBytes": 11884,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os nasale",
+      "ossification": "E16",
+      "morphophenNote": "Paired dorsal snout bones roofing the nasal cavity and dorsal nasal concha."
     },
     {
       "id": "digi_sk_incisive_l",
@@ -10101,7 +10349,10 @@
       "file": "surfaces/digi_sk_incisive_l.stl",
       "filename": "digi_sk_incisive_l.stl",
       "sizeBytes": 10684,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os incisivum",
+      "ossification": "E15",
+      "morphophenNote": "Premaxilla housing the roots of the continuously growing (elodont) upper incisors."
     },
     {
       "id": "digi_sk_incisive_r",
@@ -10118,7 +10369,10 @@
       "file": "surfaces/digi_sk_incisive_r.stl",
       "filename": "digi_sk_incisive_r.stl",
       "sizeBytes": 10684,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os incisivum",
+      "ossification": "E15",
+      "morphophenNote": "Premaxilla housing the roots of the continuously growing (elodont) upper incisors."
     },
     {
       "id": "digi_sk_maxilla_l",
@@ -10135,7 +10389,10 @@
       "file": "surfaces/digi_sk_maxilla_l.stl",
       "filename": "digi_sk_maxilla_l.stl",
       "sizeBytes": 34684,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Maxilla",
+      "ossification": "E15",
+      "morphophenNote": "Forms infraorbital canal, zygomatic root, maxillary sinus, hard palate & upper molar alveoli (M1\u2013M3)."
     },
     {
       "id": "digi_sk_maxilla_r",
@@ -10152,7 +10409,10 @@
       "file": "surfaces/digi_sk_maxilla_r.stl",
       "filename": "digi_sk_maxilla_r.stl",
       "sizeBytes": 34684,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Maxilla",
+      "ossification": "E15",
+      "morphophenNote": "Forms infraorbital canal, zygomatic root, maxillary sinus, hard palate & upper molar alveoli (M1\u2013M3)."
     },
     {
       "id": "digi_sk_zygomatic_l",
@@ -10169,7 +10429,10 @@
       "file": "surfaces/digi_sk_zygomatic_l.stl",
       "filename": "digi_sk_zygomatic_l.stl",
       "sizeBytes": 10484,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os zygomaticum",
+      "ossification": "E16",
+      "morphophenNote": "Slender arch bridging maxillary and temporal zygomatic processes lateral to the orbit."
     },
     {
       "id": "digi_sk_zygomatic_r",
@@ -10186,7 +10449,10 @@
       "file": "surfaces/digi_sk_zygomatic_r.stl",
       "filename": "digi_sk_zygomatic_r.stl",
       "sizeBytes": 10484,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os zygomaticum",
+      "ossification": "E16",
+      "morphophenNote": "Slender arch bridging maxillary and temporal zygomatic processes lateral to the orbit."
     },
     {
       "id": "digi_sk_lacrimal_l",
@@ -10203,7 +10469,10 @@
       "file": "surfaces/digi_sk_lacrimal_l.stl",
       "filename": "digi_sk_lacrimal_l.stl",
       "sizeBytes": 19884,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os lacrimale",
+      "ossification": "E16",
+      "morphophenNote": "Rostro-medial orbital margin enclosing the lacrimal sac fossa."
     },
     {
       "id": "digi_sk_lacrimal_r",
@@ -10220,7 +10489,10 @@
       "file": "surfaces/digi_sk_lacrimal_r.stl",
       "filename": "digi_sk_lacrimal_r.stl",
       "sizeBytes": 19884,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os lacrimale",
+      "ossification": "E16",
+      "morphophenNote": "Rostro-medial orbital margin enclosing the lacrimal sac fossa."
     },
     {
       "id": "digi_sk_palatine",
@@ -10237,7 +10509,10 @@
       "file": "surfaces/digi_sk_palatine.stl",
       "filename": "digi_sk_palatine.stl",
       "sizeBytes": 9684,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os palatinum",
+      "ossification": "E15",
+      "morphophenNote": "Horizontal & perpendicular laminae forming the caudal hard palate (8 palatine ridges in mouse)."
     },
     {
       "id": "digi_sk_pterygoid",
@@ -10254,7 +10529,10 @@
       "file": "surfaces/digi_sk_pterygoid.stl",
       "filename": "digi_sk_pterygoid.stl",
       "sizeBytes": 24084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os pterygoideum",
+      "ossification": "E15",
+      "morphophenNote": "Ventral sphenoid plate ending in the hooked hamulus pterygoideus."
     },
     {
       "id": "digi_sk_ethmoid",
@@ -10271,7 +10549,10 @@
       "file": "surfaces/digi_sk_ethmoid.stl",
       "filename": "digi_sk_ethmoid.stl",
       "sizeBytes": 11084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os ethmoidale",
+      "ossification": "E21 (P2)",
+      "morphophenNote": "Cribriform plate perforated for olfactory nerve fibers; perpendicular plate & ethmoidal labyrinth."
     },
     {
       "id": "digi_sk_vomer",
@@ -10288,7 +10569,10 @@
       "file": "surfaces/digi_sk_vomer.stl",
       "filename": "digi_sk_vomer.stl",
       "sizeBytes": 12084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os nasale",
+      "ossification": "E16",
+      "morphophenNote": "Paired dorsal snout bones roofing the nasal cavity and dorsal nasal concha."
     },
     {
       "id": "digi_sk_mandible_l",
@@ -10305,7 +10589,10 @@
       "file": "surfaces/digi_sk_mandible_l.stl",
       "filename": "digi_sk_mandible_l.stl",
       "sizeBytes": 71084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Mandibula",
+      "ossification": "E15",
+      "morphophenNote": "Paired hemimandibles joined by persistent fibrocartilaginous symphysis; coronoid, condylar & angular processes."
     },
     {
       "id": "digi_sk_mandible_r",
@@ -10322,7 +10609,10 @@
       "file": "surfaces/digi_sk_mandible_r.stl",
       "filename": "digi_sk_mandible_r.stl",
       "sizeBytes": 71084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Mandibula",
+      "ossification": "E15",
+      "morphophenNote": "Paired hemimandibles joined by persistent fibrocartilaginous symphysis; coronoid, condylar & angular processes."
     },
     {
       "id": "digi_ear_cochlea_l",
@@ -10338,8 +10628,11 @@
       "category": "nervous",
       "file": "surfaces/digi_ear_cochlea_l.stl",
       "filename": "digi_ear_cochlea_l.stl",
-      "sizeBytes": 53684,
-      "isOuterShell": false
+      "sizeBytes": 47284,
+      "isOuterShell": false,
+      "latinName": "Cochlea & Ductus cochlearis",
+      "ossification": "E16\u2013E18",
+      "morphophenNote": "Mouse cochlea has 2 full spiral turns (vs. 2.5 in humans), tuned to ultrasonic frequencies."
     },
     {
       "id": "digi_ear_cochlea_r",
@@ -10355,8 +10648,11 @@
       "category": "nervous",
       "file": "surfaces/digi_ear_cochlea_r.stl",
       "filename": "digi_ear_cochlea_r.stl",
-      "sizeBytes": 53684,
-      "isOuterShell": false
+      "sizeBytes": 47284,
+      "isOuterShell": false,
+      "latinName": "Cochlea & Ductus cochlearis",
+      "ossification": "E16\u2013E18",
+      "morphophenNote": "Mouse cochlea has 2 full spiral turns (vs. 2.5 in humans), tuned to ultrasonic frequencies."
     },
     {
       "id": "digi_ear_vestibule_l",
@@ -10407,7 +10703,10 @@
       "file": "surfaces/digi_ear_semicircular_l.stl",
       "filename": "digi_ear_semicircular_l.stl",
       "sizeBytes": 38584,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Canales semicirculares ossei (ASC, PSC, LSC)",
+      "ossification": "E16\u2013E18",
+      "morphophenNote": "Three orthogonal balance canals (X/Y/Z axes) with ampullary crests; endolymph expands in Foxi1-/- mutants."
     },
     {
       "id": "digi_ear_semicircular_r",
@@ -10424,7 +10723,10 @@
       "file": "surfaces/digi_ear_semicircular_r.stl",
       "filename": "digi_ear_semicircular_r.stl",
       "sizeBytes": 38584,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Canales semicirculares ossei (ASC, PSC, LSC)",
+      "ossification": "E16\u2013E18",
+      "morphophenNote": "Three orthogonal balance canals (X/Y/Z axes) with ampullary crests; endolymph expands in Foxi1-/- mutants."
     },
     {
       "id": "digi_ear_ossicles_l",
@@ -10441,7 +10743,10 @@
       "file": "surfaces/digi_ear_ossicles_l.stl",
       "filename": "digi_ear_ossicles_l.stl",
       "sizeBytes": 18484,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ossicula auditus (Malleus, Incus, Stapes)",
+      "ossification": "E18",
+      "morphophenNote": "Transmit sound vibrations from tympanic membrane to vestibular oval window; stapedial artery passes through stapes in mice."
     },
     {
       "id": "digi_ear_ossicles_r",
@@ -10458,7 +10763,10 @@
       "file": "surfaces/digi_ear_ossicles_r.stl",
       "filename": "digi_ear_ossicles_r.stl",
       "sizeBytes": 18484,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Ossicula auditus (Malleus, Incus, Stapes)",
+      "ossification": "E18",
+      "morphophenNote": "Transmit sound vibrations from tympanic membrane to vestibular oval window; stapedial artery passes through stapes in mice."
     },
     {
       "id": "digi_eye_sclera_l",
@@ -10509,7 +10817,10 @@
       "file": "surfaces/digi_eye_retina_l.stl",
       "filename": "digi_eye_retina_l.stl",
       "sizeBytes": 32084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Retina & Choroidea",
+      "ossification": "CNS optic cup derivative",
+      "morphophenNote": "Mouse retina is 95% rods (nocturnal); 9 OCT layers; persistent hyaloid vessels normal in ~15% of adult mice."
     },
     {
       "id": "digi_eye_retina_r",
@@ -10526,7 +10837,10 @@
       "file": "surfaces/digi_eye_retina_r.stl",
       "filename": "digi_eye_retina_r.stl",
       "sizeBytes": 32084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Retina & Choroidea",
+      "ossification": "CNS optic cup derivative",
+      "morphophenNote": "Mouse retina is 95% rods (nocturnal); 9 OCT layers; persistent hyaloid vessels normal in ~15% of adult mice."
     },
     {
       "id": "digi_eye_lens_l",
@@ -10543,7 +10857,10 @@
       "file": "surfaces/digi_eye_lens_l.stl",
       "filename": "digi_eye_lens_l.stl",
       "sizeBytes": 14484,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Lens crystallina",
+      "ossification": "Surface ectoderm",
+      "morphophenNote": "Large spherical rodent lens (~65% of globe volume) for high light-gathering power; virtually no ciliary accommodation."
     },
     {
       "id": "digi_eye_lens_r",
@@ -10560,7 +10877,10 @@
       "file": "surfaces/digi_eye_lens_r.stl",
       "filename": "digi_eye_lens_r.stl",
       "sizeBytes": 14484,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Lens crystallina",
+      "ossification": "Surface ectoderm",
+      "morphophenNote": "Large spherical rodent lens (~65% of globe volume) for high light-gathering power; virtually no ciliary accommodation."
     },
     {
       "id": "digi_eye_iris_l",
@@ -10679,7 +10999,10 @@
       "file": "surfaces/digi_harderian_l.stl",
       "filename": "digi_harderian_l.stl",
       "sizeBytes": 51684,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Glandula harderiana",
+      "ossification": "Orbital gland",
+      "morphophenNote": "Horseshoe-shaped retro-orbital gland producing porphyrin-rich lipids (absent in Sirt1-/- mutants; absent in humans)."
     },
     {
       "id": "digi_harderian_r",
@@ -10696,7 +11019,10 @@
       "file": "surfaces/digi_harderian_r.stl",
       "filename": "digi_harderian_r.stl",
       "sizeBytes": 51684,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Glandula harderiana",
+      "ossification": "Orbital gland",
+      "morphophenNote": "Horseshoe-shaped retro-orbital gland producing porphyrin-rich lipids (absent in Sirt1-/- mutants; absent in humans)."
     },
     {
       "id": "digi_lacrimal_intra_l",
@@ -10832,7 +11158,10 @@
       "file": "surfaces/digi_maxillary_sinus_l.stl",
       "filename": "digi_maxillary_sinus_l.stl",
       "sizeBytes": 19884,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Maxilla",
+      "ossification": "E15",
+      "morphophenNote": "Forms infraorbital canal, zygomatic root, maxillary sinus, hard palate & upper molar alveoli (M1\u2013M3)."
     },
     {
       "id": "digi_maxillary_sinus_r",
@@ -10849,7 +11178,10 @@
       "file": "surfaces/digi_maxillary_sinus_r.stl",
       "filename": "digi_maxillary_sinus_r.stl",
       "sizeBytes": 19884,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Maxilla",
+      "ossification": "E15",
+      "morphophenNote": "Forms infraorbital canal, zygomatic root, maxillary sinus, hard palate & upper molar alveoli (M1\u2013M3)."
     },
     {
       "id": "digi_nasolacrimal_duct_l",
@@ -10951,7 +11283,10 @@
       "file": "surfaces/digi_vert_c1_atlas.stl",
       "filename": "digi_vert_c1_atlas.stl",
       "sizeBytes": 54084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Atlas (C1)",
+      "ossification": "E15 (Arch), E16 (Centrum)",
+      "morphophenNote": "Ring vertebra with dorsal/ventral arches, shelf-like wings (alae atlantis) & alar foramen for vertebral artery."
     },
     {
       "id": "digi_vert_c2_axis",
@@ -10968,7 +11303,10 @@
       "file": "surfaces/digi_vert_c2_axis.stl",
       "filename": "digi_vert_c2_axis.stl",
       "sizeBytes": 39084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Axis (C2)",
+      "ossification": "E15 (Arch), E18 (Dens)",
+      "morphophenNote": "Features prominent odontoid process (dens) articulating with C1 fovea dentis and tall spinous crest."
     },
     {
       "id": "digi_vert_c3_c7",
@@ -10985,7 +11323,10 @@
       "file": "surfaces/digi_vert_c3_c7.stl",
       "filename": "digi_vert_c3_c7.stl",
       "sizeBytes": 21434,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Vertebrae cervicales (C3\u2013C7)",
+      "ossification": "E15 (Arches), E18 (Centra)",
+      "morphophenNote": "Mammalian rule of 7 cervical vertebrae; C6 has unique ventral lamina; C7 lacks transverse foramen."
     },
     {
       "id": "digi_vert_t1_t13",
@@ -11002,7 +11343,10 @@
       "file": "surfaces/digi_vert_t1_t13.stl",
       "filename": "digi_vert_t1_t13.stl",
       "sizeBytes": 49434,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Vertebrae thoracicae (T1\u2013T13)",
+      "ossification": "E15\u2013E17",
+      "morphophenNote": "Normal mouse vertebral formula: C7 \u00b7 T13 \u00b7 L6 \u00b7 S4 \u00b7 Cd20\u201330 (7.23% of IMPC mutants show homeotic variations)."
     },
     {
       "id": "digi_vert_l1_l6",
@@ -11019,7 +11363,10 @@
       "file": "surfaces/digi_vert_l1_l6.stl",
       "filename": "digi_vert_l1_l6.stl",
       "sizeBytes": 47984,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Vertebrae lumbales (L1\u2013L6)",
+      "ossification": "E15\u2013E16",
+      "morphophenNote": "6 lumbar vertebrae (vs. 5 in humans) with mammillary processes; sacralization occurs in ~3.3% of IMPC mutants."
     },
     {
       "id": "digi_vert_s1_s4",
@@ -11036,7 +11383,10 @@
       "file": "surfaces/digi_vert_s1_s4.stl",
       "filename": "digi_vert_s1_s4.stl",
       "sizeBytes": 24834,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os sacrum (S1\u2013S4)",
+      "ossification": "E16",
+      "morphophenNote": "4 fused sacral vertebrae articulating with ilium via auricular surface; promontorium marks pelvic inlet."
     },
     {
       "id": "digi_pelvis_l",
@@ -11053,7 +11403,10 @@
       "file": "surfaces/digi_pelvis_l.stl",
       "filename": "digi_pelvis_l.stl",
       "sizeBytes": 40684,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os coxae (Ilium, Ischium, Pubis)",
+      "ossification": "E15 (Ilium), E16 (Ischium/Pubis)",
+      "morphophenNote": "Comprises wing of ilium, acetabulum, obturator foramen, ischial tuberosity & pubic symphysis."
     },
     {
       "id": "digi_pelvis_r",
@@ -11070,7 +11423,10 @@
       "file": "surfaces/digi_pelvis_r.stl",
       "filename": "digi_pelvis_r.stl",
       "sizeBytes": 41084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os coxae (Ilium, Ischium, Pubis)",
+      "ossification": "E15 (Ilium), E16 (Ischium/Pubis)",
+      "morphophenNote": "Comprises wing of ilium, acetabulum, obturator foramen, ischial tuberosity & pubic symphysis."
     },
     {
       "id": "digi_stern_manubrium",
@@ -11087,7 +11443,10 @@
       "file": "surfaces/digi_stern_manubrium.stl",
       "filename": "digi_stern_manubrium.stl",
       "sizeBytes": 15084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Manubrium sterni (Sternebra 1)",
+      "ossification": "E16",
+      "morphophenNote": "Cranial sternum with clavicular notch, omosternum & 1st costal notch."
     },
     {
       "id": "digi_stern_body",
@@ -11104,7 +11463,10 @@
       "file": "surfaces/digi_stern_body.stl",
       "filename": "digi_stern_body.stl",
       "sizeBytes": 22084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Corpus sterni (Sternebrae 2\u20135)",
+      "ossification": "E16 (2\u20134), E18 (5)",
+      "morphophenNote": "Segmented sternebrae joined by sternal synchondroses receiving sternal ribs 1\u20137."
     },
     {
       "id": "digi_stern_xiphoid",
@@ -11121,7 +11483,10 @@
       "file": "surfaces/digi_stern_xiphoid.stl",
       "filename": "digi_stern_xiphoid.stl",
       "sizeBytes": 15084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Processus xiphoideus (Sternebra 6)",
+      "ossification": "E16",
+      "morphophenNote": "Final sternebra prolonged caudally by xiphoid cartilage."
     },
     {
       "id": "digi_costal_cartilage_l",
@@ -11240,7 +11605,10 @@
       "file": "surfaces/digi_m_med_pterygoid_l.stl",
       "filename": "digi_m_med_pterygoid_l.stl",
       "sizeBytes": 19884,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os pterygoideum",
+      "ossification": "E15",
+      "morphophenNote": "Ventral sphenoid plate ending in the hooked hamulus pterygoideus."
     },
     {
       "id": "digi_m_med_pterygoid_r",
@@ -11257,7 +11625,10 @@
       "file": "surfaces/digi_m_med_pterygoid_r.stl",
       "filename": "digi_m_med_pterygoid_r.stl",
       "sizeBytes": 19884,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os pterygoideum",
+      "ossification": "E15",
+      "morphophenNote": "Ventral sphenoid plate ending in the hooked hamulus pterygoideus."
     },
     {
       "id": "digi_m_lat_pterygoid_l",
@@ -11274,7 +11645,10 @@
       "file": "surfaces/digi_m_lat_pterygoid_l.stl",
       "filename": "digi_m_lat_pterygoid_l.stl",
       "sizeBytes": 19884,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os pterygoideum",
+      "ossification": "E15",
+      "morphophenNote": "Ventral sphenoid plate ending in the hooked hamulus pterygoideus."
     },
     {
       "id": "digi_m_lat_pterygoid_r",
@@ -11291,7 +11665,10 @@
       "file": "surfaces/digi_m_lat_pterygoid_r.stl",
       "filename": "digi_m_lat_pterygoid_r.stl",
       "sizeBytes": 19884,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Os pterygoideum",
+      "ossification": "E15",
+      "morphophenNote": "Ventral sphenoid plate ending in the hooked hamulus pterygoideus."
     },
     {
       "id": "digi_m_mylohyoid",
@@ -11563,7 +11940,10 @@
       "file": "surfaces/digi_gl_mandibular_l.stl",
       "filename": "digi_gl_mandibular_l.stl",
       "sizeBytes": 19884,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Glandula mandibularis",
+      "ossification": "Sexually dimorphic",
+      "morphophenNote": "Largest mouse salivary gland; 200\u2013250% larger in adult males due to testosterone-dependent granular convoluted ducts."
     },
     {
       "id": "digi_gl_mandibular_r",
@@ -11580,7 +11960,10 @@
       "file": "surfaces/digi_gl_mandibular_r.stl",
       "filename": "digi_gl_mandibular_r.stl",
       "sizeBytes": 19884,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Glandula mandibularis",
+      "ossification": "Sexually dimorphic",
+      "morphophenNote": "Largest mouse salivary gland; 200\u2013250% larger in adult males due to testosterone-dependent granular convoluted ducts."
     },
     {
       "id": "digi_gl_sublingual_l",
@@ -11869,7 +12252,10 @@
       "file": "surfaces/digi_v_maxillary_v_l.stl",
       "filename": "digi_v_maxillary_v_l.stl",
       "sizeBytes": 12084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Maxilla",
+      "ossification": "E15",
+      "morphophenNote": "Forms infraorbital canal, zygomatic root, maxillary sinus, hard palate & upper molar alveoli (M1\u2013M3)."
     },
     {
       "id": "digi_v_maxillary_v_r",
@@ -11886,7 +12272,10 @@
       "file": "surfaces/digi_v_maxillary_v_r.stl",
       "filename": "digi_v_maxillary_v_r.stl",
       "sizeBytes": 12084,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Maxilla",
+      "ossification": "E15",
+      "morphophenNote": "Forms infraorbital canal, zygomatic root, maxillary sinus, hard palate & upper molar alveoli (M1\u2013M3)."
     },
     {
       "id": "digi_v_facial_v_l",
@@ -12005,7 +12394,10 @@
       "file": "surfaces/digi_ln_acc_mandib_l.stl",
       "filename": "digi_ln_acc_mandib_l.stl",
       "sizeBytes": 24684,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Lymphonodus mandibularis accessorius",
+      "ossification": "Mandibular lymph centre",
+      "morphophenNote": "Distinct head node lateral to the Mandibular LN and ventral to the Facial vein (MorphoPHEN Ultrasound/MRI landmark)."
     },
     {
       "id": "digi_ln_acc_mandib_r",
@@ -12022,7 +12414,10 @@
       "file": "surfaces/digi_ln_acc_mandib_r.stl",
       "filename": "digi_ln_acc_mandib_r.stl",
       "sizeBytes": 24684,
-      "isOuterShell": false
+      "isOuterShell": false,
+      "latinName": "Lymphonodus mandibularis accessorius",
+      "ossification": "Mandibular lymph centre",
+      "morphophenNote": "Distinct head node lateral to the Mandibular LN and ventral to the Facial vein (MorphoPHEN Ultrasound/MRI landmark)."
     },
     {
       "id": "digi_csf_aqueduct",
@@ -12074,9 +12469,1042 @@
       "filename": "digi_brain_fornix.stl",
       "sizeBytes": 36084,
       "isOuterShell": false
+    },
+    {
+      "id": "digi_sk_hyoid",
+      "index": 888,
+      "emapaId": "EMAPA:18718",
+      "name": "Hyoid Bone (Basihyoid, Ceratohyoid & Thyrohyoid Horns)",
+      "color": [
+        254,
+        249,
+        195
+      ],
+      "hex": "#fef9c3",
+      "category": "skeletal",
+      "file": "surfaces/digi_sk_hyoid.stl",
+      "filename": "digi_sk_hyoid.stl",
+      "sizeBytes": 34484,
+      "isOuterShell": false,
+      "latinName": "Os hyoideum",
+      "ossification": "E16 (Body), E22 (Horns)",
+      "morphophenNote": "Mouse hyoid (Basihyoid, Ceratohyoid, Thyrohyoid) is not attached directly to the cranium, closely resembling human hyoid."
+    },
+    {
+      "id": "digi_lar_epiglottis",
+      "index": 889,
+      "emapaId": "EMAPA:16765",
+      "name": "Larynx: Epiglottic Cartilage (Epiglottis)",
+      "color": [
+        103,
+        232,
+        249
+      ],
+      "hex": "#67e8f9",
+      "category": "visceral",
+      "file": "surfaces/digi_lar_epiglottis.stl",
+      "filename": "digi_lar_epiglottis.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_lar_thyroid",
+      "index": 890,
+      "emapaId": "EMAPA:16765",
+      "name": "Larynx: Thyroid Cartilage",
+      "color": [
+        34,
+        211,
+        238
+      ],
+      "hex": "#22d3ee",
+      "category": "visceral",
+      "file": "surfaces/digi_lar_thyroid.stl",
+      "filename": "digi_lar_thyroid.stl",
+      "sizeBytes": 10584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_lar_cricoid",
+      "index": 891,
+      "emapaId": "EMAPA:16765",
+      "name": "Larynx: Cricoid Cartilage (Signet Ring)",
+      "color": [
+        6,
+        182,
+        212
+      ],
+      "hex": "#06b6d4",
+      "category": "visceral",
+      "file": "surfaces/digi_lar_cricoid.stl",
+      "filename": "digi_lar_cricoid.stl",
+      "sizeBytes": 11284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_lar_arytenoids",
+      "index": 892,
+      "emapaId": "EMAPA:16765",
+      "name": "Larynx: Arytenoid Cartilages & Vocal Folds (Glottis)",
+      "color": [
+        165,
+        243,
+        252
+      ],
+      "hex": "#a5f3fc",
+      "category": "visceral",
+      "file": "surfaces/digi_lar_arytenoids.stl",
+      "filename": "digi_lar_arytenoids.stl",
+      "sizeBytes": 39684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_parathyroid",
+      "index": 893,
+      "emapaId": "EMAPA:17174",
+      "name": "Parathyroid Glands (2 Mouse Glandules \u2014 1 per Thyroid Lobe)",
+      "color": [
+        253,
+        224,
+        71
+      ],
+      "hex": "#fde047",
+      "category": "visceral",
+      "file": "surfaces/digi_parathyroid.stl",
+      "filename": "digi_parathyroid.stl",
+      "sizeBytes": 39684,
+      "isOuterShell": false,
+      "latinName": "Glandulae parathyroideae (2)",
+      "ossification": "3rd pharyngeal pouch",
+      "morphophenNote": "Mouse-specific: mice possess ONLY 2 parathyroid glands (1 per thyroid lobe), whereas humans have 4."
+    },
+    {
+      "id": "digi_soft_palate",
+      "index": 894,
+      "emapaId": "EMAPA:18719",
+      "name": "Soft Palate (Musculus Palatinus)",
+      "color": [
+        253,
+        164,
+        175
+      ],
+      "hex": "#fda4af",
+      "category": "visceral",
+      "file": "surfaces/digi_soft_palate.stl",
+      "filename": "digi_soft_palate.stl",
+      "sizeBytes": 8284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ear_eustachian_l",
+      "index": 895,
+      "emapaId": "EMAPA:16614",
+      "name": "Left Middle Ear: Auditory (Eustachian / Pharyngotympanic) Tube",
+      "color": [
+        103,
+        232,
+        249
+      ],
+      "hex": "#67e8f9",
+      "category": "visceral",
+      "file": "surfaces/digi_ear_eustachian_l.stl",
+      "filename": "digi_ear_eustachian_l.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ear_eustachian_r",
+      "index": 896,
+      "emapaId": "EMAPA:16614",
+      "name": "Right Middle Ear: Auditory (Eustachian / Pharyngotympanic) Tube",
+      "color": [
+        103,
+        232,
+        249
+      ],
+      "hex": "#67e8f9",
+      "category": "visceral",
+      "file": "surfaces/digi_ear_eustachian_r.stl",
+      "filename": "digi_ear_eustachian_r.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ear_tympanic_mem_l",
+      "index": 897,
+      "emapaId": "EMAPA:16615",
+      "name": "Left Middle Ear: Tympanic Membrane (Eardrum)",
+      "color": [
+        226,
+        232,
+        240
+      ],
+      "hex": "#e2e8f0",
+      "category": "nervous",
+      "file": "surfaces/digi_ear_tympanic_mem_l.stl",
+      "filename": "digi_ear_tympanic_mem_l.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ear_tympanic_mem_r",
+      "index": 898,
+      "emapaId": "EMAPA:16615",
+      "name": "Right Middle Ear: Tympanic Membrane (Eardrum)",
+      "color": [
+        226,
+        232,
+        240
+      ],
+      "hex": "#e2e8f0",
+      "category": "nervous",
+      "file": "surfaces/digi_ear_tympanic_mem_r.stl",
+      "filename": "digi_ear_tympanic_mem_r.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_eye_ciliary_l",
+      "index": 899,
+      "emapaId": "EMAPA:18594",
+      "name": "Left Eye: Ciliary Body (Aqueous Humor & Zonules)",
+      "color": [
+        234,
+        88,
+        12
+      ],
+      "hex": "#ea580c",
+      "category": "nervous",
+      "file": "surfaces/digi_eye_ciliary_l.stl",
+      "filename": "digi_eye_ciliary_l.stl",
+      "sizeBytes": 14484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_eye_ciliary_r",
+      "index": 900,
+      "emapaId": "EMAPA:18594",
+      "name": "Right Eye: Ciliary Body (Aqueous Humor & Zonules)",
+      "color": [
+        234,
+        88,
+        12
+      ],
+      "hex": "#ea580c",
+      "category": "nervous",
+      "file": "surfaces/digi_eye_ciliary_r.stl",
+      "filename": "digi_eye_ciliary_r.stl",
+      "sizeBytes": 14484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_gl_zymbal_l",
+      "index": 901,
+      "emapaId": "EMAPA:19188",
+      "name": "Left Zymbal's Gland (Auditory Sebaceous Gland)",
+      "color": [
+        253,
+        230,
+        138
+      ],
+      "hex": "#fde68a",
+      "category": "visceral",
+      "file": "surfaces/digi_gl_zymbal_l.stl",
+      "filename": "digi_gl_zymbal_l.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false,
+      "latinName": "Glandula auditiva (Zymbal's gland)",
+      "ossification": "Rodent-specific",
+      "morphophenNote": "Specialized auditory sebaceous gland at the base of the external ear canal in mice & rats."
+    },
+    {
+      "id": "digi_gl_zymbal_r",
+      "index": 902,
+      "emapaId": "EMAPA:19188",
+      "name": "Right Zymbal's Gland (Auditory Sebaceous Gland)",
+      "color": [
+        253,
+        230,
+        138
+      ],
+      "hex": "#fde68a",
+      "category": "visceral",
+      "file": "surfaces/digi_gl_zymbal_r.stl",
+      "filename": "digi_gl_zymbal_r.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false,
+      "latinName": "Glandula auditiva (Zymbal's gland)",
+      "ossification": "Rodent-specific",
+      "morphophenNote": "Specialized auditory sebaceous gland at the base of the external ear canal in mice & rats."
+    },
+    {
+      "id": "digi_m_lev_nasolab_l",
+      "index": 903,
+      "emapaId": "EMAPA:18694",
+      "name": "Left Head Muscle: Levator Nasolabialis (Snout)",
+      "color": [
+        251,
+        113,
+        133
+      ],
+      "hex": "#fb7185",
+      "category": "muscular",
+      "file": "surfaces/digi_m_lev_nasolab_l.stl",
+      "filename": "digi_m_lev_nasolab_l.stl",
+      "sizeBytes": 15684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_lev_nasolab_r",
+      "index": 904,
+      "emapaId": "EMAPA:18694",
+      "name": "Right Head Muscle: Levator Nasolabialis (Snout)",
+      "color": [
+        251,
+        113,
+        133
+      ],
+      "hex": "#fb7185",
+      "category": "muscular",
+      "file": "surfaces/digi_m_lev_nasolab_r.stl",
+      "filename": "digi_m_lev_nasolab_r.stl",
+      "sizeBytes": 15684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_orb_oculi_l",
+      "index": 905,
+      "emapaId": "EMAPA:18695",
+      "name": "Left Head Muscle: Orbicularis Oculi (Eyelid Sphincter)",
+      "color": [
+        244,
+        63,
+        94
+      ],
+      "hex": "#f43f5e",
+      "category": "muscular",
+      "file": "surfaces/digi_m_orb_oculi_l.stl",
+      "filename": "digi_m_orb_oculi_l.stl",
+      "sizeBytes": 14484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_orb_oculi_r",
+      "index": 906,
+      "emapaId": "EMAPA:18695",
+      "name": "Right Head Muscle: Orbicularis Oculi (Eyelid Sphincter)",
+      "color": [
+        244,
+        63,
+        94
+      ],
+      "hex": "#f43f5e",
+      "category": "muscular",
+      "file": "surfaces/digi_m_orb_oculi_r.stl",
+      "filename": "digi_m_orb_oculi_r.stl",
+      "sizeBytes": 14484,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_serratus_vent_l",
+      "index": 907,
+      "emapaId": "EMAPA:18696",
+      "name": "Left Trunk Muscle: Serratus Ventralis (Scapular Suspensory & Inspiratory)",
+      "color": [
+        225,
+        29,
+        72
+      ],
+      "hex": "#e11d48",
+      "category": "muscular",
+      "file": "surfaces/digi_m_serratus_vent_l.stl",
+      "filename": "digi_m_serratus_vent_l.stl",
+      "sizeBytes": 15684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_m_serratus_vent_r",
+      "index": 908,
+      "emapaId": "EMAPA:18696",
+      "name": "Right Trunk Muscle: Serratus Ventralis (Scapular Suspensory & Inspiratory)",
+      "color": [
+        225,
+        29,
+        72
+      ],
+      "hex": "#e11d48",
+      "category": "muscular",
+      "file": "surfaces/digi_m_serratus_vent_r.stl",
+      "filename": "digi_m_serratus_vent_r.stl",
+      "sizeBytes": 15684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_iv_discs",
+      "index": 909,
+      "emapaId": "EMAPA:18720",
+      "name": "Intervertebral Discs (Annulus Fibrosus & Nucleus Pulposus)",
+      "color": [
+        56,
+        189,
+        248
+      ],
+      "hex": "#38bdf8",
+      "category": "skeletal",
+      "file": "surfaces/digi_iv_discs.stl",
+      "filename": "digi_iv_discs.stl",
+      "sizeBytes": 136884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_knee_menisci_l",
+      "index": 910,
+      "emapaId": "EMAPA:18722",
+      "name": "Left Stifle Joint: Medial & Lateral Menisci (Partially Ossified)",
+      "color": [
+        186,
+        230,
+        253
+      ],
+      "hex": "#bae6fd",
+      "category": "skeletal",
+      "file": "surfaces/digi_knee_menisci_l.stl",
+      "filename": "digi_knee_menisci_l.stl",
+      "sizeBytes": 15684,
+      "isOuterShell": false,
+      "latinName": "Meniscus medialis et lateralis",
+      "ossification": "Partially ossified in rodents",
+      "morphophenNote": "Stifle (knee) joint fibrocartilage discs that are characteristically partially ossified in adult mice."
+    },
+    {
+      "id": "digi_knee_menisci_r",
+      "index": 911,
+      "emapaId": "EMAPA:18722",
+      "name": "Right Stifle Joint: Medial & Lateral Menisci (Partially Ossified)",
+      "color": [
+        186,
+        230,
+        253
+      ],
+      "hex": "#bae6fd",
+      "category": "skeletal",
+      "file": "surfaces/digi_knee_menisci_r.stl",
+      "filename": "digi_knee_menisci_r.stl",
+      "sizeBytes": 15684,
+      "isOuterShell": false,
+      "latinName": "Meniscus medialis et lateralis",
+      "ossification": "Partially ossified in rodents",
+      "morphophenNote": "Stifle (knee) joint fibrocartilage discs that are characteristically partially ossified in adult mice."
+    },
+    {
+      "id": "digi_knee_ligaments_l",
+      "index": 912,
+      "emapaId": "EMAPA:18723",
+      "name": "Left Stifle Joint: Cruciate & Collateral Ligaments",
+      "color": [
+        241,
+        245,
+        249
+      ],
+      "hex": "#f1f5f9",
+      "category": "skeletal",
+      "file": "surfaces/digi_knee_ligaments_l.stl",
+      "filename": "digi_knee_ligaments_l.stl",
+      "sizeBytes": 19284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_knee_ligaments_r",
+      "index": 913,
+      "emapaId": "EMAPA:18723",
+      "name": "Right Stifle Joint: Cruciate & Collateral Ligaments",
+      "color": [
+        241,
+        245,
+        249
+      ],
+      "hex": "#f1f5f9",
+      "category": "skeletal",
+      "file": "surfaces/digi_knee_ligaments_r.stl",
+      "filename": "digi_knee_ligaments_r.stl",
+      "sizeBytes": 19284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_knee_fabellae_l",
+      "index": 914,
+      "emapaId": "EMAPA:18724",
+      "name": "Left Stifle Joint: Gastrocnemius Sesamoid Bones (Medial & Lateral Fabellae)",
+      "color": [
+        254,
+        249,
+        195
+      ],
+      "hex": "#fef9c3",
+      "category": "skeletal",
+      "file": "surfaces/digi_knee_fabellae_l.stl",
+      "filename": "digi_knee_fabellae_l.stl",
+      "sizeBytes": 39684,
+      "isOuterShell": false,
+      "latinName": "Ossa sesamoidea m. gastrocnemii",
+      "ossification": "Postnatal",
+      "morphophenNote": "Paired medial & lateral sesamoid bones inside mouse gastrocnemius heads (present in mice/dogs, rare in humans)."
+    },
+    {
+      "id": "digi_knee_fabellae_r",
+      "index": 915,
+      "emapaId": "EMAPA:18724",
+      "name": "Right Stifle Joint: Gastrocnemius Sesamoid Bones (Medial & Lateral Fabellae)",
+      "color": [
+        254,
+        249,
+        195
+      ],
+      "hex": "#fef9c3",
+      "category": "skeletal",
+      "file": "surfaces/digi_knee_fabellae_r.stl",
+      "filename": "digi_knee_fabellae_r.stl",
+      "sizeBytes": 39684,
+      "isOuterShell": false,
+      "latinName": "Ossa sesamoidea m. gastrocnemii",
+      "ossification": "Postnatal",
+      "morphophenNote": "Paired medial & lateral sesamoid bones inside mouse gastrocnemius heads (present in mice/dogs, rare in humans)."
+    },
+    {
+      "id": "digi_v_left_cvc",
+      "index": 916,
+      "emapaId": "EMAPA:18697",
+      "name": "Left Cranial (Superior) Vena Cava (Mouse-Specific Paired SVC)",
+      "color": [
+        37,
+        99,
+        235
+      ],
+      "hex": "#2563eb",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_left_cvc.stl",
+      "filename": "digi_v_left_cvc.stl",
+      "sizeBytes": 22084,
+      "isOuterShell": false,
+      "latinName": "Vena cava cranialis sinistra",
+      "ossification": "Mouse-specific",
+      "morphophenNote": "Mice have TWO cranial venae cavae (left & right), whereas humans have only one right SVC."
+    },
+    {
+      "id": "digi_v_left_azygos",
+      "index": 917,
+      "emapaId": "EMAPA:18698",
+      "name": "Left Azygos Vein (Mouse-Specific Thoracic Venous Drainage)",
+      "color": [
+        59,
+        130,
+        246
+      ],
+      "hex": "#3b82f6",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_left_azygos.stl",
+      "filename": "digi_v_left_azygos.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false,
+      "latinName": "Vena azygos sinistra",
+      "ossification": "Mouse-specific",
+      "morphophenNote": "Mice drain the thoracic wall via a LEFT azygos vein (humans have a right azygos vein)."
+    },
+    {
+      "id": "digi_v_brachioceph",
+      "index": 918,
+      "emapaId": "EMAPA:18699",
+      "name": "Brachiocephalic Trunk (Right Common Carotid & Subclavian)",
+      "color": [
+        220,
+        38,
+        38
+      ],
+      "hex": "#dc2626",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_brachioceph.stl",
+      "filename": "digi_v_brachioceph.stl",
+      "sizeBytes": 13584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_mesenteric_a",
+      "index": 919,
+      "emapaId": "EMAPA:18700",
+      "name": "Celiac, Cranial & Caudal Mesenteric Arteries",
+      "color": [
+        239,
+        68,
+        68
+      ],
+      "hex": "#ef4444",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_mesenteric_a.stl",
+      "filename": "digi_v_mesenteric_a.stl",
+      "sizeBytes": 36084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_tail_art",
+      "index": 920,
+      "emapaId": "EMAPA:18701",
+      "name": "Median Sacral & Medial Caudal (Tail) Artery",
+      "color": [
+        239,
+        68,
+        68
+      ],
+      "hex": "#ef4444",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_tail_art.stl",
+      "filename": "digi_v_tail_art.stl",
+      "sizeBytes": 27284,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_tail_vein_l",
+      "index": 921,
+      "emapaId": "EMAPA:18702",
+      "name": "Left Lateral Caudal (Tail) Vein (IV Injection Site)",
+      "color": [
+        37,
+        99,
+        235
+      ],
+      "hex": "#2563eb",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_tail_vein_l.stl",
+      "filename": "digi_v_tail_vein_l.stl",
+      "sizeBytes": 24884,
+      "isOuterShell": false,
+      "latinName": "Vena caudalis lateralis",
+      "ossification": "Tail vasculature",
+      "morphophenNote": "Paired lateral tail veins flanking the medial caudal artery \u2014 primary site for murine IV injections."
+    },
+    {
+      "id": "digi_v_tail_vein_r",
+      "index": 922,
+      "emapaId": "EMAPA:18702",
+      "name": "Right Lateral Caudal (Tail) Vein (IV Injection Site)",
+      "color": [
+        37,
+        99,
+        235
+      ],
+      "hex": "#2563eb",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_tail_vein_r.stl",
+      "filename": "digi_v_tail_vein_r.stl",
+      "sizeBytes": 24884,
+      "isOuterShell": false,
+      "latinName": "Vena caudalis lateralis",
+      "ossification": "Tail vasculature",
+      "morphophenNote": "Paired lateral tail veins flanking the medial caudal artery \u2014 primary site for murine IV injections."
+    },
+    {
+      "id": "digi_carotid_body_l",
+      "index": 923,
+      "emapaId": "EMAPA:18703",
+      "name": "Left Carotid Body (O\u2082/CO\u2082 Chemoreceptor, CN IX)",
+      "color": [
+        250,
+        204,
+        21
+      ],
+      "hex": "#facc15",
+      "category": "nervous",
+      "file": "surfaces/digi_carotid_body_l.stl",
+      "filename": "digi_carotid_body_l.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false,
+      "latinName": "Glomus caroticum",
+      "ossification": "Neural crest",
+      "morphophenNote": "O2/CO2 chemoreceptor cluster at the carotid bifurcation innervated by glossopharyngeal nerve (CN IX)."
+    },
+    {
+      "id": "digi_carotid_body_r",
+      "index": 924,
+      "emapaId": "EMAPA:18703",
+      "name": "Right Carotid Body (O\u2082/CO\u2082 Chemoreceptor, CN IX)",
+      "color": [
+        250,
+        204,
+        21
+      ],
+      "hex": "#facc15",
+      "category": "nervous",
+      "file": "surfaces/digi_carotid_body_r.stl",
+      "filename": "digi_carotid_body_r.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false,
+      "latinName": "Glomus caroticum",
+      "ossification": "Neural crest",
+      "morphophenNote": "O2/CO2 chemoreceptor cluster at the carotid bifurcation innervated by glossopharyngeal nerve (CN IX)."
+    },
+    {
+      "id": "digi_v_saphenous_l",
+      "index": 925,
+      "emapaId": "EMAPA:18726",
+      "name": "Left Superficial Saphenous Vein & Artery (Hindlimb)",
+      "color": [
+        59,
+        130,
+        246
+      ],
+      "hex": "#3b82f6",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_saphenous_l.stl",
+      "filename": "digi_v_saphenous_l.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_v_saphenous_r",
+      "index": 926,
+      "emapaId": "EMAPA:18726",
+      "name": "Right Superficial Saphenous Vein & Artery (Hindlimb)",
+      "color": [
+        59,
+        130,
+        246
+      ],
+      "hex": "#3b82f6",
+      "category": "cardiovascular",
+      "file": "surfaces/digi_v_saphenous_r.stl",
+      "filename": "digi_v_saphenous_r.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_n_saphenous_l",
+      "index": 927,
+      "emapaId": "EMAPA:18727",
+      "name": "Left Saphenous Nerve (Sensory Branch of Femoral Nerve)",
+      "color": [
+        253,
+        224,
+        71
+      ],
+      "hex": "#fde047",
+      "category": "nervous",
+      "file": "surfaces/digi_n_saphenous_l.stl",
+      "filename": "digi_n_saphenous_l.stl",
+      "sizeBytes": 10584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_n_saphenous_r",
+      "index": 928,
+      "emapaId": "EMAPA:18727",
+      "name": "Right Saphenous Nerve (Sensory Branch of Femoral Nerve)",
+      "color": [
+        253,
+        224,
+        71
+      ],
+      "hex": "#fde047",
+      "category": "nervous",
+      "file": "surfaces/digi_n_saphenous_r.stl",
+      "filename": "digi_n_saphenous_r.stl",
+      "sizeBytes": 10584,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_n_brachial_branches_l",
+      "index": 929,
+      "emapaId": "EMAPA:18728",
+      "name": "Left Suprascapular, Axillary & Musculocutaneous Nerves",
+      "color": [
+        254,
+        240,
+        138
+      ],
+      "hex": "#fef08a",
+      "category": "nervous",
+      "file": "surfaces/digi_n_brachial_branches_l.stl",
+      "filename": "digi_n_brachial_branches_l.stl",
+      "sizeBytes": 16884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_n_brachial_branches_r",
+      "index": 930,
+      "emapaId": "EMAPA:18728",
+      "name": "Right Suprascapular, Axillary & Musculocutaneous Nerves",
+      "color": [
+        254,
+        240,
+        138
+      ],
+      "hex": "#fef08a",
+      "category": "nervous",
+      "file": "surfaces/digi_n_brachial_branches_r.stl",
+      "filename": "digi_n_brachial_branches_r.stl",
+      "sizeBytes": 16884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_conus_med",
+      "index": 931,
+      "emapaId": "EMAPA:18729",
+      "name": "Spinal Cord: Conus Medullaris (Ends at L5) & Filum Terminale",
+      "color": [
+        168,
+        85,
+        247
+      ],
+      "hex": "#a855f7",
+      "category": "nervous",
+      "file": "surfaces/digi_conus_med.stl",
+      "filename": "digi_conus_med.stl",
+      "sizeBytes": 13584,
+      "isOuterShell": false,
+      "latinName": "Conus medullaris & Filum terminale",
+      "ossification": "Neural tube",
+      "morphophenNote": "Mouse spinal cord ends at vertebral level L5 (vs. L1\u2013L2 in humans); filum terminale extends to S4/Cd1."
+    },
+    {
+      "id": "digi_ln_iliac_l",
+      "index": 932,
+      "emapaId": "EMAPA:35527",
+      "name": "Left Iliac Lymph Node (Caudal Vena Cava Bifurcation)",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/digi_ln_iliac_l.stl",
+      "filename": "digi_ln_iliac_l.stl",
+      "sizeBytes": 24684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_ln_iliac_r",
+      "index": 933,
+      "emapaId": "EMAPA:35527",
+      "name": "Right Iliac Lymph Node (Caudal Vena Cava Bifurcation)",
+      "color": [
+        52,
+        211,
+        153
+      ],
+      "hex": "#34d399",
+      "category": "lymphatic",
+      "file": "surfaces/digi_ln_iliac_r.stl",
+      "filename": "digi_ln_iliac_r.stl",
+      "sizeBytes": 24684,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_lym_cecal_patch",
+      "index": 934,
+      "emapaId": "EMAPA:18668",
+      "name": "Cecal Apex Lymphoid Patch (Peyer's Patch)",
+      "color": [
+        110,
+        231,
+        183
+      ],
+      "hex": "#6ee7b7",
+      "category": "lymphatic",
+      "file": "surfaces/digi_lym_cecal_patch.stl",
+      "filename": "digi_lym_cecal_patch.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false
+    },
+    {
+      "id": "digi_rep_os_penis",
+      "index": 935,
+      "emapaId": "EMAPA:18730",
+      "name": "Os Penis / Baculum (Mouse Visceral Bone \u2014 Male)",
+      "color": [
+        254,
+        243,
+        199
+      ],
+      "hex": "#fef3c7",
+      "category": "skeletal",
+      "file": "surfaces/digi_rep_os_penis.stl",
+      "filename": "digi_rep_os_penis.stl",
+      "sizeBytes": 6484,
+      "isOuterShell": false,
+      "sex": "male",
+      "latinName": "Os penis (Baculum)",
+      "ossification": "Postnatal visceral bone",
+      "morphophenNote": "Mouse-specific visceral bone inside glans penis (not derived from somites; common X-ray positioning landmark)."
+    },
+    {
+      "id": "digi_rep_coag_l",
+      "index": 936,
+      "emapaId": "EMAPA:17415",
+      "name": "Left Coagulating Gland / Anterior Prostate (Male)",
+      "color": [
+        232,
+        121,
+        249
+      ],
+      "hex": "#e879f9",
+      "category": "visceral",
+      "file": "surfaces/digi_rep_coag_l.stl",
+      "filename": "digi_rep_coag_l.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false,
+      "sex": "male"
+    },
+    {
+      "id": "digi_rep_coag_r",
+      "index": 937,
+      "emapaId": "EMAPA:17415",
+      "name": "Right Coagulating Gland / Anterior Prostate (Male)",
+      "color": [
+        232,
+        121,
+        249
+      ],
+      "hex": "#e879f9",
+      "category": "visceral",
+      "file": "surfaces/digi_rep_coag_r.stl",
+      "filename": "digi_rep_coag_r.stl",
+      "sizeBytes": 12084,
+      "isOuterShell": false,
+      "sex": "male"
+    },
+    {
+      "id": "digi_rep_ampull_l",
+      "index": 938,
+      "emapaId": "EMAPA:17417",
+      "name": "Left Ampullary Gland (Male)",
+      "color": [
+        240,
+        171,
+        252
+      ],
+      "hex": "#f0abfc",
+      "category": "visceral",
+      "file": "surfaces/digi_rep_ampull_l.stl",
+      "filename": "digi_rep_ampull_l.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false,
+      "sex": "male"
+    },
+    {
+      "id": "digi_rep_ampull_r",
+      "index": 939,
+      "emapaId": "EMAPA:17417",
+      "name": "Right Ampullary Gland (Male)",
+      "color": [
+        240,
+        171,
+        252
+      ],
+      "hex": "#f0abfc",
+      "category": "visceral",
+      "file": "surfaces/digi_rep_ampull_r.stl",
+      "filename": "digi_rep_ampull_r.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false,
+      "sex": "male"
+    },
+    {
+      "id": "digi_rep_preputial_l",
+      "index": 940,
+      "emapaId": "EMAPA:17419",
+      "name": "Left Preputial Pheromone Gland (Male)",
+      "color": [
+        251,
+        207,
+        232
+      ],
+      "hex": "#fbcfe8",
+      "category": "visceral",
+      "file": "surfaces/digi_rep_preputial_l.stl",
+      "filename": "digi_rep_preputial_l.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false,
+      "sex": "male"
+    },
+    {
+      "id": "digi_rep_preputial_r",
+      "index": 941,
+      "emapaId": "EMAPA:17419",
+      "name": "Right Preputial Pheromone Gland (Male)",
+      "color": [
+        251,
+        207,
+        232
+      ],
+      "hex": "#fbcfe8",
+      "category": "visceral",
+      "file": "surfaces/digi_rep_preputial_r.stl",
+      "filename": "digi_rep_preputial_r.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false,
+      "sex": "male"
+    },
+    {
+      "id": "digi_rep_os_clit",
+      "index": 942,
+      "emapaId": "EMAPA:18731",
+      "name": "Os Clitoridis (Mouse Visceral Bone \u2014 Female)",
+      "color": [
+        254,
+        243,
+        199
+      ],
+      "hex": "#fef3c7",
+      "category": "skeletal",
+      "file": "surfaces/digi_rep_os_clit.stl",
+      "filename": "digi_rep_os_clit.stl",
+      "sizeBytes": 5684,
+      "isOuterShell": false,
+      "sex": "female",
+      "defaultHidden": true,
+      "latinName": "Os clitoridis",
+      "ossification": "Postnatal visceral bone",
+      "morphophenNote": "Mouse-specific small visceral bone inside the female clitoris."
+    },
+    {
+      "id": "digi_rep_clitoral_l",
+      "index": 943,
+      "emapaId": "EMAPA:17420",
+      "name": "Left Clitoral Pheromone Gland (Female)",
+      "color": [
+        251,
+        207,
+        232
+      ],
+      "hex": "#fbcfe8",
+      "category": "visceral",
+      "file": "surfaces/digi_rep_clitoral_l.stl",
+      "filename": "digi_rep_clitoral_l.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false,
+      "sex": "female",
+      "defaultHidden": true
+    },
+    {
+      "id": "digi_rep_clitoral_r",
+      "index": 944,
+      "emapaId": "EMAPA:17420",
+      "name": "Right Clitoral Pheromone Gland (Female)",
+      "color": [
+        251,
+        207,
+        232
+      ],
+      "hex": "#fbcfe8",
+      "category": "visceral",
+      "file": "surfaces/digi_rep_clitoral_r.stl",
+      "filename": "digi_rep_clitoral_r.stl",
+      "sizeBytes": 19884,
+      "isOuterShell": false,
+      "sex": "female",
+      "defaultHidden": true
     }
   ],
-  "meshCount": 689,
+  "meshCount": 744,
   "nifti": {
     "reference": {
       "file": "digimouse_ct_reference.nii",
@@ -12101,7 +13529,7 @@
     }
   ],
   "texts": {
-    "modelInfo": "Complete Standing Adult Experimental Lab Mouse (8\u201312 Weeks / P56\u2013P84 / 28 g)\nTotal Individually Clickable Smooth 3D Structures: 689 + 35 CT Landmarks + Live 3-Plane Whole-Body CT\n\n- Skull & Mandible Osteology (MORPHOPHEN): Individually color-coded Frontal, Parietal, Interparietal, Occipital, Temporal (Squamous & Tympanic Bulla/Petrous), Basisphenoid, Presphenoid, Ethmoid, Nasal, Incisive, Maxilla, Zygomatic, Lacrimal, Palatine, Pterygoid, Vomer & Mandibles\n- 35 Interactive CT Landmarks (Kraiger / Ruberte): 24 Cranial (LM1\u2013LM24) & 11 Mandibular (M-LM1\u2013M-LM11) clickable 3D pins\n- Segmented Axial Skeleton (C7 \u00b7 T13 \u00b7 L6 \u00b7 S4 \u00b7 Cd20\u201330): C1 Atlas, C2 Axis (Dens), C3\u2013C7, T1\u2013T13, L1\u2013L6, S1\u2013S4 Sacrum, Split L/R Pelvis, 13 Rib Pairs, Costal Cartilages, 6-Sternebra Sternum (Manubrium, Body, Xiphoid) & Tail\n- Inner & Middle Ear Labyrinth: 2.5-turn Spiral Cochlea, Vestibule (Utricle/Saccule), 3 Orthogonal Semicircular Canals (ASC/PSC/LSC) & Malleus/Incus/Stapes\n- Layered Rodent Eye & Orbit: Cornea, Iris, Spherical Lens, 9-Layer OCT Retina/Choroid, Sclera, Extraocular Muscles, Bilobed Harderian & Intra/Exorbital Lacrimal Glands\n- Nasal Cavity & Pharynx: Nasal Septum, Dorsal/Ventral Conchae, Ethmoidal Labyrinth (Endoturbinates I\u2013IV), Maxillary Sinuses, Nasolacrimal Ducts, VNO, Naso/Oro/Laryngopharynx\n- Head Muscles, Salivary Glands, Cranial Angiography & LNs: Buccinator, Digastricus, Pterygoids, Mylohyoid, Cervicoauricularis, Cleidocephalicus, Sternohyoid, Longus Capitis, Rhomboideus/Splenius/Semispinalis; Mandibular/Sublingual/Parotid Glands; Vertebral/ICA/ECA/Superficial Temporal/Lingual Arteries & Ext. Jugular/Maxillary/Facial/Lingual Veins; Accessory Mandibular LN\n- Official Adult Brain (Allen CCFv3 P56): ALL 25 regions + Aqueduct of Sylvius, Cisterna Magna & Fornix + 12/12 Cranial Nerves\n- Full Visceral, Cardiac (8 Chambers + 4 Valves), 58 Kidney Parts, 116 Forelimb & 132 Hindlimb Parts, and Male/Female Reproductive Toggle",
+    "modelInfo": "Complete Standing Adult Experimental Lab Mouse (8\u201312 Weeks / P56\u2013P84 / 28 g)\nTotal Individually Clickable Smooth 3D Structures: 744 + 35 CT Landmarks + Live 3-Plane Whole-Body CT\n\n- Skull & Mandible Osteology (MORPHOPHEN): Individually color-coded Frontal, Parietal, Interparietal, Occipital, Temporal (Squamous & Tympanic Bulla/Petrous), Basisphenoid, Presphenoid, Ethmoid, Nasal, Incisive, Maxilla, Zygomatic, Lacrimal, Palatine, Pterygoid, Vomer & Mandibles\n- 35 Interactive CT Landmarks (Kraiger / Ruberte): 24 Cranial (LM1\u2013LM24) & 11 Mandibular (M-LM1\u2013M-LM11) clickable 3D pins\n- Segmented Axial Skeleton (C7 \u00b7 T13 \u00b7 L6 \u00b7 S4 \u00b7 Cd20\u201330): C1 Atlas, C2 Axis (Dens), C3\u2013C7, T1\u2013T13, L1\u2013L6, S1\u2013S4 Sacrum, Split L/R Pelvis, 13 Rib Pairs, Costal Cartilages, 6-Sternebra Sternum (Manubrium, Body, Xiphoid) & Tail\n- Inner & Middle Ear Labyrinth: 2.5-turn Spiral Cochlea, Vestibule (Utricle/Saccule), 3 Orthogonal Semicircular Canals (ASC/PSC/LSC) & Malleus/Incus/Stapes\n- Layered Rodent Eye & Orbit: Cornea, Iris, Spherical Lens, 9-Layer OCT Retina/Choroid, Sclera, Extraocular Muscles, Bilobed Harderian & Intra/Exorbital Lacrimal Glands\n- Nasal Cavity & Pharynx: Nasal Septum, Dorsal/Ventral Conchae, Ethmoidal Labyrinth (Endoturbinates I\u2013IV), Maxillary Sinuses, Nasolacrimal Ducts, VNO, Naso/Oro/Laryngopharynx\n- Head Muscles, Salivary Glands, Cranial Angiography & LNs: Buccinator, Digastricus, Pterygoids, Mylohyoid, Cervicoauricularis, Cleidocephalicus, Sternohyoid, Longus Capitis, Rhomboideus/Splenius/Semispinalis; Mandibular/Sublingual/Parotid Glands; Vertebral/ICA/ECA/Superficial Temporal/Lingual Arteries & Ext. Jugular/Maxillary/Facial/Lingual Veins; Accessory Mandibular LN\n- Official Adult Brain (Allen CCFv3 P56): ALL 25 regions + Aqueduct of Sylvius, Cisterna Magna & Fornix + 12/12 Cranial Nerves\n- Full Visceral, Cardiac (8 Chambers + 4 Valves), 58 Kidney Parts, 116 Forelimb & 132 Hindlimb Parts, and Male/Female Reproductive Toggle",
     "citation": "Dogdas, B., Stout, D., Chatziioannou, A. F., & Leahy, R. M. (2007). Digimouse: a 3D whole body mouse atlas from CT and cryosection data. Physics in Medicine & Biology, 52(2), 577\u2013587.",
     "readme": "Converted directly from USC Biomedical Imaging Group Digimouse open-access archive (neuroimage.usc.edu/neuro/Digimouse_Download).",
     "url": "https://neuroimage.usc.edu/neuro/Digimouse_Download"
